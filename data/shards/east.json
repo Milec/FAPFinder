@@ -4946,14 +4946,14 @@
     "name": "Union Correctional Institute Hospital",
     "city": "Raiford",
     "state": "FL",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "state",
+    "funding": "non-profit",
     "website": "http://www.dc.state.fl.us/FACILITIES/REGION2/213.HTML",
     "type": "Specialty",
     "zip": "32026",
     "cmsId": null,
     "hifldId": "877",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-100364",
@@ -6444,14 +6444,14 @@
     "name": "Hughes Spalding Children's Hospital",
     "city": "Atlanta",
     "state": "GA",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "community",
+    "funding": "non-profit",
     "website": "http://www.choa.org/",
     "type": "Children's",
     "zip": "30329",
     "cmsId": null,
     "hifldId": "5819",
-    "source": "hifld+wikidata"
+    "source": "hifld+wikidata+web"
   },
   {
     "id": "hifld-6225",
@@ -7748,12 +7748,12 @@
     "state": "GA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://taylorregional.org/",
     "type": "Acute Care",
     "zip": "31036",
     "cmsId": "110256",
     "hifldId": "5831",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-111333",
@@ -8208,14 +8208,14 @@
     "name": "Oconee Regional Medical Center",
     "city": "Milledgeville",
     "state": "GA",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "community",
+    "funding": "non-profit",
     "website": "https://www.navicenthealth.org/",
     "type": "Acute Care",
     "zip": "31061",
     "cmsId": null,
     "hifldId": "5824",
-    "source": "hifld+wikidata"
+    "source": "hifld+wikidata+web"
   },
   {
     "id": "cms-111311",
@@ -8378,12 +8378,12 @@
     "state": "GA",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://www.lakeviewbehavioralhealth.com/",
     "type": "Psychiatric",
     "zip": "30092",
     "cmsId": null,
     "hifldId": "1694",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-110779",
@@ -8658,12 +8658,12 @@
     "state": "GA",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://coastalharbor.com/",
     "type": "Psychiatric",
     "zip": "31405",
     "cmsId": null,
     "hifldId": "1636",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-114008",
@@ -9062,14 +9062,14 @@
     "name": "South Georgia Medical Center",
     "city": "Valdosta",
     "state": "GA",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "community",
+    "funding": "non-profit",
     "website": null,
     "type": "Acute Care",
     "zip": "31603",
     "cmsId": null,
     "hifldId": "5809",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-110128",
@@ -9120,12 +9120,12 @@
     "state": "GA",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://www.wellstar.org/locations/hospital/roosevelt",
     "type": "Rehabilitation",
     "zip": "31830",
     "cmsId": null,
     "hifldId": "5828",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-111316",
@@ -29392,12 +29392,12 @@
     "state": "PR",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://csmpr.org/clinica-utuado-2/",
     "type": "Acute Care",
     "zip": "00641",
     "cmsId": null,
     "hifldId": "1522",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-1532",
@@ -30134,12 +30134,12 @@
     "state": "PR",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://simpr.org/centros/csi-orocovis/",
     "type": "Acute Care",
     "zip": "00720",
     "cmsId": null,
     "hifldId": "1536",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-1534",
@@ -30162,12 +30162,12 @@
     "state": "PR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.sanlucaspr.org/",
     "type": "Specialty",
     "zip": "00733",
     "cmsId": null,
     "hifldId": "4018",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-1533",
@@ -34180,12 +34180,12 @@
     "state": "VA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bonsecours.com/locations/hospitals-medical-centers/hampton-roads/bon-secours-health-center-at-harbour-view",
     "type": "Acute Care",
     "zip": "23435",
     "cmsId": "490148",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-490044",
