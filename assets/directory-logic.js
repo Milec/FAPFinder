@@ -5,7 +5,7 @@ export const OWNERSHIP_VALUES = ['community', 'federal', 'state'];
 export const FUNDING_VALUES = ['non-profit', 'profit'];
 export const WEBSITE_VALUES = ['all', 'has', 'missing'];
 export const PAGE_SIZES = [50, 100, 250];
-export const SORT_KEYS = ['name', 'city', 'state', 'ownership', 'funding', 'website'];
+export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'website'];
 
 export const DEFAULT_FILTERS = Object.freeze({
   q: '',
@@ -40,10 +40,27 @@ export function normalizeText(value) {
     .trim();
 }
 
+/**
+ * Return true if a 6-character CMS Certification Number (CCN) falls in an
+ * excluded non-S-10 facility range based on its last four digits:
+ * 2000-2299 (LTCH), 3025-3099 (Rehab), 3300-3399 (Children's), 4000-4499 (Psychiatric).
+ */
+export function isNonS10Ccn(cmsId) {
+  const s = String(cmsId ?? '').trim();
+  if (s.length !== 6 || !/^\d{4}$/.test(s.slice(2))) return false;
+  const n = Number(s.slice(2));
+  return (
+    (n >= 2000 && n <= 2299) ||
+    (n >= 3025 && n <= 3099) ||
+    (n >= 3300 && n <= 3399) ||
+    (n >= 4000 && n <= 4499)
+  );
+}
+
 /** Precompute a lowercase search haystack per record (call once after load). */
 export function buildSearchIndex(records) {
   return records.map((r) =>
-    normalizeText([r.name, r.city, r.state, r.zip, hostnameOf(r.website), r.type].filter(Boolean).join(' ')),
+    normalizeText([r.name, r.cmsId, r.city, r.state, r.zip, hostnameOf(r.website), r.type].filter(Boolean).join(' ')),
   );
 }
 

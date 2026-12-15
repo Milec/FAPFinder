@@ -108,6 +108,24 @@ describe('directory-logic', () => {
     assert.deepEqual(logic.parseQueryParams('?state=zzz1&ownership=evil&website=bogus&funding=profit'), { ...logic.DEFAULT_FILTERS, funding: 'profit' });
     assert.equal(logic.parseQueryParams('?state=ca').state, 'CA');
   });
+
+  test('isNonS10Ccn excludes LTCH, Rehab, Childrens, and Psych CCN ranges', () => {
+    for (const ccn of ['012000', '452299', '103025', '103099', '053300', '053399', '334000', '334499']) {
+      assert.equal(logic.isNonS10Ccn(ccn), true, `expected excluded: ${ccn}`);
+    }
+    for (const ccn of ['011999', '012300', '103024', '103100', '053299', '053400', '333999', '334500', '010001', '011300', '01014F', null, '']) {
+      assert.equal(logic.isNonS10Ccn(ccn), false, `expected kept: ${ccn}`);
+    }
+  });
+
+  test('search and sort support 6-digit CCN (cmsId)', () => {
+    const idx = logic.buildSearchIndex(records);
+    assert.deepEqual(logic.filterRecords(records, { q: '050454' }, idx).map((r) => r.id), ['cms-050454']);
+    const nonNullAsc = logic.sortRecords(records, 'cmsId', 'asc').filter((r) => r.cmsId).map((r) => r.cmsId);
+    const nonNullDesc = logic.sortRecords(records, 'cmsId', 'desc').filter((r) => r.cmsId).map((r) => r.cmsId);
+    assert.deepEqual(nonNullAsc, [...nonNullAsc].sort((a, b) => a.localeCompare(b, 'en', { sensitivity: 'base', numeric: true })));
+    assert.deepEqual(nonNullDesc, [...nonNullAsc].reverse());
+  });
 });
 
 describe('validate-data', () => {

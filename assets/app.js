@@ -61,7 +61,7 @@ const badge = (kind, value) =>
   el('span', { class: `badge ${kind}-${value}` }, LABELS[kind === 'own' ? 'ownership' : 'funding'][value] ?? value);
 
 function messageRow(text, cls = 'placeholder') {
-  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '6' }, text)));
+  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '7' }, text)));
 }
 
 function renderRow(r) {
@@ -73,6 +73,8 @@ function renderRow(r) {
     el('th', { scope: 'row', class: 'col-name' },
       el('span', { class: 'name' }, r.name), ' ',
       r.type ? el('span', { class: 'type-badge' }, r.type) : null),
+    el('td', { 'data-label': 'CCN', class: 'col-ccn' },
+      r.cmsId ? el('code', { class: 'ccn' }, r.cmsId) : el('span', { class: 'muted' }, '—')),
     el('td', { 'data-label': 'City' }, r.city),
     el('td', { 'data-label': 'State' }, el('abbr', { class: 'state', title: r.state }, r.state)),
     el('td', { 'data-label': 'Ownership' }, badge('own', r.ownership)),

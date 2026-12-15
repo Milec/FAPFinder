@@ -114,6 +114,8 @@ table.directory { width: 100%; border-collapse: collapse; font-size: .95rem; }
 .directory tbody th, .directory tbody td { padding: .65rem .75rem; text-align: left; vertical-align: top; }
 .directory tbody th { font-weight: 400; }
 .col-name .name { font-weight: 650; }
+.col-ccn { white-space: nowrap; }
+.ccn { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; color: var(--ink-2); }
 .type-badge {
   display: inline-block; margin-left: .15rem; padding: 0 .4rem; border: 1px solid var(--rule); border-radius: 999px;
   font-size: .72rem; color: var(--muted); white-space: nowrap; vertical-align: 1px;

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T22:14:49.039Z",
-  "total": 5435,
+  "generatedAt": "2026-12-15T22:29:33.429Z",
+  "total": 4704,
   "statesCovered": 56,
-  "withWebsite": 5335,
+  "withWebsite": 4654,
   "byOwnership": {
-    "community": 5016,
-    "federal": 207,
-    "state": 212,
+    "community": 4442,
+    "federal": 198,
+    "state": 64,
     "unknown": 0
   },
   "byFunding": {
-    "non-profit": 4291,
-    "profit": 1144,
+    "non-profit": 3913,
+    "profit": 791,
     "unknown": 0
   },
   "sources": [

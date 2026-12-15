@@ -40,7 +40,7 @@
       <form class="controls" id="controls" role="search" aria-label="Search and filter hospitals">
         <div class="field field-search">
           <label for="q">Search</label>
-          <input id="q" name="q" type="search" placeholder="Name, city, state, ZIP or website" autocomplete="off" spellcheck="false">
+          <input id="q" name="q" type="search" placeholder="Name, CCN, city, state, ZIP or website" autocomplete="off" spellcheck="false">
         </div>
         <div class="field">
           <label for="state">State</label>
@@ -95,6 +95,7 @@
           <thead>
             <tr>
               <th scope="col" data-sort="name" aria-sort="ascending"><button type="button">Hospital</button></th>
+              <th scope="col" data-sort="cmsId"><button type="button">CCN</button></th>
               <th scope="col" data-sort="city"><button type="button">City</button></th>
               <th scope="col" data-sort="state"><button type="button">State</button></th>
               <th scope="col" data-sort="ownership"><button type="button">Ownership</button></th>
@@ -103,7 +104,7 @@
             </tr>
           </thead>
           <tbody id="rows">
-            <tr class="placeholder"><td colspan="6"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
+            <tr class="placeholder"><td colspan="7"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
           </tbody>
         </table>
       </div>
@@ -123,7 +124,7 @@
         <div>
           <h3>Data sources</h3>
           <ul>
-            <li><strong>CMS Hospital General Information</strong> — authoritative directory of Medicare-certified hospitals, facility IDs, ownership and hospital type.</li>
+            <li><strong>CMS Hospital General Information</strong> — authoritative directory of Medicare-certified hospitals, 6-digit CMS Certification Numbers (CCNs), ownership and hospital type. Non-S-10 facilities are excluded using their CCN's last four digits (2000–2299 LTCH, 3025–3099 Rehab, 3300–3399 Children's, 4000–4499 Freestanding Psychiatric).</li>
             <li><strong>HIFLD Open Hospitals</strong> — used strictly to match and enrich official website links for CMS hospitals.</li>
             <li><strong>Wikidata &amp; CareCarta</strong> — used to fill remaining missing official website links.</li>
           </ul>
