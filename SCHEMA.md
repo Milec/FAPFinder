@@ -29,7 +29,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
 
 ### Field Rules
 
-- `id` (`string`, required, globally unique): `"cms-<facility_id>"` if present in CMS, else `"hifld-<ID>"`.
+- `id` (`string`, required, globally unique): `"cms-<facility_id>"` if present in CMS, else `"hifld-<FID>"` (using globally unique HIFLD `FID`).
 - `name` (`string`, required, non-empty): Smart Title Case (preserve acronyms: `VA`, `UCSF`, `UCLA`, `UNC`, `NYU`, `UPMC`, `MUSC`, `UAB`, `OSU`, `UT`, `MD`, `HCA`, `US`, `USAF`, `LLC`, `II`, `III`, `St.`, `Mt.`, `Mc*`).
 - `city` (`string`, required, non-empty): Smart Title Case.
 - `state` (`string`, required): 2-letter uppercase USPS state/territory code (`^[A-Z]{2}$`).
@@ -39,7 +39,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
 - `type` (`string`, required, non-empty): concise normalized facility type (e.g., `"Acute Care"`, `"Critical Access"`, `"Children's"`, `"Psychiatric"`, `"Rehabilitation"`, `"Long Term Care"`, `"Military / VA"`, `"Specialty"`).
 - `zip` (`string | null`, required): 5-digit string (`^\d{5}$`) or `null`.
 - `cmsId` (`string | null`, required): string CMS `facility_id` or `null`.
-- `hifldId` (`string | null`, required): string HIFLD `ID` or `null`.
+- `hifldId` (`string | null`, required): string HIFLD `FID` (unique feature ID) or `null`.
 - `source` (`string`, required): `"cms+hifld"` | `"cms"` | `"hifld"` (optionally append `"+wikidata"` or `"+web"` if website/fields were enriched).
 
 ## Deterministic Ownership & Funding Mapping

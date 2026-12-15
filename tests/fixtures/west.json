@@ -1,0 +1,4 @@
+[
+  {"id":"cms-050454","name":"UCSF Medical Center","city":"San Francisco","state":"CA","ownership":"state","funding":"non-profit","website":"https://www.ucsfhealth.org/","type":"Acute Care","zip":"94143","cmsId":"050454","hifldId":"2020","source":"cms+hifld+wikidata"},
+  {"id":"hifld-3030","name":"Desert Community Clinic, \"North\"","city":"Tucson","state":"AZ","ownership":"unknown","funding":"unknown","website":"http://example-clinic.org","type":"Specialty","zip":"85701","cmsId":null,"hifldId":"3030","source":"hifld+web"}
+]

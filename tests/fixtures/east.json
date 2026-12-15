@@ -1,0 +1,5 @@
+[
+  {"id":"cms-330101","name":"NYU Langone Hospitals","city":"New York","state":"NY","ownership":"community","funding":"non-profit","website":"https://nyulangone.org","type":"Acute Care","zip":"10016","cmsId":"330101","hifldId":null,"source":"cms"},
+  {"id":"cms-010001","name":"Southeast Health Medical Center","city":"Dothan","state":"AL","ownership":"community","funding":"non-profit","website":"https://www.southeasthealth.org","type":"Acute Care","zip":"36301","cmsId":"010001","hifldId":"1234","source":"cms+hifld"},
+  {"id":"hifld-9001","name":"VA Medical Center","city":"Bronx","state":"NY","ownership":"federal","funding":"non-profit","website":null,"type":"Military / VA","zip":"10468","cmsId":null,"hifldId":"9001","source":"hifld"}
+]

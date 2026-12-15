@@ -1,0 +1,6 @@
+[
+  {"id":"cms-450001","name":"Methodist Hospital","city":"San Antonio","state":"TX","ownership":"community","funding":"profit","website":"https://sahealth.com","type":"Acute Care","zip":"78229","cmsId":"450001","hifldId":null,"source":"cms"},
+  {"id":"hifld-5555","name":"Methodist Hospital","city":"San Antonio","state":"TX","ownership":"community","funding":"profit","website":null,"type":"Acute Care","zip":"78229","cmsId":null,"hifldId":"5555","source":"hifld"},
+  {"id":"hifld-7777","name":"Austin State Hospital","city":"Austin","state":"TX","ownership":"state","funding":"non-profit","website":null,"type":"Psychiatric","zip":null,"cmsId":null,"hifldId":"7777","source":"hifld"},
+  {"id":"cms-330101","name":"NYU Langone Hospitals","city":"New York","state":"NY","ownership":"community","funding":"non-profit","website":null,"type":"Acute Care","zip":"10016","cmsId":"330101","hifldId":"4321","source":"cms+hifld"}
+]
