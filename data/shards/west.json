@@ -468,12 +468,12 @@
     "state": "AS",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://lbjtmc.org/",
     "type": "Acute Care",
     "zip": "96799",
     "cmsId": "640001",
     "hifldId": "1569",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030134",
@@ -538,12 +538,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/bullhead/",
     "type": "Acute Care",
     "zip": "86442",
     "cmsId": "030155",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-030101",
@@ -608,12 +608,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.obhhospital.com/",
     "type": "Psychiatric",
     "zip": "85225",
     "cmsId": "034029",
     "hifldId": "5358",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030084",
@@ -916,12 +916,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.cityofhope.org/locations/phoenix/phoenix-cancer-center",
     "type": "Acute Care",
     "zip": "85338",
     "cmsId": "030138",
     "hifldId": "1662",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-2405",
@@ -1000,12 +1000,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.mychangepoint.org/",
     "type": "Psychiatric",
     "zip": "85929",
     "cmsId": "034027",
     "hifldId": "5352",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030136",
@@ -1028,12 +1028,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/maricopa/",
     "type": "Acute Care",
     "zip": "85139",
     "cmsId": "030152",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-034041",
@@ -1042,12 +1042,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.agaveridgebehavioral.com/",
     "type": "Psychiatric",
     "zip": "85212",
     "cmsId": "034041",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-030107",
@@ -1112,12 +1112,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-arizona-general-hospital-mesa-4011",
     "type": "Acute Care",
     "zip": "85212",
     "cmsId": "030139",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-2869",
@@ -1420,12 +1420,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://cmcphoenix.com/",
     "type": "Psychiatric",
     "zip": "85006",
     "cmsId": "034013",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-034020",
@@ -1434,12 +1434,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/location/haven-behavioral-hospital-phoenix/",
     "type": "Psychiatric",
     "zip": "85007",
     "cmsId": "034020",
     "hifldId": "5351",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030014",
@@ -1602,12 +1602,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.neuropsychiatrichospitals.net/",
     "type": "Psychiatric",
     "zip": "85006",
     "cmsId": "034038",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-03012F",
@@ -1756,12 +1756,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/prescott/",
     "type": "Acute Care",
     "zip": "86302",
     "cmsId": "030196",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-034025",
@@ -1770,12 +1770,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.polarahealth.com/",
     "type": "Psychiatric",
     "zip": "86301",
     "cmsId": "034025",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-03033F",
@@ -1810,14 +1810,14 @@
     "name": "Mountain Valley Regional Rehabilitation Hospital",
     "city": "Prescott Valley",
     "state": "AZ",
-    "ownership": "unknown",
-    "funding": "unknown",
-    "website": null,
+    "ownership": "community",
+    "funding": "profit",
+    "website": "https://mvrrh.ernesthealth.com/",
     "type": "Rehabilitation",
     "zip": "86314",
     "cmsId": null,
     "hifldId": "5356",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-4158",
@@ -1896,12 +1896,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.healthiertucson.com/northwest-medical-center-sahuarita",
     "type": "Acute Care",
     "zip": "85629",
     "cmsId": "030148",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-1678",
@@ -1924,12 +1924,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bannerhealth.com/locations/scottsdale/banner-behavioral-health-hospital",
     "type": "Psychiatric",
     "zip": "85251",
     "cmsId": "034004",
     "hifldId": "3576",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5350",
@@ -2050,12 +2050,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "http://vialindabehavioral.com/",
     "type": "Psychiatric",
     "zip": "85258",
     "cmsId": "034040",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-1622",
@@ -2162,12 +2162,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://avenirbehavioralcenter.com/",
     "type": "Psychiatric",
     "zip": "85374",
     "cmsId": "034035",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-3198",
@@ -2190,12 +2190,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.destinyspringshealthcare.com/",
     "type": "Psychiatric",
     "zip": "85378",
     "cmsId": "034034",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-034028",
@@ -2204,12 +2204,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.auroraarizona.com/",
     "type": "Psychiatric",
     "zip": "85283",
     "cmsId": "034028",
     "hifldId": "5346",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5359",
@@ -2246,12 +2246,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bannerhealth.com/locations/tucson/banner-university-medicine-clinic-tucson",
     "type": "Acute Care",
     "zip": "85719",
     "cmsId": "030064",
     "hifldId": "1601",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030111",
@@ -2260,12 +2260,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bannerhealth.com/locations/tucson/banner-university-medical-center-south",
     "type": "Acute Care",
     "zip": "85713",
     "cmsId": "030111",
     "hifldId": "3200",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-4562",
@@ -2288,12 +2288,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.eldoradospringsbh.com/",
     "type": "Psychiatric",
     "zip": "85712",
     "cmsId": "034033",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-2406",
@@ -2358,12 +2358,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://paloverdebh.com",
     "type": "Psychiatric",
     "zip": "85712",
     "cmsId": "034030",
     "hifldId": "6562",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5311",
@@ -2400,12 +2400,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.carondelet.org/locations/detail/st-josephs-hospital",
     "type": "Acute Care",
     "zip": "85711",
     "cmsId": "030011",
     "hifldId": "3201",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030010",
@@ -2414,12 +2414,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.carondelet.org/locations/detail/st-marys-hospital",
     "type": "Acute Care",
     "zip": "85745",
     "cmsId": "030010",
     "hifldId": "5395",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-4379",
@@ -2582,12 +2582,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/yuma/",
     "type": "Acute Care",
     "zip": "85365",
     "cmsId": "030154",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-4230",
@@ -2694,12 +2694,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.ocspecialtyhealth.com/aliso-ridge-behavioral-health/",
     "type": "Psychiatric",
     "zip": "92656",
     "cmsId": "054158",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-051330",
@@ -2736,12 +2736,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.anaheimcommunityhospital.com/",
     "type": "Acute Care",
     "zip": "92804",
     "cmsId": "050854",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050744",
@@ -2848,12 +2848,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.keckmedicine.org/locations/300-w-huntington-drive-arcadia/",
     "type": "Acute Care",
     "zip": "91007",
     "cmsId": "050238",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050028",
@@ -4990,12 +4990,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.scripps.org/locations/hospitals/scripps-memorial-hospital-la-jolla",
     "type": "Acute Care",
     "zip": "92037",
     "cmsId": "050324",
     "hifldId": "5993",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5204",
@@ -5312,12 +5312,12 @@
     "state": "CA",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://www.lompocvmc.com/locations/comprehensive-care-center/",
     "type": "Acute Care",
     "zip": "93436",
     "cmsId": null,
     "hifldId": "5778",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-5956",
@@ -5438,12 +5438,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ovphf.com/",
     "type": "Psychiatric",
     "zip": "90806",
     "cmsId": "054153",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050191",
@@ -6040,12 +6040,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://rivervistabh.com/",
     "type": "Psychiatric",
     "zip": "93636",
     "cmsId": "054160",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-053300",
@@ -6222,12 +6222,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.countyofmerced.com/483/Marie-Green-Center",
     "type": "Psychiatric",
     "zip": "95340",
     "cmsId": null,
     "hifldId": "6073",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-050444",
@@ -6404,12 +6404,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.adventisthealth.org/montebello/",
     "type": "Acute Care",
     "zip": "90640",
     "cmsId": "050350",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7176",
@@ -6656,12 +6656,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://norcalbehavioral.com/sacramento-location/",
     "type": "Psychiatric",
     "zip": "95815",
     "cmsId": "054159",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050116",
@@ -6908,12 +6908,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.mycmh.org/locations/community-memorial-hospital-ojai/",
     "type": "Critical Access",
     "zip": "93023",
     "cmsId": "051334",
     "hifldId": "7115",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-7116",
@@ -7020,12 +7020,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.ucihealth.org/locations/orange/uci-health-orange",
     "type": "Acute Care",
     "zip": "92868",
     "cmsId": "050348",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7346",
@@ -7328,12 +7328,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://bhs-inc.org/",
     "type": "Rehabilitation",
     "zip": "91768",
     "cmsId": null,
     "hifldId": "7175",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-050782",
@@ -7354,14 +7354,14 @@
     "name": "Lanterman Developmental Center",
     "city": "Pomona",
     "state": "CA",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "state",
+    "funding": "non-profit",
     "website": "http://www.dds.ca.gov/Lanterman/Index.cfm",
     "type": "Long Term Care",
     "zip": "91768",
     "cmsId": null,
     "hifldId": "5788",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-050231",
@@ -7986,12 +7986,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.shrinerschildrens.org/en/locations/northern-california",
     "type": "Children's",
     "zip": "95817",
     "cmsId": "053311",
     "hifldId": "7315",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-054096",
@@ -8462,12 +8462,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.sutterhealth.org/find-location/facility/cpmc-van-ness-campus-1043247265",
     "type": "Acute Care",
     "zip": "94109",
     "cmsId": "050047",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050008",
@@ -8868,12 +8868,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://healthy.kaiserpermanente.org/southern-california/facilities/Kaiser-Permanente-San-Marcos-Medical-Center-139213",
     "type": "Acute Care",
     "zip": "92078",
     "cmsId": "050855",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7265",
@@ -8980,12 +8980,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.southcoastglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92704",
     "cmsId": "050747",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-5686",
@@ -9638,12 +9638,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.swhtemeculavalley.com/",
     "type": "Acute Care",
     "zip": "92592",
     "cmsId": "050775",
     "hifldId": "5794",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050633",
@@ -10016,12 +10016,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://healthy.kaiserpermanente.org/northern-california/facilities/Vallejo-Medical-Center-100316",
     "type": "Acute Care",
     "zip": "94589",
     "cmsId": "050073",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-050101",
@@ -10086,12 +10086,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.mycmh.org/locations/community-memorial-hospital-ventura/",
     "type": "Acute Care",
     "zip": "93003",
     "cmsId": "050394",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7114",
@@ -10380,12 +10380,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.ahmchealth.com/whmc/",
     "type": "Acute Care",
     "zip": "90605",
     "cmsId": "050735",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6061",
@@ -10632,12 +10632,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-university-of-colorado-hospital-uch/",
     "type": "Acute Care",
     "zip": "80045",
     "cmsId": "060024",
     "hifldId": "5863",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-06005F",
@@ -10688,12 +10688,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-broomfield-hospital/",
     "type": "Acute Care",
     "zip": "80021",
     "cmsId": "060129",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-061303",
@@ -10744,12 +10744,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.adventhealth.com/hospital/adventhealth-castle-rock",
     "type": "Acute Care",
     "zip": "80109",
     "cmsId": "060125",
     "hifldId": "5857",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5853",
@@ -10814,12 +10814,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.childrenscolorado.org/locations/colorado-springs-hospital/",
     "type": "Children's",
     "zip": "80920",
     "cmsId": "063303",
     "hifldId": "5858",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-6023",
@@ -10842,12 +10842,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://peakviewbh.com/",
     "type": "Psychiatric",
     "zip": "80923",
     "cmsId": "064026",
     "hifldId": "5864",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-5620",
@@ -10898,12 +10898,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-grandview-hospital/",
     "type": "Acute Care",
     "zip": "80918",
     "cmsId": "060130",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6024",
@@ -11262,12 +11262,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.denversprings.com/",
     "type": "Psychiatric",
     "zip": "80112",
     "cmsId": "064028",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-060034",
@@ -11486,12 +11486,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://intermountainhealthcare.org/locations/intermountain-health-st-marys-regional-hospital",
     "type": "Acute Care",
     "zip": "81501",
     "cmsId": "060023",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7305",
@@ -11542,12 +11542,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-greeley-hospital/",
     "type": "Acute Care",
     "zip": "80634",
     "cmsId": "060131",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-061320",
@@ -11612,12 +11612,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-highlands-ranch-hospital/",
     "type": "Acute Care",
     "zip": "80129",
     "cmsId": "060132",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-061305",
@@ -11864,12 +11864,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.uchealth.org/locations/uchealth-longs-peak-hospital/",
     "type": "Acute Care",
     "zip": "80504",
     "cmsId": "060128",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-060103",
@@ -12060,12 +12060,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.rangelyhospital.com/",
     "type": "Critical Access",
     "zip": "81648",
     "cmsId": "061307",
     "hifldId": "5862",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061317",
@@ -12256,12 +12256,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.westpinesbehavioral.com/",
     "type": "Psychiatric",
     "zip": "80234",
     "cmsId": "064030",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-060009",
@@ -12326,12 +12326,12 @@
     "state": "GU",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.grmc.gu/",
     "type": "Acute Care",
     "zip": "96929",
     "cmsId": "650003",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-650001",
@@ -12494,12 +12494,12 @@
     "state": "HI",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.shrinerschildrens.org/en/locations/hawaii",
     "type": "Children's",
     "zip": "96826",
     "cmsId": "123301",
     "hifldId": "6597",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-6941",
@@ -12914,12 +12914,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://stlukesonline.org/en/get-care/locations/medical-centers/st-lukes-boise-medical-center/",
     "type": "Acute Care",
     "zip": "83712",
     "cmsId": "130006",
     "hifldId": "6874",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-6872",
@@ -13124,12 +13124,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.idahofallscommunityhospital.com/",
     "type": "Acute Care",
     "zip": "83404",
     "cmsId": "130074",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-130065",
@@ -13180,12 +13180,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://stlukesonline.org/en/get-care/locations/medical-centers/st-lukes-wood-river-medical-center/",
     "type": "Critical Access",
     "zip": "83340",
     "cmsId": "131323",
     "hifldId": "6877",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-130003",
@@ -13208,12 +13208,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.oneidacountyhospital.com/",
     "type": "Critical Access",
     "zip": "83252",
     "cmsId": "131303",
     "hifldId": "6876",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131312",
@@ -13236,12 +13236,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/location/cottonwood-creek-behavioral-hospital/",
     "type": "Psychiatric",
     "zip": "83642",
     "cmsId": "134017",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6873",
@@ -13250,12 +13250,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://stlukesonline.org/en/get-care/locations/medical-centers/st-lukes-meridian-medical-center/",
     "type": "Specialty",
     "zip": "83642",
     "cmsId": null,
     "hifldId": "6873",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-6875",
@@ -13334,12 +13334,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://stlukesonline.org/en/get-care/locations/medical-centers/st-lukes-nampa-medical-center/",
     "type": "Acute Care",
     "zip": "83687",
     "cmsId": "130071",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-131320",
@@ -14146,12 +14146,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://garfieldcountymt.gov/",
     "type": "Specialty",
     "zip": "59337",
     "cmsId": "270779",
     "hifldId": "3868",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-3895",
@@ -15070,12 +15070,12 @@
     "state": "NM",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.threecrossesregional.com/",
     "type": "Acute Care",
     "zip": "88001",
     "cmsId": "320091",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-321312",
@@ -15560,12 +15560,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bannerhealth.com/locations/fallon/banner-churchill-community-hospital",
     "type": "Critical Access",
     "zip": "89406",
     "cmsId": "291313",
     "hifldId": "4750",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-291306",
@@ -16050,12 +16050,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://thrivehospital.com/",
     "type": "Psychiatric",
     "zip": "89103",
     "cmsId": "294016",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-290007",
@@ -16176,12 +16176,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-rose-dominican-hospital-north-las-vegas-nv-campus-3958",
     "type": "Acute Care",
     "zip": "89031",
     "cmsId": "290058",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-4236",
@@ -16232,12 +16232,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.renobehavioral.com/",
     "type": "Psychiatric",
     "zip": "89511",
     "cmsId": "294015",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-290001",
@@ -16526,12 +16526,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/ardmore/",
     "type": "Acute Care",
     "zip": "73401",
     "cmsId": "370247",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-370047",
@@ -17296,12 +17296,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://lindsayhospital.com/",
     "type": "Acute Care",
     "zip": "73052",
     "cmsId": "370214",
     "hifldId": "698",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371326",
@@ -17492,12 +17492,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/location/behavioral-health-center-at-porter-health-village/",
     "type": "Psychiatric",
     "zip": "73071",
     "cmsId": "374027",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-374000",
@@ -17688,12 +17688,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://integriscommunityhospital.com/locations/council-crossing/",
     "type": "Acute Care",
     "zip": "73162",
     "cmsId": "370240",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-370106",
@@ -17814,12 +17814,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oakwoodsprings.com/",
     "type": "Psychiatric",
     "zip": "73114",
     "cmsId": "374025",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-370212",
@@ -17926,12 +17926,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.selectspecialtyhospitals.com/locations-and-tours/ok/oklahoma-city/oklahoma-city/",
     "type": "Long Term Care",
     "zip": "73112",
     "cmsId": null,
     "hifldId": "653",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-370037",
@@ -18458,12 +18458,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.creekhealth.org/council-oak-comprehensive-healthcare/",
     "type": "Acute Care",
     "zip": "74133",
     "cmsId": "370244",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-370202",
@@ -19242,12 +19242,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://stcharleshealthcare.org/locations/st-charles-madras",
     "type": "Critical Access",
     "zip": "97741",
     "cmsId": "381324",
     "hifldId": "6840",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380071",
@@ -19550,12 +19550,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.shrinerschildrens.org/en/locations/portland",
     "type": "Children's",
     "zip": "97239",
     "cmsId": "383300",
     "hifldId": "442",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-2120",
@@ -19732,12 +19732,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://santiamhospital.org/",
     "type": "Acute Care",
     "zip": "97383",
     "cmsId": "380056",
     "hifldId": "455",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380001",
@@ -19844,12 +19844,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://hendrick.continuecare.org/",
     "type": "Long Term Care",
     "zip": "79601",
     "cmsId": null,
     "hifldId": "7012",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-6457",
@@ -19886,12 +19886,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/ohc-location/abilene/",
     "type": "Psychiatric",
     "zip": "79602",
     "cmsId": "454122",
     "hifldId": "6407",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670073",
@@ -20012,12 +20012,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://vrhamarillo.com/",
     "type": "Psychiatric",
     "zip": "79124",
     "cmsId": "454154",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6556",
@@ -20166,12 +20166,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://ansongeneralhospital.com/",
     "type": "Specialty",
     "zip": "79501",
     "cmsId": "670781",
     "hifldId": "1589",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-1590",
@@ -20278,12 +20278,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.perimeterhealthcare.com/arlington",
     "type": "Psychiatric",
     "zip": "76001",
     "cmsId": "454148",
     "hifldId": "6412",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450064",
@@ -20474,12 +20474,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://austinoakshospital.com",
     "type": "Psychiatric",
     "zip": "78745",
     "cmsId": "454121",
     "hifldId": "6402",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-454084",
@@ -20586,12 +20586,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://healthcare.ascension.org/locations/texas/txaus/austin-dell-seton-medical-center-at-the-university-of-texas",
     "type": "Acute Care",
     "zip": "78701",
     "cmsId": "450124",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6508",
@@ -20726,12 +20726,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.texaschildrens.org/locations/texas-childrens-hospital/north-austin-campus",
     "type": "Children's",
     "zip": "78717",
     "cmsId": "453319",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7013",
@@ -21090,12 +21090,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.legenthealth.com/locations/legent-north-houston-surgical-hospital",
     "type": "Acute Care",
     "zip": "77401",
     "cmsId": "670345",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-27",
@@ -21300,12 +21300,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bswhealth.com/locations/hospital/brenham",
     "type": "Acute Care",
     "zip": "77833",
     "cmsId": "670343",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450399",
@@ -21636,12 +21636,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.methodisthealthsystem.org/about/choosecelina",
     "type": "Acute Care",
     "zip": "75009",
     "cmsId": "670340",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450369",
@@ -21678,12 +21678,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.neuropsychiatrichospitals.net/find-a-location/",
     "type": "Psychiatric",
     "zip": "77058",
     "cmsId": "454151",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450148",
@@ -21832,12 +21832,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.aspirehealthcorp.com/",
     "type": "Acute Care",
     "zip": "77304",
     "cmsId": "670093",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-7020",
@@ -21888,12 +21888,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://recoverysolutions.us/montgomery-county-mental-health-treatment-facility/",
     "type": "Psychiatric",
     "zip": "77301",
     "cmsId": null,
     "hifldId": "6408",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-454158",
@@ -21916,12 +21916,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://woodlandspringshealth.com/",
     "type": "Psychiatric",
     "zip": "77384",
     "cmsId": "454144",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6365",
@@ -22014,12 +22014,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://driscollchildrens.org/",
     "type": "Children's",
     "zip": "78411",
     "cmsId": "453301",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-454155",
@@ -22196,12 +22196,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.houstonmethodist.org/locations/cypress/",
     "type": "Acute Care",
     "zip": "77429",
     "cmsId": "670342",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-454118",
@@ -22980,12 +22980,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://mchd.net/",
     "type": "Critical Access",
     "zip": "79029",
     "cmsId": "451386",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-451312",
@@ -23092,12 +23092,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://driscollchildrens.org/locations/hospital-rio-grande-valley/",
     "type": "Children's",
     "zip": "78539",
     "cmsId": "453321",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-889",
@@ -23400,12 +23400,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.riovistabehavioral.com/",
     "type": "Psychiatric",
     "zip": "79912",
     "cmsId": "454146",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450668",
@@ -23456,12 +23456,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.thehospitalsofprovidence.com/locations/detail/transmountain-campus",
     "type": "Acute Care",
     "zip": "79911",
     "cmsId": "670120",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450024",
@@ -23820,12 +23820,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.medicalcityhealthcare.com/locations/medical-city-mental-health-and-wellness-center-alliance",
     "type": "Psychiatric",
     "zip": "76177",
     "cmsId": "454079",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-454124",
@@ -23876,12 +23876,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.texashealth.org/locations/texas-health-alliance",
     "type": "Acute Care",
     "zip": "76244",
     "cmsId": "670085",
     "hifldId": "1153",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450779",
@@ -23946,12 +23946,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.texasrehabhospital.com/",
     "type": "Rehabilitation",
     "zip": "76104",
     "cmsId": null,
     "hifldId": "6511",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "hifld-6536",
@@ -24072,12 +24072,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bswhealth.com/locations/hospital/pga-parkway",
     "type": "Acute Care",
     "zip": "75033",
     "cmsId": "670346",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-1140",
@@ -24114,12 +24114,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.texashealth.org/locations/texas-health-frisco",
     "type": "Acute Care",
     "zip": "75033",
     "cmsId": "670260",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450090",
@@ -24646,12 +24646,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://dschd.org/facilities/clinic/",
     "type": "Acute Care",
     "zip": "79045",
     "cmsId": "450155",
     "hifldId": "1141",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451395",
@@ -24688,12 +24688,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.thopemergency.com/locations/horizon-city/",
     "type": "Acute Care",
     "zip": "79928",
     "cmsId": "670124",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-670102",
@@ -24716,12 +24716,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://wchh.care/",
     "type": "Acute Care",
     "zip": "77072",
     "cmsId": "670135",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450193",
@@ -26046,12 +26046,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://elitekingwood.com/",
     "type": "Acute Care",
     "zip": "77339",
     "cmsId": "670285",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450775",
@@ -26424,12 +26424,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://llanoregional.org/",
     "type": "Critical Access",
     "zip": "78643",
     "cmsId": "451396",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-451337",
@@ -26578,12 +26578,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://ehc24.com/lubbock/",
     "type": "Acute Care",
     "zip": "79424",
     "cmsId": "670327",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450162",
@@ -26620,12 +26620,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/ohc-location/lubbock/",
     "type": "Psychiatric",
     "zip": "79415",
     "cmsId": "454157",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-454093",
@@ -26760,12 +26760,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.altusemergency.com/locations/lumberton",
     "type": "Acute Care",
     "zip": "77657",
     "cmsId": "670134",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-451316",
@@ -26926,14 +26926,14 @@
     "name": "McAllen Heart Hospital",
     "city": "McAllen",
     "state": "TX",
-    "ownership": "unknown",
-    "funding": "unknown",
+    "ownership": "community",
+    "funding": "profit",
     "website": "http://www.mcallenhearthospital.com/",
     "type": "Specialty",
     "zip": "78503",
     "cmsId": null,
     "hifldId": "6551",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-450711",
@@ -27138,12 +27138,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.methodisthealthsystem.org/methodist-midlothian-medical-center/",
     "type": "Acute Care",
     "zip": "76065",
     "cmsId": "670300",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450565",
@@ -27194,12 +27194,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.cochranmemorial.com/",
     "type": "Critical Access",
     "zip": "79346",
     "cmsId": "451366",
     "hifldId": "4874",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450080",
@@ -27628,12 +27628,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/ohc-location/pasadena/",
     "type": "Psychiatric",
     "zip": "77505",
     "cmsId": "454147",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-670031",
@@ -28062,12 +28062,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.cookchildrens.org/medical-center/prosper/",
     "type": "Children's",
     "zip": "75078",
     "cmsId": "453317",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-451352",
@@ -28328,12 +28328,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://fhsmc.com/locations/family-hospital-at-brushy-creek/",
     "type": "Acute Care",
     "zip": "78681",
     "cmsId": "670326",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6318",
@@ -28496,12 +28496,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://fhsmc.com/locations/family-hospital-at-bandera/",
     "type": "Acute Care",
     "zip": "78250",
     "cmsId": "670336",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-1173",
@@ -29210,12 +29210,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.shamrockhospital.com/",
     "type": "Critical Access",
     "zip": "79079",
     "cmsId": "451340",
     "hifldId": "7037",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-6488",
@@ -29266,12 +29266,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://carrushealth.com/our-locations/carrus-behavioral-hospital/",
     "type": "Psychiatric",
     "zip": "75092",
     "cmsId": "454153",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6489",
@@ -29504,12 +29504,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://martincountyhospital.org/",
     "type": "Critical Access",
     "zip": "79782",
     "cmsId": "451333",
     "hifldId": "4950",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450351",
@@ -29784,12 +29784,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://canyoncreekbh.com/",
     "type": "Psychiatric",
     "zip": "76502",
     "cmsId": "454152",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6553",
@@ -30428,12 +30428,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://oceanshealthcare.com/ohc-location/waco/",
     "type": "Psychiatric",
     "zip": "76712",
     "cmsId": "454150",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-450372",
@@ -30792,12 +30792,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://northrunnelshospital.com/",
     "type": "Critical Access",
     "zip": "79567",
     "cmsId": "451315",
     "hifldId": "1120",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450460",
@@ -30862,12 +30862,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bmhutah.org/",
     "type": "Critical Access",
     "zip": "84511",
     "cmsId": "461310",
     "hifldId": "6897",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-460042",
@@ -31030,12 +31030,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://intermountainhealthcare.org/locations/layton-hospital/",
     "type": "Acute Care",
     "zip": "84041",
     "cmsId": "460061",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-4332",
@@ -31254,12 +31254,12 @@
     "state": "UT",
     "ownership": "unknown",
     "funding": "unknown",
-    "website": null,
+    "website": "https://centerforchange.com/",
     "type": "Psychiatric",
     "zip": "84097",
     "cmsId": null,
     "hifldId": "6895",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-460043",
@@ -31378,14 +31378,14 @@
     "name": "Utah Valley Specialty Hospital",
     "city": "Provo",
     "state": "UT",
-    "ownership": "unknown",
-    "funding": "unknown",
-    "website": null,
+    "ownership": "community",
+    "funding": "profit",
+    "website": "https://uvsh.ernesthealth.com/portfolio-item/utah-valley-specialty-hospital/",
     "type": "Long Term Care",
     "zip": "84604",
     "cmsId": null,
     "hifldId": "4324",
-    "source": "hifld"
+    "source": "hifld+web"
   },
   {
     "id": "cms-460026",
@@ -31492,12 +31492,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://themariancenter.net/",
     "type": "Psychiatric",
     "zip": "84115",
     "cmsId": "464012",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-463301",
@@ -31534,12 +31534,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://saltlakebehavioralhealth.com/",
     "type": "Psychiatric",
     "zip": "84106",
     "cmsId": "464013",
     "hifldId": "4327",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "hifld-4307",
@@ -31660,12 +31660,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://intermountainhealthcare.org/locations/spanish-fork-hospital/",
     "type": "Acute Care",
     "zip": "84660",
     "cmsId": "460062",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-460021",
@@ -32052,12 +32052,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.multicare.org/location/covington-medical-center/",
     "type": "Acute Care",
     "zip": "98042",
     "cmsId": "500154",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-501305",
@@ -32234,12 +32234,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.forkshospital.org/",
     "type": "Critical Access",
     "zip": "98331",
     "cmsId": "501325",
     "hifldId": "409",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501340",
@@ -32402,12 +32402,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://www.southsoundbehavioralhospital.com/",
     "type": "Psychiatric",
     "zip": "98503",
     "cmsId": "504015",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-529",
@@ -33214,12 +33214,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://inlandnorthwestbh.com/",
     "type": "Psychiatric",
     "zip": "99204",
     "cmsId": "504014",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-500054",
@@ -33396,12 +33396,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.wellfound.org/",
     "type": "Psychiatric",
     "zip": "98405",
     "cmsId": "504016",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-501321",
@@ -33480,12 +33480,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "profit",
-    "website": null,
+    "website": "https://rainiersprings.com/",
     "type": "Psychiatric",
     "zip": "98686",
     "cmsId": "504013",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "hifld-6982",
@@ -33942,12 +33942,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://sublettehospitaldistrict.org/",
     "type": "Acute Care",
     "zip": "82941",
     "cmsId": "530038",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-531310",
@@ -34026,12 +34026,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://npvmc.org/",
     "type": "Critical Access",
     "zip": "82331",
     "cmsId": "531317",
     "hifldId": null,
-    "source": "cms"
+    "source": "cms+web"
   },
   {
     "id": "cms-530006",
@@ -34124,12 +34124,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": null,
+    "website": "https://www.bannerhealth.com/locations/wheatland/platte-county-hospital",
     "type": "Critical Access",
     "zip": "82201",
     "cmsId": "531305",
     "hifldId": "2209",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531306",
