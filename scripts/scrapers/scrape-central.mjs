@@ -55,10 +55,7 @@ for (const c of cms) {
   const [ownership,funding]=mapping(c.hospital_ownership,c.hospital_type,c.facility_name);
   records.push({id:`cms-${c.facility_id}`,name:title(c.facility_name),city:title(c.citytown),state:c.state,ownership,funding,website:cleanURL(match?.h.WEBSITE),type:facilityType(c.hospital_type),zip:zip(c.zip_code),cmsId:c.facility_id,hifldId:match ? String(match.h.FID) : null,source:match?'cms+hifld':'cms'});
 }
-for (const [i,h] of hifld.entries()) if (!used.has(i)) {
-  const [ownership,funding]=mapping(h.OWNER,h.TYPE,h.NAME);
-  records.push({id:`hifld-${h.FID}`,name:title(h.NAME),city:title(h.CITY),state:h.STATE,ownership,funding,website:cleanURL(h.WEBSITE),type:facilityType(h.TYPE),zip:zip(h.ZIP),cmsId:null,hifldId:String(h.FID),source:'hifld'});
-}
+// Scope: Medicare-certified (CMS) hospitals only; HIFLD is used solely for website enrichment.
 // Detect source ID collisions after CMS matching, before any output is written.
 // Different HIFLD features may share an ID; discarding either loses a hospital.
 const outputIds = new Set(), collisions = new Set();

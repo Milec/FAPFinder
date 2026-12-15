@@ -2,6 +2,8 @@
 
 This document is the shared data contract for all scrapers, merge/validation scripts, and the GitHub Pages frontend.
 
+**Scope:** FAPFinder tracks Medicare-certified hospitals from CMS Hospital General Information (`cmsId !== null`, `id` prefixed `cms-`). External sources (HIFLD, Wikidata, CareCarta) are used strictly for website enrichment.
+
 ## Shard & Merged Record Files
 
 - Shard files: `data/shards/east.json`, `data/shards/central.json`, `data/shards/west.json`

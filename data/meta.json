@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T21:27:58.054Z",
-  "total": 7567,
-  "statesCovered": 57,
-  "withWebsite": 7192,
+  "generatedAt": "2026-12-15T22:14:49.039Z",
+  "total": 5435,
+  "statesCovered": 56,
+  "withWebsite": 5335,
   "byOwnership": {
-    "community": 6779,
-    "federal": 319,
-    "state": 308,
-    "unknown": 161
+    "community": 5016,
+    "federal": 207,
+    "state": 212,
+    "unknown": 0
   },
   "byFunding": {
-    "non-profit": 5339,
-    "profit": 2067,
-    "unknown": 161
+    "non-profit": 4291,
+    "profit": 1144,
+    "unknown": 0
   },
   "sources": [
     "CMS Hospital General Information",

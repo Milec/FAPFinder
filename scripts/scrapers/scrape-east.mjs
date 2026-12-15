@@ -72,10 +72,7 @@ const records = cms.map(c=>{
  const [own,funding]=ownership(c.hospital_ownership,c.hospital_type,c.facility_name);
  return {id:`cms-${c.facility_id}`,name:title(c.facility_name),city:title(c.citytown),state:c.state,ownership:own,funding,website:url(h?.WEBSITE),type:facilityType(c.hospital_type),zip:zip(c.zip_code),cmsId:String(c.facility_id),hifldId:h?String(h.FID):null,source:h?'cms+hifld':'cms'};
 });
-for(const h of hifld) if(!used.has(h) && stateSet.has(h.STATE)) {
- const [own,funding]=ownership(h.OWNER,h.TYPE,h.NAME);
- records.push({id:`hifld-${h.FID}`,name:title(h.NAME),city:title(h.CITY),state:h.STATE,ownership:own,funding,website:url(h.WEBSITE),type:facilityType(h.TYPE),zip:zip(h.ZIP),cmsId:null,hifldId:String(h.FID),source:'hifld'});
-}
+// Scope: Medicare-certified (CMS) hospitals only; HIFLD is used solely for website enrichment.
 // CareCarta's public catalog publishes facility websites keyed by CMS CCN.
 // Require an unambiguous URL and matching state for each CCN.
 function parseCsv(text) {
