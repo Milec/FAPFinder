@@ -28,20 +28,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-074012",
-    "name": "Southwest Connecticut Mental Health System",
-    "city": "Bridgeport",
-    "state": "CT",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "06610",
-    "cmsId": "074012",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-070028",
     "name": "St. Vincent's Medical Center",
     "city": "Bridgeport",
@@ -126,20 +112,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-073300",
-    "name": "Connecticut Childrens Medical Center",
-    "city": "Hartford",
-    "state": "CT",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.ccmckids.org/",
-    "type": "Children's",
-    "zip": "06106",
-    "cmsId": "073300",
-    "hifldId": "4520",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-070025",
     "name": "Hartford Hospital",
     "city": "Hartford",
@@ -182,20 +154,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-074008",
-    "name": "Natchaug Hospital",
-    "city": "Mansfield Center",
-    "state": "CT",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.natchaug.org/",
-    "type": "Psychiatric",
-    "zip": "06250",
-    "cmsId": "074008",
-    "hifldId": "2837",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-070017",
     "name": "Midstate Medical Center",
     "city": "Meriden",
@@ -208,34 +166,6 @@
     "cmsId": "070017",
     "hifldId": "4507",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-074015",
-    "name": "Albert J Solnit Children's Center - South Campus",
-    "city": "Middletown",
-    "state": "CT",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "06457",
-    "cmsId": "074015",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
-    "id": "cms-074003",
-    "name": "Connecticut Valley Hosp",
-    "city": "Middletown",
-    "state": "CT",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "06457",
-    "cmsId": "074003",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-070020",
@@ -264,34 +194,6 @@
     "cmsId": "070035",
     "hifldId": "4518",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-074014",
-    "name": "Silver Hill Hospital Inc",
-    "city": "New Canaan",
-    "state": "CT",
-    "ownership": "federal",
-    "funding": "non-profit",
-    "website": "http://www.silverhillhospital.org/home",
-    "type": "Psychiatric",
-    "zip": "06840",
-    "cmsId": "074014",
-    "hifldId": "2838",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-074011",
-    "name": "Connecticut Mental Health Center",
-    "city": "New Haven",
-    "state": "CT",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "06508",
-    "cmsId": "074011",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-070022",
@@ -420,20 +322,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-074016",
-    "name": "Masonicare Health Center",
-    "city": "Wallingford",
-    "state": "CT",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.masonicare.org/",
-    "type": "Psychiatric",
-    "zip": "06492",
-    "cmsId": "074016",
-    "hifldId": "2832",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-070016",
     "name": "Saint Mary's Hospital",
     "city": "Waterbury",
@@ -459,20 +347,6 @@
     "zip": "06708",
     "cmsId": "070005",
     "hifldId": "4505",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-074017",
-    "name": "Hebrew Home And Hospital",
-    "city": "West Hartford",
-    "state": "CT",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.hebrewhealthcare.org/",
-    "type": "Psychiatric",
-    "zip": "06117",
-    "cmsId": "074017",
-    "hifldId": "4524",
     "source": "cms+hifld"
   },
   {
@@ -516,20 +390,6 @@
     "cmsId": "090012",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-093300",
-    "name": "Children's National Hospital",
-    "city": "Washington",
-    "state": "DC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.childrensnational.org/",
-    "type": "Children's",
-    "zip": "20010",
-    "cmsId": "093300",
-    "hifldId": "2842",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-090001",
@@ -588,20 +448,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-094004",
-    "name": "Psychiatric Institute Of Washington",
-    "city": "Washington",
-    "state": "DC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.psychinstitute.com/",
-    "type": "Psychiatric",
-    "zip": "20016",
-    "cmsId": "094004",
-    "hifldId": "2849",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-090005",
     "name": "Sibley Memorial Hospital",
     "city": "Washington",
@@ -613,20 +459,6 @@
     "zip": "20016",
     "cmsId": "090005",
     "hifldId": "2848",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-094001",
-    "name": "St. Elizabeths Hospital",
-    "city": "Washington",
-    "state": "DC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://dmh.dc.gov/page/saint-elizabeths-hospital",
-    "type": "Psychiatric",
-    "zip": "20032",
-    "cmsId": "094001",
-    "hifldId": "4228",
     "source": "cms+hifld"
   },
   {
@@ -672,34 +504,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-084004",
-    "name": "Dover Behavioral Health System",
-    "city": "Dover",
-    "state": "DE",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.doverbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "19901",
-    "cmsId": "084004",
-    "hifldId": "1269",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-084005",
-    "name": "Sun Behavioral Delaware LLC",
-    "city": "Georgetown",
-    "state": "DE",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://sundelaware.com/",
-    "type": "Psychiatric",
-    "zip": "19947",
-    "cmsId": "084005",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-080007",
     "name": "Beebe Medical Center",
     "city": "Lewes",
@@ -728,34 +532,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-084001",
-    "name": "Delaware Psychiatric Center",
-    "city": "New Castle",
-    "state": "DE",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://dhss.delaware.gov/dhss/dsamh/dpc.html",
-    "type": "Psychiatric",
-    "zip": "19720",
-    "cmsId": "084001",
-    "hifldId": "2855",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-084003",
-    "name": "Meadowwood Behavioral Health System",
-    "city": "New Castle",
-    "state": "DE",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.meadowwoodhospital.com/",
-    "type": "Psychiatric",
-    "zip": "19720",
-    "cmsId": "084003",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-080001",
     "name": "Christiana Hospital",
     "city": "Newark",
@@ -770,20 +546,6 @@
     "source": "cms+web"
   },
   {
-    "id": "cms-084002",
-    "name": "Rockford Center",
-    "city": "Newark",
-    "state": "DE",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.rockfordcenter.com/",
-    "type": "Psychiatric",
-    "zip": "19713",
-    "cmsId": "084002",
-    "hifldId": "1256",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-080006",
     "name": "Tidalhealth Nanticoke, Inc.",
     "city": "Seaford",
@@ -795,20 +557,6 @@
     "zip": "19973",
     "cmsId": "080006",
     "hifldId": "1253",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-083300",
-    "name": "Nemours Children's Hospital, Delaware",
-    "city": "Wilmington",
-    "state": "DE",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.nemours.org/about/location/nchaidhc.html",
-    "type": "Children's",
-    "zip": "19899",
-    "cmsId": "083300",
-    "hifldId": "2851",
     "source": "cms+hifld"
   },
   {
@@ -1008,34 +756,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104085",
-    "name": "Neurobehavioral Hospital Of The Palm Beaches-South",
-    "city": "Boynton Beach",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://nbhospitals.com/",
-    "type": "Psychiatric",
-    "zip": "33426",
-    "cmsId": "104085",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-104040",
-    "name": "Centerstone Of Florida",
-    "city": "Bradenton",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://centerstone.org/locations/florida/",
-    "type": "Psychiatric",
-    "zip": "34208",
-    "cmsId": "104040",
-    "hifldId": "3577",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100213",
     "name": "HCA Florida Blake Hospital",
     "city": "Bradenton",
@@ -1078,20 +798,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104078",
-    "name": "Suncoast Behavioral Health Center",
-    "city": "Bradenton",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.psysolutions.com/",
-    "type": "Psychiatric",
-    "zip": "34210",
-    "cmsId": "104078",
-    "hifldId": "2860",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100243",
     "name": "HCA Florida Brandon Hospital",
     "city": "Brandon",
@@ -1117,20 +823,6 @@
     "zip": "34613",
     "cmsId": "100264",
     "hifldId": "3423",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104057",
-    "name": "Springbrook Hospital",
-    "city": "Brooksville",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://springbrookhospital.org/",
-    "type": "Psychiatric",
-    "zip": "34609",
-    "cmsId": "104057",
-    "hifldId": "3424",
     "source": "cms+hifld"
   },
   {
@@ -1160,20 +852,6 @@
     "cmsId": "100244",
     "hifldId": "3448",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104000",
-    "name": "Florida State Hospital Unit 14 Psych",
-    "city": "Chattahoochee",
-    "state": "FL",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "32324",
-    "cmsId": "104000",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-100298",
@@ -1215,20 +893,6 @@
     "zip": "33756",
     "cmsId": "100127",
     "hifldId": "3397",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104017",
-    "name": "Windmoor Healthcare Of Clearwater",
-    "city": "Clearwater",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.windmoor.com/",
-    "type": "Psychiatric",
-    "zip": "33764",
-    "cmsId": "104017",
-    "hifldId": "3402",
     "source": "cms+hifld"
   },
   {
@@ -1596,20 +1260,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104074",
-    "name": "Park Royal Hospital",
-    "city": "Fort Myers",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.parkroyalhospital.com/",
-    "type": "Psychiatric",
-    "zip": "33908",
-    "cmsId": "104074",
-    "hifldId": "2868",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100246",
     "name": "HCA Florida Lawnwood Hospital",
     "city": "Fort Pierce",
@@ -1747,34 +1397,6 @@
     "zip": "33016",
     "cmsId": "100187",
     "hifldId": "3549",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104049",
-    "name": "Southern Winds Hospital",
-    "city": "Hialeah",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://westchestergeneralhospital.com/southern-winds-hospital/",
-    "type": "Psychiatric",
-    "zip": "33012",
-    "cmsId": "104049",
-    "hifldId": "3554",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104079",
-    "name": "Larkin Community Hospital Behavioral Health Srvs",
-    "city": "Hollywood",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.larkinbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "33021",
-    "cmsId": "104079",
-    "hifldId": "2875",
     "source": "cms+hifld"
   },
   {
@@ -1918,20 +1540,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104016",
-    "name": "River Point Behavioral Health",
-    "city": "Jacksonville",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://riverpointbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "32216",
-    "cmsId": "104016",
-    "hifldId": "4577",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100001",
     "name": "Shands Jacksonville",
     "city": "Jacksonville",
@@ -1943,20 +1551,6 @@
     "zip": "32209",
     "cmsId": "100001",
     "hifldId": "2876",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104069",
-    "name": "Wekiva Springs",
-    "city": "Jacksonville",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.wekivacenter.com/",
-    "type": "Psychiatric",
-    "zip": "32216",
-    "cmsId": "104069",
-    "hifldId": "4583",
     "source": "cms+hifld"
   },
   {
@@ -2128,20 +1722,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104018",
-    "name": "Lifestream Behavioral Center",
-    "city": "Leesburg",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.lsbc.net/",
-    "type": "Psychiatric",
-    "zip": "34748",
-    "cmsId": "104018",
-    "hifldId": "2883",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100084",
     "name": "Uf Health Leesburg Hospital",
     "city": "Leesburg",
@@ -2198,20 +1778,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104007",
-    "name": "Northeast Florida State Hospital",
-    "city": "Macclenny",
-    "state": "FL",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dcf.state.fl.us/facilities/nefsh/",
-    "type": "Psychiatric",
-    "zip": "32063",
-    "cmsId": "104007",
-    "hifldId": "4592",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-101311",
     "name": "Madison County Memorial Hospital",
     "city": "Madison",
@@ -2224,20 +1790,6 @@
     "cmsId": "101311",
     "hifldId": "4556",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104084",
-    "name": "Neurobehavioral Hospital Of The Palm Beaches-North",
-    "city": "Magnonia Park",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://nbhospitals.com/",
-    "type": "Psychiatric",
-    "zip": "33407",
-    "cmsId": "104084",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-101312",
@@ -2279,20 +1831,6 @@
     "zip": "32446",
     "cmsId": "100142",
     "hifldId": "4251",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104024",
-    "name": "Circles Of Care, Inc",
-    "city": "Melbourne",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.circlesofcare.org/",
-    "type": "Psychiatric",
-    "zip": "32901",
-    "cmsId": "104024",
-    "hifldId": "3480",
     "source": "cms+hifld"
   },
   {
@@ -2422,20 +1960,6 @@
     "source": "cms"
   },
   {
-    "id": "cms-103301",
-    "name": "Nicklaus Children's Hospital",
-    "city": "Miami",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.mch.com/",
-    "type": "Children's",
-    "zip": "33155",
-    "cmsId": "103301",
-    "hifldId": "3550",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100029",
     "name": "North Shore Medical Center",
     "city": "Miami",
@@ -2562,20 +2086,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104063",
-    "name": "Axiom Behavioral Health At Naples",
-    "city": "Naples",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.thewilloughatnaples.com/",
-    "type": "Psychiatric",
-    "zip": "34113",
-    "cmsId": "104063",
-    "hifldId": "3429",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100018",
     "name": "Naples Community Hospital",
     "city": "Naples",
@@ -2646,20 +2156,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104087",
-    "name": "North Port Behavioral Health",
-    "city": "North Port",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.northportbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "34288",
-    "cmsId": "104087",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-100359",
     "name": "Sarasota Memorial Hospital - Venice",
     "city": "North Venice",
@@ -2670,20 +2166,6 @@
     "type": "Acute Care",
     "zip": "34275",
     "cmsId": "100359",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-104026",
-    "name": "Fort Lauderdale Behavioral Health Center",
-    "city": "Oakland Park",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://ftlauderdalebehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "33334",
-    "cmsId": "104026",
     "hifldId": null,
     "source": "cms+web"
   },
@@ -2713,20 +2195,6 @@
     "zip": "34471",
     "cmsId": "100212",
     "hifldId": "3567",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104071",
-    "name": "The Vines Hospital",
-    "city": "Ocala",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.thevineshospital.com/",
-    "type": "Psychiatric",
-    "zip": "34471",
-    "cmsId": "104071",
-    "hifldId": "3568",
     "source": "cms+hifld"
   },
   {
@@ -2800,48 +2268,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104067",
-    "name": "Aspire Health Partners",
-    "city": "Orlando",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://aspirehealthpartners.com/",
-    "type": "Psychiatric",
-    "zip": "32808",
-    "cmsId": "104067",
-    "hifldId": "2905",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104072",
-    "name": "Central Florida Behavioral Hospital",
-    "city": "Orlando",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://centralfloridabehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "32821",
-    "cmsId": "104072",
-    "hifldId": "3341",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-103304",
-    "name": "Nemours Childrens Hospital, Florida",
-    "city": "Orlando",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.nemours.org/ABOUT/LOCATION/NCHORLANDO.HTML",
-    "type": "Children's",
-    "zip": "32827",
-    "cmsId": "103304",
-    "hifldId": "883",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100006",
     "name": "Orlando Health",
     "city": "Orlando",
@@ -2882,20 +2308,6 @@
     "cmsId": "100350",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-104076",
-    "name": "University Behavioral Center",
-    "city": "Orlando",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://universitybehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "32826",
-    "cmsId": "104076",
-    "hifldId": "3352",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-100329",
@@ -2996,20 +2408,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104073",
-    "name": "Emerald Coast Behavioral Hospital",
-    "city": "Panama City",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://emeraldcoastbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "32405",
-    "cmsId": "104073",
-    "hifldId": "4587",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100242",
     "name": "HCA Florida Gulf Coast Hospital",
     "city": "Panama City",
@@ -3049,20 +2447,6 @@
     "zip": "33028",
     "cmsId": "100281",
     "hifldId": "3511",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104001",
-    "name": "South Florida State Hospital",
-    "city": "Pembroke Pines",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.geocarellc.com/Locations/SouthFloridaStateHospital",
-    "type": "Psychiatric",
-    "zip": "33025",
-    "cmsId": "104001",
-    "hifldId": "3518",
     "source": "cms+hifld"
   },
   {
@@ -3206,20 +2590,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104070",
-    "name": "Port St. Lucie Hospital",
-    "city": "Port Saint Lucie",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.portstluciehospitalinc.com/",
-    "type": "Psychiatric",
-    "zip": "34952",
-    "cmsId": "104070",
-    "hifldId": "3444",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-100260",
     "name": "St. Lucie Medical Center",
     "city": "Port Saint Lucie",
@@ -3276,20 +2646,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104081",
-    "name": "Blackberry Center - Oglethorpe Of Orlando",
-    "city": "Saint Cloud",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.theblackberrycenter.com/",
-    "type": "Psychiatric",
-    "zip": "34769",
-    "cmsId": "104081",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-100302",
     "name": "Orlando Health St. Cloud Hospital",
     "city": "Saint Cloud",
@@ -3344,20 +2700,6 @@
     "cmsId": "100180",
     "hifldId": "3401",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-103300",
-    "name": "Johns Hopkins All Children's Hospital",
-    "city": "Saint Petersburg",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.hopkinsmedicine.org/all-childrens-hospital/",
-    "type": "Children's",
-    "zip": "33701",
-    "cmsId": "103300",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-100032",
@@ -3514,20 +2856,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104080",
-    "name": "Coral Shores Behavioral Health",
-    "city": "Stuart",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://coralshoresbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "34997",
-    "cmsId": "104080",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-100259",
     "name": "HCA Florida South Shore Hospital",
     "city": "Sun City Center",
@@ -3539,20 +2867,6 @@
     "zip": "33573",
     "cmsId": "100259",
     "hifldId": "3415",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-104059",
-    "name": "Eastside Psychiatric Hospital",
-    "city": "Tallahassee",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.apalacheecenter.org/",
-    "type": "Psychiatric",
-    "zip": "32308",
-    "cmsId": "104059",
-    "hifldId": "4558",
     "source": "cms+hifld"
   },
   {
@@ -3752,20 +3066,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-104082",
-    "name": "Palm Point Behavioral Health",
-    "city": "Titusville",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://palmpointbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "32796",
-    "cmsId": "104082",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-100028",
     "name": "Parrish Medical Center",
     "city": "Titusville",
@@ -3862,20 +3162,6 @@
     "cmsId": "100362",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-104075",
-    "name": "North Tampa Behavioral Health",
-    "city": "Wesley Chapel",
-    "state": "FL",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.northtampabehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "33543",
-    "cmsId": "104075",
-    "hifldId": "2916",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-100287",
@@ -4046,34 +3332,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-113300",
-    "name": "Athur M Blank Hospital",
-    "city": "Atlanta",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.choa.org/locations/arthur-m-blank-hospital",
-    "type": "Children's",
-    "zip": "30329",
-    "cmsId": "113300",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-113301",
-    "name": "Children's Healthcare Of Atlanta At Scottish Rite",
-    "city": "Atlanta",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.choa.org/",
-    "type": "Children's",
-    "zip": "30342",
-    "cmsId": "113301",
-    "hifldId": "2813",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-110010",
     "name": "Emory University Hospital",
     "city": "Atlanta",
@@ -4130,20 +3388,6 @@
     "source": "cms+hifld+web"
   },
   {
-    "id": "cms-114010",
-    "name": "Peachford Behavioral Health System Of Atlanta",
-    "city": "Atlanta",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://peachford.com/",
-    "type": "Psychiatric",
-    "zip": "30338",
-    "cmsId": "114010",
-    "hifldId": "6224",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-110083",
     "name": "Piedmont Hospital, Inc",
     "city": "Atlanta",
@@ -4197,20 +3441,6 @@
     "zip": "30909",
     "cmsId": "110177",
     "hifldId": "6195",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-114029",
-    "name": "East Central Regional Hospital",
-    "city": "Augusta",
-    "state": "GA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.augustareg.dhr.state.ga.us/",
-    "type": "Psychiatric",
-    "zip": "30906",
-    "cmsId": "114029",
-    "hifldId": "6197",
     "source": "cms+hifld"
   },
   {
@@ -4522,20 +3752,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-114032",
-    "name": "So Crescent Beh Hlth Sys - Anchor Hospital Campus",
-    "city": "College Park",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://anchorhospital.com/",
-    "type": "Psychiatric",
-    "zip": "30349",
-    "cmsId": "114032",
-    "hifldId": "1627",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-111305",
     "name": "Miller County Hospital",
     "city": "Colquitt",
@@ -4590,20 +3806,6 @@
     "cmsId": "110129",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-114013",
-    "name": "West Central Georgia Regional Hospital",
-    "city": "Columbus",
-    "state": "GA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.wcgrh.org/",
-    "type": "Psychiatric",
-    "zip": "31917",
-    "cmsId": "114013",
-    "hifldId": "6185",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-110091",
@@ -4715,20 +3917,6 @@
     "zip": "30033",
     "cmsId": "110076",
     "hifldId": "2814",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-114019",
-    "name": "Georgia Regional Hospital Atlanta",
-    "city": "Decatur",
-    "state": "GA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.atlantareg.dhr.state.ga.us/",
-    "type": "Psychiatric",
-    "zip": "30034",
-    "cmsId": "114019",
-    "hifldId": "6226",
     "source": "cms+hifld"
   },
   {
@@ -5194,20 +4382,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-114004",
-    "name": "Summitridge Center- Psychiatry & Addictive Med",
-    "city": "Lawrenceville",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://summitridgehospital.net/",
-    "type": "Psychiatric",
-    "zip": "30046",
-    "cmsId": "114004",
-    "hifldId": "5830",
-    "source": "cms+hifld+web"
-  },
-  {
     "id": "cms-110226",
     "name": "Emory Hillandale Hospital",
     "city": "Lithonia",
@@ -5360,20 +4534,6 @@
     "cmsId": "110046",
     "hifldId": "5808",
     "source": "cms+hifld+web"
-  },
-  {
-    "id": "cms-114037",
-    "name": "Ridgeview Institute Monroe",
-    "city": "Monroe",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.ridgeviewmonroe.com/",
-    "type": "Psychiatric",
-    "zip": "30655",
-    "cmsId": "114037",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-110190",
@@ -5530,20 +4690,6 @@
     "source": "cms+web"
   },
   {
-    "id": "cms-114035",
-    "name": "Riverwoods Behavioral Health System",
-    "city": "Riverdale",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.riverwoodsbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "30274",
-    "cmsId": "114035",
-    "hifldId": "5838",
-    "source": "cms+hifld+web"
-  },
-  {
     "id": "cms-110165",
     "name": "Southern Regional Medical Center",
     "city": "Riverdale",
@@ -5614,20 +4760,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-114016",
-    "name": "St. Simons-By-The-Sea",
-    "city": "Saint Simons Island",
-    "state": "GA",
-    "ownership": "federal",
-    "funding": "non-profit",
-    "website": "http://www.ssbythesea.com/",
-    "type": "Psychiatric",
-    "zip": "31522",
-    "cmsId": "114016",
-    "hifldId": "6160",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-110086",
     "name": "Washington County Regional Medical Center",
     "city": "Sandersville",
@@ -5656,34 +4788,6 @@
     "source": "cms+hifld+web"
   },
   {
-    "id": "cms-114008",
-    "name": "Coastal Harbor Treatment Center",
-    "city": "Savannah",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://coastalharbor.com/",
-    "type": "Psychiatric",
-    "zip": "31406",
-    "cmsId": "114008",
-    "hifldId": "5705",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-114028",
-    "name": "Georgia Regional Hosp Savannah",
-    "city": "Savannah",
-    "state": "GA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://dbhdd.georgia.gov/be-caring/georgia-regional-hospital-savannah-grhs-savannah-ga",
-    "type": "Psychiatric",
-    "zip": "31416",
-    "cmsId": "114028",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-110036",
     "name": "Savannah Health Services LLC Dba Memorial Health University Medical Center",
     "city": "Savannah",
@@ -5710,20 +4814,6 @@
     "cmsId": "110043",
     "hifldId": "5812",
     "source": "cms+hifld+web"
-  },
-  {
-    "id": "cms-114012",
-    "name": "Ridgeview Institute",
-    "city": "Smyrna",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.ridgeviewinstitute.com/",
-    "type": "Psychiatric",
-    "zip": "30080",
-    "cmsId": "114012",
-    "hifldId": "7386",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-110192",
@@ -5891,20 +4981,6 @@
     "zip": "30577",
     "cmsId": "110032",
     "hifldId": "6207",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-114036",
-    "name": "Greenleaf Center",
-    "city": "Valdosta",
-    "state": "GA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.greenleafhospital.com/",
-    "type": "Psychiatric",
-    "zip": "31602",
-    "cmsId": "114036",
-    "hifldId": "6211",
     "source": "cms+hifld"
   },
   {
@@ -6090,20 +5166,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224007",
-    "name": "McLean Hospital Corporation",
-    "city": "Belmont",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.massgeneralbrigham.org/en/about/mclean-hospital",
-    "type": "Psychiatric",
-    "zip": "02478",
-    "cmsId": "224007",
-    "hifldId": "2447",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220033",
     "name": "Northeast Hospital Corporation",
     "city": "Beverly",
@@ -6118,20 +5180,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224013",
-    "name": "Arbour Hospital",
-    "city": "Boston",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://arbourhealth.com/organizations/arbour-hospital/",
-    "type": "Psychiatric",
-    "zip": "02130",
-    "cmsId": "224013",
-    "hifldId": "2448",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220086",
     "name": "Beth Israel Deaconess Medical Center",
     "city": "Boston",
@@ -6143,20 +5191,6 @@
     "zip": "02215",
     "cmsId": "220086",
     "hifldId": "1732",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-223302",
-    "name": "Boston Children's Hospital",
-    "city": "Boston",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.childrenshospital.org/",
-    "type": "Children's",
-    "zip": "02115",
-    "cmsId": "223302",
-    "hifldId": "1745",
     "source": "cms+hifld"
   },
   {
@@ -6216,20 +5250,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224040",
-    "name": "Dr Solomon Carter Fuller Mental Health Center",
-    "city": "Boston",
-    "state": "MA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.mass.gov/eohhs/provider/guidelines-resources/clinical-treatment/mental-health/dmh-offices/metro-southeast-boston-office.html",
-    "type": "Psychiatric",
-    "zip": "02118",
-    "cmsId": "224040",
-    "hifldId": "2891",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220075",
     "name": "Massachusetts Eye And Ear Infirmary -",
     "city": "Boston",
@@ -6272,20 +5292,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-223304",
-    "name": "The Shriners' Hospital For Children - Boston",
-    "city": "Boston",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.shrinerschildrens.org/en",
-    "type": "Children's",
-    "zip": "02114",
-    "cmsId": "223304",
-    "hifldId": "2958",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220116",
     "name": "Tufts Medical Center",
     "city": "Boston",
@@ -6314,20 +5320,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-223300",
-    "name": "Franciscan Children's Hospital & Rehab Center",
-    "city": "Brighton",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://franciscanchildrens.org/",
-    "type": "Children's",
-    "zip": "02135",
-    "cmsId": "223300",
-    "hifldId": "2900",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220111",
     "name": "Good Samaritan Medical Center",
     "city": "Brockton",
@@ -6353,34 +5345,6 @@
     "zip": "02302",
     "cmsId": "220052",
     "hifldId": "2453",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224018",
-    "name": "Arbour Human Resource Institute",
-    "city": "Brookline",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://arbourhealth.com/organizations/arbour-hri-hospital/",
-    "type": "Psychiatric",
-    "zip": "02446",
-    "cmsId": "224018",
-    "hifldId": "2894",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224022",
-    "name": "Bournewood Hospital",
-    "city": "Brookline",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.bournewood.com/",
-    "type": "Psychiatric",
-    "zip": "02467",
-    "cmsId": "224022",
-    "hifldId": "2454",
     "source": "cms+hifld"
   },
   {
@@ -6423,62 +5387,6 @@
     "zip": "02138",
     "cmsId": "220002",
     "hifldId": "1768",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224041",
-    "name": "Southcoast Behavioral Health",
-    "city": "Dartmouth",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.southcoastbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "02747",
-    "cmsId": "224041",
-    "hifldId": "3049",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224038",
-    "name": "Walden Behavioral Care, LLC",
-    "city": "Dedham",
-    "state": "MA",
-    "ownership": "federal",
-    "funding": "non-profit",
-    "website": "https://www.waldeneatingdisorders.com/",
-    "type": "Psychiatric",
-    "zip": "02026",
-    "cmsId": "224038",
-    "hifldId": "3075",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224043",
-    "name": "Taravista Behavioral Health Center",
-    "city": "Devens",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.taravista.care/",
-    "type": "Psychiatric",
-    "zip": "01434",
-    "cmsId": "224043",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-224028",
-    "name": "Dr John C Corrigan Mental Health Center",
-    "city": "Fall River",
-    "state": "MA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "02720",
-    "cmsId": "224028",
-    "hifldId": "3062",
     "source": "cms+hifld"
   },
   {
@@ -6580,20 +5488,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224039",
-    "name": "Whittier Pavilion",
-    "city": "Haverhill",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.whittierhealth.com/psychiatric_hospital/",
-    "type": "Psychiatric",
-    "zip": "01830",
-    "cmsId": "224039",
-    "hifldId": "2458",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220024",
     "name": "Holyoke Medical Center",
     "city": "Holyoke",
@@ -6606,34 +5500,6 @@
     "cmsId": "220024",
     "hifldId": "1798",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224046",
-    "name": "Miravista Behavioral Health Center",
-    "city": "Holyoke",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.mercycares.com/pages.asp?id=514",
-    "type": "Psychiatric",
-    "zip": "01040",
-    "cmsId": "224046",
-    "hifldId": "1796",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224047",
-    "name": "Valley Springs Behavioral Health Hospital",
-    "city": "Holyoke",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.valleyspringsbh.com/",
-    "type": "Psychiatric",
-    "zip": "01040",
-    "cmsId": "224047",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-220012",
@@ -6958,20 +5824,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224031",
-    "name": "Cape Cod & Islands Community Mental Health Center",
-    "city": "Pocasset",
-    "state": "MA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "02559",
-    "cmsId": "224031",
-    "hifldId": "2449",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220035",
     "name": "North Shore Medical Center -",
     "city": "Salem",
@@ -6983,20 +5835,6 @@
     "zip": "01970",
     "cmsId": "220035",
     "hifldId": "5390",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224021",
-    "name": "Arbour-Fuller Hospital",
-    "city": "South Attleboro",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://arbourhealth.com/organizations/arbour-fuller-hospital/",
-    "type": "Psychiatric",
-    "zip": "02703",
-    "cmsId": "224021",
-    "hifldId": "2893",
     "source": "cms+hifld"
   },
   {
@@ -7070,20 +5908,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224001",
-    "name": "Taunton State Hospital",
-    "city": "Taunton",
-    "state": "MA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.mass.gov/eohhs/gov/departments/dmh/",
-    "type": "Psychiatric",
-    "zip": "02780",
-    "cmsId": "224001",
-    "hifldId": "2467",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-220084",
     "name": "Emerson Hospital -",
     "city": "W Concord",
@@ -7098,20 +5922,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224044",
-    "name": "Westborough Behavioral Healthcare Hospital LLC",
-    "city": "Westborough",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.westboroughbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "01581",
-    "cmsId": "224044",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-220065",
     "name": "Baystate Noble Hospital",
     "city": "Westfield",
@@ -7123,20 +5933,6 @@
     "zip": "01086",
     "cmsId": "220065",
     "hifldId": "1799",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-224023",
-    "name": "Westwood Pembroke Health Systems",
-    "city": "Westwood",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.mass.gov/eohhs/gov/departments/dph/programs/hospitals/western-massachusetts-hospital.html",
-    "type": "Psychiatric",
-    "zip": "02090",
-    "cmsId": "224023",
-    "hifldId": "4319",
     "source": "cms+hifld"
   },
   {
@@ -7168,20 +5964,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224045",
-    "name": "Hospital For Behavioral Medicine",
-    "city": "Worcester",
-    "state": "MA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.hospitalforbehavioralmedicine.com/",
-    "type": "Psychiatric",
-    "zip": "01606",
-    "cmsId": "224045",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-220176",
     "name": "St. Vincent Hospital",
     "city": "Worcester",
@@ -7210,34 +5992,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-224032",
-    "name": "Worcester Recovery Center And Hospital",
-    "city": "Worcester",
-    "state": "MA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.mass.gov/eohhs/gov/departments/dmh/worcester-recovery-center-and-hospital-.html",
-    "type": "Psychiatric",
-    "zip": "01604",
-    "cmsId": "224032",
-    "hifldId": "2470",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214022",
-    "name": "Um Upper Chesapeake Behavioral Health Pavilion At",
-    "city": "Aberdeen",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "21001",
-    "cmsId": "214022",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-210023",
     "name": "Luminis Health Anne Arundel Medical Center, Inc",
     "city": "Annapolis",
@@ -7250,20 +6004,6 @@
     "cmsId": "210023",
     "hifldId": "4884",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214020",
-    "name": "Luminis Health J Kent McNew Family Medical Center",
-    "city": "Annapolis",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.luminishealth.org/en/locations/McNew-Family-Medical-Center",
-    "type": "Psychiatric",
-    "zip": "21401",
-    "cmsId": "214020",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-210044",
@@ -7306,20 +6046,6 @@
     "cmsId": "210009",
     "hifldId": "582",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-213301",
-    "name": "Kennedy Krieger Institute",
-    "city": "Baltimore",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.kennedykrieger.org/",
-    "type": "Children's",
-    "zip": "21205",
-    "cmsId": "213301",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-210064",
@@ -7392,20 +6118,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-213300",
-    "name": "Mount Washington Pediatric Hospital",
-    "city": "Baltimore",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.mwph.org/",
-    "type": "Children's",
-    "zip": "21209",
-    "cmsId": "213300",
-    "hifldId": "589",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-210011",
     "name": "Saint Agnes Hospital",
     "city": "Baltimore",
@@ -7417,20 +6129,6 @@
     "zip": "21229",
     "cmsId": "210011",
     "hifldId": "590",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214000",
-    "name": "Sheppard And Enoch Pratt Hospital, The",
-    "city": "Baltimore",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.sheppardpratt.org/sp_htmlcode/sp_locations/sp_loc_balt_sp.aspx",
-    "type": "Psychiatric",
-    "zip": "21204",
-    "cmsId": "214000",
-    "hifldId": "4878",
     "source": "cms+hifld"
   },
   {
@@ -7560,34 +6258,6 @@
     "source": "cms"
   },
   {
-    "id": "cms-214002",
-    "name": "Eastern Shore Hospital Center",
-    "city": "Cambridge",
-    "state": "MD",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dhmh.state.md.us/eshc",
-    "type": "Psychiatric",
-    "zip": "21613",
-    "cmsId": "214002",
-    "hifldId": "2476",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214018",
-    "name": "Spring Grove Hospital Center",
-    "city": "Catonsville",
-    "state": "MD",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.springgrove.com/",
-    "type": "Psychiatric",
-    "zip": "21228",
-    "cmsId": "214018",
-    "hifldId": "4881",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-210030",
     "name": "University Of MD Shore Medical Ctr At Chestertown",
     "city": "Chestertown",
@@ -7627,20 +6297,6 @@
     "zip": "21044",
     "cmsId": "210048",
     "hifldId": "4836",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214012",
-    "name": "Thomas B Finan Center",
-    "city": "Cumberland",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.dhmh.state.md.us/",
-    "type": "Psychiatric",
-    "zip": "21502",
-    "cmsId": "214012",
-    "hifldId": "4883",
     "source": "cms+hifld"
   },
   {
@@ -7739,20 +6395,6 @@
     "zip": "21061",
     "cmsId": "210043",
     "hifldId": "2472",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-214003",
-    "name": "Brook Lane Health Services",
-    "city": "Hagerstown",
-    "state": "MD",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.brooklane.org/",
-    "type": "Psychiatric",
-    "zip": "21742",
-    "cmsId": "214003",
-    "hifldId": "5448",
     "source": "cms+hifld"
   },
   {
@@ -7952,20 +6594,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-214004",
-    "name": "Springfield Hospital Center",
-    "city": "Sykesville",
-    "state": "MD",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dhmh.state.md.us/springfield",
-    "type": "Psychiatric",
-    "zip": "21784",
-    "cmsId": "214004",
-    "hifldId": "695",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-210063",
     "name": "University Of MD St. Joseph Medical Center",
     "city": "Towson",
@@ -8022,20 +6650,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-204008",
-    "name": "Riverview Psychiatric Center",
-    "city": "Augusta",
-    "state": "ME",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.state.me.us/dhhs/riverview",
-    "type": "Psychiatric",
-    "zip": "04330",
-    "cmsId": "204008",
-    "hifldId": "1921",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-20003F",
     "name": "Togus VA Medical Center",
     "city": "Augusta",
@@ -8047,34 +6661,6 @@
     "zip": "04330",
     "cmsId": "20003F",
     "hifldId": "2514",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-204004",
-    "name": "Dorothea Dix Psychiatric Center",
-    "city": "Bangor",
-    "state": "ME",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.maine.gov/dhhs/ddpc/index.shtml",
-    "type": "Psychiatric",
-    "zip": "04401",
-    "cmsId": "204004",
-    "hifldId": "2497",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-204006",
-    "name": "Northern Light Acadia Hospital",
-    "city": "Bangor",
-    "state": "ME",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://memorycardcalculator.com/",
-    "type": "Psychiatric",
-    "zip": "04401",
-    "cmsId": "204006",
-    "hifldId": "2490",
     "source": "cms+hifld"
   },
   {
@@ -8484,20 +7070,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-204005",
-    "name": "Mainehealth Behavioral Health At Spring Harbor",
-    "city": "Westbrook",
-    "state": "ME",
-    "ownership": "federal",
-    "funding": "non-profit",
-    "website": "https://www.mainehealth.org/spring-harbor-hospital",
-    "type": "Psychiatric",
-    "zip": "04092",
-    "cmsId": "204005",
-    "hifldId": "1657",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-200020",
     "name": "York Hospital",
     "city": "York",
@@ -8582,20 +7154,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344023",
-    "name": "Julian F Keith Alcohol & Drug Abuse Tx",
-    "city": "Black Mountain",
-    "state": "NC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "28711",
-    "cmsId": "344023",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-340051",
     "name": "Watauga Medical Center",
     "city": "Boone",
@@ -8664,20 +7222,6 @@
     "cmsId": "340070",
     "hifldId": "3971",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-344004",
-    "name": "Central Regional Hospital",
-    "city": "Butner",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "27509",
-    "cmsId": "344004",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-34011F",
@@ -9030,20 +7574,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344029",
-    "name": "Good Hope Hospital, Inc",
-    "city": "Erwin",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://daymarkrecovery.org/good-hope-psychiatric-hospital/",
-    "type": "Psychiatric",
-    "zip": "28339",
-    "cmsId": "344029",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340028",
     "name": "Cape Fear Valley Medical Center",
     "city": "Fayetteville",
@@ -9100,20 +7630,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344035",
-    "name": "Raleigh Oaks Behavioral Health",
-    "city": "Garner",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://raleighoaksbh.com/",
-    "type": "Psychiatric",
-    "zip": "27529",
-    "cmsId": "344035",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340032",
     "name": "Caromont Regional Medical Center",
     "city": "Gastonia",
@@ -9126,20 +7642,6 @@
     "cmsId": "340032",
     "hifldId": "3902",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-344026",
-    "name": "Cherry Hospital",
-    "city": "Goldsboro",
-    "state": "NC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.ncdhhs.gov/divisions/state-operated-healthcare-facilities/facilities/cherry-hospital",
-    "type": "Psychiatric",
-    "zip": "27530",
-    "cmsId": "344026",
-    "hifldId": null,
-    "source": "cms+wikidata"
   },
   {
     "id": "cms-340010",
@@ -9170,20 +7672,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344037",
-    "name": "Ecu Health Behavioral Health Hospital",
-    "city": "Greenville",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "27834",
-    "cmsId": "344037",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-340040",
     "name": "Ecu Health Medical Center",
     "city": "Greenville",
@@ -9196,20 +7684,6 @@
     "cmsId": "340040",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-344033",
-    "name": "Walter B Jones Center Lakeside Psychiatric Hospita",
-    "city": "Greenville",
-    "state": "NC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "27834",
-    "cmsId": "344033",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-340132",
@@ -9324,20 +7798,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344016",
-    "name": "Brynn Marr Hosp",
-    "city": "Jacksonville",
-    "state": "NC",
-    "ownership": "federal",
-    "funding": "non-profit",
-    "website": "https://brynnmarr.org/",
-    "type": "Psychiatric",
-    "zip": "28540",
-    "cmsId": "344016",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340042",
     "name": "Onslow Memorial Hospital",
     "city": "Jacksonville",
@@ -9408,20 +7868,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344030",
-    "name": "Strategic Behavioral Center-Leland",
-    "city": "Leland",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://carolinadunesbh.com/",
-    "type": "Psychiatric",
-    "zip": "28451",
-    "cmsId": "344030",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340041",
     "name": "Caldwell Memorial Hospital",
     "city": "Lenoir",
@@ -9460,20 +7906,6 @@
     "type": "Acute Care",
     "zip": "28092",
     "cmsId": "340145",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-344034",
-    "name": "Appalachian Regional Behavioral Healthcare",
-    "city": "Linville",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.unchealthappalachian.org/locations/profile/appalachian-regional-behavioral-healthcare/",
-    "type": "Psychiatric",
-    "zip": "28646",
-    "cmsId": "344034",
     "hifldId": null,
     "source": "cms+web"
   },
@@ -9588,20 +8020,6 @@
     "cmsId": "340075",
     "hifldId": "3999",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-344025",
-    "name": "Broughton Hospital",
-    "city": "Morganton",
-    "state": "NC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.ncdhhs.gov/divisions/dsohf/broughton-hospital",
-    "type": "Psychiatric",
-    "zip": "28655",
-    "cmsId": "344025",
-    "hifldId": null,
-    "source": "cms+wikidata"
   },
   {
     "id": "cms-340003",
@@ -9730,20 +8148,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344014",
-    "name": "Holly Hill Mental Health Services",
-    "city": "Raleigh",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://hollyhillhospital.com/",
-    "type": "Psychiatric",
-    "zip": "27610",
-    "cmsId": "344014",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340114",
     "name": "Rex Hospital",
     "city": "Raleigh",
@@ -9756,20 +8160,6 @@
     "cmsId": "340114",
     "hifldId": "3957",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-344032",
-    "name": "Triangle Springs",
-    "city": "Raleigh",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://trianglesprings.com/",
-    "type": "Psychiatric",
-    "zip": "27617",
-    "cmsId": "344032",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-340069",
@@ -9968,20 +8358,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344036",
-    "name": "Iredell Davis Behavioral Health Hospital",
-    "city": "Statesville",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.davisregional.com/",
-    "type": "Psychiatric",
-    "zip": "28677",
-    "cmsId": "344036",
-    "hifldId": "3950",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-340039",
     "name": "Iredell Memorial Hospital Inc",
     "city": "Statesville",
@@ -10150,20 +8526,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-344007",
-    "name": "Old Vineyard Youth Services",
-    "city": "Winston Salem",
-    "state": "NC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://oldvineyardbhs.com/",
-    "type": "Psychiatric",
-    "zip": "27104",
-    "cmsId": "344007",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-340047",
     "name": "North Carolina Baptist Hospital",
     "city": "Winston-Salem",
@@ -10260,20 +8622,6 @@
     "cmsId": "300001",
     "hifldId": "5410",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-304000",
-    "name": "New Hampshire Hospital",
-    "city": "Concord",
-    "state": "NH",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "03301",
-    "cmsId": "304000",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-300017",
@@ -10612,20 +8960,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314012",
-    "name": "Hackensack Meridian Health Carrier Clinic",
-    "city": "Belle Mead",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.carrierclinic.org/",
-    "type": "Psychiatric",
-    "zip": "08502",
-    "cmsId": "314012",
-    "hifldId": "2287",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310009",
     "name": "Clara Maass Medical Center",
     "city": "Belleville",
@@ -10637,34 +8971,6 @@
     "zip": "07109",
     "cmsId": "310009",
     "hifldId": "2303",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314027",
-    "name": "Mountainview Behavioral Hospital",
-    "city": "Berkeley Heights",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://ucnj.org/cornerstone-behavioral-health-hospital-of-union-county/",
-    "type": "Psychiatric",
-    "zip": "07922",
-    "cmsId": "314027",
-    "hifldId": "2315",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314018",
-    "name": "Northbrook Behavioral Health Hospital",
-    "city": "Blackwood",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.northbrookbhh.com/",
-    "type": "Psychiatric",
-    "zip": "08012",
-    "cmsId": "314018",
-    "hifldId": "2073",
     "source": "cms+hifld"
   },
   {
@@ -10735,20 +9041,6 @@
     "zip": "08210",
     "cmsId": "310011",
     "hifldId": "4814",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314020",
-    "name": "Essex County Hospital Center",
-    "city": "Cedar Grove",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://essexcountynj.org/department-of-health-and-rehabilitation/",
-    "type": "Psychiatric",
-    "zip": "07009",
-    "cmsId": "314020",
-    "hifldId": "2375",
     "source": "cms+hifld"
   },
   {
@@ -10920,20 +9212,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314005",
-    "name": "Ancora Psych Hosp",
-    "city": "Hammonton",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.state.nj.us/humanservices/dmhs/oshm/aph/",
-    "type": "Psychiatric",
-    "zip": "08037",
-    "cmsId": "314005",
-    "hifldId": "2265",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310040",
     "name": "Carepoint Health-Hoboken University Medical Center",
     "city": "Hoboken",
@@ -11046,20 +9324,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-313302",
-    "name": "Weisman Childrens Rehabilitation Hospital",
-    "city": "Marlton",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://weismanchildrens.com/",
-    "type": "Children's",
-    "zip": "08053",
-    "cmsId": "313302",
-    "hifldId": "2259",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310054",
     "name": "Hackensack Meridian Mountainside Medical",
     "city": "Montclair",
@@ -11071,20 +9335,6 @@
     "zip": "07042",
     "cmsId": "310054",
     "hifldId": "2393",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314016",
-    "name": "Greystone Park Psychiatric Hospital",
-    "city": "Morris Plains",
-    "state": "NJ",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.state.nj.us/humanservices/dmhs/oshm/gpph/",
-    "type": "Psychiatric",
-    "zip": "07950",
-    "cmsId": "314016",
-    "hifldId": "2349",
     "source": "cms+hifld"
   },
   {
@@ -11127,20 +9377,6 @@
     "zip": "07754",
     "cmsId": "310073",
     "hifldId": "2359",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-313300",
-    "name": "Children's Specialized Hospital",
-    "city": "New Brunswick",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.childrens-specialized.org/",
-    "type": "Children's",
-    "zip": "08901",
-    "cmsId": "313300",
-    "hifldId": "2374",
     "source": "cms+hifld"
   },
   {
@@ -11197,20 +9433,6 @@
     "zip": "07102",
     "cmsId": "310096",
     "hifldId": "2302",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-312024",
-    "name": "Silver Lake Hospital Ltach",
-    "city": "Newark",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.columbusltach.org/",
-    "type": "Long Term Care",
-    "zip": "07107",
-    "cmsId": "312024",
-    "hifldId": "2305",
     "source": "cms+hifld"
   },
   {
@@ -11312,20 +9534,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314023",
-    "name": "Aspen Hills Healthcare Center",
-    "city": "Pemberton",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://aspenhillshealthcare.com/",
-    "type": "Psychiatric",
-    "zip": "08068",
-    "cmsId": "314023",
-    "hifldId": "2383",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310044",
     "name": "Capital Health Medical Center - Hopewell",
     "city": "Pennington",
@@ -11365,20 +9573,6 @@
     "zip": "08865",
     "cmsId": "310060",
     "hifldId": "614",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314011",
-    "name": "University Behavioral Health Care",
-    "city": "Piscataway",
-    "state": "NJ",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.umdnj.edu/",
-    "type": "Psychiatric",
-    "zip": "08854",
-    "cmsId": "314011",
-    "hifldId": "2338",
     "source": "cms+hifld"
   },
   {
@@ -11435,20 +9629,6 @@
     "zip": "07701",
     "cmsId": "310034",
     "hifldId": "2361",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314024",
-    "name": "Hudson County Meadowview Psychiatric H",
-    "city": "Secaucus",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.hudsoncountynj.org/hudson-county-meadowview-psychiatric-hospital/",
-    "type": "Psychiatric",
-    "zip": "07094",
-    "cmsId": "314024",
-    "hifldId": "2390",
     "source": "cms+hifld"
   },
   {
@@ -11522,20 +9702,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314001",
-    "name": "Summit Oaks Hospital",
-    "city": "Summit",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.summitoakshospital.com/",
-    "type": "Psychiatric",
-    "zip": "07901",
-    "cmsId": "314001",
-    "hifldId": "2316",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310008",
     "name": "Holy Name Medical Center",
     "city": "Teaneck",
@@ -11564,20 +9730,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314022",
-    "name": "Saint Barnabas Behavioral Health Center",
-    "city": "Toms River",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.barnabashealth.org/Barnabas-Health-Behavioral-Health-Center.aspx",
-    "type": "Psychiatric",
-    "zip": "08755",
-    "cmsId": "314022",
-    "hifldId": "2365",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-310092",
     "name": "Capital Health Regional Medical Center",
     "city": "Trenton",
@@ -11590,20 +9742,6 @@
     "cmsId": "310092",
     "hifldId": "2347",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314013",
-    "name": "Trenton Psychiatric Hosp",
-    "city": "Trenton",
-    "state": "NJ",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "08625",
-    "cmsId": "314013",
-    "hifldId": null,
-    "source": "cms"
   },
   {
     "id": "cms-310032",
@@ -11631,20 +9769,6 @@
     "zip": "08043",
     "cmsId": "310022",
     "hifldId": "2268",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-314021",
-    "name": "Hampton Behavioral Health Center",
-    "city": "Westampton",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://hamptonhospital.com/",
-    "type": "Psychiatric",
-    "zip": "08060",
-    "cmsId": "314021",
-    "hifldId": "2258",
     "source": "cms+hifld"
   },
   {
@@ -11676,20 +9800,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-314019",
-    "name": "Ramapo Ridge Behavioral Health Hospital",
-    "city": "Wyckoff",
-    "state": "NJ",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.chccnj.org/ramapo_hospital.html",
-    "type": "Psychiatric",
-    "zip": "07481",
-    "cmsId": "314019",
-    "hifldId": "2279",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-330013",
     "name": "Albany Medical Center Hospital",
     "city": "Albany",
@@ -11718,20 +9828,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334046",
-    "name": "Capital District Psych Center",
-    "city": "Albany",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.omh.ny.gov/omhweb/facilities/cdpc/",
-    "type": "Psychiatric",
-    "zip": "12208",
-    "cmsId": "334046",
-    "hifldId": "4810",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-330057",
     "name": "St. Peter's Hospital",
     "city": "Albany",
@@ -11757,34 +9853,6 @@
     "zip": "13607",
     "cmsId": "331309",
     "hifldId": "485",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334026",
-    "name": "Brunswick Hospital Center, Inc.",
-    "city": "Amityville",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.brunswickhospitalcenter.org/",
-    "type": "Psychiatric",
-    "zip": "11701",
-    "cmsId": "334026",
-    "hifldId": "4812",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334027",
-    "name": "South Oaks Hosp",
-    "city": "Amityville",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.longislandhome.org/",
-    "type": "Psychiatric",
-    "zip": "11701",
-    "cmsId": "334027",
-    "hifldId": "4815",
     "source": "cms+hifld"
   },
   {
@@ -11872,20 +9940,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334067",
-    "name": "New York City Childrens Psych Center",
-    "city": "Bellerose",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/nyccc/",
-    "type": "Psychiatric",
-    "zip": "11426",
-    "cmsId": "334067",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330332",
     "name": "Chsli St. Joseph Hospital",
     "city": "Bethpage",
@@ -11898,20 +9952,6 @@
     "cmsId": "330332",
     "hifldId": "498",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334012",
-    "name": "Greater Binghamton Health Center",
-    "city": "Binghamton",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/bipc/",
-    "type": "Psychiatric",
-    "zip": "13901",
-    "cmsId": "334012",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330011",
@@ -11940,20 +9980,6 @@
     "cmsId": "330394",
     "hifldId": "1929",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334053",
-    "name": "Bronx Psychiatric Center",
-    "city": "Bronx",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/brpc/",
-    "type": "Psychiatric",
-    "zip": "10461",
-    "cmsId": "334053",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-33016F",
@@ -12082,20 +10108,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334063",
-    "name": "Kingsboro Psychiatric Hospital",
-    "city": "Brooklyn",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/kbpc/",
-    "type": "Psychiatric",
-    "zip": "11203",
-    "cmsId": "334063",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330194",
     "name": "Maimonides Medical Center",
     "city": "Brooklyn",
@@ -12192,34 +10204,6 @@
     "cmsId": "330221",
     "hifldId": "5473",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334022",
-    "name": "Brylin Hosp",
-    "city": "Buffalo",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.brylin.com/",
-    "type": "Psychiatric",
-    "zip": "14209",
-    "cmsId": "334022",
-    "hifldId": "4813",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334052",
-    "name": "Buffalo Psychiatric Center",
-    "city": "Buffalo",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/bupc/",
-    "type": "Psychiatric",
-    "zip": "14213",
-    "cmsId": "334052",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330219",
@@ -12488,20 +10472,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334064",
-    "name": "Sagamore Childrens Psychiatric Center",
-    "city": "Dix Hills",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/scpc/",
-    "type": "Psychiatric",
-    "zip": "11746",
-    "cmsId": "334064",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330229",
     "name": "Brooks-Tlc Hospital System, Inc",
     "city": "Dunkirk",
@@ -12584,20 +10554,6 @@
     "cmsId": "330090",
     "hifldId": "1969",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334045",
-    "name": "Elmira Psych Center",
-    "city": "Elmira",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/elpc/",
-    "type": "Psychiatric",
-    "zip": "14901",
-    "cmsId": "334045",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330395",
@@ -12838,20 +10794,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334002",
-    "name": "Four Winds",
-    "city": "Katonah",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.fourwindshospital.com/",
-    "type": "Psychiatric",
-    "zip": "10536",
-    "cmsId": "334002",
-    "hifldId": "4816",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-330102",
     "name": "Kenmore Mercy Hospital",
     "city": "Kenmore",
@@ -13062,20 +11004,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334061",
-    "name": "Mid Hudson Forensic Psychiatric Ctr",
-    "city": "New Hampton",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "10958",
-    "cmsId": "334061",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-330195",
     "name": "Long Island Jewish Medical Center",
     "city": "New Hyde Park",
@@ -13118,20 +11046,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334048",
-    "name": "Gracie Square Hosp",
-    "city": "New York",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.nygsh.org/",
-    "type": "Psychiatric",
-    "zip": "10021",
-    "cmsId": "334048",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330240",
     "name": "Harlem Hospital Center",
     "city": "New York",
@@ -13160,20 +11074,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334060",
-    "name": "Kirby Forensic Psychiatric Center",
-    "city": "New York",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "10035",
-    "cmsId": "334060",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-330119",
     "name": "Lenox Hill Hospital",
     "city": "New York",
@@ -13186,20 +11086,6 @@
     "cmsId": "330119",
     "hifldId": "5476",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334054",
-    "name": "Manhattan Psychiatric Center",
-    "city": "New York",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/mapc/",
-    "type": "Psychiatric",
-    "zip": "10035",
-    "cmsId": "334054",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330154",
@@ -13270,20 +11156,6 @@
     "cmsId": "330046",
     "hifldId": "5561",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334009",
-    "name": "New York State Psychiatric Institute",
-    "city": "New York",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://nyspi.org/",
-    "type": "Psychiatric",
-    "zip": "10032",
-    "cmsId": "334009",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330101",
@@ -13454,34 +11326,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334068",
-    "name": "Claxton-Hepburn Medical Center",
-    "city": "Ogdensburg",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.claxtonhepburn.org/",
-    "type": "Psychiatric",
-    "zip": "13669",
-    "cmsId": "334068",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-334003",
-    "name": "St. Lawrence Psychiatric Center",
-    "city": "Ogdensburg",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/slpc/",
-    "type": "Psychiatric",
-    "zip": "13669",
-    "cmsId": "334003",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330103",
     "name": "Olean General Hospital",
     "city": "Olean",
@@ -13522,34 +11366,6 @@
     "cmsId": "330085",
     "hifldId": "523",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334066",
-    "name": "Rockland Children's Psychiatric Center",
-    "city": "Orangeburg",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/rcpc/",
-    "type": "Psychiatric",
-    "zip": "10962",
-    "cmsId": "334066",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-334015",
-    "name": "Rockland Psych Ctr",
-    "city": "Orangeburg",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/rppc/",
-    "type": "Psychiatric",
-    "zip": "10962",
-    "cmsId": "334015",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330218",
@@ -13692,20 +11508,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334004",
-    "name": "Creedmoor Psychiatric Center",
-    "city": "Queens Village",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/crpc/",
-    "type": "Psychiatric",
-    "zip": "11427",
-    "cmsId": "334004",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330049",
     "name": "Northern Dutchess Hospital",
     "city": "Rhinebeck",
@@ -13760,20 +11562,6 @@
     "cmsId": "330125",
     "hifldId": "489",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334020",
-    "name": "Rochester Psychiatric Center",
-    "city": "Rochester",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/ropc/",
-    "type": "Psychiatric",
-    "zip": "14620",
-    "cmsId": "334020",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330285",
@@ -13871,20 +11659,6 @@
     "zip": "12983",
     "cmsId": "330079",
     "hifldId": "479",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334049",
-    "name": "Four Winds Of Saratoga",
-    "city": "Saratoga Springs",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.fourwindshospital.com/",
-    "type": "Psychiatric",
-    "zip": "12866",
-    "cmsId": "334049",
-    "hifldId": "4818",
     "source": "cms+hifld"
   },
   {
@@ -14000,20 +11774,6 @@
     "source": "cms+web"
   },
   {
-    "id": "cms-334043",
-    "name": "South Beach Psychiatric Center",
-    "city": "Staten Island",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/sbpc/",
-    "type": "Psychiatric",
-    "zip": "10305",
-    "cmsId": "334043",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330160",
     "name": "Staten Island University Hospital",
     "city": "Staten Island",
@@ -14068,20 +11828,6 @@
     "cmsId": "330203",
     "hifldId": "513",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334001",
-    "name": "Hutchings Psychiatric Ctr",
-    "city": "Syracuse",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/hupc/",
-    "type": "Psychiatric",
-    "zip": "13210",
-    "cmsId": "334001",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330140",
@@ -14140,20 +11886,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334021",
-    "name": "Mohawk Valley Psychiatric Center",
-    "city": "Utica",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/mvpc/",
-    "type": "Psychiatric",
-    "zip": "13502",
-    "cmsId": "334021",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330044",
     "name": "Wynn Hospital",
     "city": "Utica",
@@ -14166,20 +11898,6 @@
     "cmsId": "330044",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-333301",
-    "name": "Blythedale Children's Hospital",
-    "city": "Valhalla",
-    "state": "NY",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.blythedale.org/",
-    "type": "Children's",
-    "zip": "10595",
-    "cmsId": "333301",
-    "hifldId": "5446",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-330234",
@@ -14266,20 +11984,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-334013",
-    "name": "Pilgrim Psychiatric Center",
-    "city": "West Brentwood",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/pgpc/",
-    "type": "Psychiatric",
-    "zip": "11717",
-    "cmsId": "334013",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-330405",
     "name": "Helen Hayes Hospital",
     "city": "West Haverstraw",
@@ -14320,20 +12024,6 @@
     "cmsId": "33025F",
     "hifldId": "5595",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-334065",
-    "name": "Western Ny Childrens Psychiatric Center",
-    "city": "West Seneca",
-    "state": "NY",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://omh.ny.gov/omhweb/facilities/wcpc/",
-    "type": "Psychiatric",
-    "zip": "14224",
-    "cmsId": "334065",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-330801",
@@ -14389,20 +12079,6 @@
     "zip": "10701",
     "cmsId": "330006",
     "hifldId": "5583",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-363303",
-    "name": "Akron Children's Hospital",
-    "city": "Akron",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.akronchildrens.org/cms/home/index.html",
-    "type": "Children's",
-    "zip": "44308",
-    "cmsId": "363303",
-    "hifldId": "4439",
     "source": "cms+hifld"
   },
   {
@@ -14490,20 +12166,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364015",
-    "name": "Appalachian Behavioral Health Care",
-    "city": "Athens",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://mha.ohio.gov/default.aspx?tabid=187",
-    "type": "Psychiatric",
-    "zip": "45701",
-    "cmsId": "364015",
-    "hifldId": "2060",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-360014",
     "name": "Ohiohealth O'Bleness Hospital",
     "city": "Athens",
@@ -14557,20 +12219,6 @@
     "zip": "45103",
     "cmsId": "360236",
     "hifldId": "2105",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364053",
-    "name": "Highland Springs",
-    "city": "Beachwood",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.highlandspringshealth.com/",
-    "type": "Psychiatric",
-    "zip": "44122",
-    "cmsId": "364053",
-    "hifldId": "2184",
     "source": "cms+hifld"
   },
   {
@@ -14784,20 +12432,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364064",
-    "name": "Sunrise Vista Health And Wellness",
-    "city": "Canton",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://newvistahealth.com/location/inpatient-psychiatric-facilities/canton/",
-    "type": "Psychiatric",
-    "zip": "44714",
-    "cmsId": "364064",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360075",
     "name": "Uh Regional Hospitals",
     "city": "Chardon",
@@ -14840,20 +12474,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364056",
-    "name": "Assurance Health Cincinnati LLC",
-    "city": "Cincinnati",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://assurancehealthsystem.com/locations/cincinnati/",
-    "type": "Psychiatric",
-    "zip": "45242",
-    "cmsId": "364056",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360179",
     "name": "Bethesda North",
     "city": "Cincinnati",
@@ -14866,20 +12486,6 @@
     "cmsId": "360179",
     "hifldId": "1626",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364057",
-    "name": "Blueridge Vista Health And Wellness",
-    "city": "Cincinnati",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://newvistahealth.com/location/inpatient-psychiatric-facilities/cincinnati/",
-    "type": "Psychiatric",
-    "zip": "45213",
-    "cmsId": "364057",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-360163",
@@ -14896,20 +12502,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-363300",
-    "name": "Cincinnati Children's Hospital Medical Center",
-    "city": "Cincinnati",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.cincinnatichildrens.org/",
-    "type": "Children's",
-    "zip": "45229",
-    "cmsId": "363300",
-    "hifldId": "4010",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-36003F",
     "name": "Cincinnati VA Medical Center",
     "city": "Cincinnati",
@@ -14922,20 +12514,6 @@
     "cmsId": "36003F",
     "hifldId": "4024",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364065",
-    "name": "Glenwood Behavioral Health Hospital",
-    "city": "Cincinnati",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.glenwoodbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "45239",
-    "cmsId": "364065",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-360134",
@@ -14977,20 +12555,6 @@
     "zip": "45255",
     "cmsId": "360001",
     "hifldId": "138",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364035",
-    "name": "Summit Behavioral Healthcare",
-    "city": "Cincinnati",
-    "state": "OH",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://mha.ohio.gov/Default.aspx?tabid=192",
-    "type": "Psychiatric",
-    "zip": "45237",
-    "cmsId": "364035",
-    "hifldId": "6822",
     "source": "cms+hifld"
   },
   {
@@ -15050,20 +12614,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-363304",
-    "name": "Cleveland Clinic Children's Hospital For Rehab",
-    "city": "Cleveland",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://my.clevelandclinic.org/pediatrics/departments",
-    "type": "Children's",
-    "zip": "44104",
-    "cmsId": "363304",
-    "hifldId": "2177",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-360077",
     "name": "Fairview Hospital",
     "city": "Cleveland",
@@ -15117,20 +12667,6 @@
     "zip": "44109",
     "cmsId": "360059",
     "hifldId": "2192",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-363302",
-    "name": "Rainbow Babies And Childrens Hospital",
-    "city": "Cleveland",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.uhhospitals.org/rainbow",
-    "type": "Children's",
-    "zip": "44106",
-    "cmsId": "363302",
-    "hifldId": "6803",
     "source": "cms+hifld"
   },
   {
@@ -15204,20 +12740,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364062",
-    "name": "Mount Carmel Behavioral Health",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.mountcarmelbehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "43232",
-    "cmsId": "364062",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360035",
     "name": "Mount Carmel East & West",
     "city": "Columbus",
@@ -15229,34 +12751,6 @@
     "zip": "43213",
     "cmsId": "360035",
     "hifldId": "2232",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-363305",
-    "name": "Nationwide Children's Hospital",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.nationwidechildrens.org/",
-    "type": "Children's",
-    "zip": "43205",
-    "cmsId": "363305",
-    "hifldId": "6795",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364041",
-    "name": "Ohio Hospital For Psychiatry",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.ohiohospitalforpsychiatry.com/",
-    "type": "Psychiatric",
-    "zip": "43223",
-    "cmsId": "364041",
-    "hifldId": "6797",
     "source": "cms+hifld"
   },
   {
@@ -15274,20 +12768,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364061",
-    "name": "River Vista Health And Wellness LLC",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://newvistahealth.com/location/inpatient-psychiatric-facilities/columbus/",
-    "type": "Psychiatric",
-    "zip": "43209",
-    "cmsId": "364061",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360006",
     "name": "Riverside Methodist Hospital",
     "city": "Columbus",
@@ -15299,34 +12779,6 @@
     "zip": "43214",
     "cmsId": "360006",
     "hifldId": "159",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364058",
-    "name": "Sun Behavioral Columbus",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://suncolumbus.com/",
-    "type": "Psychiatric",
-    "zip": "43229",
-    "cmsId": "364058",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-364007",
-    "name": "Twin Valley Behavioral Healthcare",
-    "city": "Columbus",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://mha.ohio.gov/Default.aspx?tabid=193",
-    "type": "Psychiatric",
-    "zip": "43223",
-    "cmsId": "364007",
-    "hifldId": "2254",
     "source": "cms+hifld"
   },
   {
@@ -15386,20 +12838,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-363306",
-    "name": "Dayton Childrens Hospital",
-    "city": "Dayton",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.childrensdayton.org/",
-    "type": "Children's",
-    "zip": "45404",
-    "cmsId": "363306",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-36007F",
     "name": "Dayton VA Medical Center",
     "city": "Dayton",
@@ -15412,20 +12850,6 @@
     "cmsId": "36007F",
     "hifldId": "315",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364048",
-    "name": "Haven Behavioral Hospital Of Dayton",
-    "city": "Dayton",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://oceanshealthcare.com/location/haven-behavioral-hospital-dayton/",
-    "type": "Psychiatric",
-    "zip": "45417",
-    "cmsId": "364048",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-360133",
@@ -15454,20 +12878,6 @@
     "cmsId": "360051",
     "hifldId": "324",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-363308",
-    "name": "Shriners Hospitals For Children",
-    "city": "Dayton",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.shrinerschildrens.org/en/locations/ohio",
-    "type": "Children's",
-    "zip": "45404",
-    "cmsId": "363308",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-360270",
@@ -15551,20 +12961,6 @@
     "zip": "43016",
     "cmsId": "360348",
     "hifldId": "2244",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364049",
-    "name": "Dublin Springs",
-    "city": "Dublin",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.dublinsprings.com/",
-    "type": "Psychiatric",
-    "zip": "43016",
-    "cmsId": "364049",
-    "hifldId": "2242",
     "source": "cms+hifld"
   },
   {
@@ -15736,20 +13132,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364054",
-    "name": "Generations Behavioral Health - Geneva",
-    "city": "Geneva",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://generationsbehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "44041",
-    "cmsId": "364054",
-    "hifldId": "2049",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-361307",
     "name": "Uhhs Memorial Hospital Of Geneva",
     "city": "Geneva",
@@ -15818,20 +13200,6 @@
     "cmsId": "361332",
     "hifldId": "4031",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364059",
-    "name": "Assurance Health Hudson LLC",
-    "city": "Hudson",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://assurancehealthsystem.com/locations/hudson-oh/",
-    "type": "Psychiatric",
-    "zip": "44236",
-    "cmsId": "364059",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-361320",
@@ -15974,20 +13342,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364052",
-    "name": "Clear Vista Health & Wellness",
-    "city": "Lorain",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://newvistahealth.com/location/inpatient-psychiatric-facilities/lorain/",
-    "type": "Psychiatric",
-    "zip": "44053",
-    "cmsId": "364052",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360172",
     "name": "Mercy Regional Medical Center",
     "city": "Lorain",
@@ -16072,20 +13426,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364044",
-    "name": "Lindner Center Of Hope",
-    "city": "Mason",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://lindnercenterofhope.org/",
-    "type": "Psychiatric",
-    "zip": "45040",
-    "cmsId": "364044",
-    "hifldId": "6825",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-360374",
     "name": "Mercy Health Kings Mills Hospital LLC",
     "city": "Mason",
@@ -16098,34 +13438,6 @@
     "cmsId": "360374",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-364031",
-    "name": "Heartland Behavioral Healthcare",
-    "city": "Massillon",
-    "state": "OH",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://mha.ohio.gov/Default.aspx?tabid=189",
-    "type": "Psychiatric",
-    "zip": "44648",
-    "cmsId": "364031",
-    "hifldId": "4438",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364036",
-    "name": "Arrowhead Behavioral Health",
-    "city": "Maumee",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.arrowheadbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "43537",
-    "cmsId": "364036",
-    "hifldId": "6817",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-360230",
@@ -16167,20 +13479,6 @@
     "zip": "45342",
     "cmsId": "360239",
     "hifldId": "4211",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364047",
-    "name": "Ridgeview Hospital",
-    "city": "Middle Point",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://ridgeviewhospital.net/",
-    "type": "Psychiatric",
-    "zip": "45863",
-    "cmsId": "364047",
-    "hifldId": "6806",
     "source": "cms+hifld"
   },
   {
@@ -16293,20 +13591,6 @@
     "zip": "43055",
     "cmsId": "360218",
     "hifldId": "4046",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364011",
-    "name": "Northcoast Behavioral Healthcare Northfield Campus",
-    "city": "Northfield",
-    "state": "OH",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://mha.ohio.gov/default.aspx?tabid=190",
-    "type": "Psychiatric",
-    "zip": "44067",
-    "cmsId": "364011",
-    "hifldId": "6798",
     "source": "cms+hifld"
   },
   {
@@ -16576,20 +13860,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364040",
-    "name": "Mental Health Services For Clark And Madison Cos",
-    "city": "Springfield",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.mhscc.com/",
-    "type": "Psychiatric",
-    "zip": "45504",
-    "cmsId": "364040",
-    "hifldId": "2084",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-360355",
     "name": "Ohio Valley Surgical Hospital",
     "city": "Springfield",
@@ -16632,20 +13902,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364066",
-    "name": "Assurance Health Toledo LLC",
-    "city": "Sylvania",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://assurancehealthsystem.com/locations/toledo-oh/",
-    "type": "Psychiatric",
-    "zip": "43560",
-    "cmsId": "364066",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360089",
     "name": "Mercy Health - Tiffin Hospital",
     "city": "Tiffin",
@@ -16660,20 +13916,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364055",
-    "name": "Sojourn At Seneca Senior Behavioral Health Hospita",
-    "city": "Tiffin",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.sojournseneca.com/",
-    "type": "Psychiatric",
-    "zip": "44883",
-    "cmsId": "364055",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-360112",
     "name": "Mercy St. Vincent Medical Center",
     "city": "Toledo",
@@ -16685,34 +13927,6 @@
     "zip": "43608",
     "cmsId": "360112",
     "hifldId": "4067",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-363309",
-    "name": "Nationwide Children's Hospital Toledo, LLC",
-    "city": "Toledo",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.nationwidechildrens.org/locations/toledo",
-    "type": "Children's",
-    "zip": "43608",
-    "cmsId": "363309",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
-    "id": "cms-364014",
-    "name": "Northwest Ohio Psychiatric Hospital",
-    "city": "Toledo",
-    "state": "OH",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://mha.ohio.gov/Default.aspx?tabid=191",
-    "type": "Psychiatric",
-    "zip": "43614",
-    "cmsId": "364014",
-    "hifldId": "4068",
     "source": "cms+hifld"
   },
   {
@@ -16898,20 +14112,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-364051",
-    "name": "Beckett Springs",
-    "city": "West Chester",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.beckettsprings.com/",
-    "type": "Psychiatric",
-    "zip": "45069",
-    "cmsId": "364051",
-    "hifldId": "2082",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-360354",
     "name": "West Chester Hospital",
     "city": "West Chester",
@@ -16965,20 +14165,6 @@
     "zip": "44890",
     "cmsId": "361310",
     "hifldId": "4036",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364029",
-    "name": "Windsor Laurelwood Center For Behavorial Medicine",
-    "city": "Willoughby",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://windsorlaurelwood.com/",
-    "type": "Psychiatric",
-    "zip": "44094",
-    "cmsId": "364029",
-    "hifldId": "4043",
     "source": "cms+hifld"
   },
   {
@@ -17036,20 +14222,6 @@
     "cmsId": "360026",
     "hifldId": "2400",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-364060",
-    "name": "Generations Behavioral Health-Youngstown LLC",
-    "city": "Youngstown",
-    "state": "OH",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://generationsbehavioralhealth.com/generations-behavioral-health-hospital-youngstown/",
-    "type": "Psychiatric",
-    "zip": "44504",
-    "cmsId": "364060",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-360064",
@@ -17150,20 +14322,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394034",
-    "name": "Horsham Clinic",
-    "city": "Ambler",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://horshamclinic.com/",
-    "type": "Psychiatric",
-    "zip": "19002",
-    "cmsId": "394034",
-    "hifldId": "5258",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390036",
     "name": "Heritage Valley Beaver",
     "city": "Beaver",
@@ -17189,20 +14347,6 @@
     "zip": "19020",
     "cmsId": "390322",
     "hifldId": "1909",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394058",
-    "name": "Berwick Hospital Center",
-    "city": "Berwick",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.berwick-hospital.com/",
-    "type": "Psychiatric",
-    "zip": "18603",
-    "cmsId": "394058",
-    "hifldId": "4725",
     "source": "cms+hifld"
   },
   {
@@ -17332,20 +14476,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394040",
-    "name": "Meadows Psychiatric Center",
-    "city": "Centre Hall",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.themeadows.net/",
-    "type": "Psychiatric",
-    "zip": "16828",
-    "cmsId": "394040",
-    "hifldId": "4776",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390151",
     "name": "Wellspan Chambersburg Hospital",
     "city": "Chambersburg",
@@ -17360,20 +14490,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394043",
-    "name": "Clarion Psychiatric Center",
-    "city": "Clarion",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://clarioncenter.com/",
-    "type": "Psychiatric",
-    "zip": "16214",
-    "cmsId": "394043",
-    "hifldId": "4724",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390093",
     "name": "Independence Health System Clarion Hospital",
     "city": "Clarion",
@@ -17385,20 +14501,6 @@
     "zip": "16214",
     "cmsId": "390093",
     "hifldId": "4723",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394012",
-    "name": "Clarks Summit State Hospital",
-    "city": "Clarks Summit",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.state.pa.us/",
-    "type": "Psychiatric",
-    "zip": "18411",
-    "cmsId": "394012",
-    "hifldId": "5275",
     "source": "cms+hifld"
   },
   {
@@ -17470,34 +14572,6 @@
     "cmsId": "391313",
     "hifldId": "4738",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394004",
-    "name": "Danville State Hospital",
-    "city": "Danville",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.state.pa.us/foradults/statehospitals/danvillestatehospital/index.htm",
-    "type": "Psychiatric",
-    "zip": "17821",
-    "cmsId": "394004",
-    "hifldId": "5272",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394063",
-    "name": "Geisinger Behavioral Health Center Danville",
-    "city": "Danville",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.geisingerbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "17821",
-    "cmsId": "394063",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-390006",
@@ -17724,20 +14798,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394049",
-    "name": "Brooke Glen Behavioral Hospital",
-    "city": "Fort Washington",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.brookeglenhospital.com/",
-    "type": "Psychiatric",
-    "zip": "19034",
-    "cmsId": "394049",
-    "hifldId": "5262",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390065",
     "name": "Gettysburg Hospital",
     "city": "Gettysburg",
@@ -17819,20 +14879,6 @@
     "zip": "17331",
     "cmsId": "390233",
     "hifldId": "4661",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394051",
-    "name": "Pennsylvania Psychiatric Institute",
-    "city": "Harrisburg",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://ppimhs.org/",
-    "type": "Psychiatric",
-    "zip": "17110",
-    "cmsId": "394051",
-    "hifldId": "5317",
     "source": "cms+hifld"
   },
   {
@@ -18002,20 +15048,6 @@
     "cmsId": "390163",
     "hifldId": "4681",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394055",
-    "name": "Lancaster Behavioral Health Hospital",
-    "city": "Lancaster",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://lancasterbehavioral.org/",
-    "type": "Psychiatric",
-    "zip": "17603",
-    "cmsId": "394055",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-390100",
@@ -18326,20 +15358,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394059",
-    "name": "Geisinger Behavioral Health Center Northeast",
-    "city": "Moosic",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.geisingerbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "18507",
-    "cmsId": "394059",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-390217",
     "name": "Excela Health - Frick Hospital",
     "city": "Mount Pleasant",
@@ -18351,20 +15369,6 @@
     "zip": "15666",
     "cmsId": "390217",
     "hifldId": "4618",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394020",
-    "name": "Philhaven Hospital",
-    "city": "Mt. Gretna",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.wellspan.org/conditions-and-treatments/behavioral-and-mental-health-care",
-    "type": "Psychiatric",
-    "zip": "17064",
-    "cmsId": "394020",
-    "hifldId": "5243",
     "source": "cms+hifld"
   },
   {
@@ -18410,34 +15414,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394033",
-    "name": "Montgomery County Emergency Service",
-    "city": "Norristown",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.mces.org/",
-    "type": "Psychiatric",
-    "zip": "19403",
-    "cmsId": "394033",
-    "hifldId": "5260",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394001",
-    "name": "Norristown State Hospital",
-    "city": "Norristown",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.state.pa.us/foradults/statehospitals/norristownstatehospital/index.htm",
-    "type": "Psychiatric",
-    "zip": "19401",
-    "cmsId": "394001",
-    "hifldId": "5261",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390116",
     "name": "Suburban Community Hospital",
     "city": "Norristown",
@@ -18466,20 +15442,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394016",
-    "name": "Warren State Hospital",
-    "city": "North Warren",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.pa.gov/",
-    "type": "Psychiatric",
-    "zip": "16365",
-    "cmsId": "394016",
-    "hifldId": "4181",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390332",
     "name": "Geisinger St. Luke's  Hospital",
     "city": "Orwigsburg",
@@ -18505,76 +15467,6 @@
     "zip": "19301",
     "cmsId": "390153",
     "hifldId": "4791",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394023",
-    "name": "Belmont Behavioral Hospital",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.jeffersonhealth.org/einstein",
-    "type": "Psychiatric",
-    "zip": "19131",
-    "cmsId": "394023",
-    "hifldId": "4755",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-393303",
-    "name": "Children's Hospital Of Philadelphia",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.chop.edu/",
-    "type": "Children's",
-    "zip": "19104",
-    "cmsId": "393303",
-    "hifldId": "4770",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394027",
-    "name": "Fairmount Behavioral Health System",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://fairmountbhs.com/",
-    "type": "Psychiatric",
-    "zip": "19128",
-    "cmsId": "394027",
-    "hifldId": "4764",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394008",
-    "name": "Friends Hospital",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://friendshospital.com/",
-    "type": "Psychiatric",
-    "zip": "19124",
-    "cmsId": "394008",
-    "hifldId": "4771",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394053",
-    "name": "Haven Behavioral Hospital Of Philadelphia",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://philadelphia.havenbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "19129",
-    "cmsId": "394053",
-    "hifldId": "2165",
     "source": "cms+hifld"
   },
   {
@@ -18648,20 +15540,6 @@
     "source": "cms+hifld+web"
   },
   {
-    "id": "cms-394057",
-    "name": "Malvern Behavioral Health",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.khsouthphilly.com/",
-    "type": "Psychiatric",
-    "zip": "19145",
-    "cmsId": "394057",
-    "hifldId": "1604",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390204",
     "name": "Nazareth Hospital",
     "city": "Philadelphia",
@@ -18729,34 +15607,6 @@
     "zip": "19128",
     "cmsId": "390304",
     "hifldId": "4774",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-393309",
-    "name": "Shriners Hospitals For Children - Philadelphia",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.shrinerschildrens.org/en",
-    "type": "Children's",
-    "zip": "19104",
-    "cmsId": "393309",
-    "hifldId": "4769",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-393307",
-    "name": "St. Christopher's Hospital For Children",
-    "city": "Philadelphia",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.stchristophershospital.com/",
-    "type": "Children's",
-    "zip": "19134",
-    "cmsId": "393307",
-    "hifldId": "4757",
     "source": "cms+hifld"
   },
   {
@@ -18844,20 +15694,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-393304",
-    "name": "Children's Home Of Pittsburgh",
-    "city": "Pittsburgh",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.childrenshomepgh.org/",
-    "type": "Children's",
-    "zip": "15224",
-    "cmsId": "393304",
-    "hifldId": "4700",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390114",
     "name": "Magee Womens Hospital Of UPMC Health System",
     "city": "Pittsburgh",
@@ -18883,20 +15719,6 @@
     "zip": "15243",
     "cmsId": "390228",
     "hifldId": "4697",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-393302",
-    "name": "UPMC Children's Hospital Of Pittsburgh",
-    "city": "Pittsburgh",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.chp.edu/CHP/Home",
-    "type": "Children's",
-    "zip": "15224",
-    "cmsId": "393302",
-    "hifldId": "4699",
     "source": "cms+hifld"
   },
   {
@@ -19040,20 +15862,6 @@
     "source": "cms+web"
   },
   {
-    "id": "cms-394052",
-    "name": "Haven Behavioral Hospital Of Eastern Pennsylvania",
-    "city": "Reading",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.havenbehavioralhospital.com/",
-    "type": "Psychiatric",
-    "zip": "19601",
-    "cmsId": "394052",
-    "hifldId": "4647",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390096",
     "name": "Penn State Health St. Joseph",
     "city": "Reading",
@@ -19066,20 +15874,6 @@
     "cmsId": "390096",
     "hifldId": "5401",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394056",
-    "name": "Tower Behavioral Health",
-    "city": "Reading",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.towerbehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "19605",
-    "cmsId": "394056",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-391304",
@@ -19236,20 +16030,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394050",
-    "name": "Roxbury Treatment Center",
-    "city": "Shippensburg",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.roxburyhospital.com/",
-    "type": "Psychiatric",
-    "zip": "17257",
-    "cmsId": "394050",
-    "hifldId": "5300",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390039",
     "name": "UPMC Somerset",
     "city": "Somerset",
@@ -19317,20 +16097,6 @@
     "zip": "16354",
     "cmsId": "391314",
     "hifldId": "4722",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394026",
-    "name": "Torrance State Hospital",
-    "city": "Torrance",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.state.pa.us/foradults/statehospitals/torrancestatehospital/index.htm",
-    "type": "Psychiatric",
-    "zip": "15779",
-    "cmsId": "394026",
-    "hifldId": "4620",
     "source": "cms+hifld"
   },
   {
@@ -19488,20 +16254,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-394014",
-    "name": "Wernersville State Hospital",
-    "city": "Wernersville",
-    "state": "PA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.dpw.state.pa.us/foradults/statehospitals/wernersvillestatehospital/index.htm",
-    "type": "Psychiatric",
-    "zip": "19565",
-    "cmsId": "394014",
-    "hifldId": "4648",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-390179",
     "name": "Chester County Hospital",
     "city": "West Chester",
@@ -19513,20 +16265,6 @@
     "zip": "19380",
     "cmsId": "390179",
     "hifldId": "4792",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-394062",
-    "name": "Haven Behavioral Hospital Of West Chester",
-    "city": "West Chester",
-    "state": "PA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.lifecare-hospitals.com/",
-    "type": "Psychiatric",
-    "zip": "19380",
-    "cmsId": "394062",
-    "hifldId": "4786",
     "source": "cms+hifld"
   },
   {
@@ -19740,20 +16478,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-404009",
-    "name": "Centro De Salud Conductual Menonita-Cima",
-    "city": "Aibonito",
-    "state": "PR",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.sistemamenonita.com/hospital-cima",
-    "type": "Psychiatric",
-    "zip": "00705",
-    "cmsId": "404009",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-400018",
     "name": "Hospital Menonita De Aibonito",
     "city": "Aibonito",
@@ -19880,20 +16604,6 @@
     "source": "cms+web"
   },
   {
-    "id": "cms-404007",
-    "name": "Hospital Oasis De Vida",
-    "city": "Cabo Rojo",
-    "state": "PR",
-    "ownership": "community",
-    "funding": "profit",
-    "website": null,
-    "type": "Psychiatric",
-    "zip": "00623",
-    "cmsId": "404007",
-    "hifldId": "2246",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-400104",
     "name": "Hospital Menonita Caguas Inc",
     "city": "Caguas",
@@ -19975,20 +16685,6 @@
     "zip": "00737",
     "cmsId": "400013",
     "hifldId": "1538",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-404004",
-    "name": "First Hospital Panamericano",
-    "city": "Cidra",
-    "state": "PR",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.hospitalpanamericano.com/",
-    "type": "Psychiatric",
-    "zip": "00739",
-    "cmsId": "404004",
-    "hifldId": "2255",
     "source": "cms+hifld"
   },
   {
@@ -20272,20 +16968,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-404005",
-    "name": "San Juan Capestrano  Hospital Inc",
-    "city": "Rio Piedras",
-    "state": "PR",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.sjcapestrano.com/",
-    "type": "Psychiatric",
-    "zip": "00928",
-    "cmsId": "404005",
-    "hifldId": "1556",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-400015",
     "name": "San Juan Municipality Hospital",
     "city": "Rio Piedras",
@@ -20496,20 +17178,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-403301",
-    "name": "University Pediatric Hospital",
-    "city": "San Juan",
-    "state": "PR",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": null,
-    "type": "Children's",
-    "zip": "00935",
-    "cmsId": "403301",
-    "hifldId": null,
-    "source": "cms"
-  },
-  {
     "id": "cms-400006",
     "name": "Doctors' Center Hospital San Juan",
     "city": "Santurce",
@@ -20552,20 +17220,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-414003",
-    "name": "Emma Pendleton Bradley Hospital",
-    "city": "East Providence",
-    "state": "RI",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "http://www.bradleyhospital.org/service-directory/bradley-hospital",
-    "type": "Psychiatric",
-    "zip": "02915",
-    "cmsId": "414003",
-    "hifldId": "7430",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-410006",
     "name": "Newport Hospital",
     "city": "Newport",
@@ -20591,20 +17245,6 @@
     "zip": "02904",
     "cmsId": "410005",
     "hifldId": "7434",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-414000",
-    "name": "Butler Hospital",
-    "city": "Providence",
-    "state": "RI",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.butler.org/",
-    "type": "Psychiatric",
-    "zip": "02906",
-    "cmsId": "414000",
-    "hifldId": "7432",
     "source": "cms+hifld"
   },
   {
@@ -20776,20 +17416,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-424011",
-    "name": "Patrick B Harris Psychiatric Hospital",
-    "city": "Anderson",
-    "state": "SC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.patrickbharrispsychiatrichospital.com/index.htm",
-    "type": "Psychiatric",
-    "zip": "29622",
-    "cmsId": "424011",
-    "hifldId": "249",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-420067",
     "name": "Beaufort County Memorial Hospital",
     "city": "Beaufort",
@@ -20871,20 +17497,6 @@
     "zip": "29425",
     "cmsId": "420004",
     "hifldId": "206",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-424006",
-    "name": "Palmetto Lowcountry Behavioral Health",
-    "city": "Charleston",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://www.palmettobehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "29405",
-    "cmsId": "424006",
-    "hifldId": "250",
     "source": "cms+hifld"
   },
   {
@@ -20972,20 +17584,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-424005",
-    "name": "G Werber Bryan Psych Hosp",
-    "city": "Columbia",
-    "state": "SC",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://www.scdmh.org/",
-    "type": "Psychiatric",
-    "zip": "29203",
-    "cmsId": "424005",
-    "hifldId": "252",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-420026",
     "name": "MUSC Health Columbia Medical Center Downtown",
     "city": "Columbia",
@@ -21053,20 +17651,6 @@
     "zip": "29526",
     "cmsId": "420049",
     "hifldId": "170",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-424002",
-    "name": "Lighthouse Behavioral Health Hospital",
-    "city": "Conway",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "http://lighthousecarecenterofconway.com/",
-    "type": "Psychiatric",
-    "zip": "29526",
-    "cmsId": "424002",
-    "hifldId": "247",
     "source": "cms+hifld"
   },
   {
@@ -21210,20 +17794,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-423300",
-    "name": "Shriners Hospitals For Children",
-    "city": "Greenville",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.shrinerschildrens.org/en/locations/greenville",
-    "type": "Children's",
-    "zip": "29605",
-    "cmsId": "423300",
-    "hifldId": null,
-    "source": "cms+web"
-  },
-  {
     "id": "cms-420023",
     "name": "St. Francis-Downtown",
     "city": "Greenville",
@@ -21249,20 +17819,6 @@
     "zip": "29646",
     "cmsId": "420071",
     "hifldId": "151",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-424010",
-    "name": "Carolina Ctr For Behavioral Health,The",
-    "city": "Greer",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://thecarolinacenter.com/",
-    "type": "Psychiatric",
-    "zip": "29650",
-    "cmsId": "424010",
-    "hifldId": "246",
     "source": "cms+hifld"
   },
   {
@@ -21333,20 +17889,6 @@
     "zip": "29720",
     "cmsId": "420036",
     "hifldId": "173",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-424014",
-    "name": "Rebound Behavioral Health",
-    "city": "Lancaster",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://www.reboundbehavioralhealth.com/",
-    "type": "Psychiatric",
-    "zip": "29720",
-    "cmsId": "424014",
-    "hifldId": "256",
     "source": "cms+hifld"
   },
   {
@@ -21574,20 +18116,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-424007",
-    "name": "Springbrook Behavioral Health System",
-    "city": "Travelers Rest",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://springbrookbehavioral.com/",
-    "type": "Psychiatric",
-    "zip": "29690",
-    "cmsId": "424007",
-    "hifldId": "245",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-420108",
     "name": "Union Medical Center",
     "city": "Union",
@@ -21641,20 +18169,6 @@
     "zip": "29169",
     "cmsId": "420073",
     "hifldId": "222",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-424008",
-    "name": "Three Rivers Behavioral Health",
-    "city": "West Columbia",
-    "state": "SC",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://threeriversbehavioral.org/",
-    "type": "Psychiatric",
-    "zip": "29169",
-    "cmsId": "424008",
-    "hifldId": "251",
     "source": "cms+hifld"
   },
   {
@@ -21756,20 +18270,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494033",
-    "name": "Catawba Hospital",
-    "city": "Catawba",
-    "state": "VA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.catawba.dmhmrsas.virginia.gov/",
-    "type": "Psychiatric",
-    "zip": "24070",
-    "cmsId": "494033",
-    "hifldId": "32",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-490077",
     "name": "Sentara Martha Jefferson Hospital",
     "city": "Charlottesville",
@@ -21854,20 +18354,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494017",
-    "name": "Southern Virginia Mental Health Institute",
-    "city": "Danville",
-    "state": "VA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://dbhds.virginia.gov/",
-    "type": "Psychiatric",
-    "zip": "24541",
-    "cmsId": "494017",
-    "hifldId": "1862",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-490075",
     "name": "Sovah Health Danville",
     "city": "Danville",
@@ -21924,20 +18410,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494023",
-    "name": "Dominion Hospital",
-    "city": "Falls Church",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://dominionhospital.com/",
-    "type": "Psychiatric",
-    "zip": "22044",
-    "cmsId": "494023",
-    "hifldId": "1971",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-490063",
     "name": "Inova Fairfax Hospital",
     "city": "Falls Church",
@@ -21949,20 +18421,6 @@
     "zip": "22042",
     "cmsId": "490063",
     "hifldId": "78",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-494010",
-    "name": "Northern Virginia Mental Health Insti",
-    "city": "Falls Church",
-    "state": "VA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://dbhds.virginia.gov/",
-    "type": "Psychiatric",
-    "zip": "22042",
-    "cmsId": "494010",
-    "hifldId": "110",
     "source": "cms+hifld"
   },
   {
@@ -22316,20 +18774,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494029",
-    "name": "Southwestern Virginia Mental Health Institute",
-    "city": "Marion",
-    "state": "VA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.swvmhi.dbhds.virginia.gov/swvmhi/",
-    "type": "Psychiatric",
-    "zip": "24354",
-    "cmsId": "494029",
-    "hifldId": "1869",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-490069",
     "name": "Bon Secours Memorial Regional Medical Center",
     "city": "Mechanicsville",
@@ -22355,20 +18799,6 @@
     "zip": "23114",
     "cmsId": "490136",
     "hifldId": "114",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-493300",
-    "name": "Cumberland Hospital LLC",
-    "city": "New Kent",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://cumberlandhospital.com/",
-    "type": "Children's",
-    "zip": "23124",
-    "cmsId": "493300",
-    "hifldId": "94",
     "source": "cms+hifld"
   },
   {
@@ -22398,20 +18828,6 @@
     "cmsId": "490052",
     "hifldId": "38",
     "source": "cms+hifld"
-  },
-  {
-    "id": "cms-493301",
-    "name": "Childrens Hospital Of The Kings Daughters Inc",
-    "city": "Norfolk",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.chkd.org/locations/chkd-main-hospital-emergency-center/",
-    "type": "Children's",
-    "zip": "23507",
-    "cmsId": "493301",
-    "hifldId": null,
-    "source": "cms+web"
   },
   {
     "id": "cms-490046",
@@ -22510,20 +18926,6 @@
     "cmsId": "490104",
     "hifldId": null,
     "source": "cms+web"
-  },
-  {
-    "id": "cms-494022",
-    "name": "Poplar Springs Hospital",
-    "city": "Petersburg",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://poplarsprings.com/",
-    "type": "Psychiatric",
-    "zip": "23805",
-    "cmsId": "494022",
-    "hifldId": "1815",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-490017",
@@ -22792,20 +19194,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494021",
-    "name": "Western State Hospital",
-    "city": "Staunton",
-    "state": "VA",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "https://dbhds.virginia.gov/",
-    "type": "Psychiatric",
-    "zip": "24402",
-    "cmsId": "494021",
-    "hifldId": "1876",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-491310",
     "name": "Stuart Community Hospital Inc",
     "city": "Stuart",
@@ -22904,20 +19292,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-494025",
-    "name": "Virginia Beach Psychiatric Center",
-    "city": "Virginia Beach",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://vbpcweb.com/",
-    "type": "Psychiatric",
-    "zip": "23454",
-    "cmsId": "494025",
-    "hifldId": "1832",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-490023",
     "name": "Fauquier Hospital",
     "city": "Warrenton",
@@ -22957,20 +19331,6 @@
     "zip": "23185",
     "cmsId": "490066",
     "hifldId": "5",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-494032",
-    "name": "The Pavilion At Williamsburg Place",
-    "city": "Williamsburg",
-    "state": "VA",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://pavilionwp.com/",
-    "type": "Psychiatric",
-    "zip": "23188",
-    "cmsId": "494032",
-    "hifldId": "98",
     "source": "cms+hifld"
   },
   {
@@ -23086,20 +19446,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-474004",
-    "name": "Vermont Psychiatric Care Hospital",
-    "city": "Berlin",
-    "state": "VT",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://mentalhealth.vermont.gov/vermont-psychiatric-care-hospital",
-    "type": "Psychiatric",
-    "zip": "05602",
-    "cmsId": "474004",
-    "hifldId": "127",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-470011",
     "name": "Brattleboro Memorial Hospital",
     "city": "Brattleboro",
@@ -23111,20 +19457,6 @@
     "zip": "05301",
     "cmsId": "470011",
     "hifldId": "119",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-474001",
-    "name": "Brattleboro Retreat",
-    "city": "Brattleboro",
-    "state": "VT",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://www.brattlebororetreat.org/",
-    "type": "Psychiatric",
-    "zip": "05301",
-    "cmsId": "474001",
-    "hifldId": "126",
     "source": "cms+hifld"
   },
   {
@@ -23422,20 +19754,6 @@
     "source": "cms+hifld"
   },
   {
-    "id": "cms-514001",
-    "name": "Highland Hospital",
-    "city": "Charleston",
-    "state": "WV",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://highlandhosp.com/",
-    "type": "Psychiatric",
-    "zip": "25304",
-    "cmsId": "514001",
-    "hifldId": "4995",
-    "source": "cms+hifld"
-  },
-  {
     "id": "cms-51003F",
     "name": "Clarksburg VA Medical Center",
     "city": "Clarksburg",
@@ -23448,20 +19766,6 @@
     "cmsId": "51003F",
     "hifldId": null,
     "source": "cms"
-  },
-  {
-    "id": "cms-514011",
-    "name": "Highland-Clarksburg Hospital, Inc",
-    "city": "Clarksburg",
-    "state": "WV",
-    "ownership": "community",
-    "funding": "non-profit",
-    "website": "https://highlandhospitalwv.com/",
-    "type": "Psychiatric",
-    "zip": "26301",
-    "cmsId": "514011",
-    "hifldId": "5057",
-    "source": "cms+hifld"
   },
   {
     "id": "cms-510030",
@@ -23573,34 +19877,6 @@
     "zip": "25704",
     "cmsId": "51004F",
     "hifldId": "5061",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-514009",
-    "name": "Mildred Mitchell-Bateman Hospital",
-    "city": "Huntington",
-    "state": "WV",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.batemanhospital.org/",
-    "type": "Psychiatric",
-    "zip": "25705",
-    "cmsId": "514009",
-    "hifldId": "5018",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-514008",
-    "name": "River Park Hospital",
-    "city": "Huntington",
-    "state": "WV",
-    "ownership": "community",
-    "funding": "profit",
-    "website": "https://riverparkhospital.net/",
-    "type": "Psychiatric",
-    "zip": "25701",
-    "cmsId": "514008",
-    "hifldId": "5019",
     "source": "cms+hifld"
   },
   {
@@ -24007,20 +20283,6 @@
     "zip": "26452",
     "cmsId": "510038",
     "hifldId": "5050",
-    "source": "cms+hifld"
-  },
-  {
-    "id": "cms-514012",
-    "name": "William R Sharpe, Jr Hospital",
-    "city": "Weston",
-    "state": "WV",
-    "ownership": "state",
-    "funding": "non-profit",
-    "website": "http://www.wvdhhr.org/sharpe",
-    "type": "Psychiatric",
-    "zip": "26452",
-    "cmsId": "514012",
-    "hifldId": "5051",
     "source": "cms+hifld"
   },
   {
