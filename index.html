@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FAPFinder — U.S. Hospital Directory</title>
+  <meta name="description" content="FAPFinder: a national directory of U.S. hospitals with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3d91'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="preload" href="data/hospitals.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#directory">Skip to directory</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">U.S. Hospital Financial Assistance Policy Audit</p>
+      <h1>FAPFinder <span class="h1-sub">National Hospital Directory</span></h1>
+      <p class="lede">Every U.S. hospital — where it is, who owns it, how it is funded, and where to find it online. Phase&nbsp;1 builds the directory; Phase&nbsp;2 audits each hospital's financial assistance policy.</p>
+      <p class="updated" id="updated" aria-live="polite"></p>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap kpis" aria-label="Summary statistics">
+      <dl class="kpi-grid" id="kpis">
+        <div class="kpi"><dt>Total Hospitals</dt><dd data-kpi="total">—</dd></div>
+        <div class="kpi"><dt>States &amp; Territories</dt><dd data-kpi="states">—</dd></div>
+        <div class="kpi"><dt>Non-Profit <span aria-hidden="true">/</span><span class="sr-only">versus</span> For-Profit</dt><dd data-kpi="funding">—</dd></div>
+        <div class="kpi"><dt>Community · Federal · State</dt><dd data-kpi="ownership">—</dd></div>
+        <div class="kpi"><dt>Website Coverage</dt><dd data-kpi="website">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="directory" aria-labelledby="directory-title">
+      <h2 id="directory-title" class="section-title">Directory</h2>
+
+      <form class="controls" id="controls" role="search" aria-label="Search and filter hospitals">
+        <div class="field field-search">
+          <label for="q">Search</label>
+          <input id="q" name="q" type="search" placeholder="Name, city, state, ZIP or website" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="field">
+          <label for="state">State</label>
+          <select id="state" name="state"><option value="all">All states</option></select>
+        </div>
+        <div class="field">
+          <label for="ownership">Ownership</label>
+          <select id="ownership" name="ownership">
+            <option value="all">All</option>
+            <option value="community">Community</option>
+            <option value="federal">Federal</option>
+            <option value="state">State</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="funding">Funding</label>
+          <select id="funding" name="funding">
+            <option value="all">All</option>
+            <option value="non-profit">Non-Profit</option>
+            <option value="profit">For-Profit</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="website">Website</label>
+          <select id="website" name="website">
+            <option value="all">All</option>
+            <option value="has">Has website</option>
+            <option value="missing">Missing website</option>
+          </select>
+        </div>
+        <div class="field field-actions">
+          <button type="reset" class="btn btn-secondary" id="reset">Reset</button>
+          <button type="button" class="btn btn-primary" id="export" disabled>Export CSV</button>
+        </div>
+      </form>
+
+      <div class="results-bar">
+        <p id="status" class="status" role="status" aria-live="polite">Loading hospital directory…</p>
+        <div class="field field-inline">
+          <label for="page-size">Rows per page</label>
+          <select id="page-size">
+            <option value="50">50</option>
+            <option value="100">100</option>
+            <option value="250">250</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="table-wrap" id="table-wrap">
+        <table class="directory" id="table" aria-describedby="status">
+          <caption class="sr-only">U.S. hospitals. Column headers are buttons that sort the table.</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-sort="name" aria-sort="ascending"><button type="button">Hospital</button></th>
+              <th scope="col" data-sort="city"><button type="button">City</button></th>
+              <th scope="col" data-sort="state"><button type="button">State</button></th>
+              <th scope="col" data-sort="ownership"><button type="button">Ownership</button></th>
+              <th scope="col" data-sort="funding"><button type="button">Funding</button></th>
+              <th scope="col" data-sort="website"><button type="button">Website</button></th>
+            </tr>
+          </thead>
+          <tbody id="rows">
+            <tr class="placeholder"><td colspan="6"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <nav class="pager" id="pager" aria-label="Table pagination" hidden>
+        <button type="button" class="btn btn-secondary" data-page="first" aria-label="First page">«</button>
+        <button type="button" class="btn btn-secondary" data-page="prev">‹ Prev</button>
+        <span id="page-info" aria-live="polite"></span>
+        <button type="button" class="btn btn-secondary" data-page="next">Next ›</button>
+        <button type="button" class="btn btn-secondary" data-page="last" aria-label="Last page">»</button>
+      </nav>
+    </section>
+
+    <section class="wrap prose" id="methodology" aria-labelledby="methodology-title">
+      <h2 id="methodology-title" class="section-title">Methodology</h2>
+      <div class="cols">
+        <div>
+          <h3>Data sources</h3>
+          <ul>
+            <li><strong>CMS Hospital General Information</strong> — Medicare-certified hospitals, facility IDs, ownership and hospital type. CMS records are preferred when sources overlap.</li>
+            <li><strong>HIFLD Open Hospitals</strong> — national facility inventory used to add non-Medicare, federal and military hospitals, ZIP codes and websites.</li>
+            <li><strong>Wikidata</strong> and hospital websites — used only to fill missing official website links.</li>
+          </ul>
+          <p>Regional extracts are merged, validated against a strict schema, de-duplicated by facility ID and by normalized name + city + state, and sorted by state, city and name.</p>
+        </div>
+        <div>
+          <h3>Ownership &amp; funding taxonomy</h3>
+          <dl class="taxonomy">
+            <dt><span class="badge own-community">Community</span></dt>
+            <dd>Private non-profit, church, proprietary, physician-owned, local government, hospital district/authority and tribal hospitals.</dd>
+            <dt><span class="badge own-federal">Federal</span></dt>
+            <dd>Veterans Health Administration, Department of Defense / military, Indian Health Service and other federal facilities.</dd>
+            <dt><span class="badge own-state">State</span></dt>
+            <dd>State-government hospitals, including state psychiatric and university hospitals.</dd>
+            <dt><span class="badge fund-non-profit">Non-Profit</span> <span class="badge fund-profit">For-Profit</span></dt>
+            <dd>Proprietary and physician-owned hospitals are for-profit; voluntary non-profit and all government hospitals are non-profit.</dd>
+          </dl>
+          <p class="muted">“Unknown” appears only when no source could verify the value.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap prose" id="roadmap" aria-labelledby="roadmap-title">
+      <h2 id="roadmap-title" class="section-title">Phase 2 roadmap</h2>
+      <ol class="roadmap">
+        <li><strong>Locate</strong> each hospital's Financial Assistance Policy (FAP), plain-language summary and application.</li>
+        <li><strong>Audit</strong> eligibility thresholds (% of Federal Poverty Level), discounts, asset tests and application requirements.</li>
+        <li><strong>Compare</strong> policies across states, ownership types and non-profit vs for-profit hospitals.</li>
+        <li><strong>Publish</strong> per-hospital scorecards and open data downloads.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>FAPFinder is an independent civic-data project. Data is compiled from public sources and may contain errors — always confirm details with the hospital.</p>
+      <p><a href="data/hospitals.json">Download full dataset (JSON)</a> · <a href="data/meta.json">Dataset metadata</a></p>
+    </div>
+  </footer>
+</body>
+</html>
