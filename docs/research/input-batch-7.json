@@ -1,0 +1,912 @@
+[
+  {
+    "domain": "mhhcc.org",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Memorial Hospital and Health Care Center (Jasper, IN)"
+    ],
+    "sampleWebsite": "https://www.mhhcc.org/"
+  },
+  {
+    "domain": "midwayclinic.com",
+    "hospitals": 1,
+    "states": [
+      "WY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "South Big Horn County Hospital (Basin, WY)"
+    ],
+    "sampleWebsite": "http://www.midwayclinic.com/"
+  },
+  {
+    "domain": "milebluff.com",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Mile Bluff Medical Center (Mauston, WI)"
+    ],
+    "sampleWebsite": "http://www.milebluff.com/"
+  },
+  {
+    "domain": "mobileinfirmary.org",
+    "hospitals": 1,
+    "states": [
+      "AL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "North Baldwin Infirmary (Bay Minette, AL)"
+    ],
+    "sampleWebsite": "https://www.mobileinfirmary.org/"
+  },
+  {
+    "domain": "moffitt.org",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "H Lee Moffitt Cancer Center & Research Institute I (Tampa, FL)"
+    ],
+    "sampleWebsite": "https://www.moffitt.org/"
+  },
+  {
+    "domain": "morehead.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "UNC Rockingham (Eden, NC)"
+    ],
+    "sampleWebsite": "https://www.morehead.org/"
+  },
+  {
+    "domain": "morrishospital.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Morris Hospital & Healthcare Centers (Morris, IL)"
+    ],
+    "sampleWebsite": "https://www.morrishospital.org/"
+  },
+  {
+    "domain": "mplex.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Rollins Brook (Lampasas, TX)"
+    ],
+    "sampleWebsite": "http://www.mplex.org/about-us/rollins-brook"
+  },
+  {
+    "domain": "mrmcfb.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Missouri River Medical Center (Fort Benton, MT)"
+    ],
+    "sampleWebsite": "http://www.mrmcfb.org/"
+  },
+  {
+    "domain": "msh.state.ms.us",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Whitfield Medical Surgical Hospital (Whitfield, MS)"
+    ],
+    "sampleWebsite": "http://www.msh.state.ms.us/tour/WMSH.htm"
+  },
+  {
+    "domain": "murraymedical.org",
+    "hospitals": 1,
+    "states": [
+      "GA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Murray (Chatsworth, GA)"
+    ],
+    "sampleWebsite": "http://www.murraymedical.org/"
+  },
+  {
+    "domain": "mvhospital-clinic.com",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Madison Valley Medical Center (Ennis, MT)"
+    ],
+    "sampleWebsite": "http://www.mvhospital-clinic.com/"
+  },
+  {
+    "domain": "mvmc.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mountainview Medical Center (White Sulphur Spring, MT)"
+    ],
+    "sampleWebsite": "https://www.mvmc.org/"
+  },
+  {
+    "domain": "mwmc.com",
+    "hospitals": 1,
+    "states": [
+      "MA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Metrowest Medical Center (Framingham, MA)"
+    ],
+    "sampleWebsite": "https://www.mwmc.com/"
+  },
+  {
+    "domain": "mymountpleasanthospital.com",
+    "hospitals": 1,
+    "states": [
+      "SC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mount Pleasant Hospital (Mount Pleasant, SC)"
+    ],
+    "sampleWebsite": "https://www.mymountpleasanthospital.com/"
+  },
+  {
+    "domain": "myrgh.org",
+    "hospitals": 1,
+    "states": [
+      "NM"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Roosevelt General Hospital (Portales, NM)"
+    ],
+    "sampleWebsite": "https://www.myrgh.org/"
+  },
+  {
+    "domain": "myrtuemedical.org",
+    "hospitals": 1,
+    "states": [
+      "IA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Myrtue Medical Center (Harlan, IA)"
+    ],
+    "sampleWebsite": "https://www.myrtuemedical.org/"
+  },
+  {
+    "domain": "nanticoke.org",
+    "hospitals": 1,
+    "states": [
+      "DE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Tidalhealth Nanticoke, Inc. (Seaford, DE)"
+    ],
+    "sampleWebsite": "https://www.nanticoke.org/"
+  },
+  {
+    "domain": "nasonhospital.org",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Conemaugh Nason Medical Center (Roaring Spring, PA)"
+    ],
+    "sampleWebsite": "http://www.nasonhospital.org/"
+  },
+  {
+    "domain": "nemhs.net",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Poplar Community Hospital (Poplar, MT)"
+    ],
+    "sampleWebsite": "https://www.nemhs.net/index.php/facilities/critical-access-hospital/96-poplar-hospital"
+  },
+  {
+    "domain": "nhcs.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "UNC Health Nash (Rocky Mount, NC)"
+    ],
+    "sampleWebsite": "https://www.nhcs.org/"
+  },
+  {
+    "domain": "nmcorovalley.com",
+    "hospitals": 1,
+    "states": [
+      "AZ"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Oro Valley Hospital (Oro Valley, AZ)"
+    ],
+    "sampleWebsite": "http://www.nmcorovalley.com/"
+  },
+  {
+    "domain": "noehospital.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "New Orleans East Hospital (New Orleans, LA)"
+    ],
+    "sampleWebsite": "https://www.noehospital.org/main/intro.php"
+  },
+  {
+    "domain": "normanregional.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Norman Regional (Norman, OK)"
+    ],
+    "sampleWebsite": "https://www.normanregional.com/en/locations.html?location_list=9"
+  },
+  {
+    "domain": "northcentral-sc.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "North Central Surgical Center Llp (Dallas, TX)"
+    ],
+    "sampleWebsite": "https://northcentral-sc.com/"
+  },
+  {
+    "domain": "northernhospital.com",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Northern Regional Hospital (Mount Airy, NC)"
+    ],
+    "sampleWebsite": "http://www.northernhospital.com/"
+  },
+  {
+    "domain": "northoaks.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "North Oaks Medical Center (Hammond, LA)"
+    ],
+    "sampleWebsite": "https://www.northoaks.org/"
+  },
+  {
+    "domain": "norwalkhospital.org",
+    "hospitals": 1,
+    "states": [
+      "CT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Norwalk Hospital (Norwalk, CT)"
+    ],
+    "sampleWebsite": "http://www.norwalkhospital.org/"
+  },
+  {
+    "domain": "nsuh.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "North Shore University Hospital (Manhasset, NY)"
+    ],
+    "sampleWebsite": "https://nsuh.northwell.edu/"
+  },
+  {
+    "domain": "nwh.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Northern Westchester Hospital (Mount Kisco, NY)"
+    ],
+    "sampleWebsite": "https://nwh.northwell.edu/"
+  },
+  {
+    "domain": "ocomhospital.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Oklahoma Center For Orthopaedic & Multi-Sp (Oklahoma City, OK)"
+    ],
+    "sampleWebsite": "https://ocomhospital.com/"
+  },
+  {
+    "domain": "odessaregionalmedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Odessa Regional Medical Center (Odessa, TX)"
+    ],
+    "sampleWebsite": "http://www.odessaregionalmedicalcenter.com/"
+  },
+  {
+    "domain": "ohow.org",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Orthopaedic Hospital of Wisconsin (Glendale, WI)"
+    ],
+    "sampleWebsite": "http://www.ohow.org/"
+  },
+  {
+    "domain": "okmh.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Otto Kaiser Memorial Hospital (Kenedy, TX)"
+    ],
+    "sampleWebsite": "https://www.okmh.org/"
+  },
+  {
+    "domain": "olmmed.org",
+    "hospitals": 1,
+    "states": [
+      "MN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Olmsted Medical Center (Rochester, MN)"
+    ],
+    "sampleWebsite": "https://www.olmmed.org/"
+  },
+  {
+    "domain": "opelousasgeneral.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Opelousas General Health System (Opelousas, LA)"
+    ],
+    "sampleWebsite": "https://www.opelousasgeneral.com/"
+  },
+  {
+    "domain": "oumedicine.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "O U Medical Center (Oklahoma City, OK)"
+    ],
+    "sampleWebsite": "https://www.oumedicine.com/oumedicalcenter"
+  },
+  {
+    "domain": "ovsurgical.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Ohio Valley Surgical Hospital (Springfield, OH)"
+    ],
+    "sampleWebsite": "https://www.ovsurgical.com/"
+  },
+  {
+    "domain": "ozarksmedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "MO"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Ozarks Healthcare (West Plains, MO)"
+    ],
+    "sampleWebsite": "https://www.ozarksmedicalcenter.com/"
+  },
+  {
+    "domain": "palmbayhospital.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Palm Bay Hospital (Palm Bay, FL)"
+    ],
+    "sampleWebsite": "http://palmbayhospital.com/hospitals_services/pbch/index.cfm"
+  },
+  {
+    "domain": "pardeehospital.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Pardee Hospital Henderson County (Hendersonville, NC)"
+    ],
+    "sampleWebsite": "https://www.pardeehospital.org/"
+  },
+  {
+    "domain": "pariscommunityhospital.com",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Paris Community Hospital (Paris, IL)"
+    ],
+    "sampleWebsite": "https://www.pariscommunityhospital.com/"
+  },
+  {
+    "domain": "parkridgehealth.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Hendersonville (Hendersonville, NC)"
+    ],
+    "sampleWebsite": "http://www.parkridgehealth.org/"
+  },
+  {
+    "domain": "parrishhealthcare.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Parrish Medical Center (Titusville, FL)"
+    ],
+    "sampleWebsite": "https://www.parrishhealthcare.com/locations/parrish-medical-center/"
+  },
+  {
+    "domain": "pattersonhc.org",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Hospital District #6 Patterson Health Center (Anthony, KS)"
+    ],
+    "sampleWebsite": "https://pattersonhc.org/"
+  },
+  {
+    "domain": "pbgmc.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Palm Beach Gardens Medical Center (Palm Beach Gardens, FL)"
+    ],
+    "sampleWebsite": "https://www.pbgmc.com/"
+  },
+  {
+    "domain": "pbmc.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Peconic Bay Medical Center (Riverhead, NY)"
+    ],
+    "sampleWebsite": "https://pbmc.northwell.edu/"
+  },
+  {
+    "domain": "pchospital.org",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Perry County Memorial Hospital (Tell City, IN)"
+    ],
+    "sampleWebsite": "https://www.pchospital.org/"
+  },
+  {
+    "domain": "pcmchealth.org",
+    "hospitals": 1,
+    "states": [
+      "MN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Pipestone County  Medical Center (Pipestone, MN)"
+    ],
+    "sampleWebsite": "http://www.pcmchealth.org/"
+  },
+  {
+    "domain": "phcavera.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Platte Health Center (Platte, SD)"
+    ],
+    "sampleWebsite": "http://www.phcavera.org/"
+  },
+  {
+    "domain": "phelps.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Phelps Hospital (Sleepy Hollow, NY)"
+    ],
+    "sampleWebsite": "https://phelps.northwell.edu/"
+  },
+  {
+    "domain": "phoenix.selectspecialtyhospitals.com",
+    "hospitals": 1,
+    "states": [
+      "AZ"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "St Josephs Hospital And Medical Center (Phoenix, AZ)"
+    ],
+    "sampleWebsite": "https://phoenix.selectspecialtyhospitals.com/"
+  },
+  {
+    "domain": "physicianshouma.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Physicians Medical Center (Houma, LA)"
+    ],
+    "sampleWebsite": "https://www.physicianshouma.com/"
+  },
+  {
+    "domain": "piedmontmedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "SC"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Rock Hill Hospital-Piedmont Medical Center (Rock Hill, SC)"
+    ],
+    "sampleWebsite": "https://www.piedmontmedicalcenter.com/"
+  },
+  {
+    "domain": "plainview.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Plainview Hospital (Plainview, NY)"
+    ],
+    "sampleWebsite": "https://plainview.northwell.edu/"
+  },
+  {
+    "domain": "pmcindiana.com",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Physicians' Medical Center LLC (New Albany, IN)"
+    ],
+    "sampleWebsite": "https://www.pmcindiana.com/"
+  },
+  {
+    "domain": "prairieridge.health",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Columbus Community Hospital (Columbus, WI)"
+    ],
+    "sampleWebsite": "https://prairieridge.health/location/prairie-ridge-health-hospital/"
+  },
+  {
+    "domain": "presbypr.com",
+    "hospitals": 1,
+    "states": [
+      "PR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Presbyterian Community Hospital (San Juan, PR)"
+    ],
+    "sampleWebsite": "https://www.presbypr.com/"
+  },
+  {
+    "domain": "redmondregional.com",
+    "hospitals": 1,
+    "states": [
+      "GA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Redmond (Rome, GA)"
+    ],
+    "sampleWebsite": "http://www.redmondregional.com/"
+  },
+  {
+    "domain": "resolutehealth.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Resolute Health Hospital (New Braunfels, TX)"
+    ],
+    "sampleWebsite": "https://www.resolutehealth.com/"
+  },
+  {
+    "domain": "rexhealth.com",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Rex Hospital (Raleigh, NC)"
+    ],
+    "sampleWebsite": "https://www.rexhealth.com/"
+  },
+  {
+    "domain": "ricelandhealthcare.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Riceland Medical Center (Winnie, TX)"
+    ],
+    "sampleWebsite": "https://www.ricelandhealthcare.com/locations/"
+  },
+  {
+    "domain": "rlshospital.org",
+    "hospitals": 1,
+    "states": [
+      "VI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Roy Lester Schneider Hospital,The (St. Thomas, VI)"
+    ],
+    "sampleWebsite": "https://www.rlshospital.org/Home.aspx"
+  },
+  {
+    "domain": "rmchospital.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Riverside Medical Center (Franklinton, LA)"
+    ],
+    "sampleWebsite": "https://www.rmchospital.com/"
+  },
+  {
+    "domain": "rmhmt.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Roundup Memorial Healthcare (Roundup, MT)"
+    ],
+    "sampleWebsite": "https://www.rmhmt.org/"
+  }
+]

@@ -1,0 +1,1253 @@
+[
+  {
+    "domain": "arrowheadregional.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.arrowheadregional.org/patients-visitors/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f1f7bd54-682d-4cf9-878e-ab3cab8d7556",
+        "state": "CA",
+        "isPls": false,
+        "title": "Charity Care Policy"
+      },
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=e05a31ab-9802-45c1-a2a1-86aa64e833c5",
+        "state": "CA",
+        "isPls": false,
+        "title": "Discount Payment Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f1f7bd54-682d-4cf9-878e-ab3cab8d7556",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=e05a31ab-9802-45c1-a2a1-86aa64e833c5",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/arrowhead-regional-medical-center/"
+  },
+  {
+    "domain": "avmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.avmc.org/patients/billing-insurance-pricing/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d2b0c581-b66e-41c3-993d-896e7e3fc639",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d2b0c581-b66e-41c3-993d-896e7e3fc639",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d2b0c581-b66e-41c3-993d-896e7e3fc639",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-12-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/antelope-valley-medical-center/"
+  },
+  {
+    "domain": "bartonhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.bartonhealth.org/tahoe/financial-aid.aspx",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f8708aea-b2bd-4e04-a653-353009039300",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f8708aea-b2bd-4e04-a653-353009039300",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f8708aea-b2bd-4e04-a653-353009039300",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06-05",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/barton-memorial-hospital/ Billing link printed in the policy."
+  },
+  {
+    "domain": "bch.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.bch.org/patient-visitors/patient-services/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.bch.org/documents/forms/2025/FinancialAssistancePolicy07012025.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.bch.org/documents/forms/2025/FinancialAssistancePolicy07012025.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.bch.org/documents/forms/2025/FinancialAssistancePolicy07012025.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": ""
+  },
+  {
+    "domain": "capitalmedical.com",
+    "rebrandedDomain": "multicare.org",
+    "billingHubUrl": "https://www.multicare.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "MultiCare lists this hospital in its Washington policy. Direct PDF check returned 403. Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "casacolina.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.casacolina.org/patients-families/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=7875b7cd-26b1-420c-9467-d4f5c77e42e8",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=7875b7cd-26b1-420c-9467-d4f5c77e42e8",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=7875b7cd-26b1-420c-9467-d4f5c77e42e8",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05-23",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/casa-colina-hospital/"
+  },
+  {
+    "domain": "chomp.org",
+    "rebrandedDomain": "montagehealth.org",
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=1f33f255-c336-4d1f-af11-6e724057335c",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=1f33f255-c336-4d1f-af11-6e724057335c",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=1f33f255-c336-4d1f-af11-6e724057335c",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-10-15",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/community-hospital-of-the-monterey-peninsula/"
+  },
+  {
+    "domain": "claxtonhepburn.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.claxtonhepburn.org/patient-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.claxtonhepburn.org/images/-1-website-fa-policy.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.claxtonhepburn.org/images/-1-website-fa-policy.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "cliftonspringshospital.org",
+    "rebrandedDomain": "rochesterregional.org",
+    "billingHubUrl": "https://www.rochesterregional.org/billing-and-insurance/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://edge.sitecorecloud.io/rochesterred189-rrh4822-prodb67b-4284/media/project/rrh/rrh/files/billing-and-insurance/financial-assistance-policies/clifton-springs-hospital-july-2026-rrh-financial-assistance-policy.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://edge.sitecorecloud.io/rochesterred189-rrh4822-prodb67b-4284/media/project/rrh/rrh/files/billing-and-insurance/financial-assistance-policies/clifton-springs-hospital-july-2026-rrh-financial-assistance-policy.pdf",
+    "uninsuredDiscountPdfUrl": "https://edge.sitecorecloud.io/rochesterred189-rrh4822-prodb67b-4284/media/project/rrh/rrh/files/billing-and-insurance/financial-assistance-policies/clifton-springs-hospital-july-2026-rrh-financial-assistance-policy.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-07-14",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "system_cdn",
+    "notes": ""
+  },
+  {
+    "domain": "coalingamedicalcenter.com",
+    "rebrandedDomain": "crmcmed.org",
+    "billingHubUrl": "https://crmcmed.org/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=656f0fdd-f25e-4b02-8215-c91c6812f8d8",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=656f0fdd-f25e-4b02-8215-c91c6812f8d8",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=656f0fdd-f25e-4b02-8215-c91c6812f8d8",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-07-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/coalinga-regional-medical-center/"
+  },
+  {
+    "domain": "deborah.org",
+    "rebrandedDomain": "demanddeborah.org",
+    "billingHubUrl": "https://demanddeborah.org/patients-and-visitors/patient-resources/financial-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://demanddeborah.org/wp-content/uploads/sites/2/2023/04/Deborah-Heart-and-Lung-Center-Financial-Assistance-Policy-updated-2023-English-2.pdf",
+        "state": "NJ",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://demanddeborah.org/wp-content/uploads/sites/2/2023/04/Deborah-Heart-and-Lung-Center-Financial-Assistance-Policy-updated-2023-English-2.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2023",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "notes": "Deborah states that patients are not currently billed for care. Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "doctorsmanteca.com",
+    "rebrandedDomain": "cvdoctorshealthsystem.com",
+    "billingHubUrl": "https://www.cvdoctorshealthsystem.com/patients/help-paying-your-bill?c=MSNFS",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=e589104e-e88d-415a-b219-2bd0c63c0a48",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=e589104e-e88d-415a-b219-2bd0c63c0a48",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=e589104e-e88d-415a-b219-2bd0c63c0a48",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/doctors-hospital-of-manteca/"
+  },
+  {
+    "domain": "ecrmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.ecrmc.org/for-patients/patient-financial-services/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=828639cb-e811-4caf-9a97-1eb0b0ed51c1",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=828639cb-e811-4caf-9a97-1eb0b0ed51c1",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=828639cb-e811-4caf-9a97-1eb0b0ed51c1",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/el-centro-regional-medical-center/"
+  },
+  {
+    "domain": "enloe.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=368ff8a6-ff2d-4ec6-9c26-536056a5f0cd",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=368ff8a6-ff2d-4ec6-9c26-536056a5f0cd",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=368ff8a6-ff2d-4ec6-9c26-536056a5f0cd",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06-09",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/enloe-health/"
+  },
+  {
+    "domain": "fmh.org",
+    "rebrandedDomain": "frederickhealth.org",
+    "billingHubUrl": "https://www.frederickhealth.org/about/billing-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Frederick/Financial%20Assistance-%20Self%20Pay%20Collections-%20and%20Payment%20Plan%20Policy-%20FN%20100%20032026.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Frederick/Financial%20Assistance-%20Self%20Pay%20Collections-%20and%20Payment%20Plan%20Policy-%20FN%20100%20032026.pdf",
+    "uninsuredDiscountPdfUrl": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Frederick/Financial%20Assistance-%20Self%20Pay%20Collections-%20and%20Payment%20Plan%20Policy-%20FN%20100%20032026.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-03",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": ""
+  },
+  {
+    "domain": "fortwashingtonmc.org",
+    "rebrandedDomain": "adventisthealthcare.com",
+    "billingHubUrl": "https://www.adventisthealthcare.com/patients/billing/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://hscrc.maryland.gov/Documents/Strong%20als%20Folder/Financial%20Assistance%20Policies/FY%202024/Adventist_FAP_FY24.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://hscrc.maryland.gov/Documents/Strong%20als%20Folder/Financial%20Assistance%20Policies/FY%202024/Adventist_FAP_FY24.pdf",
+    "uninsuredDiscountPdfUrl": "https://hscrc.maryland.gov/Documents/Strong%20als%20Folder/Financial%20Assistance%20Policies/FY%202024/Adventist_FAP_FY24.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2020-12",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": ""
+  },
+  {
+    "domain": "gunnisonvalleyhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.gunnisonvalleyhealth.org/patient-resources/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.gunnisonvalleyhealth.org/documents/content/Financial-Assistance-Program-Policy-Edited-v3.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.gunnisonvalleyhealth.org/documents/content/Financial-Assistance-Program-Policy-Edited-v3.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.gunnisonvalleyhealth.org/documents/content/Financial-Assistance-Program-Policy-Edited-v3.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2023-11-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": ""
+  },
+  {
+    "domain": "hazelhawkins.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hazelhawkins.com/patients-visitors/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0d47721d-f189-429d-9107-92efc14cad03",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0d47721d-f189-429d-9107-92efc14cad03",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0d47721d-f189-429d-9107-92efc14cad03",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-12-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/hazel-hawkins-memorial-hospital/"
+  },
+  {
+    "domain": "hdmc.org",
+    "rebrandedDomain": "desertcarenetwork.com",
+    "billingHubUrl": "https://www.desertcarenetwork.com/patients/help-paying-your-bill",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d98cdb81-0c45-4787-ae1d-4a86dd6775c0",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d98cdb81-0c45-4787-ae1d-4a86dd6775c0",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d98cdb81-0c45-4787-ae1d-4a86dd6775c0",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05-29",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/hi-desert-medical-center/"
+  },
+  {
+    "domain": "henrymayo.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=abc36a06-fe53-4512-8530-3c7bc6d4a29a",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=abc36a06-fe53-4512-8530-3c7bc6d4a29a",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=abc36a06-fe53-4512-8530-3c7bc6d4a29a",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-09-11",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/henry-mayo-newhall-hospital/"
+  },
+  {
+    "domain": "hopkinsbayview.org",
+    "rebrandedDomain": "hopkinsmedicine.org",
+    "billingHubUrl": "https://www.hopkinsmedicine.org/patient-care/patients-visitors/billing-insurance/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Johns%20Hopkins/PFS035-Financial%20Assistance.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Johns%20Hopkins/PFS035-Financial%20Assistance.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "hrrmc.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hrrmc.com/patients-visitors/billing-payments/financial-assistance-policy/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.hrrmc.com/documents/brochures/Finance-Assistance-2025_FINAL.pdf",
+        "state": "CO",
+        "isPls": true,
+        "title": "Financial Assistance Policy Guidelines"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.hrrmc.com/documents/brochures/Finance-Assistance-2025_FINAL.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.hrrmc.com/documents/brochures/Finance-Assistance-2025_FINAL.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Hospital brochure summarizes the financial assistance policy and sliding scale."
+  },
+  {
+    "domain": "huntingtonhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d667e2ce-3c8c-4998-8342-a23d11a414c6",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d667e2ce-3c8c-4998-8342-a23d11a414c6",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d667e2ce-3c8c-4998-8342-a23d11a414c6",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-12-29",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/huntington-hospital/"
+  },
+  {
+    "domain": "jmhny.org",
+    "rebrandedDomain": "urmc.rochester.edu",
+    "billingHubUrl": "https://www.urmc.rochester.edu/pay-a-bill/financial-assistance/jones-memorial-hospital-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/jones-memorial/team/images/C-11-Charity-Care-Financial-Assistance.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/jones-memorial/team/images/C-11-Charity-Care-Financial-Assistance.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.urmc.rochester.edu/MediaLibraries/URMCMedia/jones-memorial/team/images/C-11-Charity-Care-Financial-Assistance.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Hospital-specific PDF. Current hub also offers a Word policy."
+  },
+  {
+    "domain": "mammothhospital.com",
+    "rebrandedDomain": "mammothhospital.org",
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fbbb8dc6-0ee5-4498-a70a-ccdb8facad9c",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fbbb8dc6-0ee5-4498-a70a-ccdb8facad9c",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fbbb8dc6-0ee5-4498-a70a-ccdb8facad9c",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-12-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/mammoth-hospital/"
+  },
+  {
+    "domain": "maringeneral.org",
+    "rebrandedDomain": "mymarinhealth.org",
+    "billingHubUrl": "https://www.mymarinhealth.org/patients-visitors/medical-center-patients-visitors/billing-insurance/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=74d624d0-a4a8-4439-b095-35dbdd41782b",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=74d624d0-a4a8-4439-b095-35dbdd41782b",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=74d624d0-a4a8-4439-b095-35dbdd41782b",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-12-31",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/marinhealth-medical-center/"
+  },
+  {
+    "domain": "marshallmedical.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.marshallmedical.org/patients-visitors/patient-information/insurance-billing-information/business-office/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=6c5fe953-c343-4def-a135-055e4dc3fe24",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=6c5fe953-c343-4def-a135-055e4dc3fe24",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=6c5fe953-c343-4def-a135-055e4dc3fe24",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-04-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/marshall-medical-center/"
+  },
+  {
+    "domain": "matherhospital.org",
+    "rebrandedDomain": "northwell.edu",
+    "billingHubUrl": "https://www.matherhospital.org/patients-visitors/for-patients/paying-for-your-hospital-care/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-program",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "html_only",
+    "notes": "Mather directs patients to Northwell. Older hospital policy PDFs returned 404."
+  },
+  {
+    "domain": "meememorial.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.meememorial.com/patients-visitors/billing/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=8fc29093-4238-4296-bd36-34093e782cb5",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=8fc29093-4238-4296-bd36-34093e782cb5",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=8fc29093-4238-4296-bd36-34093e782cb5",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06-09",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/george-l-mee-memorial-hospital/"
+  },
+  {
+    "domain": "montefioreslc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.montefioreslc.org/patients/billing-insurance-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.montefioreslc.org/documents/LD-1415-Financial-Assistance.501R-Compliant%29.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.montefioreslc.org/documents/LD-1415-Financial-Assistance.501R-Compliant%29.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.montefioreslc.org/documents/LD-1415-Financial-Assistance.501R-Compliant%29.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2018-05",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": ""
+  },
+  {
+    "domain": "myskylinehealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://myskylinehealth.org/patients-and-visitors/billing-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://myskylinehealth.org/wp-content/uploads/2025/05/Financial-Assistance-Policy-2022-ENG.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://myskylinehealth.org/wp-content/uploads/2025/05/Financial-Assistance-Policy-2022-ENG.pdf",
+    "uninsuredDiscountPdfUrl": "https://myskylinehealth.org/wp-content/uploads/2025/05/Financial-Assistance-Policy-2022-ENG.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": ""
+  },
+  {
+    "domain": "newbridgehealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "not_found",
+    "notes": "No official facility-specific policy or assistance hub located for Bergen New Bridge. Coverage unconfirmed."
+  },
+  {
+    "domain": "nih.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.nih.org/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.nih.org/documents/financial%20policies/Financial-Assistance-and-Charity-Care-Policy-EN-v5-w-tags.pdf",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.nih.org/documents/financial%20policies/Financial-Assistance-and-Charity-Care-Policy-EN-v5-w-tags.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.nih.org/documents/financial%20policies/Financial-Assistance-and-Charity-Care-Policy-EN-v5-w-tags.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "English hospital copy selected because the latest registry attachment was marked ES. HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/northern-inyo-hospital/"
+  },
+  {
+    "domain": "nyackhospital.org",
+    "rebrandedDomain": "montefiorenyack.org",
+    "billingHubUrl": "https://www.montefiorenyack.org/manage-my-care/billing/financial-aid-policy",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.montefiorenyack.org/sites/default/files/MNH%20Financial%20Aid%20Policy%202026.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Financial Aid Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.montefiorenyack.org/sites/default/files/MNH%20Financial%20Aid%20Policy%202026.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.montefiorenyack.org/sites/default/files/MNH%20Financial%20Aid%20Policy%202026.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Official source indexed or linked from the hospital hub. Direct PDF check returned 403."
+  },
+  {
+    "domain": "pmhmedicalcenter.com",
+    "rebrandedDomain": "prosserhealth.org",
+    "billingHubUrl": "https://www.prosserhealth.org/patients-and-visitors/financial-services/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/2022-07/CCP046.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://doh.wa.gov/sites/default/files/2022-07/CCP046.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-01-15",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "Official source indexed or linked from the hospital hub. Direct PDF check returned 403. Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "porterhospital.org",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Official source indexed or linked from the hospital hub. Direct PDF check returned 403."
+  },
+  {
+    "domain": "pvhmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.pvhmc.org/patients-visitors/financial-and-insurance-information/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f386b790-7123-4c00-8294-8d5bb5ac12fb",
+        "state": "CA",
+        "isPls": false,
+        "title": "Charity Care Policy"
+      },
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f6424d37-7a59-4fbd-84a4-e11bf9073746",
+        "state": "CA",
+        "isPls": false,
+        "title": "Discount Payment Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f386b790-7123-4c00-8294-8d5bb5ac12fb",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f6424d37-7a59-4fbd-84a4-e11bf9073746",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-10-08",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/pomona-valley-hospital-medical-center/"
+  },
+  {
+    "domain": "redlandshospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.redlandshospital.org/patient-visitors/for-patients/insurance-billing/online-bill-pay/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3880d516-7d96-4ce8-936e-b523d00970cf",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3880d516-7d96-4ce8-936e-b523d00970cf",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3880d516-7d96-4ce8-936e-b523d00970cf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-12-19",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/redlands-community-hospital/"
+  },
+  {
+    "domain": "rrh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.rrh.org/patients-visitors/billing-insurance/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=84b4b5b7-f30b-4b4a-b834-958ee1089f24",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=84b4b5b7-f30b-4b4a-b834-958ee1089f24",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=84b4b5b7-f30b-4b4a-b834-958ee1089f24",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05-21",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/ridgecrest-regional-hospital/"
+  },
+  {
+    "domain": "scvh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://scvh.org/bill-help",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0385196c-9350-43d0-8414-58d6dae18770",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0385196c-9350-43d0-8414-58d6dae18770",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=0385196c-9350-43d0-8414-58d6dae18770",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06-17",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/santa-clara-valley-medical-center/"
+  },
+  {
+    "domain": "sierra-view.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.sierra-view.com/patients-visitors/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=5308a8b9-8f6f-4da9-92c4-8983f1cb14e8",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=5308a8b9-8f6f-4da9-92c4-8983f1cb14e8",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=5308a8b9-8f6f-4da9-92c4-8983f1cb14e8",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-07",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/sierra-view-medical-center/"
+  },
+  {
+    "domain": "skagitregionalhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.skagitregionalhealth.org/for-patients/finance-and-billing-information/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.skagitregionalhealth.org/docs/default-source/finance-and-billing/assistance-policies/skagit-regional-health-fa-policy-2026.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.skagitregionalhealth.org/docs/default-source/finance-and-billing/assistance-policies/skagit-regional-health-fa-policy-2026.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "skagitvalleyhospital.org",
+    "rebrandedDomain": "skagitregionalhealth.org",
+    "billingHubUrl": "https://www.skagitregionalhealth.org/for-patients/finance-and-billing-information/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.skagitregionalhealth.org/docs/default-source/finance-and-billing/assistance-policies/skagit-regional-health-fa-policy-2026.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.skagitregionalhealth.org/docs/default-source/finance-and-billing/assistance-policies/skagit-regional-health-fa-policy-2026.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "svmh.com",
+    "rebrandedDomain": "salinasvalleyhealth.com",
+    "billingHubUrl": "https://www.salinasvalleyhealth.com/patients-visitors/for-patients/billing-insurance/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=75d53cbb-2a81-4ea9-b2a8-6890d78190b4",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=75d53cbb-2a81-4ea9-b2a8-6890d78190b4",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=75d53cbb-2a81-4ea9-b2a8-6890d78190b4",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-04-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/salinas-valley-health-medical-center/"
+  },
+  {
+    "domain": "torrancememorial.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.torrancememorial.org/patients-visitors/billing-insurance/help-paying-your-bill",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f1bcdf9b-9af6-49c2-a120-0da28ac06ad0",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f1bcdf9b-9af6-49c2-a120-0da28ac06ad0",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=f1bcdf9b-9af6-49c2-a120-0da28ac06ad0",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-21",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/torrance-memorial-medical-center/"
+  },
+  {
+    "domain": "tristatehospital.org",
+    "rebrandedDomain": "tsh.org",
+    "billingHubUrl": "https://www.tsh.org/pay-my-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tsh.org/wp-content/uploads/2025/06/Financial-Assistance-and-Collection-Policy-501-1.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.tsh.org/wp-content/uploads/2025/06/Financial-Assistance-and-Collection-Policy-501-1.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-05-12",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "upstate.edu",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.upstate.edu/hospital/patients-families/billing/financial-resources.php",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.upstate.edu/hospital/patients-families/billing/financial-resources.php",
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "html_only",
+    "notes": "The financial resources page lists an English summary. The indexed application packet was excluded. Coverage unconfirmed."
+  },
+  {
+    "domain": "valleypres.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.valleypres.org/patients-visitors/for-patients/billing-insurance-payments-cost-of-care/billing-payments-cost-of-care/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d354c8f3-72c6-4668-bad0-030b34b014e2",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d354c8f3-72c6-4668-bad0-030b34b014e2",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d354c8f3-72c6-4668-bad0-030b34b014e2",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-11-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/valley-presbyterian-hospital/"
+  },
+  {
+    "domain": "vvh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.vvh.org/patients-visitors/billing-insurance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.vvh.org/documents/Financial-Program-Assistance.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.vvh.org/documents/Financial-Program-Assistance.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "vvmc.com",
+    "rebrandedDomain": "vailhealth.org",
+    "billingHubUrl": "https://www.vailhealth.org/patients-and-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.vailhealth.org/wp-content/uploads/2026/05/04.23_vh_fa-policy_english_final.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.vailhealth.org/wp-content/uploads/2026/05/04.23_vh_fa-policy_english_final.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.vailhealth.org/wp-content/uploads/2026/05/04.23_vh_fa-policy_english_final.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": ""
+  },
+  {
+    "domain": "warrenhospital.org",
+    "rebrandedDomain": "slhn.org",
+    "billingHubUrl": "https://www.slhn.org/billpay/policies-and-procedures/financial-assistance-policies",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.slhn.org/billing/policies-and-procedures/~/media/A6740E69A76B4CC3AF8D09737E9035B9.ashx",
+        "state": "NJ",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.slhn.org/billing/policies-and-procedures/~/media/A6740E69A76B4CC3AF8D09737E9035B9.ashx",
+    "uninsuredDiscountPdfUrl": "https://www.slhn.org/billing/policies-and-procedures/~/media/A6740E69A76B4CC3AF8D09737E9035B9.ashx",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-01-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "The official .ashx endpoint serves an English PDF."
+  },
+  {
+    "domain": "whhs.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3947d37f-36ea-448c-9828-f7e978387077",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3947d37f-36ea-448c-9828-f7e978387077",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3947d37f-36ea-448c-9828-f7e978387077",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06-23",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/washington-hospital-fremont/"
+  },
+  {
+    "domain": "yakimamemorial.org",
+    "rebrandedDomain": "multicare.org",
+    "billingHubUrl": "https://www.multicare.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "MultiCare lists this hospital in its Washington policy. Direct PDF check returned 403. Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "desertcarenetwork.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.desertcarenetwork.com/patients/help-paying-your-bill",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3e7f749c-68c4-446d-b4b2-56bf29057296",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3e7f749c-68c4-446d-b4b2-56bf29057296",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=3e7f749c-68c4-446d-b4b2-56bf29057296",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05-27",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/desert-regional-medical-center/"
+  },
+  {
+    "domain": "dmc-modesto.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.dmc-modesto.com/patients/financial-resources",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fdfeaf95-fe2e-422f-b339-9d51e0e57017",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fdfeaf95-fe2e-422f-b339-9d51e0e57017",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=fdfeaf95-fe2e-422f-b339-9d51e0e57017",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/doctors-medical-center/"
+  },
+  {
+    "domain": "emanuelmedicalcenter.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.emanuelmedicalcenter.org/patients/financial-resources",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d5039c4f-0573-4440-a632-6e3c45a111ab",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d5039c4f-0573-4440-a632-6e3c45a111ab",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d5039c4f-0573-4440-a632-6e3c45a111ab",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/emanuel-medical-center/"
+  },
+  {
+    "domain": "fresnosurgicalhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://fresnosurgicalhospital.com/PayBillOnline",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d3f774a6-2bb0-4bf7-b61d-ca25c2b1c460",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance to Patients"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=d3f774a6-2bb0-4bf7-b61d-ca25c2b1c460",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-02-04",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "Latest attachment returned 404. Earlier HCAI filing verified as PDF. HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/fresno-surgical-hospital/ Uninsured discount not independently confirmed."
+  },
+  {
+    "domain": "jfkmemorialhosp.com",
+    "rebrandedDomain": "desertcarenetwork.com",
+    "billingHubUrl": "https://www.desertcarenetwork.com/patients/help-paying-your-bill",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=9f2e7452-43e0-4680-9994-ccab32717b87",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=9f2e7452-43e0-4680-9994-ccab32717b87",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=9f2e7452-43e0-4680-9994-ccab32717b87",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05-29",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/john-f-kennedy-memorial-hospital/"
+  },
+  {
+    "domain": "paradisevalleyhospital.org",
+    "rebrandedDomain": "paradisevalleyhospital.net",
+    "billingHubUrl": "https://www.paradisevalleyhospital.net/patients-visitors/financial-services/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=b6c0dca7-2869-4d1d-9f5e-e14bc9ad45ae",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=b6c0dca7-2869-4d1d-9f5e-e14bc9ad45ae",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=b6c0dca7-2869-4d1d-9f5e-e14bc9ad45ae",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-04-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/paradise-valley-hospital/"
+  },
+  {
+    "domain": "sanramonmedctr.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.sanramonmedctr.com/patients/help-paying-your-bill",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=676f3049-4bb8-4422-803b-ad8c4f2fe50e",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (Charity Care and Discount Payment)"
+      }
+    ],
+    "charityCarePdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=676f3049-4bb8-4422-803b-ad8c4f2fe50e",
+    "uninsuredDiscountPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=676f3049-4bb8-4422-803b-ad8c4f2fe50e",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-07-29",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "HCAI filing and effective date from https://hcai.ca.gov/affordability/hospital-billing-policies/san-ramon-regional-medical-center/"
+  }
+]

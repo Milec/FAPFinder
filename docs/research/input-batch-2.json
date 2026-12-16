@@ -1,0 +1,202 @@
+[
+  {
+    "domain": "browardhealth.org",
+    "hospitals": 4,
+    "states": [
+      "FL"
+    ],
+    "sampleWebsite": "https://www.browardhealth.org/bhcs"
+  },
+  {
+    "domain": "keepingyouwell.com",
+    "hospitals": 4,
+    "states": [
+      "IL"
+    ],
+    "sampleWebsite": "http://www.keepingyouwell.com/abh/"
+  },
+  {
+    "domain": "mymichigan.org",
+    "hospitals": 4,
+    "states": [
+      "MI"
+    ],
+    "sampleWebsite": "https://www.mymichigan.org/locations/profile/medical-center-saginaw/"
+  },
+  {
+    "domain": "bryanhealth.com",
+    "hospitals": 4,
+    "states": [
+      "NE"
+    ],
+    "sampleWebsite": "https://www.bryanhealth.com/locations/profile/merrick-medical-center/"
+  },
+  {
+    "domain": "abrazohealth.com",
+    "hospitals": 4,
+    "states": [
+      "AZ"
+    ],
+    "sampleWebsite": "https://www.abrazohealth.com/"
+  },
+  {
+    "domain": "lovelace.com",
+    "hospitals": 4,
+    "states": [
+      "NM"
+    ],
+    "sampleWebsite": "http://www.lovelace.com/albuquerque-hospital/lovelace-medical-center"
+  },
+  {
+    "domain": "bronsonhealth.com",
+    "hospitals": 3,
+    "states": [
+      "MI"
+    ],
+    "sampleWebsite": "https://www.bronsonhealth.com/"
+  },
+  {
+    "domain": "excelahealth.org",
+    "hospitals": 3,
+    "states": [
+      "PA"
+    ],
+    "sampleWebsite": "https://www.excelahealth.org/patients-and-visitors/hospitals-facilities/hospitals/excela-westmoreland.aspx"
+  },
+  {
+    "domain": "hf.org",
+    "hospitals": 3,
+    "states": [
+      "FL"
+    ],
+    "sampleWebsite": "https://www.hf.org/"
+  },
+  {
+    "domain": "hopkinsmedicine.org",
+    "hospitals": 3,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "https://www.hopkinsmedicine.org/"
+  },
+  {
+    "domain": "leehealth.org",
+    "hospitals": 3,
+    "states": [
+      "FL"
+    ],
+    "sampleWebsite": "https://www.leehealth.org/"
+  },
+  {
+    "domain": "phoebeputney.com",
+    "hospitals": 3,
+    "states": [
+      "GA"
+    ],
+    "sampleWebsite": "https://phoebeputney.com/PhoebeContentPage.aspx?nd=1523"
+  },
+  {
+    "domain": "spartanburgregional.com",
+    "hospitals": 3,
+    "states": [
+      "SC"
+    ],
+    "sampleWebsite": "https://www.spartanburgregional.com/locations/cherokee-medical-center"
+  },
+  {
+    "domain": "stbernards.info",
+    "hospitals": 3,
+    "states": [
+      "AR"
+    ],
+    "sampleWebsite": "https://www.stbernards.info/locations/profile/st-bernards-medical-center/"
+  },
+  {
+    "domain": "carondelet.org",
+    "hospitals": 3,
+    "states": [
+      "AZ"
+    ],
+    "sampleWebsite": "https://www.carondelet.org/"
+  },
+  {
+    "domain": "thehospitalsofprovidence.com",
+    "hospitals": 3,
+    "states": [
+      "TX"
+    ],
+    "sampleWebsite": "https://www.thehospitalsofprovidence.com/our-locations/east-campus"
+  },
+  {
+    "domain": "adventisthealthcare.com",
+    "hospitals": 2,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "https://www.adventisthealthcare.com/"
+  },
+  {
+    "domain": "bellin.org",
+    "hospitals": 2,
+    "states": [
+      "WI"
+    ],
+    "sampleWebsite": "http://www.bellin.org/"
+  },
+  {
+    "domain": "billingsclinic.com",
+    "hospitals": 2,
+    "states": [
+      "MT"
+    ],
+    "sampleWebsite": "https://www.billingsclinic.com/"
+  },
+  {
+    "domain": "capecodhealth.org",
+    "hospitals": 2,
+    "states": [
+      "MA"
+    ],
+    "sampleWebsite": "https://www.capecodhealth.org/hospitals-facilities/falmouth-hospital/"
+  },
+  {
+    "domain": "dchsystem.com",
+    "hospitals": 2,
+    "states": [
+      "AL"
+    ],
+    "sampleWebsite": "https://www.dchsystem.com/body.cfm?id=36928"
+  },
+  {
+    "domain": "evergreenhealth.com",
+    "hospitals": 2,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://www.evergreenhealth.com/"
+  },
+  {
+    "domain": "firelands.com",
+    "hospitals": 2,
+    "states": [
+      "OH"
+    ],
+    "sampleWebsite": "https://www.firelands.com/"
+  },
+  {
+    "domain": "henryfordhealth.org",
+    "hospitals": 2,
+    "states": [
+      "MI"
+    ],
+    "sampleWebsite": "http://www.henryfordhealth.org/"
+  },
+  {
+    "domain": "hhsc.org",
+    "hospitals": 2,
+    "states": [
+      "HI"
+    ],
+    "sampleWebsite": "https://www.hhsc.org/"
+  }
+]

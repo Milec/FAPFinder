@@ -1,6 +1,5 @@
 import { writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
-import { isNonS10Ccn } from '../../assets/directory-logic.js';
 
 const states = 'CT DC DE FL GA MA MD ME NC NH NJ NY OH PA PR RI SC VA VI VT WV'.split(' ');
 const stateSet = new Set(states);
@@ -13,7 +12,9 @@ async function json(url, options = {}) {
   if (data.error) throw new Error(JSON.stringify(data.error));
   return data;
 }
-const cms = (await Promise.all([0,1500,3000,4500].map(offset => json(`https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?limit=1500&offset=${offset}`, {headers})))).flatMap(x => x.results).filter(x => stateSet.has(x.state) && !isNonS10Ccn(x.facility_id));
+const isNonS10Ccn = ccn => { const s = String(ccn ?? '').trim(); if (s.length !== 6 || !/^\d{4}$/.test(s.slice(2))) return false; const n = Number(s.slice(2)); return (n >= 2000 && n <= 2299) || (n >= 3025 && n <= 3099) || (n >= 3300 && n <= 3399) || (n >= 4000 && n <= 4499); };
+const isFederalCms = x => /F$/i.test(String(x.facility_id ?? '').trim()) || /FEDERAL|DEFENSE|VETERANS HEALTH/i.test(String(x.hospital_ownership ?? '')) || /\b(INDIAN HEALTH SERVICE|P\.?\s*H\.?\s*S\.?\s+INDIAN)\b/i.test(String(x.facility_name ?? ''));
+const cms = (await Promise.all([0,1500,3000,4500].map(offset => json(`https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?limit=1500&offset=${offset}`, {headers})))).flatMap(x => x.results).filter(x => stateSet.has(x.state) && !isNonS10Ccn(x.facility_id) && !isFederalCms(x));
 const hifld = [];
 for (let offset = 0;; offset += 1000) {
   const params = new URLSearchParams({where:`STATUS='OPEN' AND STATE IN (${states.map(s=>`'${s}'`).join(',')})`,outFields:'FID,ID,NAME,ADDRESS,CITY,STATE,OWNER,TYPE,STATUS,WEBSITE,TELEPHONE,ZIP',orderByFields:'FID',resultOffset:String(offset),resultRecordCount:'1000',returnGeometry:'false',f:'json'});
