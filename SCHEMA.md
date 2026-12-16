@@ -2,7 +2,7 @@
 
 This document is the shared data contract for all scrapers, merge/validation scripts, and the GitHub Pages frontend.
 
-**Scope:** FAPFinder tracks Medicare-certified S-10 hospitals from CMS Hospital General Information (`cmsId !== null`, `id` prefixed `cms-`), excluding non-S-10 facilities identified by the last four digits of their 6-digit CCN (`2000–2299` LTCH, `3025–3099` Rehab, `3300–3399` Children's, `4000–4499` Freestanding Psychiatric). External sources (HIFLD, Wikidata, CareCarta) are used strictly for website enrichment.
+**Scope:** FAPFinder tracks Medicare-certified S-10 hospitals from CMS Hospital General Information (`cmsId !== null`, `id` prefixed `cms-`), excluding non-S-10 facilities identified by the last four digits of their 6-digit CCN (`2000–2299` LTCH, `3025–3099` Rehab, `3300–3399` Children's, `4000–4499` Freestanding Psychiatric). `scripts/validate-data.mjs` rejects any record whose `cmsId` falls in one of these ranges. External sources (HIFLD, Wikidata, CareCarta) are used strictly for website enrichment.
 
 ## Shard & Merged Record Files
 

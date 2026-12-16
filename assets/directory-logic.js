@@ -71,7 +71,7 @@ function matchesQuery(haystack, tokens) {
 
 /**
  * Filter records. Every whitespace-separated query token must appear in the
- * record's name/city/state/zip/domain/type haystack (AND semantics).
+ * record's name/CCN/city/state/zip/domain/type haystack (AND semantics).
  * `index` is optional (from buildSearchIndex) for speed on large datasets.
  */
 export function filterRecords(records, filters = {}, index = null) {

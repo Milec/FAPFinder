@@ -4,6 +4,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isNonS10Ccn } from '../assets/directory-logic.js';
 
 export const REQUIRED_FIELDS = ['id', 'name', 'city', 'state', 'ownership', 'funding', 'website', 'type', 'zip', 'cmsId', 'hifldId', 'source'];
 export const OWNERSHIP = ['community', 'federal', 'state', 'unknown'];
@@ -42,6 +43,7 @@ export function validateRecord(r) {
   if ('hifldId' in r && !nullableString(r.hifldId)) errs.push(`"hifldId" must be a non-empty string or null`);
   if ('source' in r && nonEmpty(r.source) && !SOURCE_RE.test(r.source)) errs.push(`"source" must be cms+hifld|cms|hifld (+wikidata/+web) (got ${JSON.stringify(r.source)})`);
   if (nonEmpty(r.id) && r.id.startsWith('cms-') && r.cmsId === null) errs.push(`"cms-" id requires a non-null cmsId`);
+  if (isNonS10Ccn(r.cmsId)) errs.push(`"cmsId" ${JSON.stringify(r.cmsId)} is a non-S-10 facility (LTCH, Rehab, Children's or Psychiatric CCN range) and is out of scope`);
   return errs;
 }
 

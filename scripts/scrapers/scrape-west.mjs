@@ -1,8 +1,8 @@
 import {writeFile} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import { isNonS10Ccn } from '../../assets/directory-logic.js';
 const states='AK AS AZ CA CO GU HI ID MP MT NM NV OK OR PW TX UT WA WY'.split(' '), allowed=new Set(states);
 const get=async(url, options={})=>{const r=await fetch(url,{...options,signal:AbortSignal.timeout(55000)}); if(!r.ok) throw Error(`${r.status} ${url.slice(0,100)}`);return r.json()};
-const isNonS10Ccn=ccn=>{const s=String(ccn??'').trim();if(s.length!==6||!/^\d{4}$/.test(s.slice(2)))return false;const n=Number(s.slice(2));return(n>=2000&&n<=2299)||(n>=3025&&n<=3099)||(n>=3300&&n<=3399)||(n>=4000&&n<=4499)};
 const cms=(await Promise.all([0,1500,3000,4500].map(offset=>get(`https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?limit=1500&offset=${offset}`,{headers:{Accept:'application/json','User-Agent':'curl/8.5.0'}})))).flatMap(x=>x.results).filter(x=>allowed.has(x.state)&&!isNonS10Ccn(x.facility_id));
 const hifld=[];
 for(let offset=0;;offset+=1000){const p=new URLSearchParams({where:`STATUS='OPEN' AND STATE IN (${states.map(s=>`'${s}'`).join(',')})`,outFields:'FID,ID,NAME,ADDRESS,CITY,STATE,OWNER,TYPE,STATUS,WEBSITE,TELEPHONE,ZIP',orderByFields:'FID',resultOffset:String(offset),resultRecordCount:'1000',f:'json'});const data=await get(`https://services2.arcgis.com/FiaPA4ga0iQKduv3/arcgis/rest/services/Hospitals/FeatureServer/0/query?${p}`);if(data.error)throw Error(JSON.stringify(data.error));hifld.push(...data.features.map(x=>x.attributes));if(data.features.length<1000)break;}

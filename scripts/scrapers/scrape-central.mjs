@@ -1,5 +1,6 @@
 import { writeFile } from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import { isNonS10Ccn } from '../../assets/directory-logic.js';
 
 const states = 'AL AR IA IL IN KS KY LA MI MN MO MS ND NE SD TN WI'.split(' ');
 const getJSON = async (url, headers = {}) => {
@@ -8,7 +9,6 @@ const getJSON = async (url, headers = {}) => {
   return r.json();
 };
 const cmsPages = await Promise.all([0,1500,3000,4500].map(offset => getJSON(`https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?limit=1500&offset=${offset}`, {'Accept':'application/json','User-Agent':'curl/8.5.0'})));
-const isNonS10Ccn = ccn => { const s = String(ccn ?? '').trim(); if (s.length !== 6 || !/^\d{4}$/.test(s.slice(2))) return false; const n = Number(s.slice(2)); return (n >= 2000 && n <= 2299) || (n >= 3025 && n <= 3099) || (n >= 3300 && n <= 3399) || (n >= 4000 && n <= 4499); };
 const cms = cmsPages.flatMap(p => p.results).filter(x => states.includes(x.state) && !isNonS10Ccn(x.facility_id));
 const hifld = [];
 for (let offset = 0;; offset += 1000) {

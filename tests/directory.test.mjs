@@ -153,6 +153,13 @@ describe('validate-data', () => {
     assert.ok(validateRecord(missing).some((e) => e.includes('missing field "website"')));
   });
 
+  test('rejects out-of-scope non-S-10 CCNs', () => {
+    for (const cmsId of ['452000', '053300', '334000']) {
+      assert.ok(validateRecord({ ...good(), cmsId }).some((e) => e.includes('non-S-10')), cmsId);
+    }
+    assert.ok(!validateRecord({ ...good(), cmsId: '050454' }).some((e) => e.includes('non-S-10')));
+  });
+
   test('URL validation', () => {
     assert.ok(isValidHttpUrl('https://a.org'));
     assert.ok(isValidHttpUrl('http://a.org/x'));

@@ -4,7 +4,7 @@
 
 https://milec.github.io/FAPFinder/
 
-Phase 1 lists every U.S. hospital with its city, state, ownership (community / federal / state), funding (non-profit / for-profit) and website. Phase 2 will audit each hospital's financial assistance policy.
+Phase 1 lists every Medicare-certified U.S. S-10 hospital (excluding long-term care, rehab, children's and freestanding psychiatric facilities, identified by CCN range) with its CMS Certification Number (CCN), city, state, ownership (community / federal / state), funding (non-profit / for-profit) and website. Phase 2 will audit each hospital's financial assistance policy.
 
 The data contract is in [`SCHEMA.md`](SCHEMA.md).
 
