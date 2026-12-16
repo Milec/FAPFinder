@@ -6,6 +6,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
 import { compareCanonical, isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
+import { auditPdfBuffer } from './audit-blobs.mjs';
 import { isValidHttpUrl, sha256Buffer, validateRecord } from './validate-data.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -500,7 +501,7 @@ export const NON_ENGLISH_RE =
   /(?:spanish|espanol|español|chinese|vietnamese|russian|arabic|korean|tagalog|french|haitian|creole|portuguese|polish|somali|hmong|farsi|burmese|nepali|ukrainian|japanese|hindi|amharic|armenian|khmer|cambodian|punjabi|urdu|bengali|gujarati|italian|german|greek|hebrew|navajo|yupik|cantonese|mandarin|bosnian|croatian|serbian|albanian|swahili|tigrinya|marshallese|chuukese|samoan|tongan|ilocano|en[\s_-]*espa)|\b(lao|thai|karen)\b|(?:[\/_.-](es|sp|zh|vi|ru|ar|ko|tl|fr|pt|pl|so|ht|ja|hi|de|it|uk|fa|ur|bn|gu|pa|th|lo|km|am|hy|my|ne|el|he|sr|hr|bs|sq)(?:[\/_.-]|$))/i;
 
 export const EXCLUDED_DOC_RE =
-  /(?:application|apply[\s_-]*(?:for|now)|provider[\s_-]*(?:list|exclusion|exclusions|directory|roster|appendix|attachment)|providers?[\s_-]*(?:not[\s_-]*covered|excluded|covered|list)|(?:covered|participating|non[\s_-]*covered|excluded)[\s_-]*providers?|physician[\s_-]*list|list[\s_-]*of[\s_-]*providers|agb[\s_-]*(?:calc|calculation|english|rate|percent|percentage|summary|table|schedule|methodology|letter)|amt[\s_-]*gen[\s_-]*billed|amounts?[\s_-]*generally[\s_-]*billed[\s_-]*(?:calc|calculation|rate|percent|table|summary|english)|no[\s_-]*surprises|good[\s_-]*faith[\s_-]*estimate|privacy[\s_-]*practice|hipaa|notice[\s_-]*of[\s_-]*privacy|patient[\s_-]*rights|charity[\s_-]*(?:application|app\b|form)|financial[\s_-]*assistance[\s_-]*form|fap[\s_-]*(?:application|app\b)|worksheet|attestation|affidavit|income[\s_-]*verification|machine[\s_-]*readable|standard[\s_-]*charges|chargemaster|price[\s_-]*estimator|pay[\s_-]*online|mychart|patient[\s_-]*portal|bill[\s_-]*pay[\s_-]*portal)/i;
+  /(?:application|apply[\s_-]*(?:for|now)|prescription|pharmacy|medication[\s_-]*assistance|provider[\s_-]*(?:list|listing|exclusion|exclusions|directory|roster|appendix|attachment)|providers?[\s_-]*(?:not[\s_-]*covered|excluded|covered|list|in[\s_-]*program)|(?:covered|participating|non[\s_-]*covered|excluded)[\s_-]*providers?|physician[\s_-]*list|list[\s_-]*of[\s_-]*providers|agb[\s_-]*(?:calc|calculation|english|rate|percent|percentage|summary|table|schedule|methodology|letter)|amt[\s_-]*gen[\s_-]*billed|amounts?[\s_-]*generally[\s_-]*billed[\s_-]*(?:calc|calculation|rate|percent|table|summary|english)|good[\s_-]*faith[\s_-]*estimate|no[\s_-]*surprises|surprise[\s_-]*bill|balance[\s_-]*billing[\s_-]*protection|privacy[\s_-]*practices?|hipaa|notice[\s_-]*of[\s_-]*privacy|patient[\s_-]*rights|medical[\s_-]*records?|advance[\s_-]*directive|charity[\s_-]*(?:application|app\b|form|cover[\s_-]*letter|screening[\s_-]*form)|financial[\s_-]*assistance[\s_-]*(?:form|directory|faq|contact)|fap[\s_-]*(?:application|app\b)|required[\s_-]*document(?:ation|s)?|screening[\s_-]*checklist|cover[\s_-]*letter|4506[\s_-]*t|faq[\s_-]*for[\s_-]*financial|indigent[\s_-]*care[\s_-]*report|worksheet|attestation|affidavit|income[\s_-]*verification|machine[\s_-]*readable|standard[\s_-]*charges|chargemaster|price[\s_-]*estimator|pay[\s_-]*online|mychart|patient[\s_-]*portal|bill[\s_-]*pay[\s_-]*portal)/i;
 
 const PLS_RE =
   /\b(plain[\s_-]*language|pls\b|summary[\s_-]*of[\s_-]*financial|financial[\s_-]*assistance[\s_-]*summary|brochure|flyer|fact[\s_-]*sheet|at[\s_-]*a[\s_-]*glance|quick[\s_-]*guide)\b/i;
@@ -543,8 +544,7 @@ export function classifyPolicyCandidate({ url, text }) {
 
   const isPdf = isLikelyPdfUrl(url);
   const hasPolicyWord = /\b(policy|policies|fap\b|501\s*\(?r\)?|guidelines|program)\b/i.test(hay);
-  const isExcluded = EXCLUDED_DOC_RE.test(hay) && !(hasPolicyWord && /financial[\s_-]*assist.*policy/i.test(hay) && !/application/i.test(hay));
-  if (isExcluded) return null;
+  if (EXCLUDED_DOC_RE.test(hay)) return null;
 
   const isBillingCollOnly = BILLING_COLL_ONLY_RE.test(hay) && !/financial[\s_-]*assist/i.test(hay);
   if (isBillingCollOnly) return null;
@@ -678,6 +678,7 @@ async function fetchPdfCached(url, timeoutMs) {
   const res = await fetchUrl(url, { timeoutMs, expectPdf: true, useCache: false });
   if (res.ok && res.isPdf && res.buf) {
     res.pdfText = extractPdfTextSample(res.buf);
+    res.contentAudit = auditPdfBuffer(res.buf);
   }
   if (pdfDownloadCache.size >= PDF_CACHE_MAX) pdfDownloadCache.clear();
   pdfDownloadCache.set(url, res);
@@ -899,6 +900,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       const res = await fetchPdfCached(cand.url, timeoutMs);
       lastHttpStatus = res.httpStatus ?? lastHttpStatus;
       if (res.ok && res.isPdf && res.buf) {
+        if (res.contentAudit?.classification === 'reject_junk') continue;
         const d = registrableDomain(res.url);
         if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
           systemLevelPolicy = true;
@@ -936,6 +938,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       lastHttpStatus = res.httpStatus ?? lastHttpStatus;
       if (res.ok && res.isPdf && res.buf) {
         // Sometimes non-.pdf URLs redirect directly to a PDF!
+        if (auditPdfBuffer(res.buf).classification === 'reject_junk') continue;
         const pdfText = extractPdfTextSample(res.buf);
         const saved = savePdfWithArchive({ rootDir, hospitalId: record.id, slug, pdfBuf: res.buf, prevEntry, nowIso });
         const { lastUpdated, dateSource } = extractPolicyDate({
@@ -1017,6 +1020,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
         const res = await fetchPdfCached(cand.url, timeoutMs);
         lastHttpStatus = res.httpStatus ?? lastHttpStatus;
         if (res.ok && res.isPdf && res.buf) {
+          if (res.contentAudit?.classification === 'reject_junk') continue;
           const saved = savePdfWithArchive({ rootDir, hospitalId: record.id, slug, pdfBuf: res.buf, prevEntry, nowIso });
           const { lastUpdated, dateSource } = extractPolicyDate({
             text: res.pdfText || '',
