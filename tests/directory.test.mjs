@@ -24,6 +24,7 @@ import {
   savePdfWithArchive,
 } from '../scripts/crawl-policies.mjs';
 import { classifyPolicyPdfText, passesStrictFapGate } from '../scripts/audit-blobs.mjs';
+import { ingestSystemPdf } from '../scripts/ingest-system-pdf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -942,5 +943,74 @@ describe('policies schema, PDF files, and coverage', () => {
       }),
       false,
     );
+  });
+
+  test('ingest-system-pdf validates %PDF- + content gate, hashes to policies/sha256, and propagates across matching shards', () => {
+    const dir = tmp();
+    try {
+      mkdirSync(join(dir, 'data', 'shards'), { recursive: true });
+      const h1 = { ...good(), id: 'cms-010001', website: 'https://www.bannerhealth.com/locations/phoenix', policies: samplePolicies('cms-010001', { fetchStrategy: 'waf_manual', accessNotes: 'waf_403', fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      const h2 = { ...good(), id: 'cms-010002', name: 'Other Hospital', website: 'https://www.otherhospital.org', policies: samplePolicies('cms-010002', { fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      const h3 = { ...good(), id: 'cms-030001', state: 'AZ', website: 'https://locations.bannerhealth.com/tucson', policies: samplePolicies('cms-030001', { fetchStrategy: 'waf_manual', accessNotes: 'waf_403', fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      writeFileSync(join(dir, 'data', 'shards', 'east.json'), JSON.stringify([h1, h2]));
+      writeFileSync(join(dir, 'data', 'shards', 'central.json'), JSON.stringify([]));
+      writeFileSync(join(dir, 'data', 'shards', 'west.json'), JSON.stringify([h3]));
+
+      // Build a minimal valid PDF with readable BT...ET stream containing 501(r)/FPL/AGB/charity/date text
+      const streamBody =
+        'BT /F1 12 Tf 72 720 Td (Financial Assistance Policy under IRC Section 501(r). Effective Date: January 15, 2026. ' +
+        'Patients at or below 200% of the Federal Poverty Guidelines (FPL) receive 100% Charity Care and Uninsured Discount ' +
+        'not exceeding Amounts Generally Billed (AGB) for medically necessary and emergency medical care.) Tj ET';
+      const validPdfBuf = Buffer.from(
+        `%PDF-1.4\n1 0 obj\n<< /Length ${streamBody.length} >>\nstream\n${streamBody}\nendstream\nendobj\n` + ' '.repeat(1100) + '\n%%EOF\n',
+      );
+      const validPdfPath = join(dir, 'banner-fap.pdf');
+      writeFileSync(validPdfPath, validPdfBuf);
+
+      const res = ingestSystemPdf({
+        rootDir: dir,
+        domain: 'bannerhealth.com',
+        filePath: validPdfPath,
+        sourceUrl: 'https://www.bannerhealth.com/docs/fap-2026.pdf',
+        type: 'fap',
+      });
+      assert.equal(res.matchedCount, 2);
+      assert.equal(res.updatedCount, 2);
+      assert.equal(res.lastUpdated, '2026-01-15');
+      assert.equal(res.dateSource, 'document_text');
+      assert.match(res.localPath, /^policies\/sha256\/[0-9a-f]{64}\.pdf$/);
+
+      const eastAfter = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'east.json'), 'utf8'));
+      const westAfter = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'west.json'), 'utf8'));
+      const updated1 = eastAfter.find((x) => x.id === 'cms-010001');
+      const untouched2 = eastAfter.find((x) => x.id === 'cms-010002');
+      const updated3 = westAfter.find((x) => x.id === 'cms-030001');
+      assert.equal(updated1.policies.systemLevelPolicy, true);
+      assert.equal(updated1.policies.fap.status, 'found');
+      assert.equal(updated1.policies.fap.localPath, res.localPath);
+      assert.equal(updated1.policies.charityCare.status, 'combined_in_fap');
+      assert.equal(updated1.policies.uninsuredDiscount.status, 'combined_in_fap');
+      assert.equal(updated3.policies.fap.localPath, res.localPath);
+      assert.equal(untouched2.policies.fap.status, 'not_found');
+      assert.equal(validatePolicyFiles([...eastAfter, ...westAfter], { rootDir: dir }).ok, true);
+
+      // Reject junk PDF (e.g. HIPAA notice)
+      const junkStream =
+        'BT /F1 12 Tf 72 720 Td (Notice of Privacy Practices under HIPAA. This notice describes medical records request ' +
+        'procedures and patient rights and responsibilities at our hospital facility for administrative compliance.) Tj ET';
+      const junkPdfPath = join(dir, 'hipaa.pdf');
+      writeFileSync(junkPdfPath, Buffer.from(`%PDF-1.4\n1 0 obj\n<< /Length ${junkStream.length} >>\nstream\n${junkStream}\nendstream\nendobj\n` + ' '.repeat(1100) + '\n%%EOF\n'));
+      assert.throws(() =>
+        ingestSystemPdf({
+          rootDir: dir,
+          domain: 'bannerhealth.com',
+          filePath: junkPdfPath,
+          sourceUrl: 'https://www.bannerhealth.com/docs/hipaa.pdf',
+        }),
+        /content validation gate/,
+      );
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
   });
 });

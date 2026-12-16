@@ -4915,7 +4915,7 @@
     "hifldId": "3147",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:47:46.040Z",
+      "checkedAt": "2026-12-16T04:12:32.754Z",
       "billingHubUrl": "https://whiteriver.ondakcs.com/",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -4928,7 +4928,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -4940,7 +4940,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -4952,7 +4952,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -5827,20 +5827,20 @@
     "hifldId": "3111",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:47:49.093Z",
-      "billingHubUrl": null,
-      "systemLevelPolicy": false,
+      "checkedAt": "2026-12-16T04:13:35.631Z",
+      "billingHubUrl": "https://www.dewitthealth.org/financial-assistance",
+      "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
-        "localPath": null,
-        "lastUpdated": null,
-        "dateSource": "none",
-        "sha256": null,
-        "etag": null,
-        "httpStatus": null,
+        "status": "pls_only",
+        "sourceUrl": "https://www.dewitthealth.org/_files/ugd/60ba15_295a2c94cdb34a32ba47559f46ba1c5e.pdf",
+        "localPath": "policies/sha256/c22fd5b500e478ee8321a2632e10af9012ba3e7e5658370ba34d02651d56b9e3.pdf",
+        "lastUpdated": "2017-11-14",
+        "dateSource": "file_metadata_only",
+        "sha256": "c22fd5b500e478ee8321a2632e10af9012ba3e7e5658370ba34d02651d56b9e3",
+        "etag": "\"7b6eb977b1c7767cbe1a4787d45e18ec\"",
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -5852,12 +5852,12 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -7651,7 +7651,7 @@
     "hifldId": "3113",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:47:59.580Z",
+      "checkedAt": "2026-12-16T04:12:34.981Z",
       "billingHubUrl": "https://whiteriver.ondakcs.com/",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -7664,7 +7664,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -7676,7 +7676,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -7688,7 +7688,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -10672,7 +10672,7 @@
     "hifldId": "2108",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:11.080Z",
+      "checkedAt": "2026-12-16T04:13:56.520Z",
       "billingHubUrl": "https://login.microsoftonline.com/0d3cd471-67b4-430e-b650-46ec65caeef8/oauth2/authorize?client%5Fid=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&response%5Fmode=form%5Fpost&ear%5Fjwe%5Fcrypto=eyJhbGciOiJFQ0RILUVTIiwiZW5jIjoiQTI1NkdDTSIsImFwdiI6IkFBQUFDVVZoY2tOc2FXVnVkR2dBQUFCRlEwc3pNQUFBQUt3eXZESTdvWG9EMnBlNHAwaGVQeFNBQ0RiTkJQNlVMNVBDYTRvYWdYcTdhM0F4U21FUTZRMDRuM2QzVU81UFUxaWIxK3A5cVB5b0dKOTFyMUI1b1p0SUJpbHZOSE9YWFI2RHBXS0RMWnZhRTdxazFJSTlWbm1TaElaakhsQ1dOd0FBQUJoS0NrMDZseGY4ZTB2ZWx3ckV1KzdrbVQ5WlE5bVBKT1k9In0%3D&ear%5Fjwk=eyJhbGciOiJFQ0RILUVTIiwiY3J2IjoiUC0zODQiLCJ4IjoiQUFBQU1Ld3l2REk3b1hvRDJwZTRwMGhlUHhTQUNEYk5CUDZVTDVQQ2E0b2FnWHE3YTNBeFNtRVE2UTA0bjNkM1VPNVBVdz09IiwieSI6IkFBQUFNRmliMStwOXFQeW9HSjkxcjFCNW9adElCaWx2TkhPWFhSNkRwV0tETFp2YUU3cWsxSUk5Vm5tU2hJWmpIbENXTnc9PSIsImt0eSI6IkVDIn0%3D&spa%5Fclient%5Fid=08e18876%2D6177%2D487e%2Db8b5%2Dcf950c1e598c&client%5Finfo=1&response%5Ftype=code%20id%5Ftoken%20spa%5Frt&resource=00000003%2D0000%2D0ff1%2Dce00%2D000000000000&scope=openid&nonce=4BC8A93C1E8913FF059BB10FC1E65C6B60CAE9F3D387A3A7%2DEB33F74976DC3435449F1F894DB5FEF4F448477EF8090A04E644363E674215F5&redirect%5Furi=https%3A%2F%2Fgreaterregional%2Esharepoint%2Ecom%2F%5Fforms%2Fdefault%2Easpx&state=OD0wJjMyPUFFNElBUklTQ1Z2S2podE1tY3hHRVlnT3ZSOGJ2cndMR2hSSUpzM3pLRHRialRyR0ZNQ0VaQkdwdWFjTXVDSWdweTNGcGpid04lMkZzTm56RHlaVCUyQnlCMjdkQmxPJTJGWU11cGRtOTZHMmVyb0hrVHJDNkt0U3R2OXQzZERoaVNMUllPdWQwOElwVENESG5OdnBUSjJmMEFPdmNrakxwVnRvblNvdHFjWU1VTHlxU29oMlZTd2Z5Ylpsc0d1cDVjQ1BVMVRUMDFDQWElMkJxMSUyQjc4UlhPdExkUFpsUUZjTyUyQjlqVXBIblNkSncyMGdTWFFGWHBKdFo1WGlWcElJbTEyJTJCSUdXV1EyMVoyQTIlMkZuJTJGRTZXSTNNNTVBa3ZMd0swWHlVb04lMkZrWlFleiUyRlA3UmplSGtJc3BNMG5RZ1FNeXpjbW14Z0JsdlJZUzY2MEs3RFlpR2ptcXZrMHdpTjZ5WjFucHdtTE1uUHlRVGIxakViU3hhVzBjemFKSVc0WmlGamdmZ0EydUY3R2hvdFBTaDBDVzZNanVUNDZCSWk0JTJCUlpIS1lpRGklMkJMMmxna0M3M0NZZ1dCY3RqR1ElM0QlM0Q&claims=%7B%22id%5Ftoken%22%3A%7B%22xms%5Fcc%22%3A%7B%22values%22%3A%5B%22CP1%22%5D%7D%7D%7D&wsucxt=1&cobrandid=11bd8083%2D87e0%2D41b5%2Dbb78%2D0bc43c8a8e8a&client%2Drequest%2Did=3ef258a2%2D7082%2D0001%2Da48d%2Da3f6ea136034",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -10685,7 +10685,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -10697,7 +10697,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -10709,7 +10709,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -11812,7 +11812,7 @@
     "hifldId": "6633",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:21.355Z",
+      "checkedAt": "2026-12-16T04:14:02.244Z",
       "billingHubUrl": "https://www.guttenberghospital.org/download/financial-assistance/",
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -11837,7 +11837,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -11849,7 +11849,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -11926,7 +11926,7 @@
     "hifldId": "4459",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:23.438Z",
+      "checkedAt": "2026-12-16T04:13:50.388Z",
       "billingHubUrl": "https://franklingeneral.paymyhealthbill.com/quickpay",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -11939,7 +11939,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -11951,7 +11951,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -11963,7 +11963,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -14776,7 +14776,7 @@
     "hifldId": "2087",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:42.843Z",
+      "checkedAt": "2026-12-16T04:13:06.340Z",
       "billingHubUrl": "https://www.personapay.com/bvrmc/login",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -14789,7 +14789,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -14801,7 +14801,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -14813,7 +14813,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -16030,7 +16030,7 @@
     "hifldId": "6653",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:30.487Z",
+      "checkedAt": "2026-12-16T04:17:45.358Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -16043,7 +16043,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -16055,7 +16055,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -16067,7 +16067,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -16942,7 +16942,7 @@
     "hifldId": "4947",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:51.953Z",
+      "checkedAt": "2026-12-16T04:15:33.432Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -16955,7 +16955,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -16967,7 +16967,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -16979,7 +16979,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -17398,8 +17398,8 @@
     "hifldId": "6656",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:48:54.627Z",
-      "billingHubUrl": null,
+      "checkedAt": "2026-12-16T04:15:28.895Z",
+      "billingHubUrl": "https://www.sinaichicago.org/en/",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
@@ -17411,7 +17411,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -17423,7 +17423,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -17435,7 +17435,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -18766,7 +18766,7 @@
     "hifldId": "1238",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:02.617Z",
+      "checkedAt": "2026-12-16T04:13:47.067Z",
       "billingHubUrl": "https://search.hospitalpriceindex.com/hpi2/machineReadable/FerrellHospital/8309",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -18779,7 +18779,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -18791,7 +18791,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -18803,7 +18803,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -19450,7 +19450,7 @@
     "hifldId": "4822",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:05.831Z",
+      "checkedAt": "2026-12-16T04:14:45.431Z",
       "billingHubUrl": "https://mmc.paymyhealthbill.com/quickpay",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -19463,7 +19463,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -19475,7 +19475,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -19487,7 +19487,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -20989,7 +20989,7 @@
     "hifldId": "1246",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:08.913Z",
+      "checkedAt": "2026-12-16T04:14:26.456Z",
       "billingHubUrl": "https://pricetransparency.accureg.net/lawrencecountymemorialhospital",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -21002,7 +21002,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -21014,7 +21014,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -21026,7 +21026,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -24124,7 +24124,7 @@
     "hifldId": "1248",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:22.497Z",
+      "checkedAt": "2026-12-16T04:15:45.951Z",
       "billingHubUrl": "https://ezcost.info/salem-township-hospital",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -24137,7 +24137,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -24149,7 +24149,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -24161,7 +24161,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -26746,7 +26746,7 @@
     "hifldId": "4299",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:29.136Z",
+      "checkedAt": "2026-12-16T04:12:21.619Z",
       "billingHubUrl": "https://search.hospitalpriceindex.com/hpi2/hospital/deaconessinc/8112or",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -26759,7 +26759,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -26771,7 +26771,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -26783,7 +26783,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -29767,7 +29767,7 @@
     "hifldId": "1634",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:34.796Z",
+      "checkedAt": "2026-12-16T04:16:41.642Z",
       "billingHubUrl": "https://search.hospitalpriceindex.com/hpi2/hospital/deaconessinc/8112or",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -29780,7 +29780,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -29792,7 +29792,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -29804,7 +29804,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -30166,7 +30166,7 @@
     "hifldId": "4428",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:44.995Z",
+      "checkedAt": "2026-12-16T04:12:34.981Z",
       "billingHubUrl": "https://search.hospitalpriceindex.com/hpi2/hospital/deaconessinc/8112or",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -30179,7 +30179,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -30191,7 +30191,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -30203,7 +30203,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -31819,7 +31819,7 @@
     "hifldId": "2997",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:53.290Z",
+      "checkedAt": "2026-12-16T04:15:15.099Z",
       "billingHubUrl": "https://rchc.slicedhealth.io/home",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -31832,7 +31832,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -31844,7 +31844,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -31856,7 +31856,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -33301,7 +33301,7 @@
     "hifldId": "3017",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:01.964Z",
+      "checkedAt": "2026-12-16T04:13:55.779Z",
       "billingHubUrl": "https://goodlandregional.slicedhealth.io/home",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -33314,7 +33314,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -33326,7 +33326,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -33338,7 +33338,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -33700,7 +33700,7 @@
     "hifldId": "3022",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:35.107Z",
+      "checkedAt": "2026-12-16T04:17:39.577Z",
       "billingHubUrl": "https://www.personapay.com/hillsborohospital/login",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -33713,7 +33713,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -33725,7 +33725,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -33737,7 +33737,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -34612,20 +34612,20 @@
     "hifldId": "3055",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:14.614Z",
+      "checkedAt": "2026-12-16T04:15:21.148Z",
       "billingHubUrl": "https://rushcountymemorialhospital.com/payments-billing",
-      "systemLevelPolicy": false,
+      "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://rushcountymemorialhospital.com/payments-billing",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -34637,7 +34637,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -34649,7 +34649,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -35467,7 +35467,7 @@
     "hifldId": "3044",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:19.206Z",
+      "checkedAt": "2026-12-16T04:14:19.486Z",
       "billingHubUrl": "https://secure.cpteller.com/terminal/portal/?op=qWGuJ5oa5xCX",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -35480,7 +35480,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -35492,7 +35492,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -35504,7 +35504,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -35980,7 +35980,7 @@
     "hifldId": "1456",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:22.049Z",
+      "checkedAt": "2026-12-16T04:16:11.828Z",
       "billingHubUrl": "https://checkout.square.site/merchant/ML067PEN8SYKT/checkout/HYTIFFIA6L3LNKSLA2AISVUF",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -35993,7 +35993,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -36005,7 +36005,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -36017,7 +36017,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -36436,7 +36436,7 @@
     "hifldId": "1464",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:28.842Z",
+      "checkedAt": "2026-12-16T04:14:56.599Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/osborne-county-memorial-hospital-ks",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -36449,7 +36449,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -36461,7 +36461,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -36473,7 +36473,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -38089,7 +38089,7 @@
     "hifldId": "1495",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:35.908Z",
+      "checkedAt": "2026-12-16T04:13:58.113Z",
       "billingHubUrl": "https://greeleycounty.slicedhealth.io/home",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -38102,7 +38102,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -38114,7 +38114,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -38126,7 +38126,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -42307,7 +42307,7 @@
     "hifldId": "5495",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:48.302Z",
+      "checkedAt": "2026-12-16T04:12:34.981Z",
       "billingHubUrl": "https://search.hospitalpriceindex.com/hpi2/hospital/deaconessinc/8112or",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -42320,7 +42320,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -42332,7 +42332,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -42344,7 +42344,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -44188,7 +44188,7 @@
     "hifldId": "5143",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:52.754Z",
+      "checkedAt": "2026-12-16T04:14:09.927Z",
       "billingHubUrl": "https://hoodmemorial.slicedhealth.io/home",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -44201,7 +44201,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -44213,7 +44213,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -44225,7 +44225,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -44245,7 +44245,7 @@
     "hifldId": "7439",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:49.282Z",
+      "checkedAt": "2026-12-16T04:17:14.289Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=f99020e4-761e-4e5c-b573-bdc5817a5110",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -44258,7 +44258,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -44270,7 +44270,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -44282,7 +44282,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -45271,7 +45271,7 @@
     "hifldId": "5133",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:49.549Z",
+      "checkedAt": "2026-12-16T04:17:09.561Z",
       "billingHubUrl": "https://avala.paymyhealthbill.com/quickpay",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -45284,7 +45284,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45296,7 +45296,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45308,7 +45308,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -45556,7 +45556,7 @@
     "hifldId": "5754",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:49.848Z",
+      "checkedAt": "2026-12-16T04:17:33.368Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=91b13a29-b056-4991-9971-ec11bdf30501",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -45569,7 +45569,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45581,7 +45581,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45593,7 +45593,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -45727,7 +45727,7 @@
     "hifldId": "5160",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:50.119Z",
+      "checkedAt": "2026-12-16T04:17:04.336Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=d3fa4a41-8fe5-4a32-ab4d-8161e92df9f4",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -45740,7 +45740,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45752,7 +45752,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -45764,7 +45764,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -46582,7 +46582,7 @@
     "hifldId": "5105",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:51:06.097Z",
+      "checkedAt": "2026-12-16T04:14:16.697Z",
       "billingHubUrl": "https://ezcost.info/jackson-parish-hospital",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -46595,7 +46595,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -46607,7 +46607,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -46619,7 +46619,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -47323,7 +47323,7 @@
     "hifldId": "5123",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:51.192Z",
+      "checkedAt": "2026-12-16T04:17:16.428Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=dc0862da-f14a-45e9-ae73-c3a5d8188890",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -47336,7 +47336,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47348,7 +47348,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47360,7 +47360,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -47494,7 +47494,7 @@
     "hifldId": "5106",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:51:08.228Z",
+      "checkedAt": "2026-12-16T04:15:27.619Z",
       "billingHubUrl": "https://savoymedical.com/wp-content/uploads/2022/08/SMC-Financial-Assistance-Policy-Final-8-11-2022.docx",
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -47507,7 +47507,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47519,7 +47519,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47531,7 +47531,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -47608,7 +47608,7 @@
     "hifldId": "5129",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:51.423Z",
+      "checkedAt": "2026-12-16T04:18:15.296Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=b5428f65-d51d-466e-858b-7157212cbca8",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -47621,7 +47621,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47633,7 +47633,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47645,7 +47645,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -47665,7 +47665,7 @@
     "hifldId": "5130",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:51.820Z",
+      "checkedAt": "2026-12-16T04:16:41.944Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=ffc763ae-adcb-4396-a262-27985ff6b20e",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -47678,7 +47678,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47690,7 +47690,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47702,7 +47702,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -47893,7 +47893,7 @@
     "hifldId": "5126",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:52.277Z",
+      "checkedAt": "2026-12-16T04:17:49.071Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=51c6b6d1-0692-4788-ba2b-65a21c495bcb",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -47906,7 +47906,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47918,7 +47918,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -47930,7 +47930,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -48748,7 +48748,7 @@
     "hifldId": "5103",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:54.904Z",
+      "checkedAt": "2026-12-16T04:17:56.367Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=04120e6f-af8f-460c-a7bc-f60aa4706e05",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -48761,7 +48761,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -48773,7 +48773,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -48785,7 +48785,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -49090,9 +49090,9 @@
     "hifldId": "7437",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:56.019Z",
-      "billingHubUrl": null,
-      "systemLevelPolicy": false,
+      "checkedAt": "2026-12-16T04:17:53.966Z",
+      "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=d191002b-0c8e-4cf4-9961-812ba9c00557",
+      "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
@@ -49103,7 +49103,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49115,7 +49115,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49127,7 +49127,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -49375,7 +49375,7 @@
     "hifldId": "5169",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:56.576Z",
+      "checkedAt": "2026-12-16T04:18:25.715Z",
       "billingHubUrl": "https://specialistshospitalshreveport.slicedhealth.io/home",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -49388,7 +49388,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49400,7 +49400,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49412,7 +49412,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -49489,7 +49489,7 @@
     "hifldId": "5140",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:57.548Z",
+      "checkedAt": "2026-12-16T04:18:35.694Z",
       "billingHubUrl": "https://mrfs.hyvehealthcare.com/LakeSurgicalSlidell/",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -49502,7 +49502,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49514,7 +49514,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49526,7 +49526,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -49888,7 +49888,7 @@
     "hifldId": "5107",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:58.216Z",
+      "checkedAt": "2026-12-16T04:17:46.531Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=5346a140-60a9-4f8b-a6dd-53496b0e935f",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -49901,7 +49901,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49913,7 +49913,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -49925,7 +49925,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -50059,7 +50059,7 @@
     "hifldId": "5111",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:01.804Z",
+      "checkedAt": "2026-12-16T04:16:45.766Z",
       "billingHubUrl": "https://ahmgt.yourcarecommunity.com/price-transparency/pricing-estimator-page.html?facility_id=de0b28e5-5f18-46fc-b42e-e599a0198d5a",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -50072,7 +50072,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -50084,7 +50084,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -50096,7 +50096,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -58324,25 +58324,25 @@
     "hifldId": "1935",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:52:42.504Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:04:11.270Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -58354,14 +58354,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -58609,8 +58609,8 @@
     "hifldId": "2693",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:52:42.603Z",
-      "billingHubUrl": null,
+      "checkedAt": "2026-12-16T04:13:30.591Z",
+      "billingHubUrl": "https://www.cookhospital.org/patients/financial-services/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
@@ -58622,7 +58622,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -58634,7 +58634,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -58646,7 +58646,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -59179,25 +59179,25 @@
     "hifldId": "1841",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:52:44.031Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -59209,14 +59209,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -59749,14 +59749,14 @@
     "hifldId": "1880",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:52:47.996Z",
-      "billingHubUrl": "https://www.mhealthfairview.org/resources/policies-and-documentation/financial-assistance-policy",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
@@ -59767,7 +59767,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -59779,14 +59779,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -59977,25 +59977,25 @@
     "hifldId": "1889",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:52:56.056Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -60007,14 +60007,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -60832,25 +60832,25 @@
     "hifldId": "2723",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:23.266Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -60862,14 +60862,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -61117,14 +61117,14 @@
     "hifldId": "1847",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:27.000Z",
-      "billingHubUrl": "https://www.mhealthfairview.org/resources/policies-and-documentation/financial-assistance-policy",
+      "checkedAt": "2026-12-16T04:14:44.545Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
@@ -61135,7 +61135,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -61147,7 +61147,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -62086,25 +62086,25 @@
     "hifldId": "1904",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:31.491Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -62116,14 +62116,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -64081,25 +64081,25 @@
     "hifldId": "1911",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:34.704Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -64111,14 +64111,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -64195,25 +64195,25 @@
     "hifldId": "1878",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:34.710Z",
-      "billingHubUrl": "https://www.fairview.org/billing",
+      "checkedAt": "2026-12-16T04:06:41.946Z",
+      "billingHubUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/support/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -64225,14 +64225,14 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
-        "sourceUrl": null,
+        "status": "html_only",
+        "sourceUrl": "https://www.mhealthfairview.org/bill-pay-and-financial-resources/estimates-and-insurance/outofpocket",
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -65848,13 +65848,25 @@
     "hifldId": "2795",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:40.563Z",
-      "billingHubUrl": "https://fairfaxmed.com/wp-content/uploads/2026/10/ADMIN2005-Financial-Assistance-Policy-2026-10-01.docx",
+      "checkedAt": "2026-12-16T04:13:44.838Z",
+      "billingHubUrl": "https://fairfaxmed.com/charity-care/",
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
       "fap": {
-        "status": "not_found",
+        "status": "html_only",
+        "sourceUrl": "https://fairfaxmed.com/charity-care/",
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -65865,20 +65877,8 @@
         "consecutiveFailures": 0,
         "archive": []
       },
-      "charityCare": {
-        "status": "not_found",
-        "sourceUrl": null,
-        "localPath": null,
-        "lastUpdated": null,
-        "dateSource": "none",
-        "sha256": null,
-        "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
-        "archive": []
-      },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -70921,7 +70921,7 @@
     "hifldId": "3828",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:53:56.790Z",
+      "checkedAt": "2026-12-16T04:14:51.577Z",
       "billingHubUrl": "https://www.mrhc.org/wp-content/uploads/2022/10/PFS_505-Financial-Assistance-Policy.docx",
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -70934,7 +70934,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -70946,7 +70946,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -70958,7 +70958,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -75039,7 +75039,7 @@
     "hifldId": "3758",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:24.393Z",
+      "checkedAt": "2026-12-16T04:15:53.321Z",
       "billingHubUrl": "https://thmh.paymyhealthbill.com/quickpay",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -75052,7 +75052,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75064,7 +75064,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75076,7 +75076,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -75324,7 +75324,7 @@
     "hifldId": "3250",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:25.444Z",
+      "checkedAt": "2026-12-16T04:15:33.550Z",
       "billingHubUrl": "https://smphealthstandrews.paymyhealthbill.com/quickpay",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -75337,7 +75337,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75349,7 +75349,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75361,7 +75361,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -75438,7 +75438,7 @@
     "hifldId": "3270",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:25.536Z",
+      "checkedAt": "2026-12-16T04:15:52.022Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/towner-county-medical-center-nd",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -75451,7 +75451,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75463,7 +75463,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75475,7 +75475,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -75552,7 +75552,7 @@
     "hifldId": "1881",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:29.391Z",
+      "checkedAt": "2026-12-16T04:13:14.692Z",
       "billingHubUrl": "https://ezcost.info/pembina-county-memorial-hospital",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -75565,7 +75565,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75577,7 +75577,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -75589,7 +75589,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -76521,7 +76521,7 @@
     "hifldId": "3257",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:35.027Z",
+      "checkedAt": "2026-12-16T04:14:33.920Z",
       "billingHubUrl": "https://ezcost.info/Langdon-Prairie-Health",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -76534,7 +76534,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -76546,7 +76546,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -76558,7 +76558,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -76578,7 +76578,7 @@
     "hifldId": "3256",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:37.525Z",
+      "checkedAt": "2026-12-16T04:14:26.818Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/linton-regional-medical-center-nd",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -76591,7 +76591,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -76603,7 +76603,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -76615,7 +76615,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -77775,7 +77775,7 @@
     "hifldId": "4606",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:48.833Z",
+      "checkedAt": "2026-12-16T04:16:10.934Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/west-holt-memorial-hospital-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -77788,7 +77788,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -77800,7 +77800,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -77812,7 +77812,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -77946,7 +77946,7 @@
     "hifldId": "4677",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:53.915Z",
+      "checkedAt": "2026-12-16T04:15:17.243Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/rock-county-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -77959,7 +77959,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -77971,7 +77971,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -77983,7 +77983,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -78345,7 +78345,7 @@
     "hifldId": "4720",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:56.622Z",
+      "checkedAt": "2026-12-16T04:13:09.848Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/callaway-district-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -78358,7 +78358,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78370,7 +78370,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78382,7 +78382,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -78516,7 +78516,7 @@
     "hifldId": "4704",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:58.124Z",
+      "checkedAt": "2026-12-16T04:13:16.884Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/chadron-community-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -78529,7 +78529,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78541,7 +78541,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78553,7 +78553,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -78630,7 +78630,7 @@
     "hifldId": "4718",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:58.204Z",
+      "checkedAt": "2026-12-16T04:13:34.688Z",
       "billingHubUrl": "https://link.zixcentral.com/u/bf4bec81/RulbKRdT7hGB3AhBIp85zA?u=https%3A%2F%2Fsecure.claraprice.net%2Fprice-transparency%2Fcozad-community-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -78643,7 +78643,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78655,7 +78655,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -78667,7 +78667,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -79656,7 +79656,7 @@
     "hifldId": "4651",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:04.760Z",
+      "checkedAt": "2026-12-16T04:14:05.611Z",
       "billingHubUrl": "https://www.paypal.com/webapps/shoppingcart?flowlogging_id=f302763217ecf&mfid=1797393308594_f302763217ecf&YWRzZGRjb29raWU%3D=88oGOI0~E4NwcDxrq8iN01oYbTcdtIIIWQ2vx0DYjFKIDPdKav9Qg~3y1s3isC3oGgYADSHY7r0kX2YNgQ5YRKHywL3ZNvfeG0ZAFH3MLeSQTprJgPR7maGYV9NDbCjx",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -79669,7 +79669,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -79681,7 +79681,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -79693,7 +79693,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -79770,7 +79770,7 @@
     "hifldId": "4706",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:05.084Z",
+      "checkedAt": "2026-12-16T04:13:23.100Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/chase-county-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -79783,7 +79783,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -79795,7 +79795,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -79807,7 +79807,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -81024,7 +81024,7 @@
     "hifldId": "3313",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:14.319Z",
+      "checkedAt": "2026-12-16T04:17:57.058Z",
       "billingHubUrl": "https://orthonebraska.formstack.com/forms/financial_assistance_application",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -81037,7 +81037,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81049,7 +81049,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81061,7 +81061,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -81252,8 +81252,8 @@
     "hifldId": "3323",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:10.903Z",
-      "billingHubUrl": "https://search.hospitalpriceindex.com/machineReadable/ValleyCountyHealthSystem/10190",
+      "checkedAt": "2026-12-16T04:16:02.849Z",
+      "billingHubUrl": "https://search.hospitalpriceindex.com/100025",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
       "accessNotes": "js_rendered",
@@ -81265,7 +81265,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81277,7 +81277,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81289,7 +81289,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -81708,7 +81708,7 @@
     "hifldId": "4650",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:13.393Z",
+      "checkedAt": "2026-12-16T04:16:08.585Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/webster-county-community-hospital-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -81721,7 +81721,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81733,7 +81733,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -81745,7 +81745,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -82107,7 +82107,7 @@
     "hifldId": "3330",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:17.155Z",
+      "checkedAt": "2026-12-16T04:15:47.726Z",
       "billingHubUrl": "https://syracuseareahealth.com/wp-content/uploads/2023/10/financial-assistance-application-sah.docx",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -82120,7 +82120,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -82132,7 +82132,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -82144,7 +82144,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -82164,7 +82164,7 @@
     "hifldId": "5212",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:19.231Z",
+      "checkedAt": "2026-12-16T04:14:19.433Z",
       "billingHubUrl": "https://secure.claraprice.net/price-transparency/johnson-county-ne",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -82177,7 +82177,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -82189,7 +82189,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -82201,7 +82201,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -84900,7 +84900,7 @@
     "hifldId": "1811",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:16.544Z",
+      "checkedAt": "2026-12-16T04:18:19.028Z",
       "billingHubUrl": "https://clariti-health.com/csp/clariti/QuotableService.csp?orgKey=6248LN",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -84913,7 +84913,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -84925,7 +84925,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -84937,7 +84937,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -89346,7 +89346,7 @@
     "hifldId": "1340",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:33.147Z",
+      "checkedAt": "2026-12-16T04:14:13.017Z",
       "billingHubUrl": "https://sthspecialtysurgery.com/PayBillOnline",
       "systemLevelPolicy": true,
       "fetchStrategy": "playwright",
@@ -89359,7 +89359,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -89371,7 +89371,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -89383,7 +89383,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
@@ -91455,7 +91455,7 @@
     "hifldId": "6762",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:41.409Z",
+      "checkedAt": "2026-12-16T04:15:33.678Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "playwright",
@@ -91468,7 +91468,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -91480,7 +91480,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -91492,7 +91492,7 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       }
