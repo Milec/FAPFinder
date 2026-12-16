@@ -198,63 +198,7 @@ export function hostnameOf(url) {
   }
 }
 
-/**
- * Registrable domain of a URL ("www.foo.bannerhealth.com" -> "bannerhealth.com",
- * "x.nhs.co.uk" -> "nhs.co.uk"). Returns "" for missing/invalid URLs.
- */
-export function registrableDomain(url) {
-  const host = url ? hostnameOf(url) : '';
-  if (!host || !host.includes('.')) return '';
-  const parts = host.split('.');
-  if (parts.length <= 2) return host;
-  const sld = parts[parts.length - 2];
-  const tld = parts[parts.length - 1];
-  if (['co', 'org', 'gov', 'edu', 'ac', 'com', 'net'].includes(sld) && tld.length === 2) return parts.slice(-3).join('.');
-  return parts.slice(-2).join('.');
-}
-
-// Shared hosting / social domains that never identify a health system.
-const NON_SYSTEM_DOMAINS = new Set([
-  'facebook.com', 'google.com', 'wixsite.com', 'squarespace.com', 'weebly.com', 'wordpress.com',
-  'godaddysites.com', 'business.site', 'blogspot.com', 'webs.com', 'site123.me', 'github.io',
-]);
-
-/**
- * Derive each hospital's health system and store it on `record.system`
- * (a registrable domain such as "commonspirit.org", or null when independent).
- *
- * The key is the hospital website's registrable domain. When the hospital's
- * policies live on a parent system billing hub (`systemLevelPolicy`) whose domain
- * is itself some hospital's website domain, that parent domain wins, so e.g. HCA
- * facilities with local sites group under their division hub. Billing vendors
- * (price-transparency / payment portals) are never hospital websites, so they are
- * ignored. Only keys shared by 2+ hospitals become a system. Mutates and returns
- * `records`.
- */
-export function assignSystems(records) {
-  const websiteDomains = new Set();
-  for (const r of records) {
-    const d = registrableDomain(r.website);
-    if (d && !NON_SYSTEM_DOMAINS.has(d)) websiteDomains.add(d);
-  }
-  const keys = records.map((r) => {
-    const own = registrableDomain(r.website);
-    const p = r.policies;
-    if (p?.systemLevelPolicy && p.billingHubUrl) {
-      const hub = registrableDomain(p.billingHubUrl);
-      if (hub && hub !== own && websiteDomains.has(hub)) return hub;
-    }
-    return own && websiteDomains.has(own) ? own : null;
-  });
-  const counts = new Map();
-  for (const k of keys) if (k) counts.set(k, (counts.get(k) || 0) + 1);
-  records.forEach((r, i) => {
-    r.system = keys[i] && counts.get(keys[i]) > 1 ? keys[i] : null;
-  });
-  return records;
-}
-
-/** [{ key, count }] for the System dropdown, largest systems first. */
+/** [{ key, count }] for the Health System dropdown (from the CMS-derived `system` field), largest first. */
 export function systemOptions(records) {
   const counts = new Map();
   for (const r of records) if (r.system) counts.set(r.system, (counts.get(r.system) || 0) + 1);
@@ -315,7 +259,7 @@ export function isFederalMilitaryOrIhs(record) {
 /** Precompute a lowercase search haystack per record (call once after load). */
 export function buildSearchIndex(records) {
   return records.map((r) =>
-    normalizeText([r.name, r.cmsId, r.city, r.state, r.zip, hostnameOf(r.website), r.type].filter(Boolean).join(' ')),
+    normalizeText([r.name, r.cmsId, r.city, r.state, r.zip, hostnameOf(r.website), r.type, r.system].filter(Boolean).join(' ')),
   );
 }
 
@@ -326,7 +270,7 @@ function matchesQuery(haystack, tokens) {
 
 /**
  * Filter records. Every whitespace-separated query token must appear in the
- * record's name/city/state/zip/domain/type haystack (AND semantics).
+ * record's name/city/state/zip/domain/type/system haystack (AND semantics).
  * `index` is optional (from buildSearchIndex) for speed on large datasets.
  */
 export function filterRecords(records, filters = {}, index = null, referenceDate = new Date()) {
@@ -480,8 +424,8 @@ export function parseQueryParams(search) {
   if (own && [...OWNERSHIP_VALUES, 'unknown'].includes(own)) f.ownership = own;
   const fund = p.get('funding');
   if (fund && [...FUNDING_VALUES, 'unknown'].includes(fund)) f.funding = fund;
-  const sys = (p.get('system') || '').toLowerCase();
-  if (sys === INDEPENDENT_SYSTEM || (sys.length <= 100 && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(sys))) f.system = sys;
+  const sys = (p.get('system') || '').trim();
+  if (sys && sys.length <= 120 && /^[\p{L}\p{N} .,'&+\-/()]+$/u.test(sys)) f.system = sys;
   const web = p.get('website');
   if (web && WEBSITE_VALUES.includes(web)) f.website = web;
   const policy = p.get('policy');

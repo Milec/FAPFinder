@@ -134,7 +134,7 @@ table.directory { width: 100%; border-collapse: collapse; font-size: .95rem; }
 }
 abbr.state { text-decoration: none; font-weight: 600; }
 .col-site a { word-break: break-all; }
-.system-link { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; text-align: left; word-break: break-all; white-space: normal; }
+.system-link { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; text-align: left; }
 .system-link:hover, .system-link:focus-visible { text-decoration-thickness: 2px; }
 .placeholder td { padding: 2.5rem .75rem; text-align: center; color: var(--muted); }
 .placeholder.error td { color: var(--error); font-weight: 600; }

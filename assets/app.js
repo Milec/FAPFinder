@@ -15,7 +15,6 @@ import {
   sortRecords,
   stateOptions,
   systemOptions,
-  assignSystems,
   INDEPENDENT_SYSTEM,
   toCSV,
 } from './directory-logic.js';
@@ -562,7 +561,7 @@ async function init() {
   try {
     const [records, meta] = await Promise.all([fetchJSON('./data/hospitals.json'), fetchJSON('./data/meta.json', true)]);
     if (!Array.isArray(records)) throw new Error('hospitals.json is not a list');
-    state.records = assignSystems(records);
+    state.records = records;
     state.index = buildSearchIndex(records);
     const stats = computeStats(records);
     renderKPIs(stats, meta?.policyCoverage ?? null);

@@ -229,6 +229,9 @@ export function validateRecord(r) {
   if ('zip' in r && r.zip !== null && !(typeof r.zip === 'string' && /^\d{5}$/.test(r.zip))) errs.push(`"zip" must be a 5-digit string or null (got ${JSON.stringify(r.zip)})`);
   if ('cmsId' in r && !nullableString(r.cmsId)) errs.push(`"cmsId" must be a non-empty string or null`);
   if ('hifldId' in r && !nullableString(r.hifldId)) errs.push(`"hifldId" must be a non-empty string or null`);
+  if ('system' in r && !nullableString(r.system)) errs.push(`"system" must be a non-empty string or null`);
+  if ('systemId' in r && !(r.systemId === null || (typeof r.systemId === 'string' && /^\d{10}$/.test(r.systemId)))) errs.push(`"systemId" must be a 10-digit CMS PECOS associate ID or null (got ${JSON.stringify(r.systemId)})`);
+  if ('system' in r && 'systemId' in r && (r.system === null) !== (r.systemId === null)) errs.push(`"system" and "systemId" must both be set or both be null`);
   if ('source' in r && nonEmpty(r.source) && !SOURCE_RE.test(r.source)) errs.push(`"source" must be cms+hifld|cms|hifld (+wikidata/+web) (got ${JSON.stringify(r.source)})`);
   if (nonEmpty(r.id) && r.id.startsWith('cms-') && r.cmsId === null) errs.push(`"cms-" id requires a non-null cmsId`);
   if ('policies' in r && r.policies !== undefined) {
