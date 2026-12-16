@@ -11,7 +11,33 @@
     "zip": "99508",
     "cmsId": "020026",
     "hifldId": "1262",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:26.467Z",
+      "billingHubUrl": "https://anmc.org/patients-visitors/hbs/",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "charityCare": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-020017",
@@ -25,7 +51,33 @@
     "zip": "99508",
     "cmsId": "020017",
     "hifldId": "1263",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:26.467Z",
+      "billingHubUrl": "https://www.alaskaregional.com/patient-resources/patient-financial-resources",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.hcadam.com/api/public/content/8d1b85f46e9840afa9f86d4683a0d8cd?v=8d855905",
+        "localPath": "policies/cms-020017/fap.pdf",
+        "lastUpdated": "2023-03-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "html_only",
+        "sourceUrl": "https://www.alaskaregional.com/patient-resources/patient-financial-resources/financial-assistance",
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-020001",
@@ -39,7 +91,33 @@
     "zip": "99508",
     "cmsId": "020001",
     "hifldId": "1264",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:26.467Z",
+      "billingHubUrl": "https://www.providence.org/billing-support/help-paying-your-bill",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.providence.org/-/media/project/psjh/shared/files/financial-assistance/policy/ak/fa-policy-english.pdf?rev=ffc65c3229f749a98fcceb43225241cd",
+        "localPath": "policies/cms-020001/fap.pdf",
+        "lastUpdated": "2026-01-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-021312",
@@ -53,7 +131,33 @@
     "zip": "99723",
     "cmsId": "021312",
     "hifldId": "1575",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:26.467Z",
+      "billingHubUrl": "https://arcticslope.org/services/hospital-services/patient-accounts-services/",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "charityCare": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-020018",
@@ -67,7 +171,33 @@
     "zip": "99559",
     "cmsId": "020018",
     "hifldId": "4389",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:26.467Z",
+      "billingHubUrl": "https://apps.para-hcfs.com/PTT/FinalLinks/Yukon_V2.aspx",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "charityCare": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-021307",
