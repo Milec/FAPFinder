@@ -16,8 +16,14 @@ import {
   sha256Buffer,
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
-import { classifyPolicyCandidate, savePdfWithArchive } from '../scripts/crawl-policies.mjs';
-import { classifyPolicyPdfText } from '../scripts/audit-blobs.mjs';
+import {
+  classifyPolicyCandidate,
+  detectJsRendered,
+  detectParkedDomain,
+  detectWafBlock,
+  savePdfWithArchive,
+} from '../scripts/crawl-policies.mjs';
+import { classifyPolicyPdfText, passesStrictFapGate } from '../scripts/audit-blobs.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -903,5 +909,38 @@ describe('policies schema, PDF files, and coverage', () => {
     const appRes = classifyPolicyPdfText(blankAppJunk);
     assert.equal(appRes.classification, 'reject_junk');
     assert.ok(appRes.junkCategories.includes('blank_application'));
+    assert.equal(passesStrictFapGate(classifyPolicyPdfText(validFap)), true);
+    assert.equal(passesStrictFapGate(rxRes), false);
+    assert.equal(passesStrictFapGate(nsaRes), false);
+    assert.equal(passesStrictFapGate(hipaaRes), false);
+    assert.equal(passesStrictFapGate(provRes), false);
+    assert.equal(passesStrictFapGate(appRes), false);
+    assert.equal(passesStrictFapGate(classifyPolicyPdfText('short scan')), false);
+  });
+
+  test('crawl-policies detects WAF blocks, parked domains, and JS-rendered shells', () => {
+    assert.equal(detectWafBlock({ httpStatus: 403, text: '' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 429, text: '' }), 'rate_limit_429');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><title>Attention Required! | Cloudflare</title></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body>Access Denied Reference #18.a1b2c3.edgesuite.net</body></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body><script src="/_Incapsula_Resource"></script></body></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body><h1>Welcome to Regional Hospital</h1></body></html>' }), null);
+
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', errCode: 'ENOTFOUND' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://www.hugedomains.com/domain_profile.cfm?d=hospital.org', origDomain: 'hospital.org', text: '' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', text: '<html><body>This domain is for sale. Courtesy of GoDaddy.</body></html>' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', text: '<html><body>Welcome to Community Hospital billing page.</body></html>' }), false);
+
+    assert.equal(detectJsRendered({ url: 'https://www.novanthealth.org', text: '<html></html>', links: Array(30).fill({ url: 'https://a.org', text: 'x' }) }), true);
+    assert.equal(detectJsRendered({ url: 'https://www.carilionclinic.org', text: '<html></html>', links: [] }), true);
+    assert.equal(detectJsRendered({ url: 'https://example-hospital.org', text: '<html><body><div id="root"></div></body></html>', links: [{ url: 'https://example-hospital.org/a', text: 'Home' }] }), true);
+    assert.equal(
+      detectJsRendered({
+        url: 'https://example-hospital.org',
+        text: '<html><body>' + 'Hospital content '.repeat(200) + '</body></html>',
+        links: Array.from({ length: 12 }, (_, i) => ({ url: `https://example-hospital.org/p${i}`, text: 'Billing' })),
+      }),
+      false,
+    );
   });
 });

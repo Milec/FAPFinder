@@ -6,7 +6,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
 import { compareCanonical, isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
-import { auditPdfBuffer } from './audit-blobs.mjs';
+import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import { isValidHttpUrl, sha256Buffer, validateRecord } from './validate-data.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -15,7 +15,7 @@ const MAX_PDF_BYTES = 12 * 1024 * 1024; // 12 MB single-file safety cap
 const USER_AGENT =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
 
-const MULTI_HOSPITAL_SYSTEM_DOMAINS = new Set([
+export const MULTI_HOSPITAL_SYSTEM_DOMAINS = new Set([
   'hcahealthcare.com', 'hcadam.com', 'ascension.org', 'commonspirit.org', 'dignityhealth.org',
   'catholichealthinitiatives.org', 'trinity-health.org', 'adventhealth.com', 'providence.org',
   'sutterhealth.org', 'kaiserpermanente.org', 'bannerhealth.com', 'bswhealth.com', 'texashealth.org',
@@ -47,7 +47,7 @@ const MULTI_HOSPITAL_SYSTEM_DOMAINS = new Set([
 
 /* ---------- URL & Domain Helpers ---------- */
 
-function registrableDomain(urlStr) {
+export function registrableDomain(urlStr) {
   try {
     const parts = new URL(urlStr).hostname.toLowerCase().replace(/^www\./, '').split('.');
     if (parts.length <= 2) return parts.join('.');
@@ -62,7 +62,7 @@ function registrableDomain(urlStr) {
   }
 }
 
-function normalizeUrl(raw, base = null) {
+export function normalizeUrl(raw, base = null) {
   if (!raw || typeof raw !== 'string') return null;
   const trimmed = raw.trim().replace(/&amp;/g, '&');
   if (!trimmed || /^(mailto:|tel:|javascript:|data:|#)/i.test(trimmed)) return null;
@@ -90,7 +90,7 @@ function decodeHtmlEntities(s) {
     .trim();
 }
 
-function htmlToText(html) {
+export function htmlToText(html) {
   return decodeHtmlEntities(
     String(html || '')
       .replace(/<script[\s\S]*?<\/script>/gi, ' ')
@@ -101,7 +101,7 @@ function htmlToText(html) {
   );
 }
 
-function extractLinks(html, baseUrl) {
+export function extractLinks(html, baseUrl) {
   const links = [];
   const seen = new Set();
   const re = /<a\b[^>]*?\bhref\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'=<>`]+))[^>]*>([\s\S]*?)<\/a>/gi;
@@ -115,6 +115,156 @@ function extractLinks(html, baseUrl) {
     links.push({ url, text });
   }
   return links;
+}
+
+/* ---------- WAF, Parked Domain, and JS-Rendered Classification ---------- */
+
+export const KNOWN_JS_RENDERED_DOMAINS = new Set([
+  'novanthealth.org', 'carilionclinic.org', 'adventhealth.com', 'prismahealth.org',
+  'hshs.org', 'jeffersonhealth.org', 'geisinger.org', 'nm.org', 'fairview.org',
+  'mhealthfairview.org', 'promedica.org', 'centracare.com', 'northernlighthealth.org',
+  'deaconess.com', 'valleyhealthlink.com', 'phs.org', 'gundersenhealth.org', 'nmhs.net',
+  'intermountainhealth.org', 'intermountainhealthcare.org', 'sentara.com',
+  'corewellhealth.org', 'inova.org', 'wellstar.org', 'emoryhealthcare.org',
+  'texashealth.org', 'memorialhermann.org', 'advocatehealth.org', 'aurorahealthcare.org',
+  'unitypoint.org', 'allinahealth.org', 'marshfieldclinic.org', 'froedtert.com',
+  'uwhealth.org', 'bjc.org', 'integrishealth.org', 'nortonhealthcare.com',
+  'unchealth.org', 'dukehealth.org', 'ecuhealth.org', 'lvhn.org',
+  'rochesterregional.org', 'osfhealthcare.org', 'multicare.org', 'legacyhealth.org',
+  'honorhealth.com', 'uchealth.org', 'adventisthealth.org', 'scripps.org',
+  'sharp.com', 'memorialcare.org', 'nuvancehealth.org', 'orlandohealth.com',
+  'baycare.org', 'stlukesonline.org', 'methodisthealthsystem.org', 'presencehealth.org',
+  'phhealthcare.org', 'ahmchealth.com', 'hhsc.org', 'hcafloridahealthcare.com',
+]);
+
+const PARKED_HOST_DOMAINS = new Set([
+  'hugedomains.com', 'sedoparking.com', 'sedo.com', 'dan.com', 'afternic.com',
+  'parkingcrew.net', 'bodis.com', 'domainmarket.com', 'sav.com', 'buydomains.com',
+  'godaddy.com', 'networksolutions.com', 'register.com', 'namecheap.com',
+  'uniregistry.com', 'domainnamesales.com', 'undeveloped.com', 'epik.com',
+  'parked.com', 'above.com', 'cashparking.com', 'domainlore.uk', 'dropcatch.com',
+  'brandbucket.com', 'squadhelp.com', 'atom.com', 'spaceship.com',
+]);
+
+const NXDOMAIN_CODES = new Set(['ENOTFOUND', 'EAI_NONAME', 'ERR_NAME_NOT_RESOLVED']);
+
+/**
+ * Detect HTTP 403/429 or WAF bot-challenge HTML (Cloudflare, Akamai, Imperva, PerimeterX, etc.).
+ * Returns 'rate_limit_429' | 'waf_403' | null.
+ */
+export function detectWafBlock({ httpStatus = null, text = '' } = {}) {
+  if (httpStatus === 429) return 'rate_limit_429';
+  if (httpStatus === 403) return 'waf_403';
+  const raw = String(text || '');
+  if (!raw) return null;
+  const sample = raw.slice(0, 32000).toLowerCase();
+
+  // Cloudflare challenge / block
+  if (
+    sample.includes('attention required! | cloudflare') ||
+    sample.includes('cf-browser-verification') ||
+    sample.includes('cf_chl_opt') ||
+    sample.includes('/cdn-cgi/challenge-platform') ||
+    (sample.includes('<title>just a moment...</title>') && sample.includes('cloudflare')) ||
+    (sample.includes('just a moment...') && sample.includes('enable javascript and cookies to continue'))
+  ) {
+    return 'waf_403';
+  }
+  // Akamai Bot Manager / Ghost
+  if (
+    (sample.includes('access denied') && (sample.includes('reference #') || sample.includes('errors.edgesuite.net') || sample.includes('akamaiedge'))) ||
+    sample.includes('akamaihd.net/akam/')
+  ) {
+    return 'waf_403';
+  }
+  // Imperva / Incapsula
+  if (
+    sample.includes('_incapsula_resource') ||
+    sample.includes('incapsula incident id') ||
+    sample.includes('request unsuccessful. incapsula')
+  ) {
+    return 'waf_403';
+  }
+  // PerimeterX / HUMAN Security
+  if (
+    sample.includes('px-captcha') ||
+    sample.includes('perimeterx') ||
+    (sample.includes('access to this page has been denied') && sample.includes('px-'))
+  ) {
+    return 'waf_403';
+  }
+  // Sucuri / DataDome / AWS WAF / Generic Bot Wall
+  if (
+    sample.includes('sucuri website firewall') ||
+    sample.includes('geo.captcha-delivery.com') ||
+    sample.includes('awswaf.com/awswaf') ||
+    sample.includes('pardon our interruption')
+  ) {
+    return 'waf_403';
+  }
+  // Short explicit Access Denied / 403 / CAPTCHA pages
+  const visible = htmlToText(raw.slice(0, 12000)).toLowerCase();
+  if (
+    visible.length < 2000 &&
+    (
+      /<title>\s*(?:access denied|403 forbidden|forbidden|attention required|bot verification|human verification|blocked)\s*<\/title>/i.test(sample) ||
+      /\b(verify you are human|are you a robot|please complete the security check|bot protection|you have been blocked)\b/i.test(visible)
+    )
+  ) {
+    return httpStatus === 429 ? 'rate_limit_429' : 'waf_403';
+  }
+  return null;
+}
+
+/**
+ * Detect expired or parked domains (DNS NXDOMAIN, parking registrar redirect, or parking HTML).
+ */
+export function detectParkedDomain({ url = '', origDomain = '', text = '', errCode = null } = {}) {
+  if (errCode && NXDOMAIN_CODES.has(String(errCode).toUpperCase())) return true;
+  const finalDom = registrableDomain(url);
+  if (finalDom && finalDom !== origDomain && PARKED_HOST_DOMAINS.has(finalDom)) {
+    return true;
+  }
+  const raw = String(text || '');
+  if (!raw) return false;
+  const sample = raw.slice(0, 24000).toLowerCase();
+  const visible = htmlToText(raw.slice(0, 24000)).toLowerCase();
+  if (visible.length < 4000) {
+    if (
+      /\b(this domain (?:name )?is for sale|buy this domain|domain name is for sale|hugedomains\.com|sedo domain parking|this domain has expired|domain has expired|renew this domain|this web page is parked|is parked free|inquire about this domain|make an offer on this domain|get this domain|domain is available for purchase|courtesy of godaddy|parked by godaddy|parkingcrew)\b/i.test(visible) ||
+      /(?:sedoparking\.com|parkingcrew\.net|bodis\.com|hugedomains\.com|dan\.com\/buy-domain|afternic\.com\/forsale)/i.test(sample)
+    ) {
+      return true;
+    }
+  }
+  return false;
+}
+
+/**
+ * Detect JS-rendered / SPA shells that returned HTTP 200 without static policy links.
+ */
+export function detectJsRendered({ url = '', text = '', links = [] } = {}) {
+  const dom = registrableDomain(url);
+  if (dom && KNOWN_JS_RENDERED_DOMAINS.has(dom)) return true;
+  const raw = String(text || '');
+  if (!raw) return false;
+  if (links.length < 5) return true;
+
+  const hasSpaMarker =
+    /<div[^>]+id=["'](?:root|app|__next|__nuxt|gatsby-focus-wrapper|main-app|react-root)["'][^>]*>/i.test(raw) ||
+    /<app-root\b/i.test(raw) ||
+    /id=["']__NEXT_DATA__["']/i.test(raw) ||
+    /window\.__NUXT__/i.test(raw) ||
+    /\bng-version=/i.test(raw) ||
+    /data-reactroot/i.test(raw) ||
+    /(?:you need to|please)\s+enable\s+javascript/i.test(raw);
+
+  if (hasSpaMarker) {
+    const visible = htmlToText(raw);
+    const hasBillingLink = links.some((lk) => /financial|charity|billing|pay|patient/i.test(`${lk.text} ${lk.url}`));
+    if (links.length < 25 || visible.length < 1500 || !hasBillingLink) return true;
+  }
+  return false;
 }
 
 /* ---------- Per-Host Polite Semaphore & Cached Fetch ---------- */
@@ -199,14 +349,32 @@ async function fetchUrl(url, { timeoutMs = 12000, expectPdf = false, useCache = 
       const httpStatus = res.status;
 
       if (!res.ok) {
-        try { await res.body?.cancel(); } catch {}
-        return { ok: false, url: finalUrl, httpStatus, etag, lastModified, contentType, buf: null, text: '', error: `HTTP ${httpStatus}` };
+        let errText = '';
+        if (httpStatus === 403 || httpStatus === 429 || httpStatus === 503 || httpStatus === 406 || httpStatus === 409) {
+          const { buf } = await readStreamLimited(res, 32768);
+          errText = buf ? buf.toString('utf8') : '';
+        } else {
+          try { await res.body?.cancel(); } catch {}
+        }
+        return {
+          ok: false,
+          url: finalUrl,
+          httpStatus,
+          etag,
+          lastModified,
+          contentType,
+          isPdf: false,
+          buf: null,
+          text: errText,
+          errCode: null,
+          error: `HTTP ${httpStatus}`,
+        };
       }
 
       const isPdfResp = expectPdf || contentType.includes('application/pdf') || /\.pdf(\?|$)/i.test(finalUrl);
       const { tooLarge, buf } = await readStreamLimited(res, isPdfResp ? MAX_PDF_BYTES : MAX_HTML_BYTES);
       if (tooLarge || !buf) {
-        return { ok: false, url: finalUrl, httpStatus, etag, lastModified, contentType, buf: null, text: '', error: 'too_large' };
+        return { ok: false, url: finalUrl, httpStatus, etag, lastModified, contentType, isPdf: false, buf: null, text: '', errCode: null, error: 'too_large' };
       }
       const isPdfMagic = buf.length > 1024 && buf.subarray(0, 5).toString('ascii') === '%PDF-';
       const text = isPdfMagic ? '' : buf.toString('utf8');
@@ -220,10 +388,24 @@ async function fetchUrl(url, { timeoutMs = 12000, expectPdf = false, useCache = 
         isPdf: isPdfMagic,
         buf: isPdfMagic ? buf : null,
         text,
+        errCode: null,
         error: null,
       };
     } catch (err) {
-      return { ok: false, url, httpStatus: null, etag: null, lastModified: null, contentType: '', isPdf: false, buf: null, text: '', error: err?.name || err?.message || 'fetch_error' };
+      const errCode = err?.cause?.code || err?.code || null;
+      return {
+        ok: false,
+        url,
+        httpStatus: null,
+        etag: null,
+        lastModified: null,
+        contentType: '',
+        isPdf: false,
+        buf: null,
+        text: '',
+        errCode,
+        error: err?.name || err?.message || 'fetch_error',
+      };
     }
   });
 
@@ -513,7 +695,7 @@ function isLikelyPdfUrl(url) {
   return /\.pdf(\?|#|$)/i.test(url) || /\/pdf\//i.test(url) || /[?&](format|type)=pdf\b/i.test(url) || /\/download\b/i.test(url);
 }
 
-function scoreBillingHubLink({ url, text }) {
+export function scoreBillingHubLink({ url, text }) {
   const rawHay = `${text} ${url}`;
   const hay = `${rawHay} ${expandForMatch(rawHay)}`.toLowerCase();
   if (NON_ENGLISH_RE.test(hay)) return -100;
@@ -585,7 +767,7 @@ function decodeURIComponentSafe(s) {
   }
 }
 
-function isSubstantivePolicyHtml(htmlText, kind) {
+export function isSubstantivePolicyHtml(htmlText, kind) {
   if (!htmlText || htmlText.length < 700) return false;
   const lower = htmlText.toLowerCase();
   if (kind === 'fap') {
@@ -608,7 +790,7 @@ function isSubstantivePolicyHtml(htmlText, kind) {
   return false;
 }
 
-function checkCombinedInFap(fapText) {
+export function checkCombinedInFap(fapText) {
   const lower = (fapText || '').toLowerCase();
   if (!lower) return { charity: false, discount: false };
   const charity = /\b(charity\s+care|free\s+care|100%\s+(?:discount|assistance|write[\s-]*off)|indigent\s+care|medically\s+indigent)\b/i.test(lower);
@@ -618,7 +800,7 @@ function checkCombinedInFap(fapText) {
 
 /* ---------- Entry Construction & Archiving ---------- */
 
-function emptyEntry(overrides = {}) {
+export function emptyEntry(overrides = {}) {
   return {
     status: 'not_found',
     sourceUrl: null,
@@ -666,12 +848,201 @@ export function savePdfWithArchive({ rootDir, hospitalId, slug, pdfBuf, prevEntr
   return { localPath, sha256: newSha, archive };
 }
 
-/* ---------- System Hub Result Cache ---------- */
+/* ---------- System-Domain Propagation Map ---------- */
 
-// Cache discovered policy artifacts by canonical billing hub URL so multi-hospital systems don't re-crawl
-const hubDiscoveryCache = new Map();
+const PROPAGATION_EXCLUDE_URL_RE =
+  /(?:billing[-_]?and[-_]?collections?|non[-_]?hospital|self[-_]?pay[-_]?minimum[-_]?discounts?|credit[-_]?and[-_]?collection|plain[-_]?language|summary[-_]?only)/i;
+
+/**
+ * Build a verified lookup map of system-level FAP blobs across all shards,
+ * keyed by normalized parent domain (`byDomain`) and `domain|state` (`byDomainState`).
+ * Every candidate blob is verified to exist on disk and pass the strict PDF content gate.
+ */
+export function buildSystemDomainMap(rootDir = ROOT) {
+  const groups = new Map(); // key -> Map(sha -> { count, sample })
+  const auditCache = new Map(); // sha -> boolean
+
+  const verifyBlob = (localPath, sha256) => {
+    if (!localPath || !sha256 || !localPath.startsWith('policies/sha256/')) return false;
+    if (auditCache.has(sha256)) return auditCache.get(sha256);
+    const full = join(rootDir, localPath);
+    if (!existsSync(full)) {
+      auditCache.set(sha256, false);
+      return false;
+    }
+    try {
+      const buf = readFileSync(full);
+      const ok = buf.length > 1024 && buf.subarray(0, 5).toString('ascii') === '%PDF-' && passesStrictFapGate(auditPdfBuffer(buf));
+      auditCache.set(sha256, ok);
+      return ok;
+    } catch {
+      auditCache.set(sha256, false);
+      return false;
+    }
+  };
+
+  const addCandidate = (key, rec) => {
+    const fap = rec.policies.fap;
+    if (!groups.has(key)) groups.set(key, new Map());
+    const bySha = groups.get(key);
+    const cur = bySha.get(fap.sha256) || {
+      count: 0,
+      fap: {
+        sourceUrl: fap.sourceUrl,
+        localPath: fap.localPath,
+        sha256: fap.sha256,
+        lastUpdated: fap.lastUpdated,
+        dateSource: fap.dateSource,
+        etag: fap.etag ?? null,
+        httpStatus: fap.httpStatus ?? 200,
+      },
+      billingHubUrl: rec.policies.billingHubUrl ?? null,
+      charityCare: rec.policies.charityCare ?? null,
+      uninsuredDiscount: rec.policies.uninsuredDiscount ?? null,
+    };
+    cur.count++;
+    if (!cur.billingHubUrl && rec.policies.billingHubUrl) cur.billingHubUrl = rec.policies.billingHubUrl;
+    bySha.set(fap.sha256, cur);
+  };
+
+  for (const shard of ['east', 'central', 'west']) {
+    const p = join(rootDir, 'data', 'shards', `${shard}.json`);
+    if (!existsSync(p)) continue;
+    const data = JSON.parse(readFileSync(p, 'utf8'));
+    for (const r of data) {
+      if (!r.website || !r.policies?.systemLevelPolicy) continue;
+      const fap = r.policies.fap;
+      if (!fap || fap.status !== 'found' || !fap.sourceUrl || !fap.localPath || !fap.sha256) continue;
+      if (PROPAGATION_EXCLUDE_URL_RE.test(fap.sourceUrl)) continue;
+      if (!verifyBlob(fap.localPath, fap.sha256)) continue;
+      const dom = registrableDomain(r.website);
+      if (!dom) continue;
+      addCandidate(dom, r);
+      if (r.state) addCandidate(`${dom}|${r.state}`, r);
+    }
+  }
+
+  const pickBest = (bySha, dom, requireMulti) => {
+    const sorted = [...bySha.values()].sort((a, b) => b.count - a.count);
+    const best = sorted[0];
+    if (!best) return null;
+    if (requireMulti && best.count < 2 && !MULTI_HOSPITAL_SYSTEM_DOMAINS.has(dom)) return null;
+    return best;
+  };
+
+  const byDomain = new Map();
+  const byDomainState = new Map();
+  for (const [key, bySha] of groups.entries()) {
+    if (key.includes('|')) {
+      const dom = key.split('|')[0];
+      const best = pickBest(bySha, dom, false);
+      if (best && (MULTI_HOSPITAL_SYSTEM_DOMAINS.has(dom) || best.count >= 2)) {
+        byDomainState.set(key, best);
+      }
+    } else {
+      const best = pickBest(bySha, key, true);
+      if (best) byDomain.set(key, best);
+    }
+  }
+  return { byDomain, byDomainState };
+}
+
+const sourceUrlVerifyCache = new Map();
+
+async function verifyPolicySourceUrl(url, timeoutMs = 8000) {
+  if (!url) return { ok: false, httpStatus: null };
+  if (sourceUrlVerifyCache.has(url)) return sourceUrlVerifyCache.get(url);
+
+  const res = await withHostLimit(url, async () => {
+    try {
+      let r = await fetch(url, {
+        method: 'HEAD',
+        redirect: 'follow',
+        signal: AbortSignal.timeout(timeoutMs),
+        headers: { 'User-Agent': USER_AGENT },
+      });
+      if (r.status === 405 || r.status === 501 || r.status === 403) {
+        try { await r.body?.cancel(); } catch {}
+        r = await fetch(url, {
+          method: 'GET',
+          redirect: 'follow',
+          signal: AbortSignal.timeout(timeoutMs),
+          headers: { 'User-Agent': USER_AGENT, Range: 'bytes=0-64' },
+        });
+      }
+      const ok = r.ok || r.status === 206;
+      const httpStatus = r.status;
+      const etag = r.headers.get('etag') || null;
+      try { await r.body?.cancel(); } catch {}
+      return { ok, httpStatus, etag };
+    } catch {
+      return { ok: false, httpStatus: null, etag: null };
+    }
+  });
+
+  sourceUrlVerifyCache.set(url, res);
+  return res;
+}
+
+function buildPropagatedPolicies({ record, template, verifyRes, rootDir, nowIso }) {
+  const prev = record.policies || null;
+  const preserveSecondary = (key, tmplEntry) => {
+    const existing = prev?.[key];
+    if (existing && existing.status && existing.status !== 'not_found') return existing;
+    if (tmplEntry?.status === 'combined_in_fap') {
+      return emptyEntry({
+        status: 'combined_in_fap',
+        archive: Array.isArray(existing?.archive) ? existing.archive : [],
+      });
+    }
+    if (tmplEntry?.status === 'found' && tmplEntry.localPath && tmplEntry.sha256 && existsSync(join(rootDir, tmplEntry.localPath))) {
+      return emptyEntry({
+        status: 'found',
+        sourceUrl: tmplEntry.sourceUrl,
+        localPath: tmplEntry.localPath,
+        lastUpdated: tmplEntry.lastUpdated ?? null,
+        dateSource: tmplEntry.dateSource ?? 'none',
+        sha256: tmplEntry.sha256,
+        etag: tmplEntry.etag ?? null,
+        httpStatus: tmplEntry.httpStatus ?? 200,
+        consecutiveFailures: 0,
+        archive: Array.isArray(existing?.archive) ? existing.archive : [],
+      });
+    }
+    return emptyEntry({
+      status: 'not_found',
+      archive: Array.isArray(existing?.archive) ? existing.archive : [],
+    });
+  };
+
+  return {
+    checkedAt: nowIso,
+    billingHubUrl: template.billingHubUrl && isValidHttpUrl(template.billingHubUrl) ? template.billingHubUrl : (prev?.billingHubUrl ?? null),
+    systemLevelPolicy: true,
+    fetchStrategy: 'http',
+    accessNotes: null,
+    fap: emptyEntry({
+      status: 'found',
+      sourceUrl: template.fap.sourceUrl,
+      localPath: template.fap.localPath,
+      lastUpdated: template.fap.lastUpdated ?? null,
+      dateSource: template.fap.dateSource ?? 'none',
+      sha256: template.fap.sha256,
+      etag: verifyRes?.etag ?? template.fap.etag ?? null,
+      httpStatus: verifyRes?.httpStatus ?? template.fap.httpStatus ?? 200,
+      consecutiveFailures: 0,
+      archive: Array.isArray(prev?.fap?.archive) ? prev.fap.archive : [],
+    }),
+    charityCare: preserveSecondary('charityCare', template.charityCare),
+    uninsuredDiscount: preserveSecondary('uninsuredDiscount', template.uninsuredDiscount),
+  };
+}
+
+/* ---------- System Hub Result Cache & Robots/Sitemap Discovery ---------- */
+
 const pdfDownloadCache = new Map(); // url -> { ok, url, httpStatus, etag, lastModified, isPdf, buf, text, pdfText, error }
 const PDF_CACHE_MAX = 250;
+const originSitemapCache = new Map(); // origin -> string[] candidate URLs
 
 async function fetchPdfCached(url, timeoutMs) {
   if (pdfDownloadCache.has(url)) return pdfDownloadCache.get(url);
@@ -685,37 +1056,143 @@ async function fetchPdfCached(url, timeoutMs) {
   return res;
 }
 
+const SITEMAP_URL_RE =
+  /financial[-_]?assist|charity[-_]?care|billing|patient[-_]?financial|\bfap\b|uninsured|self[-_]?pay|paying[-_]?for[-_]?care/i;
+
+async function discoverFromRobotsAndSitemaps(origin, timeoutMs) {
+  if (originSitemapCache.has(origin)) return originSitemapCache.get(origin);
+  const discovered = new Set();
+  const sitemapUrls = new Set([`${origin}/sitemap.xml`]);
+
+  // 1. Check /robots.txt for Sitemap directives and matching Allow/Disallow paths
+  const robotsRes = await fetchUrl(`${origin}/robots.txt`, { timeoutMs: Math.min(timeoutMs, 6000) });
+  if (robotsRes.ok && robotsRes.text && !/<html\b/i.test(robotsRes.text.slice(0, 500))) {
+    for (const line of robotsRes.text.split(/\r?\n/)) {
+      const sm = line.match(/^\s*Sitemap:\s*(https?:\/\/\S+)/i);
+      if (sm && sitemapUrls.size < 4) {
+        const u = normalizeUrl(sm[1]);
+        if (u) sitemapUrls.add(u);
+      }
+      const pm = line.match(/^\s*(?:Allow|Disallow):\s*(\/\S+)/i);
+      if (pm && !pm[1].includes('*') && SITEMAP_URL_RE.test(pm[1]) && !NON_ENGLISH_RE.test(pm[1])) {
+        const u = normalizeUrl(pm[1], origin);
+        if (u) discovered.add(u);
+      }
+    }
+  }
+
+  // 2. Fetch sitemap(s) and expand up to 3 relevant child sitemaps if sitemapindex
+  const scanSitemapXml = (xml) => {
+    const childSitemaps = [];
+    const isIndex = /<sitemapindex\b/i.test(xml);
+    const locRe = /<loc>\s*(https?:\/\/[^<\s]+)\s*<\/loc>/gi;
+    let m;
+    let scanned = 0;
+    while ((m = locRe.exec(xml)) !== null && scanned < 25000) {
+      scanned++;
+      const u = m[1].trim().replace(/&amp;/g, '&');
+      if (isIndex) {
+        if (!/news|blog|event|doctor|physician|provider|location|job|career|press|media|video|image/i.test(u)) {
+          childSitemaps.push(u);
+        }
+      } else if (SITEMAP_URL_RE.test(u) && !NON_ENGLISH_RE.test(u) && !EXCLUDED_DOC_RE.test(u)) {
+        const nu = normalizeUrl(u);
+        if (nu) discovered.add(nu);
+        if (discovered.size >= 40) break;
+      }
+    }
+    return childSitemaps;
+  };
+
+  const childQueue = [];
+  for (const smUrl of [...sitemapUrls].slice(0, 3)) {
+    const smRes = await fetchUrl(smUrl, { timeoutMs: Math.min(timeoutMs, 7000) });
+    if (smRes.ok && smRes.text && smRes.text.includes('<loc>')) {
+      const children = scanSitemapXml(smRes.text);
+      for (const c of children) childQueue.push(c);
+    }
+    if (discovered.size >= 25) break;
+  }
+
+  // Prioritize page/patient sitemaps in child queue
+  childQueue.sort((a, b) => {
+    const score = (s) => (/page|patient|main|general|site/i.test(s) ? 2 : /post/i.test(s) ? 1 : 0);
+    return score(b) - score(a);
+  });
+  for (const childUrl of childQueue.slice(0, 3)) {
+    if (discovered.size >= 25) break;
+    const r = await fetchUrl(childUrl, { timeoutMs: Math.min(timeoutMs, 7000) });
+    if (r.ok && r.text && r.text.includes('<loc>')) {
+      scanSitemapXml(r.text);
+    }
+  }
+
+  const rankedUrls = [...discovered]
+    .map((u) => ({ url: u, score: scoreBillingHubLink({ url: u, text: u }) + (/\.pdf(\?|$)/i.test(u) ? 50 : 0) }))
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 6)
+    .map((x) => x.url);
+
+  if (originSitemapCache.size >= 2000) originSitemapCache.clear();
+  originSitemapCache.set(origin, rankedUrls);
+  return rankedUrls;
+}
+
 /* ---------- Core Hospital Audit ---------- */
 
-const COMMON_HUB_PATHS = [
+export const COMMON_HUB_PATHS = [
   '/financial-assistance',
+  '/patients-visitors/billing',
+  '/billing-insurance/financial-assistance',
+  '/patients/financial-assistance',
+  '/charity-care',
+  '/paying-for-care',
   '/patients-visitors/financial-assistance',
   '/patients-and-visitors/financial-assistance',
-  '/patients/financial-assistance',
   '/patients-visitors/billing-and-insurance/financial-assistance',
   '/patients/billing-and-insurance/financial-assistance',
   '/billing/financial-assistance',
+  '/billing-and-insurance/financial-assistance',
   '/billing-and-financial-assistance',
-  '/charity-care',
   '/financial-assistance-policy',
   '/billing',
   '/patient-financial-services',
+  '/patients-visitors/paying-for-care',
   '/price-transparency',
 ];
 
-async function discoverForHospital(record, { rootDir, timeoutMs }) {
+export async function discoverForHospital(record, { rootDir, timeoutMs, systemMap = null } = {}) {
   const nowIso = new Date().toISOString();
   const prev = record.policies || null;
   const startUrl = record.website;
   const origDomain = registrableDomain(startUrl);
 
+  const lookupSystemTemplate = (dom) => {
+    if (!systemMap || !dom) return null;
+    return (record.state && systemMap.byDomainState.get(`${dom}|${record.state}`)) || systemMap.byDomain.get(dom) || null;
+  };
+
+  // Step 1: System-Domain Propagation (Zero-Fetch PDF reuse)
+  const directTemplate = lookupSystemTemplate(origDomain);
+  if (directTemplate) {
+    const verifyRes = await verifyPolicySourceUrl(directTemplate.fap.sourceUrl, Math.min(timeoutMs, 8000));
+    if (verifyRes.ok) {
+      return {
+        policies: buildPropagatedPolicies({ record, template: directTemplate, verifyRes, rootDir, nowIso }),
+        resolutionMethod: 'system_propagation',
+      };
+    }
+  }
+
   let homeRes = await fetchUrl(startUrl, { timeoutMs });
-  if (!homeRes.ok && startUrl.startsWith('http://')) {
-    const httpsTry = await fetchUrl(startUrl.replace(/^http:\/\//i, 'https://'), { timeoutMs });
-    if (httpsTry.ok) homeRes = httpsTry;
-  } else if (!homeRes.ok && startUrl.startsWith('https://')) {
-    const httpTry = await fetchUrl(startUrl.replace(/^https:\/\//i, 'http://'), { timeoutMs });
-    if (httpTry.ok) homeRes = httpTry;
+  if (!homeRes.ok && !detectWafBlock(homeRes) && !detectParkedDomain({ url: homeRes.url, origDomain, text: homeRes.text, errCode: homeRes.errCode })) {
+    if (startUrl.startsWith('http://')) {
+      const httpsTry = await fetchUrl(startUrl.replace(/^http:\/\//i, 'https://'), { timeoutMs });
+      if (httpsTry.ok || detectWafBlock(httpsTry)) homeRes = httpsTry;
+    } else if (startUrl.startsWith('https://')) {
+      const httpTry = await fetchUrl(startUrl.replace(/^https:\/\//i, 'http://'), { timeoutMs });
+      if (httpTry.ok || detectWafBlock(httpTry)) homeRes = httpTry;
+    }
   }
 
   let finalDomain = registrableDomain(homeRes.url || startUrl);
@@ -723,11 +1200,79 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
     (finalDomain && origDomain && finalDomain !== origDomain) ||
     MULTI_HOSPITAL_SYSTEM_DOMAINS.has(finalDomain);
 
+  // Check if homepage redirect destination shares a verified system-level policy domain
+  if (finalDomain && finalDomain !== origDomain) {
+    const redirectTemplate = lookupSystemTemplate(finalDomain);
+    if (redirectTemplate) {
+      const verifyRes = await verifyPolicySourceUrl(redirectTemplate.fap.sourceUrl, Math.min(timeoutMs, 8000));
+      if (verifyRes.ok) {
+        return {
+          policies: buildPropagatedPolicies({ record, template: redirectTemplate, verifyRes, rootDir, nowIso }),
+          resolutionMethod: 'system_propagation',
+        };
+      }
+    }
+  }
+
+  // Check WAF block or parked/expired domain immediately before probing subpaths
+  const homeWaf = detectWafBlock(homeRes);
+  if (homeWaf) {
+    const prevFails = typeof prev?.fap?.consecutiveFailures === 'number' ? prev.fap.consecutiveFailures : 0;
+    return {
+      policies: {
+        checkedAt: nowIso,
+        billingHubUrl: prev?.billingHubUrl ?? null,
+        systemLevelPolicy: Boolean(systemLevelPolicy),
+        fetchStrategy: 'waf_manual',
+        accessNotes: homeWaf,
+        fap: emptyEntry({
+          status: 'not_found',
+          httpStatus: homeRes.httpStatus ?? (homeWaf === 'rate_limit_429' ? 429 : 403),
+          consecutiveFailures: prevFails + 1,
+          archive: Array.isArray(prev?.fap?.archive) ? prev.fap.archive : [],
+        }),
+        charityCare: prev?.charityCare && prev.charityCare.status !== 'not_found' ? prev.charityCare : emptyEntry({ archive: Array.isArray(prev?.charityCare?.archive) ? prev.charityCare.archive : [] }),
+        uninsuredDiscount: prev?.uninsuredDiscount && prev.uninsuredDiscount.status !== 'not_found' ? prev.uninsuredDiscount : emptyEntry({ archive: Array.isArray(prev?.uninsuredDiscount?.archive) ? prev.uninsuredDiscount.archive : [] }),
+      },
+      resolutionMethod: 'waf_blocked',
+    };
+  }
+
+  const homeParked = detectParkedDomain({
+    url: homeRes.url || startUrl,
+    origDomain,
+    text: homeRes.text,
+    errCode: homeRes.errCode,
+  });
+  if (homeParked) {
+    const prevFails = typeof prev?.fap?.consecutiveFailures === 'number' ? prev.fap.consecutiveFailures : 0;
+    return {
+      policies: {
+        checkedAt: nowIso,
+        billingHubUrl: prev?.billingHubUrl ?? null,
+        systemLevelPolicy: false,
+        fetchStrategy: 'http',
+        accessNotes: 'parked_domain',
+        fap: emptyEntry({
+          status: 'not_found',
+          httpStatus: homeRes.httpStatus,
+          consecutiveFailures: homeRes.ok ? 0 : prevFails + 1,
+          archive: Array.isArray(prev?.fap?.archive) ? prev.fap.archive : [],
+        }),
+        charityCare: prev?.charityCare && prev.charityCare.status !== 'not_found' ? prev.charityCare : emptyEntry({ archive: Array.isArray(prev?.charityCare?.archive) ? prev.charityCare.archive : [] }),
+        uninsuredDiscount: prev?.uninsuredDiscount && prev.uninsuredDiscount.status !== 'not_found' ? prev.uninsuredDiscount : emptyEntry({ archive: Array.isArray(prev?.uninsuredDiscount?.archive) ? prev.uninsuredDiscount.archive : [] }),
+      },
+      resolutionMethod: 'parked_domain',
+    };
+  }
+
   const visitedPages = new Set();
   const allCandidates = [];
   let billingHubUrl = null;
   let billingHubHtmlText = '';
   let billingHubRes = null;
+  let homeLinks = [];
+  let hubWafNote = null;
 
   const collectFromPage = (pageRes) => {
     if (!pageRes || !pageRes.ok || !pageRes.text) return [];
@@ -741,20 +1286,22 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
 
   if (homeRes.ok && homeRes.text) {
     visitedPages.add(homeRes.url);
-    const homeLinks = collectFromPage(homeRes);
+    homeLinks = collectFromPage(homeRes);
 
-    // Step 1: Click 1 — top billing / financial assistance hub links from homepage
+    // Step 2a: Click 1 — top billing / financial assistance hub links from homepage
     const hubLinks = homeLinks
       .map((lk) => ({ ...lk, score: scoreBillingHubLink(lk) }))
       .filter((lk) => lk.score >= 15)
       .sort((a, b) => b.score - a.score)
-      .slice(0, 4);
+      .slice(0, 5);
 
     const click2Queue = [];
     for (const hl of hubLinks) {
       if (visitedPages.has(hl.url)) continue;
       visitedPages.add(hl.url);
       const r = await fetchUrl(hl.url, { timeoutMs });
+      const w = detectWafBlock(r);
+      if (w && !hubWafNote) hubWafNote = w;
       if (!r.ok) continue;
       if (r.isPdf) {
         const c = classifyPolicyCandidate({ url: r.url, text: hl.text });
@@ -764,6 +1311,18 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       const d = registrableDomain(r.url);
       if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
         systemLevelPolicy = true;
+        if (d && d !== origDomain) {
+          const hubTemplate = lookupSystemTemplate(d);
+          if (hubTemplate) {
+            const verifyRes = await verifyPolicySourceUrl(hubTemplate.fap.sourceUrl, Math.min(timeoutMs, 8000));
+            if (verifyRes.ok) {
+              return {
+                policies: buildPropagatedPolicies({ record, template: hubTemplate, verifyRes, rootDir, nowIso }),
+                resolutionMethod: 'system_propagation',
+              };
+            }
+          }
+        }
       }
       if (!billingHubUrl || hl.score >= 40) {
         if (!billingHubUrl) {
@@ -779,7 +1338,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       const subLinks = collectFromPage(r);
       for (const sl of subLinks) {
         const sScore = scoreBillingHubLink(sl);
-        if (sScore >= 35 && !visitedPages.has(sl.url)) {
+        if (sScore >= 30 && !visitedPages.has(sl.url)) {
           click2Queue.push({ ...sl, score: sScore });
         }
       }
@@ -787,10 +1346,12 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
 
     // Click 2: top deeper financial assistance pages
     click2Queue.sort((a, b) => b.score - a.score);
-    for (const c2 of click2Queue.slice(0, 3)) {
+    for (const c2 of click2Queue.slice(0, 4)) {
       if (visitedPages.has(c2.url)) continue;
       visitedPages.add(c2.url);
       const r = await fetchUrl(c2.url, { timeoutMs });
+      const w = detectWafBlock(r);
+      if (w && !hubWafNote) hubWafNote = w;
       if (!r.ok) continue;
       if (r.isPdf) {
         const c = classifyPolicyCandidate({ url: r.url, text: c2.text });
@@ -810,7 +1371,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
     }
   }
 
-  // Step 2: Fallback common path probing + sitemap if no PDF candidate yet
+  // Step 2b: Broader HTTP Discovery — robots.txt, sitemap.xml, and common billing/FAP subpaths
   const hasFapPdfCandidate = () => allCandidates.some((c) => c.kind === 'fap' && c.isPdf && !c.isPls);
   if (!hasFapPdfCandidate()) {
     let origin = null;
@@ -818,7 +1379,34 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       origin = new URL(homeRes.url || startUrl).origin;
     } catch {}
     if (origin) {
-      // Probe common paths in small batch (concurrency 4)
+      // Check robots.txt + sitemap.xml first (cached per origin)
+      const sitemapCandidates = await discoverFromRobotsAndSitemaps(origin, timeoutMs);
+      for (const u of sitemapCandidates.slice(0, 5)) {
+        if (hasFapPdfCandidate()) break;
+        if (visitedPages.has(u)) continue;
+        visitedPages.add(u);
+        const r = await fetchUrl(u, { timeoutMs: Math.min(timeoutMs, 9000) });
+        const w = detectWafBlock(r);
+        if (w && !hubWafNote) hubWafNote = w;
+        if (!r.ok) continue;
+        if (r.isPdf) {
+          const c = classifyPolicyCandidate({ url: r.url, text: u });
+          if (c) allCandidates.push({ ...c, isPdf: true, score: c.score + 40 });
+        } else {
+          const d = registrableDomain(r.url);
+          if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
+            systemLevelPolicy = true;
+          }
+          if (!billingHubUrl) {
+            billingHubUrl = r.url;
+            billingHubRes = r;
+            billingHubHtmlText = htmlToText(r.text);
+          }
+          collectFromPage(r);
+        }
+      }
+
+      // Probe common billing/FAP paths in small batches (concurrency 4)
       for (let i = 0; i < COMMON_HUB_PATHS.length && !hasFapPdfCandidate(); i += 4) {
         const batch = COMMON_HUB_PATHS.slice(i, i + 4);
         const results = await Promise.all(
@@ -830,48 +1418,22 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
           }),
         );
         for (const r of results) {
-          if (!r || !r.ok || !r.text) continue;
+          if (!r) continue;
+          const w = detectWafBlock(r);
+          if (w && !hubWafNote) hubWafNote = w;
+          if (!r.ok || !r.text) continue;
           const txt = htmlToText(r.text);
           if (/page\s+not\s+found|404\s+error/i.test(txt.slice(0, 400))) continue;
+          const d = registrableDomain(r.url);
+          if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
+            systemLevelPolicy = true;
+          }
           if (!billingHubUrl && /financial\s+assistance|charity\s+care|billing/i.test(txt)) {
             billingHubUrl = r.url;
             billingHubRes = r;
             billingHubHtmlText = txt;
           }
           collectFromPage(r);
-        }
-      }
-
-      // Check sitemap.xml if still no FAP PDF candidate
-      if (!hasFapPdfCandidate()) {
-        const smRes = await fetchUrl(`${origin}/sitemap.xml`, { timeoutMs: Math.min(timeoutMs, 8000) });
-        if (smRes.ok && smRes.text && smRes.text.includes('<loc>')) {
-          const locs = [];
-          const locRe = /<loc>\s*(https?:\/\/[^<\s]+)\s*<\/loc>/gi;
-          let lm;
-          while ((lm = locRe.exec(smRes.text)) !== null && locs.length < 20) {
-            const u = lm[1].trim();
-            if (/financial[-_]?assist|charity[-_]?care|uninsured|self[-_]?pay|\bfap\b/i.test(u) && !NON_ENGLISH_RE.test(u)) {
-              locs.push(u);
-            }
-          }
-          for (const u of locs.slice(0, 3)) {
-            if (visitedPages.has(u)) continue;
-            visitedPages.add(u);
-            const r = await fetchUrl(u, { timeoutMs: Math.min(timeoutMs, 9000) });
-            if (!r.ok) continue;
-            if (r.isPdf) {
-              const c = classifyPolicyCandidate({ url: r.url, text: u });
-              if (c) allCandidates.push({ ...c, isPdf: true, score: c.score + 40 });
-            } else {
-              if (!billingHubUrl) {
-                billingHubUrl = r.url;
-                billingHubRes = r;
-                billingHubHtmlText = htmlToText(r.text);
-              }
-              collectFromPage(r);
-            }
-          }
         }
       }
     }
@@ -895,12 +1457,13 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
     let lastHttpStatus = null;
     let lastFailed = false;
 
-    // Try full PDF candidates first (top 3)
-    for (const cand of fullPdfs.slice(0, 3)) {
+    // Try full PDF candidates first (top 4)
+    for (const cand of fullPdfs.slice(0, 4)) {
       const res = await fetchPdfCached(cand.url, timeoutMs);
       lastHttpStatus = res.httpStatus ?? lastHttpStatus;
       if (res.ok && res.isPdf && res.buf) {
-        if (res.contentAudit?.classification === 'reject_junk') continue;
+        // Strict Post-Download Content Validation Gate
+        if (!passesStrictFapGate(res.contentAudit)) continue;
         const d = registrableDomain(res.url);
         if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
           systemLevelPolicy = true;
@@ -931,14 +1494,17 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
       if (!res.ok) lastFailed = true;
     }
 
-    // Check HTML policy candidates (or billing hub itself for FAP)
+    // Check HTML policy candidates (or non-.pdf URLs that redirect directly to a PDF)
     const htmlCandidates = candidates.filter((c) => !c.isPdf && !c.isPls);
-    for (const cand of htmlCandidates.slice(0, 2)) {
+    for (const cand of htmlCandidates.slice(0, 3)) {
       const res = await fetchUrl(cand.url, { timeoutMs });
       lastHttpStatus = res.httpStatus ?? lastHttpStatus;
       if (res.ok && res.isPdf && res.buf) {
-        // Sometimes non-.pdf URLs redirect directly to a PDF!
-        if (auditPdfBuffer(res.buf).classification === 'reject_junk') continue;
+        if (!passesStrictFapGate(auditPdfBuffer(res.buf))) continue;
+        const d = registrableDomain(res.url);
+        if ((d && origDomain && d !== origDomain) || MULTI_HOSPITAL_SYSTEM_DOMAINS.has(d)) {
+          systemLevelPolicy = true;
+        }
         const pdfText = extractPdfTextSample(res.buf);
         const saved = savePdfWithArchive({ rootDir, hospitalId: record.id, slug, pdfBuf: res.buf, prevEntry, nowIso });
         const { lastUpdated, dateSource } = extractPolicyDate({
@@ -1020,7 +1586,7 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
         const res = await fetchPdfCached(cand.url, timeoutMs);
         lastHttpStatus = res.httpStatus ?? lastHttpStatus;
         if (res.ok && res.isPdf && res.buf) {
-          if (res.contentAudit?.classification === 'reject_junk') continue;
+          if (!passesStrictFapGate(res.contentAudit)) continue;
           const saved = savePdfWithArchive({ rootDir, hospitalId: record.id, slug, pdfBuf: res.buf, prevEntry, nowIso });
           const { lastUpdated, dateSource } = extractPolicyDate({
             text: res.pdfText || '',
@@ -1066,7 +1632,10 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
   const combinedText = `${fapOut.policyText} ${billingHubHtmlText}`;
   const combinedFlags = fapOut.entry.status !== 'not_found' ? checkCombinedInFap(combinedText) : { charity: false, discount: false };
 
-  let charityOut = await resolveKind('charityCare', 'charity', prev?.charityCare, fapUrl);
+  let charityOut =
+    prev?.charityCare && prev.charityCare.status !== 'not_found'
+      ? { entry: prev.charityCare, policyText: '' }
+      : await resolveKind('charityCare', 'charity', prev?.charityCare, fapUrl);
   if (charityOut.entry.status === 'not_found' && combinedFlags.charity) {
     charityOut = {
       entry: emptyEntry({
@@ -1077,7 +1646,10 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
     };
   }
 
-  let discountOut = await resolveKind('uninsuredDiscount', 'discount', prev?.uninsuredDiscount, fapUrl);
+  let discountOut =
+    prev?.uninsuredDiscount && prev.uninsuredDiscount.status !== 'not_found'
+      ? { entry: prev.uninsuredDiscount, policyText: '' }
+      : await resolveKind('uninsuredDiscount', 'discount', prev?.uninsuredDiscount, fapUrl);
   if (discountOut.entry.status === 'not_found' && combinedFlags.discount) {
     discountOut = {
       entry: emptyEntry({
@@ -1092,23 +1664,64 @@ async function discoverForHospital(record, { rootDir, timeoutMs }) {
     billingHubUrl = fapOut.entry.sourceUrl;
   }
 
+  // Step 3: Classify WAF / JS-rendered if FAP still not_found
+  let fetchStrategy = 'http';
+  let accessNotes = null;
+  let resolutionMethod = fapOut.entry.status !== 'not_found' ? 'http_discovery' : 'not_found';
+
+  if (fapOut.entry.status === 'not_found') {
+    if (hubWafNote) {
+      fetchStrategy = 'waf_manual';
+      accessNotes = hubWafNote;
+      resolutionMethod = 'waf_blocked';
+    } else if (
+      homeRes.ok &&
+      homeRes.httpStatus === 200 &&
+      (detectJsRendered({ url: homeRes.url || startUrl, text: homeRes.text, links: homeLinks }) ||
+        (billingHubRes?.ok &&
+          detectJsRendered({
+            url: billingHubRes.url,
+            text: billingHubRes.text,
+            links: extractLinks(billingHubRes.text, billingHubRes.url),
+          })))
+    ) {
+      fetchStrategy = 'playwright';
+      accessNotes = 'js_rendered';
+      resolutionMethod = 'js_queued';
+    }
+  }
+
   return {
-    checkedAt: nowIso,
-    billingHubUrl: billingHubUrl && isValidHttpUrl(billingHubUrl) ? billingHubUrl : null,
-    systemLevelPolicy: Boolean(systemLevelPolicy),
-    fap: fapOut.entry,
-    charityCare: charityOut.entry,
-    uninsuredDiscount: discountOut.entry,
+    policies: {
+      checkedAt: nowIso,
+      billingHubUrl: billingHubUrl && isValidHttpUrl(billingHubUrl) ? billingHubUrl : null,
+      systemLevelPolicy: Boolean(systemLevelPolicy),
+      fetchStrategy,
+      accessNotes,
+      fap: fapOut.entry,
+      charityCare: charityOut.entry,
+      uninsuredDiscount: discountOut.entry,
+    },
+    resolutionMethod,
   };
 }
 
 /* ---------- Shard Runner ---------- */
 
-function atomicWriteShard(shardPath, records) {
+export function atomicWriteShard(shardPath, records) {
   const sorted = [...records].sort(compareCanonical);
   const tmpPath = `${shardPath}.tmp.${process.pid}`;
   writeFileSync(tmpPath, JSON.stringify(sorted, null, 2) + '\n');
   renameSync(tmpPath, shardPath);
+}
+
+function targetPriority(r) {
+  if (r.funding === 'non-profit' && r.ownership === 'community') return 0;
+  if (r.funding === 'non-profit') return 1;
+  if (r.ownership === 'community') return 2;
+  if (r.funding === 'profit') return 3;
+  if (r.ownership === 'state') return 4;
+  return 5;
 }
 
 function parseArgs(argv) {
@@ -1119,6 +1732,7 @@ function parseArgs(argv) {
     timeoutMs: 12000,
     checkpoint: 25,
     recheckNotFound: false,
+    statsOut: null,
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
@@ -1130,6 +1744,7 @@ function parseArgs(argv) {
     else if (flag === '--timeout') opts.timeoutMs = Math.max(2000, Number(val()) || 12000);
     else if (flag === '--checkpoint') opts.checkpoint = Math.max(1, Number(val()) || 25);
     else if (flag === '--recheck-not-found') opts.recheckNotFound = true;
+    else if (flag === '--stats-out') opts.statsOut = val();
     else if (flag === '-h' || flag === '--help') opts.help = true;
     else throw new Error(`Unknown argument: ${a}`);
   }
@@ -1139,24 +1754,27 @@ function parseArgs(argv) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help || !['east', 'central', 'west'].includes(opts.shard)) {
-    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found]');
+    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--stats-out path]');
     process.exit(opts.help ? 0 : 2);
   }
 
   const shardPath = join(ROOT, 'data', 'shards', `${opts.shard}.json`);
   const records = JSON.parse(readFileSync(shardPath, 'utf8'));
+  const systemMap = buildSystemDomainMap(ROOT);
+  console.log(`[${opts.shard}] Loaded system-domain propagation map: ${systemMap.byDomain.size} domains, ${systemMap.byDomainState.size} domain+state entries`);
 
-  const targetIndices = [];
+  const candidates = [];
   for (let i = 0; i < records.length; i++) {
     const r = records[i];
     if (!r.website || isFederalMilitaryOrIhs(r)) continue;
     const unchecked = !r.policies || r.policies.checkedAt == null;
     const isNotFound = opts.recheckNotFound && r.policies?.fap?.status === 'not_found';
     if (unchecked || isNotFound) {
-      targetIndices.push(i);
-      if (targetIndices.length >= opts.limit) break;
+      candidates.push({ idx: i, prio: targetPriority(r) });
     }
   }
+  candidates.sort((a, b) => a.prio - b.prio || a.idx - b.idx);
+  const targetIndices = candidates.slice(0, opts.limit).map((c) => c.idx);
 
   console.log(`[${opts.shard}] Starting crawl: ${targetIndices.length} target hospitals (concurrency=${opts.concurrency}, timeout=${opts.timeoutMs}ms)`);
   if (!targetIndices.length) {
@@ -1164,12 +1782,27 @@ async function main() {
     return;
   }
 
+  const stats = {
+    shard: opts.shard,
+    targeted: targetIndices.length,
+    processed: 0,
+    byMethod: {
+      system_propagation: 0,
+      http_discovery: 0,
+      waf_blocked: 0,
+      js_queued: 0,
+      parked_domain: 0,
+      not_found: 0,
+    },
+    newFap: { found: 0, html_only: 0, pls_only: 0, byPropagation: 0, byHttp: 0 },
+    newCharityCare: { byPropagation: 0, byHttp: 0 },
+    newUninsuredDiscount: { byPropagation: 0, byHttp: 0 },
+    byFetchStrategy: { http: 0, playwright: 0, waf_manual: 0 },
+    byAccessNotes: { waf_403: 0, rate_limit_429: 0, js_rendered: 0, parked_domain: 0, null: 0 },
+  };
+
   let cursor = 0;
   let completed = 0;
-  let fapFound = 0;
-  let fapHtml = 0;
-  let fapPls = 0;
-  let fapNotFound = 0;
   let dirty = false;
   const startedAt = Date.now();
 
@@ -1180,7 +1813,7 @@ async function main() {
     const elapsed = ((Date.now() - startedAt) / 1000).toFixed(1);
     const rate = (completed / Math.max(0.1, (Date.now() - startedAt) / 1000)).toFixed(2);
     console.log(
-      `[${opts.shard}] Checkpoint ${completed}/${targetIndices.length} (${elapsed}s, ${rate}/s) | fap: pdf=${fapFound}, html=${fapHtml}, pls=${fapPls}, none=${fapNotFound}`,
+      `[${opts.shard}] Checkpoint ${completed}/${targetIndices.length} (${elapsed}s, ${rate}/s) | prop=${stats.newFap.byPropagation} http=${stats.newFap.byHttp} waf=${stats.byMethod.waf_blocked} js=${stats.byMethod.js_queued} parked=${stats.byMethod.parked_domain}`,
     );
   };
 
@@ -1201,13 +1834,19 @@ async function main() {
       if (pos >= targetIndices.length) return;
       const idx = targetIndices[pos];
       const rec = records[idx];
+      const prevFap = rec.policies?.fap?.status ?? 'not_found';
+      const prevCharity = rec.policies?.charityCare?.status ?? 'not_found';
+      const prevDiscount = rec.policies?.uninsuredDiscount?.status ?? 'not_found';
       try {
-        const policies = await discoverForHospital(rec, { rootDir: ROOT, timeoutMs: opts.timeoutMs });
+        const { policies, resolutionMethod } = await discoverForHospital(rec, {
+          rootDir: ROOT,
+          timeoutMs: opts.timeoutMs,
+          systemMap,
+        });
         const candidateRec = { ...rec, policies };
         const errs = validateRecord(candidateRec);
         if (errs.length) {
           console.error(`[${opts.shard}] Schema error on ${rec.id}: ${errs.join('; ')}`);
-          // Clean up any non-shared per-hospital partial file if invalid
           for (const k of ['fap', 'charityCare', 'uninsuredDiscount']) {
             const lp = policies[k]?.localPath;
             if (lp && !lp.startsWith('policies/sha256/') && existsSync(join(ROOT, lp))) {
@@ -1218,10 +1857,26 @@ async function main() {
         }
         rec.policies = policies;
         dirty = true;
-        if (policies.fap.status === 'found') fapFound++;
-        else if (policies.fap.status === 'html_only') fapHtml++;
-        else if (policies.fap.status === 'pls_only') fapPls++;
-        else fapNotFound++;
+        stats.processed++;
+        if (resolutionMethod in stats.byMethod) stats.byMethod[resolutionMethod]++;
+        if (policies.fetchStrategy in stats.byFetchStrategy) stats.byFetchStrategy[policies.fetchStrategy]++;
+        const noteKey = policies.accessNotes === null ? 'null' : policies.accessNotes;
+        if (noteKey in stats.byAccessNotes) stats.byAccessNotes[noteKey]++;
+
+        const isProp = resolutionMethod === 'system_propagation';
+        if (prevFap === 'not_found' && policies.fap.status !== 'not_found') {
+          if (policies.fap.status in stats.newFap) stats.newFap[policies.fap.status]++;
+          if (isProp) stats.newFap.byPropagation++;
+          else stats.newFap.byHttp++;
+        }
+        if (prevCharity === 'not_found' && policies.charityCare.status !== 'not_found') {
+          if (isProp) stats.newCharityCare.byPropagation++;
+          else stats.newCharityCare.byHttp++;
+        }
+        if (prevDiscount === 'not_found' && policies.uninsuredDiscount.status !== 'not_found') {
+          if (isProp) stats.newUninsuredDiscount.byPropagation++;
+          else stats.newUninsuredDiscount.byHttp++;
+        }
       } catch (err) {
         console.error(`[${opts.shard}] Unexpected error on ${rec.id}: ${err.message}`);
       }
@@ -1232,7 +1887,12 @@ async function main() {
 
   await Promise.all(Array.from({ length: Math.min(opts.concurrency, targetIndices.length) }, () => worker()));
   saveCheckpoint(true);
-  console.log(`[${opts.shard}] Done! Processed ${completed} hospitals.`);
+  if (opts.statsOut) {
+    const outPath = resolve(ROOT, opts.statsOut);
+    mkdirSync(dirname(outPath), { recursive: true });
+    writeFileSync(outPath, JSON.stringify(stats, null, 2) + '\n');
+  }
+  console.log(`[${opts.shard}] Done! Summary:`, JSON.stringify(stats));
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

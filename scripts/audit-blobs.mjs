@@ -562,6 +562,27 @@ export function auditPdfBuffer(buf) {
   return { ...classifyPolicyPdfText(fullText, page1Text), pageCount };
 }
 
+const HARD_JUNK_CATEGORIES = new Set([
+  'prescription_pharmacy',
+  'price_transparency_nsa',
+  'privacy_admin',
+  'non_english',
+  'blank_application',
+]);
+
+/**
+ * Strict post-download FAP validation gate:
+ * requires positive 501(r)/FPL/AGB/charity signals (`classification === 'valid'`)
+ * and zero hard junk category matches (Rx assistance, NSA, HIPAA, non-English, blank form).
+ */
+export function passesStrictFapGate(audit) {
+  if (!audit || audit.classification !== 'valid') return false;
+  if (Array.isArray(audit.junkCategories) && audit.junkCategories.some((c) => HARD_JUNK_CATEGORIES.has(c))) {
+    return false;
+  }
+  return true;
+}
+
 /* ---------- CLI Runner ---------- */
 
 function buildReferenceIndex() {
