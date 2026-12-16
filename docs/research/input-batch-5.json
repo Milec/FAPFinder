@@ -1,0 +1,917 @@
+[
+  {
+    "domain": "locations.avera.org",
+    "hospitals": 4,
+    "states": [
+      "IA",
+      "MN",
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera Merrill Pioneer Hospital (Rock Rapids, IA)",
+      "Avera Granite Falls (Granite Falls, MN)",
+      "Avera Marshall Regional Medical Ctr (Marshall, MN)",
+      "St Michael's Hospital - Cah (Tyndall, SD)"
+    ],
+    "sampleWebsite": "https://locations.avera.org/avera-merrill-pioneer-hospital"
+  },
+  {
+    "domain": "acmconline.org",
+    "hospitals": 1,
+    "states": [
+      "AR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Ashley County Medical Center (Crossett, AR)"
+    ],
+    "sampleWebsite": "https://www.acmconline.org/"
+  },
+  {
+    "domain": "adcare.com",
+    "hospitals": 1,
+    "states": [
+      "MA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Adcare Hospital Of Worcester Inc (Worcester, MA)"
+    ],
+    "sampleWebsite": "https://adcare.com/"
+  },
+  {
+    "domain": "alexandriaer.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Alexandria Hospital (Alexandria, LA)"
+    ],
+    "sampleWebsite": "https://www.alexandriaer.com/"
+  },
+  {
+    "domain": "amhmoab.org",
+    "hospitals": 1,
+    "states": [
+      "UT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Moab Regional Hospital (Moab, UT)"
+    ],
+    "sampleWebsite": "http://www.amhmoab.org/"
+  },
+  {
+    "domain": "arizonaspecialtyhospital.com",
+    "hospitals": 1,
+    "states": [
+      "AZ"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Arizona Orthopedic And Surgical Specialty Hospital (Phoenix, AZ)"
+    ],
+    "sampleWebsite": "https://arizonaspecialtyhospital.com/"
+  },
+  {
+    "domain": "armc.com",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Alamance Regional Medical Center (Burlington, NC)"
+    ],
+    "sampleWebsite": "https://www.armc.com/"
+  },
+  {
+    "domain": "auxiliomutuo.com",
+    "hospitals": 1,
+    "states": [
+      "PR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Auxilio Mutuo Hospital (San Juan, PR)"
+    ],
+    "sampleWebsite": "http://www.auxiliomutuo.com/"
+  },
+  {
+    "domain": "avera-holyfamily.org",
+    "hospitals": 1,
+    "states": [
+      "IA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera Holy Family Hospital (Estherville, IA)"
+    ],
+    "sampleWebsite": "http://www.avera-holyfamily.org/"
+  },
+  {
+    "domain": "averamckennan.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera McKennan Hospital & University Health Center (Sioux Falls, SD)"
+    ],
+    "sampleWebsite": "http://www.averamckennan.org/"
+  },
+  {
+    "domain": "averamilbank.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Milbank Area Hospital/Avera Health (Milbank, SD)"
+    ],
+    "sampleWebsite": "http://www.averamilbank.org/"
+  },
+  {
+    "domain": "averaqueenofpeace.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera Queen of Peace (Mitchell, SD)"
+    ],
+    "sampleWebsite": "http://www.averaqueenofpeace.org/"
+  },
+  {
+    "domain": "averasacredheart.com",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera Sacred Heart Hospital (Yankton, SD)"
+    ],
+    "sampleWebsite": "http://www.averasacredheart.com/"
+  },
+  {
+    "domain": "averastbenedict.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera St Benedict Health Center - Cah (Parkston, SD)"
+    ],
+    "sampleWebsite": "http://www.averastbenedict.org/"
+  },
+  {
+    "domain": "averaweskota.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Avera Weskota Memorial Medical Center - Cah (Wessington Springs, SD)"
+    ],
+    "sampleWebsite": "http://www.averaweskota.org/"
+  },
+  {
+    "domain": "azspineandjoint.com",
+    "hospitals": 1,
+    "states": [
+      "AZ"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Arizona Spine And Joint Hospital (Mesa, AZ)"
+    ],
+    "sampleWebsite": "http://www.azspineandjoint.com/"
+  },
+  {
+    "domain": "baldwinhospital.com",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Western Wisconsin Health (Baldwin, WI)"
+    ],
+    "sampleWebsite": "http://www.baldwinhospital.com/"
+  },
+  {
+    "domain": "baptisthealthsystem.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Baptist Medical Center (San Antonio, TX)"
+    ],
+    "sampleWebsite": "https://www.baptisthealthsystem.com/"
+  },
+  {
+    "domain": "baxterregional.org",
+    "hospitals": 1,
+    "states": [
+      "AR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Baxter Health (Mountain Home, AR)"
+    ],
+    "sampleWebsite": "https://www.baxterregional.org/"
+  },
+  {
+    "domain": "bayfront.org",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Orlando Health Bayfront Hospital (Saint Petersburg, FL)"
+    ],
+    "sampleWebsite": "https://www.bayfront.org/"
+  },
+  {
+    "domain": "beebemed.org",
+    "hospitals": 1,
+    "states": [
+      "DE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Beebe Medical Center (Lewes, DE)"
+    ],
+    "sampleWebsite": "http://www.beebemed.org/index.cfm"
+  },
+  {
+    "domain": "beloithealthsystem.org",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Beloit Health System (Beloit, WI)"
+    ],
+    "sampleWebsite": "http://www.beloithealthsystem.org/"
+  },
+  {
+    "domain": "benefis.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Benefis Hospitals Inc (Great Falls, MT)"
+    ],
+    "sampleWebsite": "https://www.benefis.org/"
+  },
+  {
+    "domain": "berrienhospital.com",
+    "hospitals": 1,
+    "states": [
+      "GA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Sgmc Berrien Campus (Nashville, GA)"
+    ],
+    "sampleWebsite": "https://www.berrienhospital.com/"
+  },
+  {
+    "domain": "bhset.net",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Baptist Beaumont Hospital (Beaumont, TX)"
+    ],
+    "sampleWebsite": "https://www.bhset.net/"
+  },
+  {
+    "domain": "blountmemorial.org",
+    "hospitals": 1,
+    "states": [
+      "TN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Blount Memorial Hospital (Maryville, TN)"
+    ],
+    "sampleWebsite": "http://www.blountmemorial.org/"
+  },
+  {
+    "domain": "blueridgehealth.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Blue Ridge Healthcare Hospitals, Inc (Morganton, NC)"
+    ],
+    "sampleWebsite": "https://www.blueridgehealth.org/morganton.html"
+  },
+  {
+    "domain": "bmhutah.org",
+    "hospitals": 1,
+    "states": [
+      "UT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Blue Mountain Hospital (Blanding, UT)"
+    ],
+    "sampleWebsite": "https://www.bmhutah.org/"
+  },
+  {
+    "domain": "bremenhospital.com",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Community Hospital of Bremen Inc (Bremen, IN)"
+    ],
+    "sampleWebsite": "http://www.bremenhospital.com/"
+  },
+  {
+    "domain": "bridgtonhospital.org",
+    "hospitals": 1,
+    "states": [
+      "ME"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Bridgton Hospital (Bridgton, ME)"
+    ],
+    "sampleWebsite": "https://www.bridgtonhospital.org/"
+  },
+  {
+    "domain": "broadwaterhealthcenter.com",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Billings Clinic Broadwater (Townsend, MT)"
+    ],
+    "sampleWebsite": "https://www.broadwaterhealthcenter.com/"
+  },
+  {
+    "domain": "brodstonehospital.org",
+    "hospitals": 1,
+    "states": [
+      "NE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Brodstone Healthcare (Superior, NE)"
+    ],
+    "sampleWebsite": "http://www.brodstonehospital.org/"
+  },
+  {
+    "domain": "brookingshealth.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Brookings Health System (Brookings, SD)"
+    ],
+    "sampleWebsite": "https://www.brookingshealth.org/"
+  },
+  {
+    "domain": "bvhpr.org",
+    "hospitals": 1,
+    "states": [
+      "PR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Bella Vista Hospital (Mayaguez, PR)"
+    ],
+    "sampleWebsite": "https://www.bvhpr.org/"
+  },
+  {
+    "domain": "cabriniworld.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Christus St Frances Cabrini Hospital (Alexandria, LA)"
+    ],
+    "sampleWebsite": "https://www.cabriniworld.org/"
+  },
+  {
+    "domain": "caldwellmemorial.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Caldwell Memorial Hospital (Lenoir, NC)"
+    ],
+    "sampleWebsite": "https://www.caldwellmemorial.org/locations/profile/caldwell-memorial-hospital/"
+  },
+  {
+    "domain": "cameronhealth.com",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Cameron Health (Angola, IN)"
+    ],
+    "sampleWebsite": "https://cameronhealth.com/"
+  },
+  {
+    "domain": "carsonvalleymedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "NV"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Carson Valley Health (Gardnerville, NV)"
+    ],
+    "sampleWebsite": "https://www.carsonvalleymedicalcenter.com/"
+  },
+  {
+    "domain": "carterethealth.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Carteret General Hospital (Morehead City, NC)"
+    ],
+    "sampleWebsite": "https://www.carterethealth.org/"
+  },
+  {
+    "domain": "ccbhs.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Provident Hospital of Chicago (Chicago, IL)"
+    ],
+    "sampleWebsite": "https://www.ccbhs.org/pages/ProvidentHospitalofCookCounty.htm"
+  },
+  {
+    "domain": "cchospital.org",
+    "hospitals": 1,
+    "states": [
+      "KY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Cumberland County Hospital (Burkesville, KY)"
+    ],
+    "sampleWebsite": "https://www.cchospital.org/"
+  },
+  {
+    "domain": "ccmh.net",
+    "hospitals": 1,
+    "states": [
+      "WY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Campbell County Health (Gillette, WY)"
+    ],
+    "sampleWebsite": "https://www.ccmh.net/"
+  },
+  {
+    "domain": "centralvalleymedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "UT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Central Valley Medical Center - Cah (Nephi, UT)"
+    ],
+    "sampleWebsite": "https://www.centralvalleymedicalcenter.com/"
+  },
+  {
+    "domain": "chathamhospital.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Chatham Hospital Inc (Siler City, NC)"
+    ],
+    "sampleWebsite": "https://www.chathamhospital.org/"
+  },
+  {
+    "domain": "chicotmemorial.com",
+    "hospitals": 1,
+    "states": [
+      "AR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Chicot Memorial Medical Center (Lake Village, AR)"
+    ],
+    "sampleWebsite": "https://www.chicotmemorial.com/"
+  },
+  {
+    "domain": "childresshospital.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Childress Regional Medical Center (Childress, TX)"
+    ],
+    "sampleWebsite": "https://www.childresshospital.com/"
+  },
+  {
+    "domain": "chippewavalleyhospital.com",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Chippewa Valley Hospital (Durand, WI)"
+    ],
+    "sampleWebsite": "http://www.chippewavalleyhospital.com/"
+  },
+  {
+    "domain": "cnhsa.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Choctaw Nation Health Services Authority (Talihina, OK)"
+    ],
+    "sampleWebsite": "https://www.cnhsa.com/"
+  },
+  {
+    "domain": "communityanderson.com",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Community Hospital of Anderson and Madison County (Anderson, IN)"
+    ],
+    "sampleWebsite": "http://www.communityanderson.com/"
+  },
+  {
+    "domain": "communityhospitalokc.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Community Hospital, LLC (Oklahoma City, OK)"
+    ],
+    "sampleWebsite": "https://communityhospitalokc.com/"
+  },
+  {
+    "domain": "conehealth.com",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Moses H. Cone Memorial Hospital, The (Greensboro, NC)"
+    ],
+    "sampleWebsite": "https://www.conehealth.com/locations/moses-cone-hospital/"
+  },
+  {
+    "domain": "connallymmc.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Connally Memorial Medical Center (Floresville, TX)"
+    ],
+    "sampleWebsite": "https://www.connallymmc.org/"
+  },
+  {
+    "domain": "cottagehospital.org",
+    "hospitals": 1,
+    "states": [
+      "NH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Cottage Hospital (Woodsville, NH)"
+    ],
+    "sampleWebsite": "https://www.cottagehospital.org/"
+  },
+  {
+    "domain": "creteareamedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "NE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Crete Area Medical Center (Crete, NE)"
+    ],
+    "sampleWebsite": "http://www.creteareamedicalcenter.com/"
+  },
+  {
+    "domain": "dchosp.org",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Daviess Community Hospital (Washington, IN)"
+    ],
+    "sampleWebsite": "https://www.dchosp.org/"
+  },
+  {
+    "domain": "delraymedicalctr.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Delray Medical Center (Delray Beach, FL)"
+    ],
+    "sampleWebsite": "https://www.delraymedicalctr.com/"
+  },
+  {
+    "domain": "deltahealthsystem.org",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Delta Health System - the Medical Center (Greenville, MS)"
+    ],
+    "sampleWebsite": "https://www.deltahealthsystem.org/locations/the-medical-center/"
+  },
+  {
+    "domain": "dh.org",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Doylestown Hospital (Doylestown, PA)"
+    ],
+    "sampleWebsite": "http://www.dh.org/"
+  },
+  {
+    "domain": "dmc.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Detroit Receiving Hospital (Detroit, MI)"
+    ],
+    "sampleWebsite": "https://www.dmc.org/"
+  },
+  {
+    "domain": "doctorsmemorialhospital.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Doctors Memorial Hospital Inc (Perry, FL)"
+    ],
+    "sampleWebsite": "http://www.doctorsmemorialhospital.com/"
+  },
+  {
+    "domain": "dunessurgicalhospital.com",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Dunes Surgical Hospital (Dakota Dunes, SD)"
+    ],
+    "sampleWebsite": "https://dunessurgicalhospital.com/"
+  },
+  {
+    "domain": "ejgh.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "East Jefferson General Hospital (Metairie, LA)"
+    ],
+    "sampleWebsite": "https://www.ejgh.org/"
+  },
+  {
+    "domain": "fcmh.net",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Franklin County Memorial Hospital (Meadville, MS)"
+    ],
+    "sampleWebsite": "https://www.fcmh.net/"
+  },
+  {
+    "domain": "floridahospitalmemorial.org",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Daytona Beach (Daytona Beach, FL)"
+    ],
+    "sampleWebsite": "http://www.floridahospitalmemorial.org/"
+  },
+  {
+    "domain": "fmdh.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Frances Mahon Deaconess Hospital (Glasgow, MT)"
+    ],
+    "sampleWebsite": "https://www.fmdh.org/"
+  }
+]

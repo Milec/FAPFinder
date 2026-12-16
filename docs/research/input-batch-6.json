@@ -1,0 +1,912 @@
+[
+  {
+    "domain": "forrestgeneral.com",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Forrest General Hospital (Hattiesburg, MS)"
+    ],
+    "sampleWebsite": "https://www.forrestgeneral.com/"
+  },
+  {
+    "domain": "freseniuskidneycare.com",
+    "hospitals": 1,
+    "states": [
+      "PR"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Hospital Pavia Arecibo (Arecibo, PR)"
+    ],
+    "sampleWebsite": "https://www.freseniuskidneycare.com/"
+  },
+  {
+    "domain": "frhs.org",
+    "hospitals": 1,
+    "states": [
+      "NE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Faith Health (Norfolk, NE)"
+    ],
+    "sampleWebsite": "https://www.frhs.org/"
+  },
+  {
+    "domain": "fshsanantonio.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Foundation Surgical Hospital Of San Antonio (San Antonio, TX)"
+    ],
+    "sampleWebsite": "https://fshsanantonio.com/"
+  },
+  {
+    "domain": "gcmcpa.org",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Grove City Medical Center (Grove City, PA)"
+    ],
+    "sampleWebsite": "http://www.gcmcpa.org/"
+  },
+  {
+    "domain": "gmc.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Glendive Medical Center (Glendive, MT)"
+    ],
+    "sampleWebsite": "https://www.gmc.org/"
+  },
+  {
+    "domain": "goodsamaritanmc.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Good Samaritan Medical Center (West Palm Beach, FL)"
+    ],
+    "sampleWebsite": "https://www.goodsamaritanmc.com/"
+  },
+  {
+    "domain": "gordonhospital.com",
+    "hospitals": 1,
+    "states": [
+      "GA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Gordon (Calhoun, GA)"
+    ],
+    "sampleWebsite": "http://www.gordonhospital.com/"
+  },
+  {
+    "domain": "gothenburghealth.org",
+    "hospitals": 1,
+    "states": [
+      "NE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Gothenburg Health (Gothenburg, NE)"
+    ],
+    "sampleWebsite": "https://www.gothenburghealth.org/"
+  },
+  {
+    "domain": "grahamhospital.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Graham Hospital Association (Canton, IL)"
+    ],
+    "sampleWebsite": "http://www.grahamhospital.org/"
+  },
+  {
+    "domain": "greenwichhospital.org",
+    "hospitals": 1,
+    "states": [
+      "CT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Greenwich Hospital Association - (Greenwich, CT)"
+    ],
+    "sampleWebsite": "https://www.greenwichhospital.org/"
+  },
+  {
+    "domain": "grmc.org",
+    "hospitals": 1,
+    "states": [
+      "NM"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Gila Regional Medical Center (Silver City, NM)"
+    ],
+    "sampleWebsite": "https://www.grmc.org/"
+  },
+  {
+    "domain": "hallmarkhealth.org",
+    "hospitals": 1,
+    "states": [
+      "MA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Melrosewakefield Healthcare (Melrose, MA)"
+    ],
+    "sampleWebsite": "http://www.hallmarkhealth.org/melrose-wakefield.html"
+  },
+  {
+    "domain": "harperhospital.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Harper University Hospital (Detroit, MI)"
+    ],
+    "sampleWebsite": "http://www.harperhospital.org/"
+  },
+  {
+    "domain": "haskellmemorialhospital.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Haskell Memorial Hospital (Haskell, TX)"
+    ],
+    "sampleWebsite": "https://haskellmemorialhospital.com/"
+  },
+  {
+    "domain": "hcmhosp.net",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Hardeman County Memorial Hospital (Quanah, TX)"
+    ],
+    "sampleWebsite": "https://hcmhosp.net/"
+  },
+  {
+    "domain": "hendersoncchospital.com",
+    "hospitals": 1,
+    "states": [
+      "TN"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Henderson County Community Hospital (Lexington, TN)"
+    ],
+    "sampleWebsite": "http://www.hendersoncchospital.com/"
+  },
+  {
+    "domain": "hennepinhealthcare.org",
+    "hospitals": 1,
+    "states": [
+      "MN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Hennepin County Medical Center (Minneapolis, MN)"
+    ],
+    "sampleWebsite": "https://www.hennepinhealthcare.org/clinic/hcmc/"
+  },
+  {
+    "domain": "henrycountyhospital.org",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Henry County Hospital, Inc (Napoleon, OH)"
+    ],
+    "sampleWebsite": "https://www.henrycountyhospital.org/"
+  },
+  {
+    "domain": "henryfordmacomb.com",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Henry Ford Macomb Hospital (Clinton Township, MI)"
+    ],
+    "sampleWebsite": "http://www.henryfordmacomb.com/"
+  },
+  {
+    "domain": "hmc.org",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Ochsner Medical Center-Hancock (Bay Saint Louis, MS)"
+    ],
+    "sampleWebsite": "http://www.hmc.org/"
+  },
+  {
+    "domain": "homestead.com",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Trinity Hospital (Wolf Point, MT)"
+    ],
+    "sampleWebsite": "https://www.homestead.com/"
+  },
+  {
+    "domain": "houstonphysicianshospital.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Memorial Hermann Houston Physicians Hospital (Webster, TX)"
+    ],
+    "sampleWebsite": "https://houstonphysicianshospital.com/"
+  },
+  {
+    "domain": "hrmc.org",
+    "hospitals": 1,
+    "states": [
+      "KY"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Highlands Arh Regional Medical Center (Prestonsburg, KY)"
+    ],
+    "sampleWebsite": "http://www.hrmc.org/"
+  },
+  {
+    "domain": "huhealthcare.com",
+    "hospitals": 1,
+    "states": [
+      "DC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Howard University Hospital Corp (Washington, DC)"
+    ],
+    "sampleWebsite": "https://www.huhealthcare.com/"
+  },
+  {
+    "domain": "hvsh.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Huron Valley-Sinai Hospital (Commerce Township, MI)"
+    ],
+    "sampleWebsite": "https://www.hvsh.org/"
+  },
+  {
+    "domain": "infirmaryhealth.org",
+    "hospitals": 1,
+    "states": [
+      "AL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mobile Infirmary Medical Center (Mobile, AL)"
+    ],
+    "sampleWebsite": "https://www.infirmaryhealth.org/hospitals/mobile-infirmary"
+  },
+  {
+    "domain": "johnstonhealth.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Johnston Health (Smithfield, NC)"
+    ],
+    "sampleWebsite": "https://www.johnstonhealth.org/"
+  },
+  {
+    "domain": "jrmcnd.com",
+    "hospitals": 1,
+    "states": [
+      "ND"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Jamestown Regional Medical Center (Jamestown, ND)"
+    ],
+    "sampleWebsite": "https://jrmcnd.com/"
+  },
+  {
+    "domain": "jupitermed.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Jupiter Medical Center (Jupiter, FL)"
+    ],
+    "sampleWebsite": "https://www.jupitermed.com/"
+  },
+  {
+    "domain": "kapiolani.org",
+    "hospitals": 1,
+    "states": [
+      "HI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Pali Momi Medical Center (Aiea, HI)"
+    ],
+    "sampleWebsite": "http://www.kapiolani.org/"
+  },
+  {
+    "domain": "kauai.hhsc.org",
+    "hospitals": 1,
+    "states": [
+      "HI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Kauai Veterans Memorial Hospital (Waimea, HI)"
+    ],
+    "sampleWebsite": "https://kauai.hhsc.org/"
+  },
+  {
+    "domain": "kchs.org",
+    "hospitals": 1,
+    "states": [
+      "NE"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Kearney County Health Services Hospital (Minden, NE)"
+    ],
+    "sampleWebsite": "http://www.kchs.org/"
+  },
+  {
+    "domain": "kdmc.org",
+    "hospitals": 1,
+    "states": [
+      "MS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "King's Daughters Medical Center-Brookhaven (Brookhaven, MS)"
+    ],
+    "sampleWebsite": "https://www.kdmc.org/"
+  },
+  {
+    "domain": "kdmcohio.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Kings Daughters Medical Center Ohio (Portsmouth, OH)"
+    ],
+    "sampleWebsite": "http://www.kdmcohio.com/"
+  },
+  {
+    "domain": "kearnycountyhospital.com",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Kearny County Hospital (Lakin, KS)"
+    ],
+    "sampleWebsite": "https://www.kearnycountyhospital.com/"
+  },
+  {
+    "domain": "kirbyhealth.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Kirby Medical Center (Monticello, IL)"
+    ],
+    "sampleWebsite": "https://www.kirbyhealth.org/"
+  },
+  {
+    "domain": "lakeside-wh.com",
+    "hospitals": 1,
+    "states": [
+      "OK"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Lakeside Women's Hospital, A Member Of Integris He (Oklahoma City, OK)"
+    ],
+    "sampleWebsite": "https://lakeside-wh.com/"
+  },
+  {
+    "domain": "lcmh.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Lake Charles Memorial Hospital (Lake Charles, LA)"
+    ],
+    "sampleWebsite": "https://www.lcmh.com/"
+  },
+  {
+    "domain": "lenoxhill.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Lenox Hill Hospital (New York, NY)"
+    ],
+    "sampleWebsite": "https://lenoxhill.northwell.edu/"
+  },
+  {
+    "domain": "livingstonhealthcare.org",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Livingston Healthcare (Livingston, MT)"
+    ],
+    "sampleWebsite": "https://www.livingstonhealthcare.org/"
+  },
+  {
+    "domain": "ljmh.org",
+    "hospitals": 1,
+    "states": [
+      "SD"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Landmann Jungman Memorial Hospital Corporation (Scotland, SD)"
+    ],
+    "sampleWebsite": "http://www.ljmh.org/"
+  },
+  {
+    "domain": "llanoregional.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Mid Coast Medical Center - Central (Llano, TX)"
+    ],
+    "sampleWebsite": "https://llanoregional.org/"
+  },
+  {
+    "domain": "lmhospital.org",
+    "hospitals": 1,
+    "states": [
+      "CT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Lawrence & Memorial Hospital (New London, CT)"
+    ],
+    "sampleWebsite": "https://www.lmhospital.org/"
+  },
+  {
+    "domain": "lorettohospital.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Loretto Hospital (Chicago, IL)"
+    ],
+    "sampleWebsite": "https://www.lorettohospital.org/"
+  },
+  {
+    "domain": "magnoliahospital.org",
+    "hospitals": 1,
+    "states": [
+      "AR"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Magnolia Regional Medical Center (Magnolia, AR)"
+    ],
+    "sampleWebsite": "http://www.magnoliahospital.org/"
+  },
+  {
+    "domain": "magruderhospital.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Magruder Hospital (Port Clinton, OH)"
+    ],
+    "sampleWebsite": "https://www.magruderhospital.com/"
+  },
+  {
+    "domain": "majorhospital.org",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Major Hospital (Shelbyville, IN)"
+    ],
+    "sampleWebsite": "https://www.majorhospital.org/"
+  },
+  {
+    "domain": "manchestermemorial.org",
+    "hospitals": 1,
+    "states": [
+      "KY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealthmanchester (Manchester, KY)"
+    ],
+    "sampleWebsite": "http://www.manchestermemorial.org/"
+  },
+  {
+    "domain": "mangoldmemorial.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "W J Mangold Memorial Hospital (Lockney, TX)"
+    ],
+    "sampleWebsite": "https://www.mangoldmemorial.org/"
+  },
+  {
+    "domain": "marthajefferson.org",
+    "hospitals": 1,
+    "states": [
+      "VA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Sentara Martha Jefferson Hospital (Charlottesville, VA)"
+    ],
+    "sampleWebsite": "http://www.marthajefferson.org/"
+  },
+  {
+    "domain": "mayhillhospital.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Mayhill Hospital (Denton, TX)"
+    ],
+    "sampleWebsite": "https://www.mayhillhospital.com/"
+  },
+  {
+    "domain": "mchodessa.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Medical Center Hospital (Odessa, TX)"
+    ],
+    "sampleWebsite": "https://www.mchodessa.com/locations/medical-center-hospital/"
+  },
+  {
+    "domain": "mchospital.org",
+    "hospitals": 1,
+    "states": [
+      "MN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Madelia Health (Madelia, MN)"
+    ],
+    "sampleWebsite": "http://www.mchospital.org/"
+  },
+  {
+    "domain": "mchswecare.com",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Morton County Hospital (Elkhart, KS)"
+    ],
+    "sampleWebsite": "https://www.mchswecare.com/"
+  },
+  {
+    "domain": "mckenziehealth.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "McKenzie Health System (Sandusky, MI)"
+    ],
+    "sampleWebsite": "https://www.mckenziehealth.org/"
+  },
+  {
+    "domain": "mcmh.us",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Madison County Memorial Hospital (Madison, FL)"
+    ],
+    "sampleWebsite": "https://mcmh.us/"
+  },
+  {
+    "domain": "mdh.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mc Donough District Hospital (Macomb, IL)"
+    ],
+    "sampleWebsite": "https://www.mdh.org/"
+  },
+  {
+    "domain": "memorialhermannkingwood.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Memorial Hermann Surgical Hospital Kingwood (Kingwood, TX)"
+    ],
+    "sampleWebsite": "https://memorialhermannkingwood.com/"
+  },
+  {
+    "domain": "mercy-chicago.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Insight Hospital and Medical Center Chicago (Chicago, IL)"
+    ],
+    "sampleWebsite": "http://www.mercy-chicago.org/"
+  },
+  {
+    "domain": "mercycare.org",
+    "hospitals": 1,
+    "states": [
+      "IA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mercy Medical Center - Cedar Rapids (Cedar Rapids, IA)"
+    ],
+    "sampleWebsite": "https://www.mercycare.org/"
+  },
+  {
+    "domain": "methodisthospital.net",
+    "hospitals": 1,
+    "states": [
+      "KY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Deaconess Henderson Hospital (Henderson, KY)"
+    ],
+    "sampleWebsite": "https://www.methodisthospital.net/"
+  },
+  {
+    "domain": "methodisthospitals.org",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Methodist Hospitals Inc (Gary, IN)"
+    ],
+    "sampleWebsite": "https://www.methodisthospitals.org/"
+  },
+  {
+    "domain": "mgh.net",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Marion General Hospital (Marion, IN)"
+    ],
+    "sampleWebsite": "https://www.mgh.net/"
+  },
+  {
+    "domain": "mgmc.org",
+    "hospitals": 1,
+    "states": [
+      "IA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mary Greeley Medical Center (Ames, IA)"
+    ],
+    "sampleWebsite": "https://www.mgmc.org/"
+  }
+]
