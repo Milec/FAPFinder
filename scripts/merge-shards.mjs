@@ -22,12 +22,17 @@ export function recordScore(r) {
   return s;
 }
 
-/** Fill the winner's null fields from the loser; keep `source` consistent. */
+/** Fill the winner's null fields from the loser; keep `source` and `policies` consistent. */
 function combine(winner, loser) {
   const out = { ...winner };
   for (const f of ['website', 'zip', 'cmsId', 'hifldId']) if (out[f] == null && loser[f] != null) out[f] = loser[f];
   if (out.ownership === 'unknown' && loser.ownership !== 'unknown') out.ownership = loser.ownership;
   if (out.funding === 'unknown' && loser.funding !== 'unknown') out.funding = loser.funding;
+  if ((!out.policies || out.policies.checkedAt == null) && loser.policies && loser.policies.checkedAt != null) {
+    out.policies = loser.policies;
+  } else if (!out.policies && loser.policies) {
+    out.policies = loser.policies;
+  }
   const suffix = [winner.source, loser.source].join('+');
   const base = out.cmsId && out.hifldId ? 'cms+hifld' : out.cmsId ? 'cms' : 'hifld';
   out.source = base + (suffix.includes('wikidata') ? '+wikidata' : '') + (suffix.includes('web') ? '+web' : '');
@@ -69,6 +74,33 @@ export function dedupe(records) {
   return { records: [...byKey.values()].flat(), idCollisions, keyCollisions };
 }
 
+export function computePolicyCoverage(records) {
+  let checked = 0;
+  let withFap = 0;
+  let withCharityCare = 0;
+  let withUninsuredDiscount = 0;
+  let missingAll = 0;
+  let linkErrors = 0;
+  for (const r of records) {
+    const p = r.policies;
+    if (!p || p.checkedAt == null) continue;
+    checked++;
+    const hasFap = p.fap && p.fap.status !== 'not_found';
+    const hasCharity = p.charityCare && p.charityCare.status !== 'not_found';
+    const hasDiscount = p.uninsuredDiscount && p.uninsuredDiscount.status !== 'not_found';
+    if (hasFap) withFap++;
+    if (hasCharity) withCharityCare++;
+    if (hasDiscount) withUninsuredDiscount++;
+    if (!hasFap && !hasCharity && !hasDiscount) missingAll++;
+    for (const k of ['fap', 'charityCare', 'uninsuredDiscount']) {
+      if (p[k] && typeof p[k].consecutiveFailures === 'number' && p[k].consecutiveFailures >= 2) {
+        linkErrors++;
+      }
+    }
+  }
+  return { checked, withFap, withCharityCare, withUninsuredDiscount, missingAll, linkErrors };
+}
+
 export function buildMeta(records, generatedAt = new Date().toISOString()) {
   const s = computeStats(records);
   return {
@@ -78,6 +110,7 @@ export function buildMeta(records, generatedAt = new Date().toISOString()) {
     withWebsite: s.withWebsite,
     byOwnership: s.byOwnership,
     byFunding: s.byFunding,
+    policyCoverage: computePolicyCoverage(records),
     sources: SOURCES,
   };
 }
@@ -175,6 +208,8 @@ function main() {
     console.log(`  ownership: ${Object.entries(meta.byOwnership).map(([k, v]) => `${k}=${v}`).join(', ')}`);
     console.log(`  funding: ${Object.entries(meta.byFunding).map(([k, v]) => `${k}=${v}`).join(', ')}`);
     console.log(`  website coverage: ${meta.withWebsite}/${meta.total} (${pct}%)`);
+    const pc = meta.policyCoverage;
+    console.log(`  policy coverage: checked=${pc.checked}, withFap=${pc.withFap}, withCharityCare=${pc.withCharityCare}, withUninsuredDiscount=${pc.withUninsuredDiscount}, missingAll=${pc.missingAll}, linkErrors=${pc.linkErrors}`);
     console.log(`  wrote ${join(opts.outDir, 'hospitals.json')} and ${join(opts.outDir, 'meta.json')}`);
   } catch (err) {
     console.error(`✗ ${err.message}`);

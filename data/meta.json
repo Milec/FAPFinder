@@ -1,18 +1,26 @@
 {
-  "generatedAt": "2026-12-15T23:12:32.150Z",
-  "total": 4704,
+  "generatedAt": "2026-12-16T01:51:05.684Z",
+  "total": 4504,
   "statesCovered": 56,
-  "withWebsite": 4639,
+  "withWebsite": 4476,
   "byOwnership": {
-    "community": 4442,
-    "federal": 198,
+    "community": 4440,
+    "federal": 0,
     "state": 64,
     "unknown": 0
   },
   "byFunding": {
-    "non-profit": 3913,
+    "non-profit": 3713,
     "profit": 791,
     "unknown": 0
+  },
+  "policyCoverage": {
+    "checked": 4491,
+    "withFap": 1973,
+    "withCharityCare": 1200,
+    "withUninsuredDiscount": 1735,
+    "missingAll": 2490,
+    "linkErrors": 0
   },
   "sources": [
     "CMS Hospital General Information",

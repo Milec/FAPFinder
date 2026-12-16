@@ -7,8 +7,16 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import * as logic from '../assets/directory-logic.js';
-import { validateRecord, validateRecords, isValidHttpUrl } from '../scripts/validate-data.mjs';
-import { dedupe, mergeShards, buildMeta } from '../scripts/merge-shards.mjs';
+import {
+  validateRecord,
+  validateRecords,
+  validatePolicyFiles,
+  checkPoliciesDirSize,
+  isValidHttpUrl,
+  sha256Buffer,
+} from '../scripts/validate-data.mjs';
+import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
+import { classifyPolicyCandidate, savePdfWithArchive } from '../scripts/crawl-policies.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -101,12 +109,182 @@ describe('directory-logic', () => {
   });
 
   test('query params round-trip and sanitize', () => {
-    const f = { q: 'va medical', state: 'NY', ownership: 'federal', funding: 'non-profit', website: 'missing' };
+    const f = { ...logic.DEFAULT_FILTERS, q: 'va medical', state: 'NY', ownership: 'federal', funding: 'non-profit', website: 'missing', policy: 'has_fap' };
     const qs = logic.buildQueryString(f);
     assert.deepEqual(logic.parseQueryParams(qs), f);
     assert.equal(logic.buildQueryString(logic.DEFAULT_FILTERS), '');
-    assert.deepEqual(logic.parseQueryParams('?state=zzz1&ownership=evil&website=bogus&funding=profit'), { ...logic.DEFAULT_FILTERS, funding: 'profit' });
+    assert.deepEqual(logic.parseQueryParams('?state=zzz1&ownership=evil&website=bogus&policy=invalid&funding=profit'), { ...logic.DEFAULT_FILTERS, funding: 'profit' });
     assert.equal(logic.parseQueryParams('?state=ca').state, 'CA');
+    for (const mode of logic.POLICY_VALUES) {
+      const round = logic.parseQueryParams(logic.buildQueryString({ policy: mode }));
+      assert.equal(round.policy, mode, `policy=${mode} round-trip`);
+    }
+  });
+
+  test('policy filters, date outdated checks, sorting, and coverage stats', () => {
+    const refDate = new Date('2026-12-16T00:00:00.000Z');
+    const base = records.slice(0, 6);
+    const dataset = [
+      // 0: unchecked (no policies property)
+      { ...base[0] },
+      // 1: unchecked (checkedAt: null)
+      { ...base[1], policies: samplePolicies(base[1].id, { checkedAt: null }) },
+      // 2: checked, recent FAP found + combined charity + standalone discount found (recent)
+      {
+        ...base[2],
+        policies: samplePolicies(base[2].id, {
+          fap: { status: 'found', sourceUrl: 'https://a.org/fap.pdf', localPath: `policies/${base[2].id}/fap.pdf`, lastUpdated: '2026-01-15', dateSource: 'document_text' },
+          charityCare: { status: 'combined_in_fap', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'found', sourceUrl: 'https://a.org/disc.pdf', localPath: `policies/${base[2].id}/discount.pdf`, lastUpdated: '2025-06', dateSource: 'filename' },
+        }),
+      },
+      // 3: checked, html_only FAP undated + combined discount
+      {
+        ...base[3],
+        policies: samplePolicies(base[3].id, {
+          fap: { status: 'html_only', sourceUrl: 'https://b.org/fap', localPath: null, lastUpdated: null, dateSource: 'none' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'combined_in_fap', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        }),
+      },
+      // 4: checked, pls_only FAP outdated (2023) + html_only standalone discount
+      {
+        ...base[4],
+        policies: samplePolicies(base[4].id, {
+          fap: { status: 'pls_only', sourceUrl: 'https://c.org/pls.pdf', localPath: `policies/${base[4].id}/fap.pdf`, lastUpdated: '2023', dateSource: 'file_metadata_only' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'html_only', sourceUrl: 'https://c.org/discount', localPath: null, lastUpdated: '2025-11-01', dateSource: 'document_text' },
+        }),
+      },
+      // 5: checked, missing all
+      {
+        ...base[5],
+        policies: samplePolicies(base[5].id, {
+          fap: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        }),
+      },
+    ];
+
+    const ids = (policy) => logic.filterRecords(dataset, { policy }, null, refDate).map((r) => r.id);
+    assert.equal(ids('all').length, 6);
+    assert.deepEqual(ids('checked'), [base[2].id, base[3].id, base[4].id, base[5].id]);
+    assert.deepEqual(ids('has_fap'), [base[2].id, base[3].id, base[4].id]);
+    assert.deepEqual(ids('missing_fap'), [base[5].id]);
+    assert.deepEqual(ids('has_discount'), [base[2].id, base[4].id]);
+    assert.deepEqual(ids('undated_outdated'), [base[3].id, base[4].id]);
+
+    assert.equal(logic.isPolicyDateOutdated('2023-05-01', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2024-11', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2023', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2025-01-01', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated('2025-06', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated('2026', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated(null, refDate), false);
+
+    // Sort by policies puts unchecked last regardless of direction
+    for (const dir of ['asc', 'desc']) {
+      const sorted = logic.sortRecords(dataset, 'policies', dir);
+      assert.equal(logic.isPolicyChecked(sorted[4]), false, `unchecked last (${dir})`);
+      assert.equal(logic.isPolicyChecked(sorted[5]), false, `unchecked last (${dir})`);
+    }
+    assert.equal(logic.sortRecords(dataset, 'policies', 'asc')[0].id, base[2].id);
+
+    // Policy coverage stats
+    assert.deepEqual(logic.computeStats(dataset).policyCoverage, {
+      checked: 4,
+      withFap: 3,
+      withCharityCare: 1,
+      withUninsuredDiscount: 3,
+      missingAll: 1,
+      linkErrors: 0,
+    });
+  });
+
+  test('link_errors filter, policy=link_errors query round-trip, linkErrors stat, and archive versions', () => {
+    assert.ok(logic.POLICY_FILTER_VALUES.includes('link_errors'));
+    assert.deepEqual(logic.POLICY_FILTER_VALUES, logic.POLICY_VALUES);
+    assert.equal(logic.buildQueryString({ policy: 'link_errors' }), '?policy=link_errors');
+    assert.deepEqual(logic.parseQueryParams('?policy=link_errors'), { ...logic.DEFAULT_FILTERS, policy: 'link_errors' });
+
+    const base = records.slice(0, 6);
+    const dataset = [
+      // 0: no policies field
+      { ...base[0] },
+      // 1: unchecked
+      { ...base[1], policies: samplePolicies(base[1].id, { checkedAt: null }) },
+      // 2: checked, entries missing consecutiveFailures / archive fields
+      {
+        ...base[2],
+        policies: {
+          checkedAt: '2026-12-16T00:00:00.000Z',
+          billingHubUrl: null,
+          systemLevelPolicy: false,
+          fap: { status: 'found', sourceUrl: 'https://a.org/fap.pdf', localPath: `policies/${base[2].id}/fap.pdf`, lastUpdated: '2026-01-01', dateSource: 'document_text' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        },
+      },
+      // 3: checked, consecutiveFailures = 1 (below threshold)
+      {
+        ...base[3],
+        policies: samplePolicies(base[3].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://b.org/fap.pdf', localPath: `policies/${base[3].id}/fap.pdf`, httpStatus: 500, consecutiveFailures: 1 }),
+        }),
+      },
+      // 4: checked, fap consecutiveFailures = 2 (1 link error)
+      {
+        ...base[4],
+        policies: samplePolicies(base[4].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://c.org/fap.pdf', localPath: `policies/${base[4].id}/fap.pdf`, httpStatus: 404, consecutiveFailures: 2 }),
+        }),
+      },
+      // 5: checked, charityCare consecutiveFailures = 3 & uninsuredDiscount consecutiveFailures = 2 (2 link errors)
+      {
+        ...base[5],
+        policies: samplePolicies(base[5].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://d.org/fap.pdf', localPath: `policies/${base[5].id}/fap.pdf`, httpStatus: 200, consecutiveFailures: 0 }),
+          charityCare: makePolicyEntry({ status: 'html_only', sourceUrl: 'https://d.org/charity', httpStatus: 503, consecutiveFailures: 3 }),
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found', sourceUrl: 'https://d.org/discount', httpStatus: null, consecutiveFailures: 2 }),
+        }),
+      },
+    ];
+
+    assert.deepEqual(
+      logic.filterRecords(dataset, { policy: 'link_errors' }).map((r) => r.id),
+      [base[4].id, base[5].id],
+    );
+    assert.equal(logic.computePolicyCoverage(dataset).linkErrors, 3);
+    assert.equal(logic.computeStats(dataset).policyCoverage.linkErrors, 3);
+
+    // Archive versions helper
+    assert.deepEqual(logic.getPolicyVersions(null), []);
+    assert.deepEqual(logic.getPolicyVersions({ localPath: null, archive: [] }), []);
+    const single = logic.getPolicyVersions({ localPath: 'policies/cms-1/fap.pdf', lastUpdated: '2026-01-01', dateSource: 'document_text' });
+    assert.equal(single.length, 1);
+    assert.equal(single[0].isCurrent, true);
+    assert.equal(single[0].localPath, 'policies/cms-1/fap.pdf');
+
+    const withArch = logic.getPolicyVersions({
+      localPath: 'policies/cms-1/fap.pdf',
+      lastUpdated: '2026-06-01',
+      dateSource: 'document_text',
+      archive: [
+        { localPath: 'policies/cms-1/archive/2024-01-01_fap.pdf', lastUpdated: '2024-01-01', archivedAt: '2025-01-02T00:00:00.000Z' },
+        { localPath: '', lastUpdated: '2023-01-01', archivedAt: '2024-01-02T00:00:00.000Z' },
+        { localPath: 'policies/cms-1/archive/2025-07-01_fap.pdf', lastUpdated: '2025-07-01', archivedAt: '2026-06-02T00:00:00.000Z' },
+      ],
+    });
+    assert.equal(withArch.length, 3);
+    assert.deepEqual(
+      withArch.map((v) => [v.isCurrent, v.localPath]),
+      [
+        [true, 'policies/cms-1/fap.pdf'],
+        [false, 'policies/cms-1/archive/2025-07-01_fap.pdf'],
+        [false, 'policies/cms-1/archive/2024-01-01_fap.pdf'],
+      ],
+    );
   });
 
   test('isNonS10Ccn excludes LTCH, Rehab, Childrens, and Psych CCN ranges', () => {
@@ -221,10 +399,11 @@ describe('merge-shards', () => {
       const metaRaw = readFileSync(join(out, 'meta.json'), 'utf8');
       assert.ok(metaRaw.includes('\n  "total"'), 'pretty');
       const meta = JSON.parse(metaRaw);
-      assert.deepEqual(Object.keys(meta), ['generatedAt', 'total', 'statesCovered', 'withWebsite', 'byOwnership', 'byFunding', 'sources']);
+      assert.deepEqual(Object.keys(meta), ['generatedAt', 'total', 'statesCovered', 'withWebsite', 'byOwnership', 'byFunding', 'policyCoverage', 'sources']);
       assert.equal(meta.total, 7);
       assert.equal(meta.statesCovered, 5);
       assert.equal(meta.withWebsite, 5);
+      assert.deepEqual(meta.policyCoverage, { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 });
       assert.ok(!Number.isNaN(Date.parse(meta.generatedAt)));
       assert.deepEqual(meta, { ...buildMeta(data, meta.generatedAt) });
       assert.equal(res.inputCount, 9);
@@ -257,6 +436,377 @@ describe('merge-shards', () => {
       assert.equal(run('validate-data.mjs', [join(out, 'hospitals.json')]).status, 0);
     } finally {
       rmSync(out, { recursive: true, force: true });
+    }
+  });
+});
+
+const SAMPLE_SHA = 'a'.repeat(64);
+const ARCHIVE_SHA = 'b'.repeat(64);
+
+function makePolicyEntry(overrides = {}) {
+  return {
+    status: 'not_found',
+    sourceUrl: null,
+    localPath: null,
+    lastUpdated: null,
+    dateSource: 'none',
+    sha256: null,
+    etag: null,
+    httpStatus: null,
+    consecutiveFailures: 0,
+    archive: [],
+    ...overrides,
+  };
+}
+
+function samplePolicies(id, overrides = {}) {
+  return {
+    checkedAt: '2026-12-16T00:00:00.000Z',
+    billingHubUrl: 'https://example.org/billing',
+    systemLevelPolicy: false,
+    fap: makePolicyEntry({
+      status: 'found',
+      sourceUrl: 'https://example.org/fap.pdf',
+      localPath: `policies/${id}/fap.pdf`,
+      lastUpdated: '2025-07-01',
+      dateSource: 'document_text',
+      sha256: SAMPLE_SHA,
+      etag: '"abc123"',
+      httpStatus: 200,
+    }),
+    charityCare: makePolicyEntry({ status: 'combined_in_fap' }),
+    uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
+    ...overrides,
+  };
+}
+
+describe('policies schema, PDF files, and coverage', () => {
+  test('accepts valid policies object (including archive) and rejects invalid enums/fields', () => {
+    const base = good();
+    const okRec = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: makePolicyEntry({
+          status: 'found',
+          sourceUrl: 'https://example.org/fap.pdf',
+          localPath: `policies/${base.id}/fap.pdf`,
+          lastUpdated: '2026-01-01',
+          dateSource: 'document_text',
+          sha256: SAMPLE_SHA,
+          etag: '"v2"',
+          httpStatus: 200,
+          consecutiveFailures: 0,
+          archive: [
+            {
+              localPath: `policies/${base.id}/archive/2025-07-01_fap.pdf`,
+              sha256: ARCHIVE_SHA,
+              lastUpdated: '2025-07-01',
+              archivedAt: '2026-01-02T00:00:00.000Z',
+            },
+          ],
+        }),
+      }),
+    };
+    assert.deepEqual(validateRecord(okRec), []);
+
+    const badStatus = {
+      ...base,
+      policies: samplePolicies(base.id, { fap: makePolicyEntry({ status: 'combined_in_fap' }) }),
+    };
+    assert.ok(validateRecord(badStatus).some((e) => e.includes('policies.fap.status')));
+
+    const badDateSource = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: makePolicyEntry({
+          status: 'found',
+          sourceUrl: 'https://example.org/f.pdf',
+          localPath: `policies/${base.id}/fap.pdf`,
+          sha256: SAMPLE_SHA,
+          lastUpdated: null,
+          dateSource: 'document_text',
+        }),
+      }),
+    };
+    assert.ok(validateRecord(badDateSource).some((e) => e.includes('policies.fap.dateSource')));
+
+    const badLocalPath = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: makePolicyEntry({
+          status: 'html_only',
+          sourceUrl: 'https://example.org/fap',
+          localPath: `policies/${base.id}/fap.pdf`,
+          sha256: SAMPLE_SHA,
+          lastUpdated: '2025',
+          dateSource: 'document_text',
+        }),
+      }),
+    };
+    assert.ok(validateRecord(badLocalPath).some((e) => e.includes('policies.fap.localPath')));
+
+    const badCombined = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        charityCare: makePolicyEntry({ status: 'combined_in_fap', sourceUrl: 'https://example.org/c' }),
+      }),
+    };
+    assert.ok(validateRecord(badCombined).some((e) => e.includes('policies.charityCare.sourceUrl')));
+
+    const badFailures = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        uninsuredDiscount: makePolicyEntry({ consecutiveFailures: -1 }),
+      }),
+    };
+    assert.ok(validateRecord(badFailures).some((e) => e.includes('policies.uninsuredDiscount.consecutiveFailures')));
+
+    const badArchive = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: makePolicyEntry({
+          status: 'found',
+          sourceUrl: 'https://example.org/fap.pdf',
+          localPath: `policies/${base.id}/fap.pdf`,
+          sha256: SAMPLE_SHA,
+          archive: [{ localPath: `policies/${base.id}/wrong.pdf`, sha256: 'not-hex', lastUpdated: '2025', archivedAt: 'bad' }],
+        }),
+      }),
+    };
+    const archErrs = validateRecord(badArchive);
+    assert.ok(archErrs.some((e) => e.includes('archive[0].localPath')));
+    assert.ok(archErrs.some((e) => e.includes('archive[0].sha256')));
+    assert.ok(archErrs.some((e) => e.includes('archive[0].archivedAt')));
+  });
+
+  test('validatePolicyFiles checks existence, > 1 KB size, %PDF- magic bytes, and sha256 for active and archived PDFs', () => {
+    const dir = tmp();
+    try {
+      const id = good().id;
+      const pdfDir = join(dir, 'policies', id);
+      const archDir = join(pdfDir, 'archive');
+      mkdirSync(archDir, { recursive: true });
+      const validPdf = Buffer.concat([Buffer.from('%PDF-1.7\n'), Buffer.alloc(1200, 0x20)]);
+      const archPdf = Buffer.concat([Buffer.from('%PDF-1.5\n'), Buffer.alloc(1200, 0x21)]);
+      const validSha = sha256Buffer(validPdf);
+      const archSha = sha256Buffer(archPdf);
+      writeFileSync(join(pdfDir, 'fap.pdf'), validPdf);
+      writeFileSync(join(archDir, '2025-07-01_fap.pdf'), archPdf);
+      const rec = {
+        ...good(),
+        policies: samplePolicies(id, {
+          fap: makePolicyEntry({
+            status: 'found',
+            sourceUrl: 'https://example.org/fap.pdf',
+            localPath: `policies/${id}/fap.pdf`,
+            lastUpdated: '2026-01-01',
+            dateSource: 'document_text',
+            sha256: validSha,
+            httpStatus: 200,
+            archive: [
+              {
+                localPath: `policies/${id}/archive/2025-07-01_fap.pdf`,
+                sha256: archSha,
+                lastUpdated: '2025-07-01',
+                archivedAt: '2026-01-02T00:00:00.000Z',
+              },
+            ],
+          }),
+        }),
+      };
+      assert.deepEqual(validatePolicyFiles([rec], { rootDir: dir }), { ok: true, errors: [], checkedFiles: 2 });
+
+      // SHA-256 mismatch on active PDF
+      const badShaRec = structuredClone(rec);
+      badShaRec.policies.fap.sha256 = '0'.repeat(64);
+      const shaRes = validatePolicyFiles([badShaRec], { rootDir: dir });
+      assert.equal(shaRes.ok, false);
+      assert.match(shaRes.errors[0].message, /sha256 mismatch/);
+
+      // SHA-256 mismatch on archived PDF
+      const badArchShaRec = structuredClone(rec);
+      badArchShaRec.policies.fap.archive[0].sha256 = 'f'.repeat(64);
+      const archShaRes = validatePolicyFiles([badArchShaRec], { rootDir: dir });
+      assert.equal(archShaRes.ok, false);
+      assert.match(archShaRes.errors[0].message, /archive\[0\]\.localPath.*sha256 mismatch/);
+
+      // Too small (<= 1 KB)
+      writeFileSync(join(pdfDir, 'fap.pdf'), Buffer.from('%PDF-1.4\nsmall'));
+      const smallRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(smallRes.ok, false);
+      assert.match(smallRes.errors[0].message, /too small/);
+
+      // HTML disguised as PDF
+      writeFileSync(join(pdfDir, 'fap.pdf'), Buffer.from('<!DOCTYPE html><html><body>403 Forbidden' + ' '.repeat(1200) + '</body></html>'));
+      const htmlRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(htmlRes.ok, false);
+      assert.match(htmlRes.errors[0].message, /%PDF-/);
+
+      // Missing file
+      rmSync(join(pdfDir, 'fap.pdf'));
+      const missingRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(missingRes.ok, false);
+      assert.match(missingRes.errors[0].message, /does not exist/);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('checkPoliciesDirSize warns when exceeding threshold', () => {
+    const dir = tmp();
+    try {
+      const polDir = join(dir, 'policies', 'cms-010001');
+      mkdirSync(polDir, { recursive: true });
+      writeFileSync(join(polDir, 'fap.pdf'), Buffer.alloc(2048, 0x41));
+      const okSize = checkPoliciesDirSize(join(dir, 'policies'), { warnBytes: 10000 });
+      assert.equal(okSize.totalBytes, 2048);
+      assert.equal(okSize.warning, null);
+      const warnSize = checkPoliciesDirSize(join(dir, 'policies'), { warnBytes: 1024 });
+      assert.ok(warnSize.warning && warnSize.warning.includes('exceeds'));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('mergeShards preserves policies (including archive/monitoring) and computes policyCoverage + linkErrors', () => {
+    const inp = tmp();
+    const out = join(inp, 'out');
+    try {
+      mkdirSync(join(inp, 'shards'));
+      const r1 = {
+        ...load('east')[1],
+        policies: samplePolicies(load('east')[1].id, {
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found', httpStatus: 404, consecutiveFailures: 2 }),
+        }),
+      };
+      const r2 = {
+        ...load('east')[0],
+        policies: samplePolicies(load('east')[0].id, {
+          fap: makePolicyEntry({ status: 'not_found', httpStatus: 503, consecutiveFailures: 3 }),
+          charityCare: makePolicyEntry({ status: 'not_found' }),
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
+        }),
+      };
+      const r3 = { ...load('west')[0] }; // unchecked
+      writeFileSync(join(inp, 'shards', 'east.json'), JSON.stringify([r1, r2]));
+      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3]));
+      const res = mergeShards({ inputDir: join(inp, 'shards'), outDir: out, log: () => {} });
+      const merged = JSON.parse(readFileSync(join(out, 'hospitals.json'), 'utf8'));
+      const mergedR1 = merged.find((x) => x.id === r1.id);
+      assert.deepEqual(mergedR1.policies, r1.policies);
+      assert.deepEqual(res.meta.policyCoverage, {
+        checked: 2,
+        withFap: 1,
+        withCharityCare: 1,
+        withUninsuredDiscount: 0,
+        missingAll: 1,
+        linkErrors: 2,
+      });
+      assert.deepEqual(computePolicyCoverage(merged), res.meta.policyCoverage);
+    } finally {
+      rmSync(inp, { recursive: true, force: true });
+    }
+  });
+
+  test('repo data/hospitals.json policy files, policies/ directory, and federal/IHS exclusion are valid', () => {
+    const data = JSON.parse(readFileSync(join(ROOT, 'data', 'hospitals.json'), 'utf8'));
+    assert.equal(
+      data.filter((r) => logic.isFederalMilitaryOrIhs(r)).length,
+      0,
+      'data/hospitals.json must exclude Federal / Military / VA / IHS facilities',
+    );
+    const fileRes = validatePolicyFiles(data, { rootDir: ROOT });
+    assert.equal(fileRes.ok, true, fileRes.errors.map((e) => e.message).join('\n'));
+    const sizeInfo = checkPoliciesDirSize(join(ROOT, 'policies'));
+    assert.equal(sizeInfo.exists, true, 'policies/ directory must exist');
+    if (sizeInfo.warning) console.warn(`⚠ ${sizeInfo.warning}`);
+  });
+
+  test('isFederalMilitaryOrIhs identifies Federal/VA/Military/IHS while keeping community memorials', () => {
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'federal', type: 'Acute Care', cmsId: '010001', name: 'Test', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Military / VA', cmsId: '010001', name: 'Test', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '01001F', name: 'VA Center', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '030074', name: 'Sells Hospital', website: 'http://www.ihs.gov/Tucson/' }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '010001', name: 'Naval Hospital', website: 'https://camp.navy.mil/' }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'state', type: 'Critical Access', cmsId: '121300', name: 'Kauai Veterans Memorial Hospital', website: 'https://www.kvmh.hhsc.org/' }), false);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Critical Access', cmsId: '161318', name: 'Veterans Memorial Hospital', website: 'https://www.vmhospital.com/' }), false);
+  });
+
+  test('content-addressed policies/sha256/<sha256>.pdf validation, deduplication, and archiving', () => {
+    const dir = tmp();
+    try {
+      const pdfV1 = Buffer.concat([Buffer.from('%PDF-1.7\nv1'), Buffer.alloc(1200, 0x31)]);
+      const pdfV2 = Buffer.concat([Buffer.from('%PDF-1.7\nv2'), Buffer.alloc(1200, 0x32)]);
+      const sha1 = sha256Buffer(pdfV1);
+      const sha2 = sha256Buffer(pdfV2);
+
+      // Two hospitals saving identical PDF share one content-addressed blob
+      const s1 = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010001', slug: 'fap', pdfBuf: pdfV1, prevEntry: null, nowIso: '2026-12-16T00:00:00.000Z' });
+      const s2 = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010002', slug: 'fap', pdfBuf: pdfV1, prevEntry: null, nowIso: '2026-12-16T00:00:00.000Z' });
+      assert.equal(s1.localPath, `policies/sha256/${sha1}.pdf`);
+      assert.equal(s2.localPath, s1.localPath);
+      assert.equal(s1.sha256, sha1);
+
+      // Updating hospital 1 to v2 archives v1 content-addressed path and writes v2
+      const prevEntry = { localPath: s1.localPath, sha256: s1.sha256, lastUpdated: '2025-01-01', archive: [] };
+      const s1Updated = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010001', slug: 'fap', pdfBuf: pdfV2, prevEntry, nowIso: '2026-12-16T01:00:00.000Z' });
+      assert.equal(s1Updated.localPath, `policies/sha256/${sha2}.pdf`);
+      assert.equal(s1Updated.archive.length, 1);
+      assert.equal(s1Updated.archive[0].localPath, `policies/sha256/${sha1}.pdf`);
+      assert.equal(s1Updated.archive[0].sha256, sha1);
+
+      const rec = {
+        ...good(),
+        policies: samplePolicies(good().id, {
+          fap: makePolicyEntry({
+            status: 'found',
+            sourceUrl: 'https://example.org/fap.pdf',
+            localPath: s1Updated.localPath,
+            lastUpdated: '2026-01-01',
+            dateSource: 'document_text',
+            sha256: sha2,
+            httpStatus: 200,
+            archive: s1Updated.archive,
+          }),
+        }),
+      };
+      assert.deepEqual(validateRecord(rec), []);
+      assert.deepEqual(validatePolicyFiles([rec], { rootDir: dir }), { ok: true, errors: [], checkedFiles: 2 });
+
+      // Reject mismatched sha256 filename vs entry.sha256
+      const badPathRec = structuredClone(rec);
+      badPathRec.policies.fap.localPath = `policies/sha256/${sha1}.pdf`;
+      assert.ok(validateRecord(badPathRec).some((e) => e.includes('does not match sha256')));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('crawl-policies EXCLUDED_DOC_RE and NON_ENGLISH_RE reject camelCase, provider lists, and AGB sheets', () => {
+    const rejected = [
+      { url: 'https://example.org/docs/BurmeseFinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/SpanishFinancialAssistancePolicy.pdf', text: 'Financial Assistance Policy' },
+      { url: 'https://example.org/docs/Providers-Not-Covered.pdf', text: 'Financial Assistance Providers' },
+      { url: 'https://example.org/docs/_Provider-List_2026.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/provider-exclusion-list.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/CoveredProviders.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/agb-english.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/amt-gen-billed-2026.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/FinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+    ];
+    for (const item of rejected) {
+      assert.equal(classifyPolicyCandidate(item), null, `expected rejected: ${item.url}`);
+    }
+
+    const accepted = [
+      { url: 'https://example.org/docs/FinancialAssistancePolicy.pdf', text: 'Financial Assistance Policy', kind: 'fap' },
+      { url: 'https://example.org/docs/fap-2026.pdf', text: 'Financial Assistance Policy', kind: 'fap' },
+      { url: 'https://example.org/docs/charity-care-policy.pdf', text: 'Charity Care Policy', kind: 'charityCare' },
+      { url: 'https://example.org/docs/uninsured-discount-policy.pdf', text: 'Uninsured Discount Policy', kind: 'uninsuredDiscount' },
+    ];
+    for (const item of accepted) {
+      const res = classifyPolicyCandidate(item);
+      assert.ok(res && res.kind === item.kind, `expected ${item.kind} for ${item.url}, got ${JSON.stringify(res)}`);
     }
   });
 });
