@@ -6,6 +6,8 @@ import {
   computeStats,
   debounce,
   filterRecords,
+  getPolicyVersions,
+  hasPolicyLinkError,
   hostnameOf,
   isPolicyChecked,
   paginate,
@@ -37,6 +39,8 @@ const els = {
   modal: $('#pdf-modal'),
   modalTitle: $('#pdf-modal-title'),
   modalSubtitle: $('#pdf-modal-subtitle'),
+  modalVersionWrap: $('#pdf-modal-version-wrap'),
+  modalVersion: $('#pdf-modal-version'),
   modalOpen: $('#pdf-modal-open'),
   modalSource: $('#pdf-modal-source'),
   modalClose: $('#pdf-modal-close'),
@@ -54,6 +58,7 @@ const state = {
 };
 
 let lastModalTrigger = null;
+let activeModalState = null;
 
 /* ---------- PDF preview modal ---------- */
 
@@ -63,23 +68,65 @@ function toLocalPdfHref(localPath) {
   return `./${localPath}`;
 }
 
-function openPdfModal({ hospitalName, policyTypeLabel, lastUpdated, dateSource, localPath, sourceUrl }, triggerEl = null) {
+function formatArchiveDate(iso) {
+  if (!iso || typeof iso !== 'string') return '';
+  const ymd = /^(\d{4}-\d{2}-\d{2})/.exec(iso.trim());
+  if (ymd) return ymd[1];
+  const d = new Date(iso);
+  return Number.isNaN(d.valueOf()) ? '' : d.toISOString().slice(0, 10);
+}
+
+function formatVersionOptionLabel(version, index) {
+  if (version.isCurrent) {
+    return version.lastUpdated ? `Current (${version.lastUpdated})` : 'Current (Undated)';
+  }
+  const archDate = formatArchiveDate(version.archivedAt);
+  if (archDate && version.lastUpdated && version.lastUpdated !== archDate) {
+    return `Archived ${archDate} (${version.lastUpdated})`;
+  }
+  if (archDate) return `Archived ${archDate}`;
+  if (version.lastUpdated) return `Archived (${version.lastUpdated})`;
+  return `Archived #${index}`;
+}
+
+function applyModalVersion(policyTypeLabel, version, hasArchive) {
+  const pdfHref = toLocalPdfHref(version.localPath);
+  if (version.isCurrent) {
+    const dateText = version.lastUpdated
+      ? version.dateSource === 'file_metadata_only'
+        ? `Updated ${version.lastUpdated}* (file metadata only)`
+        : `Updated ${version.lastUpdated}`
+      : 'Undated';
+    els.modalSubtitle.textContent = hasArchive
+      ? `${policyTypeLabel} · Current · ${dateText}`
+      : `${policyTypeLabel} · ${dateText}`;
+    els.modalSubtitle.title =
+      version.dateSource === 'file_metadata_only'
+        ? 'Date inferred from PDF/file metadata rather than document text'
+        : '';
+  } else {
+    const archDate = formatArchiveDate(version.archivedAt);
+    const archLabel = archDate ? `Archived ${archDate}` : 'Archived snapshot';
+    const dateText = version.lastUpdated ? `Updated ${version.lastUpdated}` : 'Undated';
+    els.modalSubtitle.textContent = `${policyTypeLabel} · ${archLabel} · ${dateText}`;
+    els.modalSubtitle.title = version.archivedAt ? `Archived at ${version.archivedAt}` : '';
+  }
+  els.modalOpen.href = pdfHref;
+  els.modalFrame.src = pdfHref;
+}
+
+function openPdfModal(
+  { hospitalName, policyTypeLabel, lastUpdated, dateSource, localPath, sourceUrl, archive = [] },
+  triggerEl = null,
+) {
   if (!localPath || !els.modal) return;
-  const pdfHref = toLocalPdfHref(localPath);
+  const versions = getPolicyVersions({ localPath, lastUpdated, dateSource, archive });
+  if (!versions.length) return;
+  const hasArchive = versions.length > 1;
   lastModalTrigger = triggerEl || document.activeElement;
+  activeModalState = { policyTypeLabel, versions, hasArchive };
 
   els.modalTitle.textContent = hospitalName;
-  const dateText = lastUpdated
-    ? dateSource === 'file_metadata_only'
-      ? `Updated ${lastUpdated}* (file metadata only)`
-      : `Updated ${lastUpdated}`
-    : 'Undated';
-  els.modalSubtitle.textContent = `${policyTypeLabel} · ${dateText}`;
-  els.modalSubtitle.title = dateSource === 'file_metadata_only'
-    ? 'Date inferred from PDF/file metadata rather than document text'
-    : '';
-
-  els.modalOpen.href = pdfHref;
   if (sourceUrl) {
     els.modalSource.href = sourceUrl;
     els.modalSource.hidden = false;
@@ -88,7 +135,19 @@ function openPdfModal({ hospitalName, policyTypeLabel, lastUpdated, dateSource, 
     els.modalSource.hidden = true;
   }
 
-  els.modalFrame.src = pdfHref;
+  if (els.modalVersionWrap && els.modalVersion) {
+    if (hasArchive) {
+      const opts = versions.map((v, i) => el('option', { value: String(i) }, formatVersionOptionLabel(v, i)));
+      els.modalVersion.replaceChildren(...opts);
+      els.modalVersion.value = '0';
+      els.modalVersionWrap.hidden = false;
+    } else {
+      els.modalVersion.replaceChildren();
+      els.modalVersionWrap.hidden = true;
+    }
+  }
+
+  applyModalVersion(policyTypeLabel, versions[0], hasArchive);
   els.modal.hidden = false;
   document.body.classList.add('modal-open');
   els.modalClose.focus();
@@ -99,6 +158,11 @@ function closePdfModal() {
   els.modal.hidden = true;
   document.body.classList.remove('modal-open');
   els.modalFrame.src = 'about:blank';
+  activeModalState = null;
+  if (els.modalVersionWrap && els.modalVersion) {
+    els.modalVersion.replaceChildren();
+    els.modalVersionWrap.hidden = true;
+  }
   if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
     lastModalTrigger.focus();
   }
@@ -145,6 +209,19 @@ function renderPolicyDate(entry) {
   return el('span', { class: 'pol-date' }, entry.lastUpdated);
 }
 
+function renderLinkErrorBadge(entry) {
+  if (!hasPolicyLinkError(entry)) return null;
+  const failures = entry.consecutiveFailures;
+  const statusInfo = entry.httpStatus != null ? `HTTP ${entry.httpStatus}` : 'request failed';
+  const tip = `Source link error: ${statusInfo} (${failures} consecutive failures)`;
+  return el(
+    'span',
+    { class: 'pol-link-error', title: tip, 'aria-label': tip },
+    el('span', { class: 'pol-link-error-icon', 'aria-hidden': 'true' }, '⚠'),
+    ' Link error',
+  );
+}
+
 function renderPolicyItem(record, key, shortLabel) {
   const entry = record.policies?.[key] || { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' };
   const status = entry.status || 'not_found';
@@ -162,6 +239,7 @@ function renderPolicyItem(record, key, shortLabel) {
           dateSource: entry.dateSource,
           localPath: entry.localPath,
           sourceUrl: entry.sourceUrl,
+          archive: Array.isArray(entry.archive) ? entry.archive : [],
         },
         previewBtn,
       );
@@ -184,6 +262,8 @@ function renderPolicyItem(record, key, shortLabel) {
       ),
     );
   }
+  const linkErrBadge = renderLinkErrorBadge(entry);
+  if (linkErrBadge) actions.push(linkErrBadge);
 
   return el(
     'li',
@@ -270,13 +350,19 @@ function renderKPIs(stats, metaPolicyCoverage = null) {
 
   const cov = metaPolicyCoverage && typeof metaPolicyCoverage === 'object'
     ? metaPolicyCoverage
-    : stats.policyCoverage || { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0 };
+    : stats.policyCoverage || { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 };
   const checked = Number(cov.checked) || 0;
+  const linkErrors = cov.linkErrors != null ? Number(cov.linkErrors) || 0 : Number(stats.policyCoverage?.linkErrors) || 0;
   set('policy-checked', fmt.format(checked));
   set('policy-fap', formatCoverageKPI(cov.withFap, checked));
   set('policy-charity', formatCoverageKPI(cov.withCharityCare, checked));
   set('policy-discount', formatCoverageKPI(cov.withUninsuredDiscount, checked));
   set('policy-missing', formatCoverageKPI(cov.missingAll, checked));
+  const linkErrEl = document.querySelector('[data-kpi="policy-link-errors"]');
+  if (linkErrEl) {
+    linkErrEl.textContent = fmt.format(linkErrors);
+    linkErrEl.classList.toggle('kpi-has-errors', linkErrors > 0);
+  }
 }
 
 function populateStateSelect() {
@@ -364,6 +450,14 @@ for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
 
 if (els.modal) {
   els.modalClose.addEventListener('click', closePdfModal);
+  if (els.modalVersion) {
+    els.modalVersion.addEventListener('change', () => {
+      if (!activeModalState) return;
+      const idx = Number(els.modalVersion.value);
+      const selected = activeModalState.versions[idx];
+      if (selected) applyModalVersion(activeModalState.policyTypeLabel, selected, activeModalState.hasArchive);
+    });
+  }
   els.modal.addEventListener('click', (e) => {
     if (e.target === els.modal) closePdfModal();
   });

@@ -197,7 +197,93 @@ describe('directory-logic', () => {
       withCharityCare: 1,
       withUninsuredDiscount: 3,
       missingAll: 1,
+      linkErrors: 0,
     });
+  });
+
+  test('link_errors filter, policy=link_errors query round-trip, linkErrors stat, and archive versions', () => {
+    assert.ok(logic.POLICY_FILTER_VALUES.includes('link_errors'));
+    assert.deepEqual(logic.POLICY_FILTER_VALUES, logic.POLICY_VALUES);
+    assert.equal(logic.buildQueryString({ policy: 'link_errors' }), '?policy=link_errors');
+    assert.deepEqual(logic.parseQueryParams('?policy=link_errors'), { ...logic.DEFAULT_FILTERS, policy: 'link_errors' });
+
+    const base = records.slice(0, 6);
+    const dataset = [
+      // 0: no policies field
+      { ...base[0] },
+      // 1: unchecked
+      { ...base[1], policies: samplePolicies(base[1].id, { checkedAt: null }) },
+      // 2: checked, entries missing consecutiveFailures / archive fields
+      {
+        ...base[2],
+        policies: {
+          checkedAt: '2026-12-16T00:00:00.000Z',
+          billingHubUrl: null,
+          systemLevelPolicy: false,
+          fap: { status: 'found', sourceUrl: 'https://a.org/fap.pdf', localPath: `policies/${base[2].id}/fap.pdf`, lastUpdated: '2026-01-01', dateSource: 'document_text' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        },
+      },
+      // 3: checked, consecutiveFailures = 1 (below threshold)
+      {
+        ...base[3],
+        policies: samplePolicies(base[3].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://b.org/fap.pdf', localPath: `policies/${base[3].id}/fap.pdf`, httpStatus: 500, consecutiveFailures: 1 }),
+        }),
+      },
+      // 4: checked, fap consecutiveFailures = 2 (1 link error)
+      {
+        ...base[4],
+        policies: samplePolicies(base[4].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://c.org/fap.pdf', localPath: `policies/${base[4].id}/fap.pdf`, httpStatus: 404, consecutiveFailures: 2 }),
+        }),
+      },
+      // 5: checked, charityCare consecutiveFailures = 3 & uninsuredDiscount consecutiveFailures = 2 (2 link errors)
+      {
+        ...base[5],
+        policies: samplePolicies(base[5].id, {
+          fap: makePolicyEntry({ status: 'found', sourceUrl: 'https://d.org/fap.pdf', localPath: `policies/${base[5].id}/fap.pdf`, httpStatus: 200, consecutiveFailures: 0 }),
+          charityCare: makePolicyEntry({ status: 'html_only', sourceUrl: 'https://d.org/charity', httpStatus: 503, consecutiveFailures: 3 }),
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found', sourceUrl: 'https://d.org/discount', httpStatus: null, consecutiveFailures: 2 }),
+        }),
+      },
+    ];
+
+    assert.deepEqual(
+      logic.filterRecords(dataset, { policy: 'link_errors' }).map((r) => r.id),
+      [base[4].id, base[5].id],
+    );
+    assert.equal(logic.computePolicyCoverage(dataset).linkErrors, 3);
+    assert.equal(logic.computeStats(dataset).policyCoverage.linkErrors, 3);
+
+    // Archive versions helper
+    assert.deepEqual(logic.getPolicyVersions(null), []);
+    assert.deepEqual(logic.getPolicyVersions({ localPath: null, archive: [] }), []);
+    const single = logic.getPolicyVersions({ localPath: 'policies/cms-1/fap.pdf', lastUpdated: '2026-01-01', dateSource: 'document_text' });
+    assert.equal(single.length, 1);
+    assert.equal(single[0].isCurrent, true);
+    assert.equal(single[0].localPath, 'policies/cms-1/fap.pdf');
+
+    const withArch = logic.getPolicyVersions({
+      localPath: 'policies/cms-1/fap.pdf',
+      lastUpdated: '2026-06-01',
+      dateSource: 'document_text',
+      archive: [
+        { localPath: 'policies/cms-1/archive/2024-01-01_fap.pdf', lastUpdated: '2024-01-01', archivedAt: '2025-01-02T00:00:00.000Z' },
+        { localPath: '', lastUpdated: '2023-01-01', archivedAt: '2024-01-02T00:00:00.000Z' },
+        { localPath: 'policies/cms-1/archive/2025-07-01_fap.pdf', lastUpdated: '2025-07-01', archivedAt: '2026-06-02T00:00:00.000Z' },
+      ],
+    });
+    assert.equal(withArch.length, 3);
+    assert.deepEqual(
+      withArch.map((v) => [v.isCurrent, v.localPath]),
+      [
+        [true, 'policies/cms-1/fap.pdf'],
+        [false, 'policies/cms-1/archive/2025-07-01_fap.pdf'],
+        [false, 'policies/cms-1/archive/2024-01-01_fap.pdf'],
+      ],
+    );
   });
 
   test('isNonS10Ccn excludes LTCH, Rehab, Childrens, and Psych CCN ranges', () => {

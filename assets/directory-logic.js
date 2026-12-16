@@ -4,7 +4,8 @@
 export const OWNERSHIP_VALUES = ['community', 'federal', 'state'];
 export const FUNDING_VALUES = ['non-profit', 'profit'];
 export const WEBSITE_VALUES = ['all', 'has', 'missing'];
-export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated'];
+export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated', 'link_errors'];
+export const POLICY_FILTER_VALUES = POLICY_VALUES;
 export const PAGE_SIZES = [50, 100, 250];
 export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'website', 'policies'];
 
@@ -41,6 +42,52 @@ const FAP_SORT_RANK = { found: '1', html_only: '2', pls_only: '3', not_found: '4
 /** Return true when a hospital record has completed a policy audit. */
 export function isPolicyChecked(record) {
   return Boolean(record?.policies && typeof record.policies === 'object' && record.policies.checkedAt != null && record.policies.checkedAt !== '');
+}
+
+/** Return true when a policy entry has reached the link-error threshold (consecutiveFailures >= 2). */
+export function hasPolicyLinkError(entry) {
+  return Boolean(
+    entry &&
+      typeof entry === 'object' &&
+      typeof entry.consecutiveFailures === 'number' &&
+      Number.isFinite(entry.consecutiveFailures) &&
+      entry.consecutiveFailures >= 2,
+  );
+}
+
+/**
+ * Build an ordered list of PDF versions for the preview modal:
+ * active current PDF first, followed by archived snapshots (newest archivedAt first).
+ */
+export function getPolicyVersions(entry) {
+  if (!entry || typeof entry !== 'object' || !entry.localPath) return [];
+  const current = {
+    isCurrent: true,
+    localPath: entry.localPath,
+    lastUpdated: entry.lastUpdated ?? null,
+    dateSource: entry.dateSource || 'none',
+    archivedAt: null,
+  };
+  const rawArchive = Array.isArray(entry.archive) ? entry.archive : [];
+  const archived = rawArchive
+    .map((item, idx) => ({ item, idx }))
+    .filter(({ item }) => item && typeof item === 'object' && typeof item.localPath === 'string' && item.localPath.trim() !== '')
+    .sort((a, b) => {
+      const ta = a.item.archivedAt ? Date.parse(a.item.archivedAt) : NaN;
+      const tb = b.item.archivedAt ? Date.parse(b.item.archivedAt) : NaN;
+      if (!Number.isNaN(ta) && !Number.isNaN(tb) && ta !== tb) return tb - ta;
+      if (!Number.isNaN(tb) && Number.isNaN(ta)) return 1;
+      if (!Number.isNaN(ta) && Number.isNaN(tb)) return -1;
+      return b.idx - a.idx;
+    })
+    .map(({ item }) => ({
+      isCurrent: false,
+      localPath: item.localPath,
+      lastUpdated: item.lastUpdated ?? null,
+      dateSource: 'none',
+      archivedAt: item.archivedAt ?? null,
+    }));
+  return [current, ...archived];
 }
 
 /**
@@ -96,6 +143,10 @@ export function matchesPolicyFilter(record, policyFilter, referenceDate = new Da
         return !entry.lastUpdated || isPolicyDateOutdated(entry.lastUpdated, referenceDate);
       });
     }
+    case 'link_errors': {
+      const entries = [pol.fap, pol.charityCare, pol.uninsuredDiscount];
+      return entries.some(hasPolicyLinkError);
+    }
     default:
       return true;
   }
@@ -103,7 +154,7 @@ export function matchesPolicyFilter(record, policyFilter, referenceDate = new Da
 
 /** Compute policyCoverage summary counts matching SCHEMA.md rules. */
 export function computePolicyCoverage(records) {
-  const cov = { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0 };
+  const cov = { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 };
   for (const r of records) {
     if (!isPolicyChecked(r)) continue;
     cov.checked++;
@@ -114,6 +165,9 @@ export function computePolicyCoverage(records) {
     if (charity === 'found' || charity === 'combined_in_fap' || charity === 'html_only') cov.withCharityCare++;
     if (discount === 'found' || discount === 'combined_in_fap' || discount === 'html_only') cov.withUninsuredDiscount++;
     if (fap === 'not_found' && charity === 'not_found' && discount === 'not_found') cov.missingAll++;
+    for (const entry of [r.policies.fap, r.policies.charityCare, r.policies.uninsuredDiscount]) {
+      if (hasPolicyLinkError(entry)) cov.linkErrors++;
+    }
   }
   return cov;
 }
