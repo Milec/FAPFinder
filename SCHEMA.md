@@ -154,7 +154,7 @@ When a previously downloaded active PDF changes its `sha256` hash on a subsequen
 
 Source: CMS **Hospital Enrollments** (CCN → enrollment, enrolling organization) and **Hospital All Owners** (enrollment → organizational owners) from data.cms.gov, joined on `cmsId`.
 
-1. Candidate parents for a hospital = its enrolling organization plus every organizational owner with a 5%+ direct (role 34) or indirect (role 35) ownership interest.
+1. Candidate parents for a hospital = its enrolling organization plus every organizational owner with a 5%+ direct (role 34) or indirect (role 35) ownership interest **that holds the largest reported ownership percentage within its role** (direct owners are compared with direct owners, indirect with indirect). A 5% minority investor in a joint venture is therefore never the system.
 2. The candidate that controls the most directory hospitals (CCNs in `data/shards/*.json`) is the top-level parent; ties prefer indirect owners, then direct owners, then the enrolling organization.
 3. The parent's name is its most frequent CMS legal name, title-cased, or a reviewed brand alias from `SYSTEM_ALIASES` when the legal name differs from the brand (e.g. `IHC HEALTH SERVICES` → `Intermountain Health`). Aliased legal entities sharing a brand count as one system.
 4. A parent becomes a `system` only when 2+ directory hospitals resolve to it; otherwise `system` and `systemId` are `null` (independent).

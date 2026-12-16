@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
 import { compareCanonical, isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
 import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
-import { isValidHttpUrl, sha256Buffer, validateRecord } from './validate-data.mjs';
+import { htmlPolicyUrlProblem, isValidHttpUrl, sha256Buffer, validateRecord } from './validate-data.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const MAX_HTML_BYTES = 1.5 * 1024 * 1024;
@@ -761,7 +761,20 @@ export function scoreBillingHubLink({ url, text }) {
   return score;
 }
 
-export function classifyPolicyCandidate({ url, text }) {
+/** True when a fetched page is itself a financial-assistance / charity-care page (by URL or <title>/<h1>). */
+export function isAssistancePage(pageUrl, html = '') {
+  const head = String(html).slice(0, 200000);
+  const title = (head.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '') + ' ' + (head.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '');
+  const hay = `${decodeURIComponentSafe(pageUrl || '')} ${title}`;
+  return /financial[\s_-]*assist|charity[\s_-]*care|financial[\s_-]*aid|patient[\s_-]*financial[\s_-]*assist/i.test(hay);
+}
+
+// A branded program PDF ("Allina Health Partners Care Program system-wide policy") on a financial-assistance
+// page: the link names a policy/program but none of the standard FAP words. Privacy/terms/forms excluded.
+const BRANDED_POLICY_RE = /\b(policy|policies|program)\b/i;
+const BRANDED_POLICY_EXCLUDE_RE = /privacy|cookie|terms[\s_-]*(?:of|and)|website|accessib|non[\s_-]*discriminat|visitor|form\b|flier|flyer|statement[\s_-]*of[\s_-]*support|medicaid|insurance[\s_-]*(?:card|plan)|refund|estimate/i;
+
+export function classifyPolicyCandidate({ url, text, onAssistancePage = false }) {
   const decoded = `${text} ${decodeURIComponentSafe(url)}`;
   const hay = `${decoded} ${expandForMatch(decoded)}`;
   if (NON_ENGLISH_RE.test(hay)) return null;
@@ -779,7 +792,14 @@ export function classifyPolicyCandidate({ url, text }) {
   const hasCharity = /\bcharity[\s_-]*care\b|\bindigent[\s_-]*care\b|\bfree[\s_-]*care\b/i.test(hay);
   const hasDiscount = /\b(uninsured|self[\s_-]*pay|selfpay|prompt[\s_-]*pay|cash[\s_-]*pay)\b.*\b(discount|policy|pricing|program)\b|\b(discount[\s_-]*policy|uninsured[\s_-]*policy|self[\s_-]*pay[\s_-]*policy)\b/i.test(hay);
 
-  if (!hasFap && !hasCharity && !hasDiscount) return null;
+  if (!hasFap && !hasCharity && !hasDiscount) {
+    // Branded FAPs: only PDFs, only from a financial-assistance page; the strict post-download content gate
+    // (501(r)/FPL/AGB signals, zero junk) still decides whether it is really a FAP.
+    if (onAssistancePage && isPdf && BRANDED_POLICY_RE.test(hay) && !BRANDED_POLICY_EXCLUDE_RE.test(hay) && !isPls) {
+      return { kind: 'fap', url, text, isPdf, isPls, score: 50 + 10 };
+    }
+    return null;
+  }
 
   let kind = 'fap';
   let score = isPdf ? 50 : 10;
@@ -1320,8 +1340,9 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
   const collectFromPage = (pageRes) => {
     if (!pageRes || !pageRes.ok || !pageRes.text) return [];
     const links = extractLinks(pageRes.text, pageRes.url);
+    const onAssistancePage = isAssistancePage(pageRes.url, pageRes.text);
     for (const lk of links) {
-      const c = classifyPolicyCandidate(lk);
+      const c = classifyPolicyCandidate({ ...lk, onAssistancePage });
       if (c) allCandidates.push(c);
     }
     return links;
@@ -1572,7 +1593,7 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
           policyText: pdfText,
         };
       }
-      if (res.ok && res.text) {
+      if (res.ok && res.text && !htmlPolicyUrlProblem(res.url)) {
         const txt = htmlToText(res.text);
         if (isSubstantivePolicyHtml(txt, kind)) {
           const { lastUpdated, dateSource } = extractPolicyDate({
@@ -1600,7 +1621,13 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
     }
 
     // For FAP only: check if billingHubUrl itself is a substantive HTML policy
-    if (kind === 'fap' && billingHubRes && billingHubRes.ok && isSubstantivePolicyHtml(billingHubHtmlText, 'fap')) {
+    if (
+      kind === 'fap' &&
+      billingHubRes &&
+      billingHubRes.ok &&
+      !htmlPolicyUrlProblem(billingHubRes.url) && // e.g. a price-transparency or Rx page picked as the "hub"
+      isSubstantivePolicyHtml(billingHubHtmlText, 'fap')
+    ) {
       const { lastUpdated, dateSource } = extractPolicyDate({
         text: billingHubHtmlText,
         url: billingHubRes.url,
@@ -1792,6 +1819,7 @@ function parseArgs(argv) {
     else if (flag === '--only-429') opts.only429 = true;
     else if (flag === '--host-delay') opts.hostDelayMs = Math.max(0, Number(val()) || 0);
     else if (flag === '--stats-out') opts.statsOut = val();
+    else if (flag === '--ids') opts.ids = new Set(String(val() || '').split(',').map((x) => x.trim()).filter(Boolean));
     else if (flag === '-h' || flag === '--help') opts.help = true;
     else throw new Error(`Unknown argument: ${a}`);
   }
@@ -1801,7 +1829,7 @@ function parseArgs(argv) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help || !['east', 'central', 'west'].includes(opts.shard)) {
-    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--host-delay ms] [--stats-out path]');
+    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--host-delay ms] [--stats-out path] [--ids id1,id2 (re-crawl these records whatever their status)]');
     process.exit(opts.help ? 0 : 2);
   }
   if (opts.only429) {
@@ -1820,6 +1848,10 @@ async function main() {
   for (let i = 0; i < records.length; i++) {
     const r = records[i];
     if (!r.website || isFederalMilitaryOrIhs(r)) continue;
+    if (opts.ids) {
+      if (opts.ids.has(r.id)) candidates.push({ idx: i, prio: targetPriority(r) });
+      continue;
+    }
     if (opts.only429) {
       if (r.policies?.accessNotes === 'rate_limit_429' && r.policies?.fap?.status === 'not_found') {
         candidates.push({ idx: i, prio: targetPriority(r) });

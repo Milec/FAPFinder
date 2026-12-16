@@ -2726,8 +2726,8 @@
         "archive": []
       }
     },
-    "system": "Tenet Healthcare Corporation",
-    "systemId": "0547178105"
+    "system": "CommonSpirit Health",
+    "systemId": "2062320559"
   },
   {
     "id": "cms-030088",
@@ -3139,8 +3139,8 @@
         "archive": []
       }
     },
-    "system": "CHS Community Health Systems",
-    "systemId": "9830006600"
+    "system": "Community Health Systems",
+    "systemId": "2567379332"
   },
   {
     "id": "cms-031304",
@@ -5751,8 +5751,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-051330",
@@ -5869,8 +5869,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050854",
@@ -8524,8 +8524,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050537",
@@ -10294,8 +10294,8 @@
         "archive": []
       }
     },
-    "system": "Dk Ldoi IV Aggregate Holdco",
-    "systemId": "2769721810"
+    "system": "Avanti Hospitals",
+    "systemId": "4587842364"
   },
   {
     "id": "cms-050239",
@@ -10589,7 +10589,7 @@
         "archive": []
       }
     },
-    "system": "Catholic Healthcare West II",
+    "system": "CommonSpirit Health",
     "systemId": "2062320559"
   },
   {
@@ -11238,8 +11238,8 @@
         "archive": []
       }
     },
-    "system": "Dk Ldoi IV Aggregate Holdco",
-    "systemId": "2769721810"
+    "system": "Avanti Hospitals",
+    "systemId": "4587842364"
   },
   {
     "id": "cms-050534",
@@ -12890,8 +12890,8 @@
         "archive": []
       }
     },
-    "system": "Cedars Sinai Hospice",
-    "systemId": "0446169114"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-050641",
@@ -12949,8 +12949,8 @@
         "archive": []
       }
     },
-    "system": "Dk Ldoi IV Aggregate Holdco",
-    "systemId": "2769721810"
+    "system": "Avanti Hospitals",
+    "systemId": "4587842364"
   },
   {
     "id": "cms-050063",
@@ -14719,8 +14719,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050736",
@@ -14778,8 +14778,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050765",
@@ -15486,8 +15486,8 @@
         "archive": []
       }
     },
-    "system": "Dk Ldoi IV Aggregate Holdco",
-    "systemId": "2769721810"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-050131",
@@ -17744,8 +17744,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050022",
@@ -18570,7 +18570,7 @@
         "archive": []
       }
     },
-    "system": "Catholic Healthcare West II",
+    "system": "CommonSpirit Health",
     "systemId": "2062320559"
   },
   {
@@ -19573,8 +19573,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-050380",
@@ -20753,8 +20753,8 @@
         "archive": []
       }
     },
-    "system": null,
-    "systemId": null
+    "system": "Providence",
+    "systemId": "4688849201"
   },
   {
     "id": "cms-050112",
@@ -21343,8 +21343,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-050352",
@@ -21638,8 +21638,8 @@
         "archive": []
       }
     },
-    "system": "Kaiser Permanente",
-    "systemId": "6800707456"
+    "system": "CommonSpirit Health",
+    "systemId": "2062320559"
   },
   {
     "id": "cms-050684",
@@ -21933,8 +21933,8 @@
         "archive": []
       }
     },
-    "system": "Cedars Sinai Hospice",
-    "systemId": "0446169114"
+    "system": "Providence",
+    "systemId": "4688849201"
   },
   {
     "id": "cms-051301",
@@ -23762,8 +23762,8 @@
         "archive": []
       }
     },
-    "system": "AHMC",
-    "systemId": "0941262224"
+    "system": "AHMC Healthcare",
+    "systemId": "5496717779"
   },
   {
     "id": "cms-051310",
@@ -31389,8 +31389,8 @@
         "archive": []
       }
     },
-    "system": "Intermountain Health",
-    "systemId": "1850209420"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-131310",
@@ -32157,7 +32157,7 @@
       }
     },
     "system": "Ardent Health",
-    "systemId": "1052627296"
+    "systemId": "5799969283"
   },
   {
     "id": "cms-130066",
@@ -32468,14 +32468,14 @@
     "hifldId": "461",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:32.447Z",
+      "checkedAt": "2026-12-16T07:19:11.156Z",
       "billingHubUrl": "https://www.steelemh.org/your-visit/financial-assistance-application-sliding-fee-scale",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.steelemh.org/your-visit/financial-assistance-application-sliding-fee-scale",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
@@ -36699,8 +36699,8 @@
         "archive": []
       }
     },
-    "system": "CHS Community Health Systems",
-    "systemId": "9830006600"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-321304",
@@ -36876,8 +36876,8 @@
         "archive": []
       }
     },
-    "system": "Goldentree Distressed Onshore Master Fund III",
-    "systemId": "5698194207"
+    "system": "Quincy Health",
+    "systemId": "8527484328"
   },
   {
     "id": "cms-320011",
@@ -38604,20 +38604,20 @@
     "hifldId": "4294",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:09.904Z",
+      "checkedAt": "2026-12-16T07:19:11.176Z",
       "billingHubUrl": "https://cdn.prod.website-files.com/5fab990abefbf956e610de45/602ba17185dfc93e7b5c6c4b_WBRH-Financial-Assistance--Application-Form%209_1_2020.doc",
       "systemLevelPolicy": true,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "playwright",
+      "accessNotes": "js_rendered",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://cdn.prod.website-files.com/5fab990abefbf956e610de45/602ba17185dfc93e7b5c6c4b_WBRH-Financial-Assistance--Application-Form%209_1_2020.doc",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
-        "lastUpdated": "2020-09-01",
-        "dateSource": "document_text",
+        "lastUpdated": null,
+        "dateSource": "none",
         "sha256": null,
-        "etag": "\"c2170f912e2dd1e6927870bdc5fd28af\"",
-        "httpStatus": 200,
+        "etag": null,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -39944,7 +39944,7 @@
         "archive": []
       }
     },
-    "system": "Catholic Healthcare West II",
+    "system": "CommonSpirit Health",
     "systemId": "2062320559"
   },
   {
@@ -40610,20 +40610,20 @@
     "hifldId": "758",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:21.388Z",
+      "checkedAt": "2026-12-16T07:19:11.178Z",
       "billingHubUrl": "https://rwanadarko.com/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://rwanadarko.com/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -41436,21 +41436,21 @@
     "hifldId": "780",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:19:01.189Z",
+      "checkedAt": "2026-12-16T07:19:11.178Z",
       "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
+        "httpStatus": 403,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -41731,21 +41731,21 @@
     "hifldId": "739",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:19:01.189Z",
+      "checkedAt": "2026-12-16T07:19:11.179Z",
       "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
+        "httpStatus": 403,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -42262,20 +42262,20 @@
     "hifldId": "746",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:25.309Z",
+      "checkedAt": "2026-12-16T07:19:11.526Z",
       "billingHubUrl": "https://rwfairfax.com/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://rwfairfax.com/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
-        "lastUpdated": "2026-12-16",
-        "dateSource": "file_metadata_only",
+        "lastUpdated": null,
+        "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -42616,21 +42616,21 @@
     "hifldId": "792",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:19:01.189Z",
+      "checkedAt": "2026-12-16T07:19:11.550Z",
       "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
+        "httpStatus": 403,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -44015,8 +44015,8 @@
         "archive": []
       }
     },
-    "system": "Emerus Intermediate Holdings",
-    "systemId": "4981913431"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-370106",
@@ -44133,8 +44133,8 @@
         "archive": []
       }
     },
-    "system": "Integris Ambulatory Care Corporation",
-    "systemId": "4284546490"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-370222",
@@ -44192,8 +44192,8 @@
         "archive": []
       }
     },
-    "system": "Integris Ambulatory Care Corporation",
-    "systemId": "4284546490"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-370013",
@@ -45936,20 +45936,20 @@
     "hifldId": "706",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:34.450Z",
+      "checkedAt": "2026-12-16T07:19:11.645Z",
       "billingHubUrl": "https://rwstroud.com/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://rwstroud.com/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -46408,21 +46408,21 @@
     "hifldId": "764",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:19:01.189Z",
+      "checkedAt": "2026-12-16T07:19:13.986Z",
       "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
+        "httpStatus": 403,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -46467,21 +46467,21 @@
     "hifldId": "765",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:19:01.189Z",
+      "checkedAt": "2026-12-16T07:19:14.089Z",
       "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
+        "httpStatus": 403,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -50698,8 +50698,8 @@
         "archive": []
       }
     },
-    "system": "Sp Holdco I",
-    "systemId": "1052533478"
+    "system": "Methodist Health System",
+    "systemId": "5294646451"
   },
   {
     "id": "cms-450828",
@@ -50875,8 +50875,8 @@
         "archive": []
       }
     },
-    "system": "Goldentree Distressed Onshore Master Fund III",
-    "systemId": "5698194207"
+    "system": "Quincy Health",
+    "systemId": "8527484328"
   },
   {
     "id": "cms-450231",
@@ -53766,8 +53766,8 @@
         "archive": []
       }
     },
-    "system": "Sp Holdco I",
-    "systemId": "1052533478"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-670131",
@@ -54356,7 +54356,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -55654,8 +55654,8 @@
         "archive": []
       }
     },
-    "system": "Tenet Healthcare Corporation",
-    "systemId": "0547178105"
+    "system": "United Surgical Partners International",
+    "systemId": "0244143584"
   },
   {
     "id": "cms-450021",
@@ -55890,7 +55890,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -55949,7 +55949,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -56792,20 +56792,20 @@
     "hifldId": "4851",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T06:41:00.753Z",
+      "checkedAt": "2026-12-16T07:19:11.177Z",
       "billingHubUrl": "https://pricetransparency.clearforkdigital.com/?facilityId=52",
       "systemLevelPolicy": true,
-      "fetchStrategy": "http",
-      "accessNotes": null,
+      "fetchStrategy": "waf_manual",
+      "accessNotes": "waf_403",
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://ych.us/patient-forms",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -59962,7 +59962,7 @@
       }
     },
     "system": "Ardent Health",
-    "systemId": "1052627296"
+    "systemId": "5799969283"
   },
   {
     "id": "cms-450855",
@@ -60551,8 +60551,8 @@
         "archive": []
       }
     },
-    "system": "Vhs San Antonio Partners",
-    "systemId": "1052220670"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-670102",
@@ -61613,8 +61613,8 @@
         "archive": []
       }
     },
-    "system": "Tenet Healthcare Corporation",
-    "systemId": "0547178105"
+    "system": "United Surgical Partners International",
+    "systemId": "0244143584"
   },
   {
     "id": "cms-450076",
@@ -64858,7 +64858,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -64917,8 +64917,8 @@
         "archive": []
       }
     },
-    "system": "AdventHealth",
-    "systemId": "5597676429"
+    "system": "Texas Health Resources",
+    "systemId": "1850202953"
   },
   {
     "id": "cms-670108",
@@ -65566,7 +65566,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -66982,8 +66982,8 @@
         "archive": []
       }
     },
-    "system": "Prism One Buyer",
-    "systemId": "0648761940"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-670106",
@@ -68221,7 +68221,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -68988,8 +68988,8 @@
         "archive": []
       }
     },
-    "system": "Vhs San Antonio Partners",
-    "systemId": "1052220670"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-450237",
@@ -70286,7 +70286,7 @@
         "archive": []
       }
     },
-    "system": "Methodist Hospital of Dallas",
+    "system": "Methodist Health System",
     "systemId": "5294646451"
   },
   {
@@ -70876,8 +70876,8 @@
         "archive": []
       }
     },
-    "system": "Tenet Healthcare Corporation",
-    "systemId": "0547178105"
+    "system": "Memorial Hermann Usp Surgery Centers IV Llp",
+    "systemId": "8921180084"
   },
   {
     "id": "cms-450236",
@@ -72764,8 +72764,8 @@
         "archive": []
       }
     },
-    "system": "Tenet Healthcare Corporation",
-    "systemId": "0547178105"
+    "system": "Memorial Hermann Usp Surgery Centers IV Llp",
+    "systemId": "8921180084"
   },
   {
     "id": "cms-451355",
@@ -75832,8 +75832,8 @@
         "archive": []
       }
     },
-    "system": "Goldentree Distressed Onshore Master Fund III",
-    "systemId": "5698194207"
+    "system": "Quincy Health",
+    "systemId": "8527484328"
   },
   {
     "id": "cms-460039",
@@ -81614,8 +81614,8 @@
         "archive": []
       }
     },
-    "system": "Goldentree Distressed Onshore Master Fund III",
-    "systemId": "5698194207"
+    "system": "Quincy Health",
+    "systemId": "8527484328"
   },
   {
     "id": "cms-530002",

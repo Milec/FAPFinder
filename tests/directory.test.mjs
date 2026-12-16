@@ -14,10 +14,12 @@ import {
   checkPoliciesDirSize,
   isValidHttpUrl,
   sha256Buffer,
+  htmlPolicyUrlProblem,
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
 import {
   classifyPolicyCandidate,
+  isAssistancePage,
   detectJsRendered,
   detectParkedDomain,
   detectWafBlock,
@@ -175,23 +177,39 @@ describe('directory-logic', () => {
       ['E5', '010005', '9000000005', 'SOLO COMMUNITY HOSPITAL'],
       ['E6', '01S005', '9000000005', 'SOLO COMMUNITY HOSPITAL'], // psych unit of the same hospital
       ['E7', '010007', '9000000007', 'LONE HOSPITAL'],
+      ['E8', '010008', '9000000008', 'JOINT VENTURE HOSPITAL'],
+      ['E9', '010009', '9000000009', 'BIG MINORITY OWNER HOSPITAL A'],
+      ['E10', '010010', '9000000010', 'BIG MINORITY OWNER HOSPITAL B'],
+      ['E11', '010011', '9000000011', 'BIG MINORITY OWNER HOSPITAL C'],
     ]));
     const owners = sys.parseCsv(csv([
-      ['ENROLLMENT ID', 'TYPE - OWNER', 'ROLE CODE - OWNER', 'ASSOCIATE ID - OWNER', 'ORGANIZATION NAME - OWNER'],
+      ['ENROLLMENT ID', 'TYPE - OWNER', 'ROLE CODE - OWNER', 'ASSOCIATE ID - OWNER', 'ORGANIZATION NAME - OWNER', 'PERCENTAGE OWNERSHIP'],
       ['E1', 'O', '34', '8000000001', 'REGIONAL HOLDCO LLC'],
       ['E1', 'O', '35', '8000000009', 'IHC HEALTH SERVICES, INC.'],
       ['E2', 'O', '35', '8000000009', 'IHC HEALTH SERVICES INC'],
       ['E2', 'O', '43', '8000000077', 'SOME MANAGEMENT CO'], // managerial control is not ownership
       ['E2', 'I', '35', '7000000000', ''], // individuals are ignored
       ['E7', 'O', '34', '8000000077', 'SOME MANAGEMENT CO'],
+      // JV: a 5% owner that owns many other hospitals must not outrank the 47.5% owners
+      ['E8', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '5.00'],
+      ['E8', 'O', '34', '8000000009', 'IHC HEALTH SERVICES INC', '47.50'],
+      ['E8', 'O', '34', '8000000066', 'OTHER PARTNER', '47.50'],
+      ['E9', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      ['E10', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      ['E11', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      // a 51% indirect parent is compared with indirect owners, not with the 100% direct subsidiary
+      ['E11', 'O', '35', '8000000099', 'TOP PARENT', '51.00'],
     ]));
-    const eligibleCcns = new Set(['010001', '010002', '010003', '010004', '010005', '010007']);
+    const eligibleCcns = new Set(['010001', '010002', '010003', '010004', '010005', '010007', '010008', '010009', '010010', '010011']);
     const idx = sys.buildSystemIndex(enrollments, owners, { eligibleCcns });
     assert.deepEqual(idx.get('010001'), { systemId: '8000000009', system: 'Intermountain Health' });
     assert.deepEqual(idx.get('010002'), { systemId: '8000000009', system: 'Intermountain Health' });
     assert.deepEqual(idx.get('010003'), { systemId: '9000000003', system: 'Kaiser Permanente' });
     assert.deepEqual(idx.get('010005'), { systemId: null, system: null }, 'own sub-unit CCN does not make a system');
     assert.deepEqual(idx.get('010007'), { systemId: null, system: null }, 'parent with a single directory hospital is not a system');
+    assert.deepEqual(idx.get('010008'), { systemId: '8000000009', system: 'Intermountain Health' }, '5% minority owner never wins');
+    assert.equal(idx.get('010009').system, 'Big Minority Health');
+    assert.equal(idx.get('010011').system, 'Big Minority Health', 'TOP PARENT controls only 1 hospital, so it is not a system');
 
     const recs = [{ cmsId: '010001' }, { cmsId: '010005' }, { cmsId: null }];
     assert.deepEqual(sys.applySystems(recs, idx), { matched: 2, withSystem: 1, independent: 1, noCcnMatch: 1 });
@@ -911,6 +929,43 @@ describe('policies schema, PDF files, and coverage', () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+
+  test('branded FAP PDFs are candidates only on financial-assistance pages (Allina "Partners Care")', () => {
+    const hub = 'https://www.allinahealth.org/patient-services/billing-insurance/financial-assistance';
+    assert.equal(isAssistancePage(hub, ''), true);
+    assert.equal(isAssistancePage('https://www.example.org/about', '<title>Financial Assistance | Example</title>'), true);
+    assert.equal(isAssistancePage('https://www.example.org/', '<title>Example Health</title>'), false);
+    const A = 'https://assets.allinahealth.org/asset/x/';
+    const branded = { url: A + 'Billing_Allina-Partners-Care_Policy.pdf', text: 'Read the Allina Health Partners Care Program system-wide policy' };
+    assert.equal(classifyPolicyCandidate(branded), null, 'without page context the link has no FAP words');
+    assert.equal(classifyPolicyCandidate({ ...branded, onAssistancePage: true })?.kind, 'fap');
+    for (const [file, text] of [
+      ['Allina-Partners-Care-Form.pdf', ''],
+      ['Billing_Statement-of-Support_Flier.pdf', 'Statement of Support'],
+      ['Privacy-Policy.pdf', 'Privacy policy'],
+      ['Billing-and-Collections-Policy.pdf', 'Billing and collections policy'],
+      ['Prescription-Assistance-Program.pdf', 'Prescription assistance program'],
+    ]) assert.equal(classifyPolicyCandidate({ url: A + file, text, onAssistancePage: true }), null, file);
+    assert.equal(classifyPolicyCandidate({ url: 'https://www.example.org/partners-care-program', text: 'Partners Care program', onAssistancePage: true }), null, 'HTML pages still need FAP words');
+  });
+
+  test('htmlPolicyUrlProblem / validateRecord reject html_only policies that are not policy pages', () => {
+    const rx = 'https://www.allinahealth.org/patient-services/billing-insurance/financial-assistance/prescription-assistance';
+    assert.equal(htmlPolicyUrlProblem(rx), 'prescription');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/price-transparency/'), 'price transparen');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/financial-assistance-application/'), 'application');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/patient-forms'), 'forms');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/wp-content/FA-Summary.doc'), 'office document');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/price-estimates-and-financial-assistance'), null, 'combined hub is allowed');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/billing-insurance-and-medical-records/pay-your-bill/financial-assistance'), null, 'only the last segment counts');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/financial-assistance'), null);
+    const entry = (sourceUrl) => ({ status: 'html_only', sourceUrl, localPath: null, lastUpdated: null, dateSource: 'none', sha256: null, etag: null, httpStatus: 200, consecutiveFailures: 0, archive: [] });
+    const none = { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none', sha256: null, etag: null, httpStatus: null, consecutiveFailures: 0, archive: [] };
+    const rec = (url) => ({ id: 'cms-240057', name: 'A', city: 'B', state: 'MN', ownership: 'community', funding: 'non-profit', website: null, type: 'Acute Care', zip: null, cmsId: '240057', hifldId: null, source: 'cms',
+      policies: { checkedAt: '2026-12-16T00:00:00.000Z', billingHubUrl: null, systemLevelPolicy: false, fetchStrategy: 'http', accessNotes: null, fap: entry(url), charityCare: none, uninsuredDiscount: none } });
+    assert.ok(validateRecord(rec(rx)).some((e) => e.includes('not a policy page')));
+    assert.ok(!validateRecord(rec('https://x.org/financial-assistance')).some((e) => e.includes('not a policy page')));
   });
 
   test('crawl-policies EXCLUDED_DOC_RE and NON_ENGLISH_RE reject camelCase, provider lists, and AGB sheets', () => {

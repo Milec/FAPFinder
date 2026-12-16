@@ -10,6 +10,7 @@ import {
   atomicWriteShard,
   checkCombinedInFap,
   classifyPolicyCandidate,
+  isAssistancePage,
   detectWafBlock,
   emptyEntry,
   extractPdfTextSample,
@@ -21,7 +22,7 @@ import {
   savePdfWithArchive,
   scoreBillingHubLink,
 } from './crawl-policies.mjs';
-import { isValidHttpUrl, validateRecord } from './validate-data.mjs';
+import { htmlPolicyUrlProblem, isValidHttpUrl, validateRecord } from './validate-data.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SHARDS = ['east', 'central', 'west'];
@@ -267,8 +268,9 @@ async function discoverWithPlaywright(record, { context, rootDir, timeoutMs }) {
       const c = classifyPolicyCandidate({ url: pUrl, text: sourceText || pUrl });
       if (c) allCandidates.push({ ...c, isPdf: true, score: c.score + 50 });
     }
+    const onAssistancePage = isAssistancePage(res.url, res.title ? `<title>${res.title}</title>` : '');
     for (const lk of res.links || []) {
-      const c = classifyPolicyCandidate(lk);
+      const c = classifyPolicyCandidate({ ...lk, onAssistancePage });
       if (c) allCandidates.push(c);
     }
   };
@@ -454,7 +456,7 @@ async function discoverWithPlaywright(record, { context, rootDir, timeoutMs }) {
 
         const r = await renderPageAndExtract(page, cand.url, { timeoutMs });
         if (r.waf && !hitWaf) hitWaf = r.waf;
-        if (r.ok && r.bodyText && isSubstantivePolicyHtml(r.bodyText, kind)) {
+        if (r.ok && r.bodyText && !htmlPolicyUrlProblem(r.url) && isSubstantivePolicyHtml(r.bodyText, kind)) {
           const { lastUpdated, dateSource } = extractPolicyDate({ text: r.bodyText, url: r.url });
           return {
             entry: emptyEntry({
@@ -475,7 +477,7 @@ async function discoverWithPlaywright(record, { context, rootDir, timeoutMs }) {
       }
 
       // Check rendered billingHubText itself for FAP
-      if (kind === 'fap' && billingHubUrl && isSubstantivePolicyHtml(billingHubText, 'fap')) {
+      if (kind === 'fap' && billingHubUrl && !htmlPolicyUrlProblem(billingHubUrl) && isSubstantivePolicyHtml(billingHubText, 'fap')) {
         const { lastUpdated, dateSource } = extractPolicyDate({ text: billingHubText, url: billingHubUrl });
         return {
           entry: emptyEntry({

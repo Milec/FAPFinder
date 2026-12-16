@@ -2179,7 +2179,7 @@
         "archive": []
       }
     },
-    "system": "Christiana Care Health Services",
+    "system": "ChristianaCare",
     "systemId": "9739097569"
   },
   {
@@ -14055,20 +14055,20 @@
     "hifldId": "1705",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T00:45:43.836Z",
+      "checkedAt": "2026-12-16T07:19:13.461Z",
       "billingHubUrl": "https://www.earlymc.com/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.earlymc.com/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -22964,20 +22964,20 @@
     "hifldId": "1805",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:11.692Z",
-      "billingHubUrl": "https://www.baystatehealth.org/patients-and-visitors/healthcare-prices-and-billing/hospital-standard-charges",
+      "checkedAt": "2026-12-16T07:19:11.141Z",
+      "billingHubUrl": "https://www.baystatehealth.org/patients-and-visitors/healthcare-prices-and-billing/making-payments",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.baystatehealth.org/patients-and-visitors/healthcare-prices-and-billing/hospital-standard-charges",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -25189,7 +25189,7 @@
         "archive": []
       }
     },
-    "system": "Christiana Care Health Services",
+    "system": "ChristianaCare",
     "systemId": "9739097569"
   },
   {
@@ -30677,7 +30677,7 @@
       }
     },
     "system": "Lifepoint Health",
-    "systemId": "4880725506"
+    "systemId": "4385818871"
   },
   {
     "id": "cms-340004",
@@ -30912,8 +30912,8 @@
         "archive": []
       }
     },
-    "system": "University of North Carolina Health Care System",
-    "systemId": "4486562139"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-341325",
@@ -32801,7 +32801,7 @@
       }
     },
     "system": "Lifepoint Health",
-    "systemId": "4880725506"
+    "systemId": "4385818871"
   },
   {
     "id": "cms-340021",
@@ -33803,8 +33803,8 @@
         "archive": []
       }
     },
-    "system": "Lifepoint Health",
-    "systemId": "4880725506"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-341304",
@@ -41490,24 +41490,12 @@
     "hifldId": "5529",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T00:49:39.718Z",
+      "checkedAt": "2026-12-16T07:19:11.160Z",
       "billingHubUrl": "https://www.nyp.org/hudsonvalley/patients-and-visitors/charges/hospital-price-transparency",
       "systemLevelPolicy": true,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.nyp.org/hudsonvalley/patients-and-visitors/charges/hospital-price-transparency",
-        "localPath": null,
-        "lastUpdated": "2026-12-09",
-        "dateSource": "file_metadata_only",
-        "sha256": null,
-        "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
-        "archive": []
-      },
-      "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
@@ -41516,6 +41504,18 @@
         "sha256": null,
         "etag": null,
         "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
+      },
+      "charityCare": {
+        "status": "html_only",
+        "sourceUrl": "https://www.nyp.org/pay-my-bill",
+        "localPath": null,
+        "lastUpdated": "2026-11-23",
+        "dateSource": "file_metadata_only",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -42198,20 +42198,20 @@
     "hifldId": "5504",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:38.395Z",
+      "checkedAt": "2026-12-16T07:19:11.161Z",
       "billingHubUrl": "https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency",
       "systemLevelPolicy": true,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
-        "lastUpdated": "2026-12-03",
-        "dateSource": "file_metadata_only",
+        "lastUpdated": null,
+        "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -44558,24 +44558,12 @@
     "hifldId": "5573",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T00:50:26.363Z",
+      "checkedAt": "2026-12-16T07:19:11.161Z",
       "billingHubUrl": "https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency",
       "systemLevelPolicy": true,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.nyp.org/patients-visitors/paying-for-care/hospital-price-transparency",
-        "localPath": null,
-        "lastUpdated": "2026-12-03",
-        "dateSource": "file_metadata_only",
-        "sha256": null,
-        "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 0,
-        "archive": []
-      },
-      "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
@@ -44584,6 +44572,18 @@
         "sha256": null,
         "etag": null,
         "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
+      },
+      "charityCare": {
+        "status": "html_only",
+        "sourceUrl": "https://www.nyp.org/pay-my-bill",
+        "localPath": null,
+        "lastUpdated": "2026-11-23",
+        "dateSource": "file_metadata_only",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -46505,19 +46505,19 @@
     "hifldId": "479",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T00:50:43.091Z",
-      "billingHubUrl": "https://www.adirondackhealth.org/price-transparency",
-      "systemLevelPolicy": false,
+      "checkedAt": "2026-12-16T07:19:11.162Z",
+      "billingHubUrl": "https://www.adirondackhealth.org/billing/financial-assistance-summary",
+      "systemLevelPolicy": true,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://www.adirondackhealth.org/price-transparency",
-        "localPath": null,
-        "lastUpdated": "2026-01-01",
-        "dateSource": "document_text",
-        "sha256": null,
-        "etag": null,
+        "status": "found",
+        "sourceUrl": "https://cdn.prod.website-files.com/5e2ae9f8cd88a7755386f262/672268eba8d299382ad145b1_PFS%20-%20Financial%20Assistance%20Policy%20Summary%20-%2010.20.24.pdf",
+        "localPath": "policies/sha256/9c157537701c96f4ef1d342894cecaa70e6bb272e5cb3099571771b64be7dfec.pdf",
+        "lastUpdated": "2024-10-29",
+        "dateSource": "file_metadata_only",
+        "sha256": "9c157537701c96f4ef1d342894cecaa70e6bb272e5cb3099571771b64be7dfec",
+        "etag": "\"a788b81f81c9ba691f7be14bd00d17d6\"",
         "httpStatus": 200,
         "consecutiveFailures": 0,
         "archive": []
@@ -48022,8 +48022,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-330304",
@@ -48157,20 +48157,20 @@
     "hifldId": "5583",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T00:51:04.271Z",
+      "checkedAt": "2026-12-16T07:19:11.163Z",
       "billingHubUrl": "https://saintjosephs.org/financial-information/price-transparency/",
       "systemLevelPolicy": false,
       "fetchStrategy": "http",
       "accessNotes": null,
       "fap": {
-        "status": "html_only",
-        "sourceUrl": "https://saintjosephs.org/financial-information/price-transparency/",
+        "status": "not_found",
+        "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -57344,8 +57344,8 @@
         "archive": []
       }
     },
-    "system": null,
-    "systemId": null
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390322",
@@ -57816,8 +57816,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Penn State Health",
+    "systemId": "8426002908"
   },
   {
     "id": "cms-390160",
@@ -58878,8 +58878,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Penn State Health",
+    "systemId": "8426002908"
   },
   {
     "id": "cms-390225",
@@ -59055,8 +59055,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390063",
@@ -59291,8 +59291,8 @@
         "archive": []
       }
     },
-    "system": "Emerus Intermediate Holdings",
-    "systemId": "4981913431"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390145",
@@ -59468,8 +59468,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390233",
@@ -59763,8 +59763,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Penn State Health",
+    "systemId": "8426002908"
   },
   {
     "id": "cms-390125",
@@ -60353,8 +60353,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Penn State Health",
+    "systemId": "8426002908"
   },
   {
     "id": "cms-390258",
@@ -63539,8 +63539,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Penn State Health",
+    "systemId": "8426002908"
   },
   {
     "id": "cms-391304",
@@ -63716,8 +63716,8 @@
         "archive": []
       }
     },
-    "system": "Jefferson Health",
-    "systemId": "0143268326"
+    "system": null,
+    "systemId": null
   },
   {
     "id": "cms-391315",
@@ -64129,8 +64129,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390211",
@@ -64837,8 +64837,8 @@
         "archive": []
       }
     },
-    "system": "Highmark Health",
-    "systemId": "3173761160"
+    "system": "Allegheny Health Network",
+    "systemId": "1355589342"
   },
   {
     "id": "cms-390323",
@@ -65250,8 +65250,8 @@
         "archive": []
       }
     },
-    "system": "Emerus Intermediate Holdings",
-    "systemId": "4981913431"
+    "system": "ChristianaCare",
+    "systemId": "9739097569"
   },
   {
     "id": "cms-390044",
@@ -74020,7 +74020,7 @@
       }
     },
     "system": "Lifepoint Health",
-    "systemId": "4880725506"
+    "systemId": "4385818871"
   },
   {
     "id": "cms-490130",
@@ -74078,8 +74078,8 @@
         "archive": []
       }
     },
-    "system": "UVA Health",
-    "systemId": "4789592718"
+    "system": "Riverside Health",
+    "systemId": "5294197356"
   },
   {
     "id": "cms-490127",
@@ -75199,8 +75199,8 @@
         "archive": []
       }
     },
-    "system": "UVA Health",
-    "systemId": "4789592718"
+    "system": "Riverside Health",
+    "systemId": "5294197356"
   },
   {
     "id": "cms-490046",
@@ -75376,8 +75376,8 @@
         "archive": []
       }
     },
-    "system": "UVA Health",
-    "systemId": "4789592718"
+    "system": "Riverside Health",
+    "systemId": "5294197356"
   },
   {
     "id": "cms-491302",
@@ -76379,8 +76379,8 @@
         "archive": []
       }
     },
-    "system": "UVA Health",
-    "systemId": "4789592718"
+    "system": "Riverside Health",
+    "systemId": "5294197356"
   },
   {
     "id": "cms-490013",
@@ -76910,8 +76910,8 @@
         "archive": []
       }
     },
-    "system": "Bon Secours Mercy Health",
-    "systemId": "4688619463"
+    "system": "Sentara Health",
+    "systemId": "9830095702"
   },
   {
     "id": "cms-490057",
@@ -77087,8 +77087,8 @@
         "archive": []
       }
     },
-    "system": "UVA Health",
-    "systemId": "4789592718"
+    "system": "Riverside Health",
+    "systemId": "5294197356"
   },
   {
     "id": "cms-490066",

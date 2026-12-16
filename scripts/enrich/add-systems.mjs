@@ -6,8 +6,9 @@
 //   - Hospital All Owners  : ENROLLMENT ID -> organizational owners (ASSOCIATE ID - OWNER + legal name, role)
 //
 // For each hospital the candidate parents are its enrolling organization plus every organizational owner
-// holding a 5%+ direct (role 34) or indirect (role 35) ownership interest. The candidate that controls the
-// most CCNs nationally is the top-level parent. It becomes the hospital's system only when it controls 2+
+// holding a 5%+ direct (role 34) or indirect (role 35) ownership interest — but only owners holding the
+// LARGEST reported ownership percentage within their role (so a 5% minority investor never outranks the
+// 47.5%/100% owners). Among those, the candidate that controls the most directory CCNs is the top-level parent. It becomes the hospital's system only when it controls 2+
 // CCNs; otherwise the hospital is independent (`system: null`).
 //
 // Writes `system` (display name) and `systemId` (CMS PECOS associate ID of the parent) to
@@ -74,6 +75,17 @@ export const SYSTEM_ALIASES = {
   'ST LUKES HEALTH NETWORK': "St. Luke's University Health Network",
   'NEW YORK CITY HEALTH AND HOSPITALS CORPORATION': 'NYC Health + Hospitals',
   'ADVOCATE AURORA HEALTH': 'Advocate Health',
+  'PENNSYLVANIA STATE UNIV': 'Penn State Health',
+  'UM HEALTH': 'University of Michigan Health',
+  'RIVERSIDE INTEGRATED SERVICES': 'Riverside Health',
+  'CHRISTIANA CARE HEALTH SERVICES': 'ChristianaCare',
+  'HENRY FORD HEALTH SYSTEM': 'Henry Ford Health',
+  'UNIVERSITY OF CHICAGO HOSPITALS': 'UChicago Medicine',
+  'CATHOLIC HEALTHCARE WEST II': 'CommonSpirit Health',
+  'PROVIDENCE HEALTH SYSTEM SOUTHERN CALIFORNIA': 'Providence',
+  'DLP HEALTHCARE': 'Lifepoint Health',
+  'LHP OPERATIONS': 'Ardent Health',
+  'METHODIST HOSPITAL OF DALLAS': 'Methodist Health System',
 };
 
 /** RFC 4180 CSV -> array of objects keyed by header. */
@@ -151,7 +163,7 @@ export function buildSystemIndex(enrollments, owners, { eligibleCcns = null } = 
     vote(e['ASSOCIATE ID'], e['ORGANIZATION NAME']);
   }
 
-  const enrollmentOwners = new Map(); // enrollmentId -> [{ associateId, role }]
+  const enrollmentOwners = new Map(); // enrollmentId -> [{ associateId, role, pct }]
   for (const o of owners) {
     if (o['TYPE - OWNER'] !== 'O') continue;
     const role = o['ROLE CODE - OWNER'];
@@ -159,7 +171,8 @@ export function buildSystemIndex(enrollments, owners, { eligibleCcns = null } = 
     const id = o['ASSOCIATE ID - OWNER'];
     if (!id) continue;
     if (!enrollmentOwners.has(o['ENROLLMENT ID'])) enrollmentOwners.set(o['ENROLLMENT ID'], []);
-    enrollmentOwners.get(o['ENROLLMENT ID']).push({ associateId: id, role });
+    const pct = Number.parseFloat(o['PERCENTAGE OWNERSHIP']);
+    enrollmentOwners.get(o['ENROLLMENT ID']).push({ associateId: id, role, pct: Number.isFinite(pct) ? pct : null });
     vote(id, o['ORGANIZATION NAME - OWNER']);
   }
 
@@ -168,9 +181,16 @@ export function buildSystemIndex(enrollments, owners, { eligibleCcns = null } = 
   const controlled = new Map(); // associateId -> Set(ccn)
   for (const [ccn, ens] of ccnEnrollments) {
     const cands = new Map(); // associateId -> rank (2 indirect owner, 1 direct owner, 0 enrolling org)
+    const hospitalOwners = ens.flatMap(({ enrollmentId }) => enrollmentOwners.get(enrollmentId) || []);
+    // Largest reported stake per role: direct (34) owners are compared with direct owners and indirect (35)
+    // with indirect, since a 100% intermediate subsidiary must not knock out a 51% ultimate parent.
+    const maxPct = {};
+    for (const o of hospitalOwners) if (o.pct !== null) maxPct[o.role] = Math.max(maxPct[o.role] ?? 0, o.pct);
+    // Minority owners (below the largest stake in their role) are not candidates; unknown percentages are kept.
+    const isControlling = (o) => o.pct === null || maxPct[o.role] === undefined || o.pct >= maxPct[o.role] - 0.01;
     for (const { enrollmentId, associateId } of ens) {
       if (associateId && !cands.has(associateId)) cands.set(associateId, 0);
-      for (const o of enrollmentOwners.get(enrollmentId) || []) {
+      for (const o of (enrollmentOwners.get(enrollmentId) || []).filter(isControlling)) {
         const rank = o.role === '35' ? 2 : 1;
         cands.set(o.associateId, Math.max(cands.get(o.associateId) ?? 0, rank));
       }
