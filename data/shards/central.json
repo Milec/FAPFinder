@@ -11,7 +11,33 @@
     "zip": "35007",
     "cmsId": "010016",
     "hifldId": "6560",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:17:08.801Z",
+      "billingHubUrl": "https://www.baptisthealthal.com/patient-financial-resources/billing-insurance-questions",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://orlandohealth.getbynder.com/asset/87f94485-6964-4247-8adc-2ad1e494040f/Baptist-Health-Financial-Assistance-Policy-04-2026_English_508.pdf",
+        "localPath": "policies/cms-010016/fap.pdf",
+        "lastUpdated": "2026-04-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-010065",
@@ -25,7 +51,33 @@
     "zip": "35010",
     "cmsId": "010065",
     "hifldId": "6587",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:17:08.801Z",
+      "billingHubUrl": "https://www.russellcares.com/patients-visitors/insurance-and-billing",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.russellcares.com/wp-content/uploads/Charity-Uninsured-2026-e33be79b-7999-4e48-b9ae-e41f8c1eef49.pdf",
+        "localPath": "policies/cms-010065/fap.pdf",
+        "lastUpdated": "2026-01-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-010036",
@@ -39,7 +91,33 @@
     "zip": "36420",
     "cmsId": "010036",
     "hifldId": "6588",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:17:08.801Z",
+      "billingHubUrl": "https://www.andalusiahealth.com/pay-my-bill",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "charityCare": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-010078",
@@ -53,7 +131,33 @@
     "zip": "36207",
     "cmsId": "010078",
     "hifldId": "3575",
-    "source": "cms+hifld+web"
+    "source": "cms+hifld+web",
+    "policies": {
+      "checkedAt": "2026-12-16T00:17:08.801Z",
+      "billingHubUrl": "https://rmccares.org/patients-visitors/rmc/patient-tools/financial-assistance/",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://rmccares.org/wp-content/uploads/Charity-Care-Policy-Admin-policy-112024-revision-2.pdf",
+        "localPath": "policies/cms-010078/fap.pdf",
+        "lastUpdated": "2024-11",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-010782",
@@ -67,7 +171,33 @@
     "zip": "36251",
     "cmsId": "010782",
     "hifldId": "3580",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:17:08.801Z",
+      "billingHubUrl": "https://www.claycountyhospital.com/getpage.php?name=payments",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.claycountyhospital.com/docs/Financial_Assistance_Policy.pdf",
+        "localPath": "policies/cms-010782/fap.pdf",
+        "lastUpdated": "2025-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-010079",
