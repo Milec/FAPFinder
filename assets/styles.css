@@ -74,6 +74,8 @@ h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 3.25rem); line-heigh
 .kpi-grid-policy { grid-template-columns: repeat(6, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
 .kpi-grid-policy .kpi dd { font-size: clamp(1.1rem, 2vw, 1.55rem); }
 .kpi dd.kpi-has-errors { color: var(--error); }
+.kpi-scope { margin: 0 0 .5rem; font-size: .85rem; color: var(--accent); font-weight: 600; }
+.kpi-scope[hidden] { display: none; }
 
 /* Sections */
 section { margin-top: 2.5rem; }
