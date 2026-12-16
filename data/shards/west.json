@@ -34,12 +34,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.providence.org/alaska/default.htm",
+    "website": "https://www.providence.org/locations/ak/alaska-medical-center",
     "type": "Acute Care",
     "zip": "99508",
     "cmsId": "020001",
     "hifldId": "1264",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021312",
@@ -76,12 +76,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://cdvcmc.com/",
+    "website": "https://www.cdvcmc.com/",
     "type": "Critical Access",
     "zip": "99574",
     "cmsId": "021307",
     "hifldId": "4384",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021309",
@@ -118,12 +118,12 @@
     "state": "AK",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.alaska.amedd.army.mil/",
+    "website": "https://bassett-wainwright.tricare.mil/",
     "type": "Acute Care",
     "zip": "99703",
     "cmsId": "02014F",
     "hifldId": "6922",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021313",
@@ -188,12 +188,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.providence.org/alaska/default.htm",
+    "website": "https://www.providence.org/locations/ak/kodiak-island-medical-center",
     "type": "Critical Access",
     "zip": "99615",
     "cmsId": "021306",
     "hifldId": "1271",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021310",
@@ -230,12 +230,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.matsuregional.com/index_flash.php",
+    "website": "https://www.matsuregional.com/",
     "type": "Acute Care",
     "zip": "99645",
     "cmsId": "020006",
     "hifldId": "1275",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021304",
@@ -244,12 +244,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pmc-health.com/",
+    "website": "https://www.pmcak.org/",
     "type": "Critical Access",
     "zip": "99833",
     "cmsId": "021304",
     "hifldId": "1276",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021302",
@@ -258,12 +258,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.providence.org/alaska/default.htm",
+    "website": "https://www.providence.org/locations/ak/seward-medical-center",
     "type": "Critical Access",
     "zip": "99664",
     "cmsId": "021302",
     "hifldId": "1260",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021314",
@@ -300,12 +300,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.providence.org/alaska/default.htm",
+    "website": "https://www.providence.org/locations/ak/valdez-medical-center",
     "type": "Critical Access",
     "zip": "99686",
     "cmsId": "021301",
     "hifldId": "1277",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-021305",
@@ -314,12 +314,12 @@
     "state": "AK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wrangellmedicalcenter.com/",
+    "website": "https://searhc.org/facilities/wrangell-medical-center/",
     "type": "Critical Access",
     "zip": "99929",
     "cmsId": "021305",
     "hifldId": "1273",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-640001",
@@ -454,12 +454,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Navajo/index.cfm?module=nao_hcc_chinle",
+    "website": "https://www.ihs.gov/navajo/healthcarefacilities/chinle/",
     "type": "Acute Care",
     "zip": "86503",
     "cmsId": "030084",
     "hifldId": "1672",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030007",
@@ -566,12 +566,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercygilbert.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-gilbert-medical-center-1473",
     "type": "Acute Care",
     "zip": "85297",
     "cmsId": "030119",
     "hifldId": "3598",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030094",
@@ -860,12 +860,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Phoenix/index.cfm?module=dsp_phx_hf_coloradoRiver",
+    "website": "https://www.ihs.gov/phoenix/healthcarefacilities/coloradoriver/",
     "type": "Critical Access",
     "zip": "85344",
     "cmsId": "031307",
     "hifldId": "1669",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-031318",
@@ -930,12 +930,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.azosh.com/",
+    "website": "https://arizonaspecialtyhospital.com/",
     "type": "Acute Care",
     "zip": "85008",
     "cmsId": "030112",
     "hifldId": "4095",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030002",
@@ -972,12 +972,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.jcl.com/",
+    "website": "https://www.honorhealth.com/locations/hospitals/john-c-lincoln-medical-center",
     "type": "Acute Care",
     "zip": "85020",
     "cmsId": "030014",
     "hifldId": "3590",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030092",
@@ -986,12 +986,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.jcl.com/",
+    "website": "https://www.honorhealth.com/locations/hospitals/deer-valley-medical-center",
     "type": "Acute Care",
     "zip": "85027",
     "cmsId": "030092",
     "hifldId": "3589",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030146",
@@ -1014,12 +1014,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.stlukesmedcenter.com/",
+    "website": "https://www.honorhealth.com/locations/hospitals/tempe-medical-center",
     "type": "Acute Care",
     "zip": "85006",
     "cmsId": "030037",
     "hifldId": "4499",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030103",
@@ -1042,12 +1042,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Phoenix/index.cfm?module=dsp_phx_hf_phx",
+    "website": "https://www.ihs.gov/phoenix/healthcarefacilities/",
     "type": "Acute Care",
     "zip": "85016",
     "cmsId": "030078",
     "hifldId": "1663",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-03012F",
@@ -1056,12 +1056,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.phoenix.va.gov/",
+    "website": "https://www.va.gov/phoenix-health-care/",
     "type": "Military / VA",
     "zip": "85012",
     "cmsId": "03012F",
     "hifldId": "1689",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030024",
@@ -1084,12 +1084,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.hugedomains.com/domain_profile.cfm?d=sshaz.com",
+    "website": "https://www.thecoreinstitutehospital.com/",
     "type": "Acute Care",
     "zip": "85015",
     "cmsId": "030108",
     "hifldId": "4500",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030022",
@@ -1112,12 +1112,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Phoenix/index.cfm?module=dsp_phx_hf_hopi",
+    "website": "https://www.ihs.gov/phoenix/healthcarefacilities/hopi/",
     "type": "Critical Access",
     "zip": "86042",
     "cmsId": "031305",
     "hifldId": "1671",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030196",
@@ -1140,12 +1140,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.prescott.va.gov/",
+    "website": "https://www.va.gov/northern-arizona-health-care/",
     "type": "Military / VA",
     "zip": "86313",
     "cmsId": "03033F",
     "hifldId": "1691",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030012",
@@ -1238,12 +1238,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.shc.org/",
+    "website": "https://www.honorhealth.com/locations/hospitals/scottsdale-shea-medical-center",
     "type": "Acute Care",
     "zip": "85260",
     "cmsId": "030087",
     "hifldId": "3601",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030123",
@@ -1252,12 +1252,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.shc.org/",
+    "website": "https://www.honorhealth.com/locations/hospitals/scottsdale-thompson-peak-medical-center",
     "type": "Acute Care",
     "zip": "85255",
     "cmsId": "030123",
     "hifldId": "2870",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030074",
@@ -1266,12 +1266,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Tucson/index.cfm?module=dsp_tuc_facs",
+    "website": "https://tonhc.org/",
     "type": "Acute Care",
     "zip": "85634",
     "cmsId": "030074",
     "hifldId": "1677",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030062",
@@ -1448,12 +1448,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.tucson.va.gov/",
+    "website": "https://www.va.gov/southern-arizona-health-care/",
     "type": "Military / VA",
     "zip": "85723",
     "cmsId": "03013F",
     "hifldId": "1690",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-030113",
@@ -1462,12 +1462,12 @@
     "state": "AZ",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/Phoenix/index.cfm?module=dsp_phx_hf_whiteriver",
+    "website": "https://www.ihs.gov/phoenix/healthcarefacilities/whiteriver/",
     "type": "Acute Care",
     "zip": "85941",
     "cmsId": "030113",
     "hifldId": "1688",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-031300",
@@ -1476,12 +1476,12 @@
     "state": "AZ",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wickenburgcommunityhospital.com/",
+    "website": "https://wickhosp.com/",
     "type": "Critical Access",
     "zip": "85390",
     "cmsId": "031300",
     "hifldId": "2003",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-031302",
@@ -1546,12 +1546,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.alamedahospital.org/",
+    "website": "https://www.alamedahealthsystem.org/locations/alamedahospital/",
     "type": "Acute Care",
     "zip": "94501",
     "cmsId": "050211",
     "hifldId": "6018",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050281",
@@ -1616,12 +1616,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.anaheim-gmc.com/",
+    "website": "https://anaheimglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92805",
     "cmsId": "050744",
     "hifldId": "6114",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050609",
@@ -1770,12 +1770,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.bakersfieldmemorial.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-memorial-hospital-1976",
     "type": "Acute Care",
     "zip": "93301",
     "cmsId": "050036",
     "hifldId": "7298",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050257",
@@ -1812,12 +1812,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercybakersfield.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-hospital-downtown-1521",
     "type": "Acute Care",
     "zip": "93301",
     "cmsId": "050295",
     "hifldId": "7302",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050723",
@@ -1980,12 +1980,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercysanjuan.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-san-juan-medical-center-955",
     "type": "Acute Care",
     "zip": "95608",
     "cmsId": "050516",
     "hifldId": "7313",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050488",
@@ -2120,12 +2120,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.arrowheadmedcenter.org/",
+    "website": "https://www.arrowheadregional.org/",
     "type": "Acute Care",
     "zip": "92324",
     "cmsId": "050245",
     "hifldId": "6681",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050783",
@@ -2134,12 +2134,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.colusamedicalcenter.org/",
+    "website": "https://colusamedcenter.com/",
     "type": "Acute Care",
     "zip": "95932",
     "cmsId": "050783",
     "hifldId": "7297",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050496",
@@ -2190,12 +2190,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.collegehospitals.com/cosHome",
+    "website": "https://collegehospitals.com/",
     "type": "Acute Care",
     "zip": "92627",
     "cmsId": "050543",
     "hifldId": "6109",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050382",
@@ -2204,12 +2204,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.cvhp.org/",
+    "website": "https://www.emanatehealth.org/locations/emanate-health-inter-community-hospital/",
     "type": "Acute Care",
     "zip": "91723",
     "cmsId": "050382",
     "hifldId": "7182",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050417",
@@ -2232,12 +2232,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.setonmedicalcenter.org/",
+    "website": "https://www.ahmchealth.com/smc/",
     "type": "Acute Care",
     "zip": "94015",
     "cmsId": "050289",
     "hifldId": "7268",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050537",
@@ -2358,12 +2358,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.encinomed.com/",
+    "website": "https://encinomed.org/",
     "type": "Acute Care",
     "zip": "91436",
     "cmsId": "050158",
     "hifldId": "5629",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050115",
@@ -2428,12 +2428,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercyfolsom.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-hospital-of-folsom-2159",
     "type": "Acute Care",
     "zip": "95630",
     "cmsId": "050414",
     "hifldId": "7312",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050140",
@@ -2456,12 +2456,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mcdh.org/",
+    "website": "https://www.adventisthealth.org/mendocino-coast/",
     "type": "Critical Access",
     "zip": "95437",
     "cmsId": "051325",
     "hifldId": "6072",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-05041F",
@@ -2484,12 +2484,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.redwoodmemorial.org/",
+    "website": "https://www.providence.org/locations/norcal/redwood-memorial",
     "type": "Critical Access",
     "zip": "95540",
     "cmsId": "051318",
     "hifldId": "7321",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050678",
@@ -2554,12 +2554,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://sjgeneralhospital.com/",
+    "website": "https://www.sanjoaquingeneral.org/",
     "type": "Acute Care",
     "zip": "95231",
     "cmsId": "050167",
     "hifldId": "6030",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050060",
@@ -2596,12 +2596,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.fresno.va.gov/",
+    "website": "https://www.va.gov/central-california-health-care/",
     "type": "Military / VA",
     "zip": "93703",
     "cmsId": "05025F",
     "hifldId": "5928",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050710",
@@ -2680,12 +2680,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://mhglax.com/",
+    "website": "https://www.memorialhospitalgardena.com/",
     "type": "Acute Care",
     "zip": "90247",
     "cmsId": "050468",
     "hifldId": "6043",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050239",
@@ -2708,12 +2708,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.glendalememorial.com/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-glendale-memorial-hospital-and-health-center-3202",
     "type": "Acute Care",
     "zip": "91204",
     "cmsId": "050058",
     "hifldId": "7190",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050124",
@@ -2736,12 +2736,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cvhp.org/Our_Facilities/Foothill_Presbyterian.aspx",
+    "website": "https://www.emanatehealth.org/locations/emanate-health-foothill-presbyterian-hospital/",
     "type": "Acute Care",
     "zip": "91740",
     "cmsId": "050597",
     "hifldId": "7187",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050150",
@@ -2750,12 +2750,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.snmh.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-sierra-nevada-memorial-hospital-1633",
     "type": "Acute Care",
     "zip": "95945",
     "cmsId": "050150",
     "hifldId": "7329",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050360",
@@ -2792,12 +2792,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.adventisthealthcv.com/hospital_newhanfordhospital.aspx",
+    "website": "https://www.adventisthealth.org/central-california/locations/adventist-health-hanford-medical-center-4247",
     "type": "Acute Care",
     "zip": "93230",
     "cmsId": "050121",
     "hifldId": "7110",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050411",
@@ -2820,12 +2820,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.srhca.org/",
+    "website": "https://strosehospital.org/",
     "type": "Acute Care",
     "zip": "94545",
     "cmsId": "050002",
     "hifldId": "7161",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051321",
@@ -2848,12 +2848,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.physiciansforhealthyhospitals.com/",
+    "website": "https://www.hemetglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92543",
     "cmsId": "050390",
     "hifldId": "6054",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051337",
@@ -2890,12 +2890,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.hbhospital.com/",
+    "website": "https://hbhospital.org/",
     "type": "Acute Care",
     "zip": "92647",
     "cmsId": "050526",
     "hifldId": "5685",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050091",
@@ -2904,12 +2904,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://chhplax.com/",
+    "website": "https://www.communityhospitalhp.com/",
     "type": "Acute Care",
     "zip": "90255",
     "cmsId": "050091",
     "hifldId": "5626",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050534",
@@ -2946,12 +2946,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.hoag.org/Locations/Pages/HoagHospOrthoInstitute.aspx",
+    "website": "https://www.hoag.org/locations/hoag-hospital-irvine/",
     "type": "Acute Care",
     "zip": "92618",
     "cmsId": "050769",
     "hifldId": "7335",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050014",
@@ -3002,12 +3002,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.scrippshealth.org/",
+    "website": "https://www.scripps.org/locations/find/hospitals/scripps-green-hospital/focus",
     "type": "Acute Care",
     "zip": "92037",
     "cmsId": "050424",
     "hifldId": "5991",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050324",
@@ -3128,12 +3128,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.avhospital.org/",
+    "website": "https://www.avmc.org/",
     "type": "Acute Care",
     "zip": "93534",
     "cmsId": "050056",
     "hifldId": "5621",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050336",
@@ -3184,12 +3184,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.lomalinda.va.gov/",
+    "website": "https://www.va.gov/loma-linda-health-care/",
     "type": "Military / VA",
     "zip": "92357",
     "cmsId": "05127F",
     "hifldId": "5944",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050110",
@@ -3254,12 +3254,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stmarymedicalcenter.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-mary-medical-center-2233",
     "type": "Acute Care",
     "zip": "90813",
     "cmsId": "050191",
     "hifldId": "7225",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-05027F",
@@ -3268,12 +3268,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.longbeach.va.gov/",
+    "website": "https://www.va.gov/long-beach-health-care/",
     "type": "Military / VA",
     "zip": "90822",
     "cmsId": "05027F",
     "hifldId": "5936",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050551",
@@ -3338,12 +3338,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.elalax.com/",
+    "website": "https://www.eladoctorshospital.com/",
     "type": "Acute Care",
     "zip": "90023",
     "cmsId": "050641",
     "hifldId": "5628",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050063",
@@ -3394,12 +3394,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.keckhospitalofusc.org/",
+    "website": "https://www.keckmedicine.org/about/keck-hospital-of-usc/",
     "type": "Acute Care",
     "zip": "90033",
     "cmsId": "050696",
     "hifldId": "7203",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050763",
@@ -3408,12 +3408,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.silverlakemc.com/",
+    "website": "https://ladowntownmc.com/",
     "type": "Acute Care",
     "zip": "90026",
     "cmsId": "050763",
     "hifldId": "6050",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050663",
@@ -3450,12 +3450,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mlkcommunityhospital.org/",
+    "website": "https://www.mlkch.org/hospital-information",
     "type": "Acute Care",
     "zip": "90059",
     "cmsId": "050779",
     "hifldId": "2826",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050471",
@@ -3464,12 +3464,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.goodsam.org/",
+    "website": "https://www.pihhealth.org/find-a-location/locations-profile/pih-health-good-samaritan-hospital/",
     "type": "Acute Care",
     "zip": "90017",
     "cmsId": "050471",
     "hifldId": "7191",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050262",
@@ -3506,12 +3506,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.losangeles.va.gov/",
+    "website": "https://www.va.gov/greater-los-angeles-health-care/",
     "type": "Military / VA",
     "zip": "90073",
     "cmsId": "05128F",
     "hifldId": "5942",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050528",
@@ -3534,12 +3534,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://stfrancis.verity.org/",
+    "website": "https://stfrancismedicalcenter.com/",
     "type": "Acute Care",
     "zip": "90262",
     "cmsId": "050104",
     "hifldId": "7223",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050856",
@@ -3646,12 +3646,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.frhg.org/",
+    "website": "https://www.adventisthealth.org/rideout/",
     "type": "Acute Care",
     "zip": "95901",
     "cmsId": "050133",
     "hifldId": "7120",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-05030F",
@@ -3660,12 +3660,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.northerncalifornia.va.gov/",
+    "website": "https://www.va.gov/northern-california-health-care/",
     "type": "Military / VA",
     "zip": "95655",
     "cmsId": "05030F",
     "hifldId": "5939",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050444",
@@ -3674,12 +3674,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercymercedcares.org/index.htm",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-medical-center-1914",
     "type": "Acute Care",
     "zip": "95340",
     "cmsId": "050444",
     "hifldId": "7281",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050278",
@@ -3744,7 +3744,7 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stanislaussurgical.com/",
+    "website": null,
     "type": "Acute Care",
     "zip": "95355",
     "cmsId": "050726",
@@ -3842,12 +3842,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.rcrmc.org/",
+    "website": "https://www.ruhealth.org/",
     "type": "Acute Care",
     "zip": "92555",
     "cmsId": "050292",
     "hifldId": "6057",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051319",
@@ -3940,12 +3940,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cityofneedles.com/Hospitals.asp",
+    "website": "https://crmccares.com/",
     "type": "Critical Access",
     "zip": "92363",
     "cmsId": "051323",
     "hifldId": "5191",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050224",
@@ -3954,12 +3954,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hoag.org/Pages/Home.aspx",
+    "website": "https://www.hoag.org/locations/hoag-hospital-newport-beach",
     "type": "Acute Care",
     "zip": "92663",
     "cmsId": "050224",
     "hifldId": "7334",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050116",
@@ -3982,12 +3982,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.coastplaza.com/",
+    "website": "https://www.coastplazahospital.com/",
     "type": "Acute Care",
     "zip": "90650",
     "cmsId": "050771",
     "hifldId": "5625",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050131",
@@ -4066,12 +4066,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.tri-cityrmc.org/",
+    "website": "https://www.sharp.com/tri-city-and-sharp-healthcare-partnership",
     "type": "Acute Care",
     "zip": "92056",
     "cmsId": "050128",
     "hifldId": "7098",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051334",
@@ -4094,12 +4094,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.chapmanmedicalcenter.com/",
+    "website": "https://www.chapmanglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92869",
     "cmsId": "050745",
     "hifldId": "6108",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050069",
@@ -4150,12 +4150,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stjohnshealth.org/",
+    "website": "https://www.commonspirit.org/find-a-location/cancer-center-dignity-health-st-johns-medical-pavilion-530",
     "type": "Acute Care",
     "zip": "93030",
     "cmsId": "050082",
     "hifldId": "7119",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050243",
@@ -4164,12 +4164,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.desertmedctr.com/",
+    "website": "https://www.desertcarenetwork.com/locations/detail/desert-regional-medical-center",
     "type": "Acute Care",
     "zip": "92262",
     "cmsId": "050243",
     "hifldId": "6053",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050204",
@@ -4192,12 +4192,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.paloalto.va.gov/",
+    "website": "https://www.va.gov/palo-alto-health-care/",
     "type": "Military / VA",
     "zip": "94304",
     "cmsId": "05031F",
     "hifldId": "5940",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050137",
@@ -4234,12 +4234,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.huntingtonhospital.com/",
+    "website": "https://www.huntingtonhealth.org/",
     "type": "Acute Care",
     "zip": "91109",
     "cmsId": "050438",
     "hifldId": "7193",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050136",
@@ -4248,12 +4248,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.providence.org/locations/petaluma-valley-hospital",
+    "website": "https://www.providence.org/locations/norcal/petaluma-valley-hospital",
     "type": "Acute Care",
     "zip": "94954",
     "cmsId": "050136",
     "hifldId": "7123",
-    "source": "cms+hifld+wikidata"
+    "source": "cms+hifld+wikidata+web"
   },
   {
     "id": "cms-050254",
@@ -4318,12 +4318,12 @@
     "state": "CA",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.dds.ca.gov/porterville/",
+    "website": "https://www.dds.ca.gov/",
     "type": "Acute Care",
     "zip": "93258",
     "cmsId": "050546",
     "hifldId": "6139",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050261",
@@ -4360,12 +4360,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pph.org/",
+    "website": "https://palomarucsdhealth.org/locations/palomar-medical-center-poway/",
     "type": "Acute Care",
     "zip": "92064",
     "cmsId": "050636",
     "hifldId": "5201",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051326",
@@ -4388,12 +4388,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.emc.org/",
+    "website": "https://eisenhowerhealth.org/locations/?&action=detail&dataRef=15",
     "type": "Acute Care",
     "zip": "92270",
     "cmsId": "050573",
     "hifldId": "7240",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050042",
@@ -4416,12 +4416,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercymercedcares.org/index.htm",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-medical-center-redding-2628",
     "type": "Acute Care",
     "zip": "96001",
     "cmsId": "050280",
     "hifldId": "7272",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050697",
@@ -4626,12 +4626,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercygeneral.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-mercy-general-hospital-2048",
     "type": "Acute Care",
     "zip": "95819",
     "cmsId": "050017",
     "hifldId": "7311",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050590",
@@ -4640,12 +4640,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.methodistsacramento.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-methodist-hospital-of-sacramento-2988",
     "type": "Acute Care",
     "zip": "95823",
     "cmsId": "050590",
     "hifldId": "7314",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050108",
@@ -4752,12 +4752,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stbernardinemedicalcenter.com/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-bernardine-medical-center-3756",
     "type": "Acute Care",
     "zip": "92404",
     "cmsId": "050129",
     "hifldId": "5985",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050515",
@@ -4794,12 +4794,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.scrippshealth.org/",
+    "website": "https://www.scripps.org/locations/hospitals/scripps-mercy-hospital-san-diego",
     "type": "Acute Care",
     "zip": "92103",
     "cmsId": "050077",
     "hifldId": "5994",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050100",
@@ -4836,12 +4836,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.sandiego.va.gov/",
+    "website": "https://www.va.gov/san-diego-health-care/",
     "type": "Military / VA",
     "zip": "92161",
     "cmsId": "05114F",
     "hifldId": "5945",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050588",
@@ -4948,12 +4948,12 @@
     "state": "CA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.sanfrancisco.va.gov/",
+    "website": "https://www.va.gov/san-francisco-health-care/",
     "type": "Military / VA",
     "zip": "94121",
     "cmsId": "05130F",
     "hifldId": "5941",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050152",
@@ -4976,12 +4976,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.stmarysmedicalcenter.org/",
+    "website": "https://www.ucsfhealth.org/locations/stanyan-hospital",
     "type": "Acute Care",
     "zip": "94117",
     "cmsId": "050457",
     "hifldId": "7109",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050454",
@@ -5004,12 +5004,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.dph.sf.ca.us/chn/sfgh",
+    "website": "https://www.zuckerbergsanfranciscogeneral.org/",
     "type": "Acute Care",
     "zip": "94110",
     "cmsId": "050228",
     "hifldId": "5332",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050132",
@@ -5018,12 +5018,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.sgvmc.org/",
+    "website": "https://www.ahmchealth.com/sgvmc/",
     "type": "Acute Care",
     "zip": "91776",
     "cmsId": "050132",
     "hifldId": "6049",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050380",
@@ -5060,12 +5060,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.scvmed.org/",
+    "website": "https://scvmc.scvh.org/home",
     "type": "Acute Care",
     "zip": "95128",
     "cmsId": "050038",
     "hifldId": "5660",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050777",
@@ -5130,12 +5130,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sanmateomedicalcenter.org/",
+    "website": "https://smchealth.org/medical-center/san-mateo-medical-center/",
     "type": "Acute Care",
     "zip": "94403",
     "cmsId": "050113",
     "hifldId": "6063",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050078",
@@ -5200,12 +5200,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://westernmedicalcenter.com/",
+    "website": "https://orangecountyglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92705",
     "cmsId": "050746",
     "hifldId": "5693",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050357",
@@ -5368,12 +5368,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.shermanoakshospital.com/",
+    "website": "https://shermanoakshospital.org/",
     "type": "Acute Care",
     "zip": "91403",
     "cmsId": "050755",
     "hifldId": "7221",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050236",
@@ -5396,12 +5396,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cottagehealthsystem.org/",
+    "website": "https://www.cottagehealth.org/",
     "type": "Critical Access",
     "zip": "93463",
     "cmsId": "051331",
     "hifldId": "7135",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050090",
@@ -5410,12 +5410,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.svh.com/",
+    "website": "https://www.sonomavalleyhospital.org/",
     "type": "Acute Care",
     "zip": "95476",
     "cmsId": "050090",
     "hifldId": "6002",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050335",
@@ -5424,12 +5424,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sonoramedicalcenter.org/",
+    "website": "https://www.adventisthealth.org/sonora/",
     "type": "Acute Care",
     "zip": "95370",
     "cmsId": "050335",
     "hifldId": "7148",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050738",
@@ -5480,12 +5480,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stanfordhospital.com/",
+    "website": "https://stanfordhealthcare.org/tools/maps/clinics/stanford-hospital.html",
     "type": "Acute Care",
     "zip": "94305",
     "cmsId": "050441",
     "hifldId": "7256",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050122",
@@ -5494,12 +5494,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.dameronhospital.org/",
+    "website": "https://dameronhospital.org/",
     "type": "Acute Care",
     "zip": "95203",
     "cmsId": "050122",
     "hifldId": "7167",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050084",
@@ -5508,12 +5508,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stjosephscares.org/",
+    "website": "https://www.commonspirit.org/dignity-health-central-cal",
     "type": "Acute Care",
     "zip": "95204",
     "cmsId": "050084",
     "hifldId": "7172",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050684",
@@ -5522,12 +5522,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.valleyhealthsystem.com/",
+    "website": "https://www.menifeeglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92585",
     "cmsId": "050684",
     "hifldId": "6055",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050378",
@@ -5564,12 +5564,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ladhs.org/",
+    "website": "https://lahs.lacounty.gov/oliveview/",
     "type": "Acute Care",
     "zip": "91342",
     "cmsId": "050040",
     "hifldId": "5640",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050761",
@@ -5648,12 +5648,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.humc.edu/",
+    "website": "https://lahs.lacounty.gov/harbor-ucla-medical-center/",
     "type": "Acute Care",
     "zip": "90509",
     "cmsId": "050376",
     "hifldId": "5636",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050353",
@@ -5732,12 +5732,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.tulareregional.org/",
+    "website": "https://www.adventisthealth.org/central-california/locations/adventist-health-tulare-medical-center-4542",
     "type": "Acute Care",
     "zip": "93274",
     "cmsId": "050784",
     "hifldId": "5702",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050179",
@@ -5760,12 +5760,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://newportspecialtyhospital.com/",
+    "website": "https://www.foothillregionalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92780",
     "cmsId": "050780",
     "hifldId": "5690",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-05039F",
@@ -5802,12 +5802,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sach.org/",
+    "website": "https://www.sarh.org/",
     "type": "Acute Care",
     "zip": "91786",
     "cmsId": "050099",
     "hifldId": "5984",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050767",
@@ -5928,12 +5928,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://vvgmc.com/",
+    "website": "https://victorvalleyglobalmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "92395",
     "cmsId": "050517",
     "hifldId": "5987",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050057",
@@ -5942,12 +5942,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.kaweahdelta.org/",
+    "website": "https://www.kaweahhealth.org/",
     "type": "Acute Care",
     "zip": "93291",
     "cmsId": "050057",
     "hifldId": "5701",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050180",
@@ -5956,12 +5956,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.jmmdhs.com/index.php/jmmdhs_jmmc.html",
+    "website": "https://www.johnmuirhealth.com/locations/john-muir-medical-center-walnut-creek.html",
     "type": "Acute Care",
     "zip": "94598",
     "cmsId": "050180",
     "hifldId": "7292",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050072",
@@ -6054,12 +6054,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.howardhospital.com/",
+    "website": "https://www.adventisthealth.org/howard-memorial/",
     "type": "Critical Access",
     "zip": "95490",
     "cmsId": "051310",
     "hifldId": "7278",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-051306",
@@ -6082,12 +6082,12 @@
     "state": "CA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.woodlandhealthcare.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-woodland-memorial-hospital-4007",
     "type": "Acute Care",
     "zip": "95695",
     "cmsId": "050127",
     "hifldId": "7138",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-050677",
@@ -6138,12 +6138,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.slvrmc.org/",
+    "website": "https://www.sanluisvalleyhealth.org/",
     "type": "Acute Care",
     "zip": "81101",
     "cmsId": "060008",
     "hifldId": "7361",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061324",
@@ -6264,12 +6264,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.kccmh.org/",
+    "website": "https://www.kcchsd.org/",
     "type": "Critical Access",
     "zip": "80807",
     "cmsId": "061313",
     "hifldId": "6014",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061344",
@@ -6390,12 +6390,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.memorialhealthsystem.com/",
+    "website": "https://memorialregionalhealth.com/clinic-hospital-locations/the-memorial-hospital-at-craig/",
     "type": "Critical Access",
     "zip": "81625",
     "cmsId": "061314",
     "hifldId": "6009",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061301",
@@ -6404,12 +6404,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://rio-grande-hospital.org/",
+    "website": "https://riograndehospital.org/",
     "type": "Critical Access",
     "zip": "81132",
     "cmsId": "061301",
     "hifldId": "7356",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060071",
@@ -6544,12 +6544,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.weisbrod.org/",
+    "website": "https://weisbrodhealth.com/weisbrod-hospital/",
     "type": "Critical Access",
     "zip": "81036",
     "cmsId": "061300",
     "hifldId": "6013",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060034",
@@ -6572,12 +6572,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.epmedcenter.com/",
+    "website": "https://www.uchealth.org/",
     "type": "Critical Access",
     "zip": "80517",
     "cmsId": "061312",
     "hifldId": "6015",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-06003F",
@@ -6614,12 +6614,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pvhs.org/",
+    "website": "https://www.uchealth.org/locations/uchealth-poudre-valley-hospital/",
     "type": "Acute Care",
     "zip": "80524",
     "cmsId": "060010",
     "hifldId": "7146",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060044",
@@ -6698,12 +6698,12 @@
     "state": "CO",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.grandjunction.va.gov/",
+    "website": "https://www.va.gov/western-colorado-health-care/",
     "type": "Military / VA",
     "zip": "81501",
     "cmsId": "06007F",
     "hifldId": "5932",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060023",
@@ -6754,12 +6754,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.gvh-colorado.org/",
+    "website": "https://www.gunnisonvalleyhealth.org/",
     "type": "Critical Access",
     "zip": "81230",
     "cmsId": "061320",
     "hifldId": "6066",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061304",
@@ -6796,12 +6796,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.melissamemorial.org/",
+    "website": "https://melissamemorial.org/",
     "type": "Critical Access",
     "zip": "80734",
     "cmsId": "061305",
     "hifldId": "6090",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061306",
@@ -6810,12 +6810,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://lincolncommunityhospitalandnursinghome.com/",
+    "website": "https://hugohospital.com/",
     "type": "Critical Access",
     "zip": "80821",
     "cmsId": "061306",
     "hifldId": "6093",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061310",
@@ -6838,12 +6838,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mpmc.org/",
+    "website": "https://middleparkhealth.org/locations/kremmling/",
     "type": "Critical Access",
     "zip": "80459",
     "cmsId": "061318",
     "hifldId": "6025",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061308",
@@ -6852,12 +6852,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cchco.org/",
+    "website": "https://www.sanluisvalleyhealth.org/locations/conejos-county-hospital/",
     "type": "Critical Access",
     "zip": "81140",
     "cmsId": "061308",
     "hifldId": "6103",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060116",
@@ -6950,12 +6950,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mylittletonhospital.org/",
+    "website": "https://www.adventhealth.com/",
     "type": "Acute Care",
     "zip": "80122",
     "cmsId": "060113",
     "hifldId": "7359",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060112",
@@ -7034,12 +7034,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.medctrrockies.org/",
+    "website": "https://www.uchealth.org/locations/uchealth-medical-center-of-the-rockies/",
     "type": "Acute Care",
     "zip": "80538",
     "cmsId": "060119",
     "hifldId": "7145",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061325",
@@ -7048,12 +7048,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pioneershospital.com/",
+    "website": "https://www.pioneershospital.org/",
     "type": "Critical Access",
     "zip": "81641",
     "cmsId": "061325",
     "hifldId": "6129",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-060006",
@@ -7146,12 +7146,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://grandriverhospitaldistrict.org/",
+    "website": "https://grandriverhealth.org/",
     "type": "Critical Access",
     "zip": "81650",
     "cmsId": "061317",
     "hifldId": "7166",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061322",
@@ -7300,12 +7300,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pprmc.org/",
+    "website": "https://www.uchealth.org/locations/uchealth-pikes-peak-regional-hospital/",
     "type": "Critical Access",
     "zip": "80863",
     "cmsId": "061326",
     "hifldId": "6104",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061309",
@@ -7314,12 +7314,12 @@
     "state": "CO",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wcdh.org/",
+    "website": "https://wrayhealth.com/",
     "type": "Critical Access",
     "zip": "80758",
     "cmsId": "061309",
     "hifldId": "6241",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-061315",
@@ -7356,12 +7356,12 @@
     "state": "GU",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.gmha.org/gmha_new/",
+    "website": "https://www.gmha.org/",
     "type": "Acute Care",
     "zip": "96913",
     "cmsId": "650001",
     "hifldId": "1570",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-120026",
@@ -7384,12 +7384,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.hmc.hhsc.org/",
+    "website": "https://www.hbmc.org/",
     "type": "Acute Care",
     "zip": "96720",
     "cmsId": "120005",
     "hifldId": "6601",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121307",
@@ -7482,12 +7482,12 @@
     "state": "HI",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hhsc.org/oahu/kahuku/index.html",
+    "website": "https://www.hhsc.org/",
     "type": "Critical Access",
     "zip": "96731",
     "cmsId": "121304",
     "hifldId": "6350",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-120006",
@@ -7510,12 +7510,12 @@
     "state": "HI",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.northhawaiicommunityhospital.org/",
+    "website": "https://www.queens.org/locations/hospitals/north-hawaii/",
     "type": "Acute Care",
     "zip": "96743",
     "cmsId": "120028",
     "hifldId": "6451",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121306",
@@ -7524,12 +7524,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.smmh.hhsc.org/",
+    "website": "https://kauai.hhsc.org/facilities/samuel-mahelona-memorial-hospital-smmh/",
     "type": "Critical Access",
     "zip": "96746",
     "cmsId": "121306",
     "hifldId": "6456",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121302",
@@ -7538,12 +7538,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.koh.hhsc.org/",
+    "website": "https://www.hhsc.org/regions-and-facilities/west-hawaii-region/",
     "type": "Critical Access",
     "zip": "96755",
     "cmsId": "121302",
     "hifldId": "6353",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121303",
@@ -7566,12 +7566,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "https://www.kch.hhsc.org/",
+    "website": "https://www.hhsc.org/regions-and-facilities/west-hawaii-region/",
     "type": "Acute Care",
     "zip": "96750",
     "cmsId": "120019",
     "hifldId": "6354",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121308",
@@ -7594,12 +7594,12 @@
     "state": "HI",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.lch.hhsc.org/",
+    "website": "https://www.mauihealth.org/locations/lanai-community-hospital/",
     "type": "Critical Access",
     "zip": "96763",
     "cmsId": "121305",
     "hifldId": "6446",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-120014",
@@ -7636,12 +7636,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.mmmc.hhsc.org/",
+    "website": "https://www.mauihealth.org/locations/maui-memorial-medical-center/",
     "type": "Acute Care",
     "zip": "96793",
     "cmsId": "120002",
     "hifldId": "6448",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-121300",
@@ -7650,12 +7650,12 @@
     "state": "HI",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.kvmh.hhsc.org/",
+    "website": "https://kauai.hhsc.org/",
     "type": "Critical Access",
     "zip": "96796",
     "cmsId": "121300",
     "hifldId": "6352",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131304",
@@ -7678,12 +7678,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.lostrivershospital.com/",
+    "website": "https://lostriversmedical.com/",
     "type": "Critical Access",
     "zip": "83213",
     "cmsId": "131324",
     "hifldId": "45",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131325",
@@ -7706,12 +7706,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.binghammemorial.org/idh.html",
+    "website": "https://grovecreekmc.org/",
     "type": "Acute Care",
     "zip": "83221",
     "cmsId": "130073",
     "hifldId": "6640",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-13003F",
@@ -7720,12 +7720,12 @@
     "state": "ID",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.boise.va.gov/",
+    "website": "https://www.va.gov/boise-health-care/",
     "type": "Military / VA",
     "zip": "83702",
     "cmsId": "13003F",
     "hifldId": "1972",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-130007",
@@ -7776,12 +7776,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.boundaryhospital.org/",
+    "website": "https://www.boundarycommunityhospital.org/",
     "type": "Critical Access",
     "zip": "83805",
     "cmsId": "131301",
     "hifldId": "2980",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131326",
@@ -7818,12 +7818,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cascademedicalcenter.net/",
+    "website": "https://cmchd.org/",
     "type": "Specialty",
     "zip": "83611",
     "cmsId": "130779",
     "hifldId": "459",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-130049",
@@ -7832,12 +7832,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.kmc.org/",
+    "website": "https://www.kh.org/",
     "type": "Acute Care",
     "zip": "83814",
     "cmsId": "130049",
     "hifldId": "416",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131321",
@@ -7846,12 +7846,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.smh-cvhc.org/",
+    "website": "https://smh-cvh.org/",
     "type": "Critical Access",
     "zip": "83522",
     "cmsId": "131321",
     "hifldId": "449",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131313",
@@ -7874,12 +7874,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wkmh.org/",
+    "website": "https://www.valorhealth.org/",
     "type": "Critical Access",
     "zip": "83617",
     "cmsId": "131318",
     "hifldId": "1992",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131302",
@@ -7888,12 +7888,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.goodinghospital.org/",
+    "website": "https://northcanyon.org/locations/gooding/medical-center/",
     "type": "Critical Access",
     "zip": "83330",
     "cmsId": "131302",
     "hifldId": "1991",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131315",
@@ -8028,12 +8028,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.mccallhosp.org/",
+    "website": "https://stlukesonline.org/en/get-care/locations/medical-centers/st-lukes-mccall-medical-center/",
     "type": "Critical Access",
     "zip": "83638",
     "cmsId": "131312",
     "hifldId": "458",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131316",
@@ -8084,12 +8084,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mercynampa.org/",
+    "website": "https://www.saintalphonsus.org/location/saint-alphonsus-medical-center-nampa",
     "type": "Acute Care",
     "zip": "83687",
     "cmsId": "130013",
     "hifldId": "11",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-130071",
@@ -8112,12 +8112,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.smh-cvhc.org/",
+    "website": "https://smh-cvh.org/",
     "type": "Critical Access",
     "zip": "83544",
     "cmsId": "131320",
     "hifldId": "413",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-130028",
@@ -8168,12 +8168,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.madisonhospital.org/",
+    "website": "https://madisonhealth.org/locations/madison-memorial-hospital/",
     "type": "Acute Care",
     "zip": "83440",
     "cmsId": "130025",
     "hifldId": "42",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131319",
@@ -8182,12 +8182,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.minidokamemorial.com/",
+    "website": "https://minidokamemorial.org/",
     "type": "Critical Access",
     "zip": "83350",
     "cmsId": "131319",
     "hifldId": "1960",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131317",
@@ -8210,12 +8210,12 @@
     "state": "ID",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.steelemh.com/",
+    "website": "https://www.steelemh.org/",
     "type": "Critical Access",
     "zip": "83467",
     "cmsId": "131305",
     "hifldId": "461",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-131328",
@@ -8336,12 +8336,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.bigskymedicalcenter.com/",
+    "website": "https://bozemanhealth.org/",
     "type": "Critical Access",
     "zip": "59716",
     "cmsId": "271389",
     "hifldId": "3899",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271313",
@@ -8406,12 +8406,12 @@
     "state": "MT",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/billings/index.cfm?module=bao_su_blackfeet",
+    "website": "https://www.ihs.gov/billings/healthcarefacilities/blackfeet/",
     "type": "Acute Care",
     "zip": "59417",
     "cmsId": "270074",
     "hifldId": "6918",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-270017",
@@ -8420,12 +8420,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.stjameshealthcare.org/",
+    "website": "https://www.intermountainhealth.org/locations/intermountain-health-st-james-hospital",
     "type": "Acute Care",
     "zip": "59701",
     "cmsId": "270017",
     "hifldId": "3894",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271334",
@@ -8490,12 +8490,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.ponderamedical.com/",
+    "website": "https://www.logan.org/one-sky-health-conrad-hospital/",
     "type": "Critical Access",
     "zip": "59425",
     "cmsId": "271324",
     "hifldId": "3859",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271339",
@@ -8504,12 +8504,12 @@
     "state": "MT",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/billings/index.cfm?module=bao_su_crow",
+    "website": "https://www.ihs.gov/billings/healthcarefacilities/crow/",
     "type": "Critical Access",
     "zip": "59022",
     "cmsId": "271339",
     "hifldId": "3898",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271308",
@@ -8518,12 +8518,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.roosmem.org/",
+    "website": "https://rooseveltmedical.org/",
     "type": "Critical Access",
     "zip": "59218",
     "cmsId": "271308",
     "hifldId": "3860",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271337",
@@ -8532,12 +8532,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.nmrcinc.org/",
+    "website": "https://www.logan.org/",
     "type": "Critical Access",
     "zip": "59427",
     "cmsId": "271337",
     "hifldId": "3849",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271314",
@@ -8574,12 +8574,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.dahlmemorial.com/",
+    "website": "https://www.dahlmemorial.org/",
     "type": "Critical Access",
     "zip": "59324",
     "cmsId": "271302",
     "hifldId": "3850",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271329",
@@ -8602,12 +8602,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://rosebudhealthcare.com/",
+    "website": "https://www.rosebudhcc.org/",
     "type": "Critical Access",
     "zip": "59327",
     "cmsId": "271327",
     "hifldId": "3863",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271304",
@@ -8630,12 +8630,12 @@
     "state": "MT",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.montana.va.gov/",
+    "website": "https://www.va.gov/montana-health-care/",
     "type": "Military / VA",
     "zip": "59636",
     "cmsId": "27003F",
     "hifldId": "6966",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271316",
@@ -8686,12 +8686,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.greatfallsclinicmedicalcenter.com/",
+    "website": "https://gfclinic.com/",
     "type": "Acute Care",
     "zip": "59405",
     "cmsId": "270086",
     "hifldId": "1286",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271340",
@@ -8742,12 +8742,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wheatlandmemorial.org/",
+    "website": "https://www.vistaplains.org/",
     "type": "Critical Access",
     "zip": "59036",
     "cmsId": "271321",
     "hifldId": "3853",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271348",
@@ -8798,12 +8798,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.krmc.org/",
+    "website": "https://www.logan.org/one-sky-health-kalispell-medical-center/",
     "type": "Acute Care",
     "zip": "59901",
     "cmsId": "270051",
     "hifldId": "3892",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271345",
@@ -8812,12 +8812,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cmmccares.com/",
+    "website": "https://www.cmmc.health/",
     "type": "Critical Access",
     "zip": "59457",
     "cmsId": "271345",
     "hifldId": "3869",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271320",
@@ -8868,12 +8868,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.holyrosaryhealthcare.org/",
+    "website": "https://www.intermountainhealth.org/locations/intermountain-health-holy-rosary-hospital",
     "type": "Critical Access",
     "zip": "59301",
     "cmsId": "271347",
     "hifldId": "3872",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-270023",
@@ -8910,12 +8910,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://editoto.com/",
+    "website": "https://granitecountyhospital.com/",
     "type": "Critical Access",
     "zip": "59858",
     "cmsId": "271303",
     "hifldId": "3886",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271323",
@@ -8994,12 +8994,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stlukehealthnet.org/",
+    "website": "https://stlukehealthcare.org/",
     "type": "Critical Access",
     "zip": "59864",
     "cmsId": "271325",
     "hifldId": "3875",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271346",
@@ -9036,12 +9036,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.mmcmt.org/",
+    "website": "https://www.logan.org/one-sky-health-shelby-hospital/",
     "type": "Critical Access",
     "zip": "59474",
     "cmsId": "271328",
     "hifldId": "3878",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271319",
@@ -9050,12 +9050,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://rubyvalleyhospital.com/",
+    "website": "https://www.rvmc.org/",
     "type": "Critical Access",
     "zip": "59749",
     "cmsId": "271319",
     "hifldId": "3879",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271344",
@@ -9092,12 +9092,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.prairiecommunityhospital.org/",
+    "website": "https://www.prairiecommunityhospital.com/",
     "type": "Critical Access",
     "zip": "59349",
     "cmsId": "271309",
     "hifldId": "3865",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271333",
@@ -9134,12 +9134,12 @@
     "state": "MT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.nvhosp.org/",
+    "website": "https://www.logan.org/one-sky-health-north-valley-hospital/",
     "type": "Critical Access",
     "zip": "59937",
     "cmsId": "271336",
     "hifldId": "1284",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-271341",
@@ -9204,12 +9204,12 @@
     "state": "NM",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.lovelace.com/albuquerque-hospital/lovelace-womens-hospital",
+    "website": "https://lovelace.com/locations/",
     "type": "Acute Care",
     "zip": "87109",
     "cmsId": "320017",
     "hifldId": "4129",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-320021",
@@ -9246,12 +9246,12 @@
     "state": "NM",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.albuquerque.va.gov/",
+    "website": "https://www.va.gov/new-mexico-health-care/",
     "type": "Military / VA",
     "zip": "87108",
     "cmsId": "32005F",
     "hifldId": "6963",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-320030",
@@ -9288,12 +9288,12 @@
     "state": "NM",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://unioncountygeneralhospital.net/index.html",
+    "website": "https://ucgh.net/",
     "type": "Critical Access",
     "zip": "88415",
     "cmsId": "321304",
     "hifldId": "4088",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-320022",
@@ -9372,12 +9372,12 @@
     "state": "NM",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.ihs.gov/navajo/healthcarefacilitiegallup/s/",
+    "website": "https://www.ihs.gov/navajo/healthcarefacilities/gallup/",
     "type": "Acute Care",
     "zip": "87301",
     "cmsId": "320061",
     "hifldId": "4115",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-321313",
@@ -9498,12 +9498,12 @@
     "state": "NM",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.nlgh.org/",
+    "website": "https://nor-lea.org/",
     "type": "Critical Access",
     "zip": "88260",
     "cmsId": "321305",
     "hifldId": "4098",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-320084",
@@ -9624,12 +9624,12 @@
     "state": "NM",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.srnm.org/Residents/Health-Care.aspx",
+    "website": "https://www.gchnm.org/",
     "type": "Specialty",
     "zip": "88435",
     "cmsId": "320779",
     "hifldId": "4101",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-320059",
@@ -9722,12 +9722,12 @@
     "state": "NM",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.ihs.gov/Albuquerque/healthcarefacilities/zuniramah/",
+    "website": "https://www.ihs.gov/albuquerque/healthcarefacilities/zuniramah/",
     "type": "Acute Care",
     "zip": "87327",
     "cmsId": "320060",
     "hifldId": "6905",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-291303",
@@ -9764,12 +9764,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.dilsmedicalcenter.org/",
+    "website": "https://gcdmc.org/",
     "type": "Critical Access",
     "zip": "89008",
     "cmsId": "291312",
     "hifldId": "4795",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290019",
@@ -9806,12 +9806,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.elynevadahospital.org/",
+    "website": "https://www.wbrhely.org/",
     "type": "Critical Access",
     "zip": "89301",
     "cmsId": "291302",
     "hifldId": "4294",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-291313",
@@ -9848,12 +9848,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://mtgrantgenhospital.org/",
+    "website": "https://mgghnv.org/",
     "type": "Critical Access",
     "zip": "89415",
     "cmsId": "291300",
     "hifldId": "5216",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290057",
@@ -9862,12 +9862,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.horizonspecialtyhosp.com/%E2%80%8E",
+    "website": "https://valleyhealthsystemlv.com/locations/henderson-hospital/?redirect=hendersonhospital.com",
     "type": "Acute Care",
     "zip": "89011",
     "cmsId": "290057",
     "hifldId": "4174",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290012",
@@ -9876,12 +9876,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.strosehospitals.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-rose-dominican-hospital-rose-de-lima-campus-henderson-3224",
     "type": "Acute Care",
     "zip": "89015",
     "cmsId": "290012",
     "hifldId": "4270",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290045",
@@ -9890,12 +9890,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.strosehospitals.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-rose-dominican-hospital-siena-campus-henderson-3893",
     "type": "Acute Care",
     "zip": "89052",
     "cmsId": "290045",
     "hifldId": "4273",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290062",
@@ -9974,12 +9974,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.strosehospitals.org/",
+    "website": "https://www.commonspirit.org/find-a-location/dignity-health-st-rose-dominican-hospital-san-martin-campus-las-vegas-1949",
     "type": "Acute Care",
     "zip": "89113",
     "cmsId": "290053",
     "hifldId": "4272",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290047",
@@ -10100,12 +10100,12 @@
     "state": "NV",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.mhds.state.nv.us/",
+    "website": "https://www.va.gov/southern-nevada-health-care/",
     "type": "Military / VA",
     "zip": "89086",
     "cmsId": "29004F",
     "hifldId": "4291",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-29001F",
@@ -10212,12 +10212,12 @@
     "state": "NV",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.reno.va.gov/",
+    "website": "https://www.va.gov/sierra-nevada-health-care/",
     "type": "Military / VA",
     "zip": "89502",
     "cmsId": "29002F",
     "hifldId": "4290",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-290032",
@@ -10240,12 +10240,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hghospital.ws/",
+    "website": "https://www.hghospital.org/",
     "type": "Critical Access",
     "zip": "89445",
     "cmsId": "291308",
     "hifldId": "4796",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-291314",
@@ -10254,12 +10254,12 @@
     "state": "NV",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.southlyonmedicalcenter.org/",
+    "website": "https://slmcnv.org/home/",
     "type": "Critical Access",
     "zip": "89447",
     "cmsId": "291314",
     "hifldId": "4737",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370180",
@@ -10268,12 +10268,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.chickasaw.net/services/index_5311.htm",
+    "website": "https://www.chickasaw.net/",
     "type": "Acute Care",
     "zip": "74820",
     "cmsId": "370180",
     "hifldId": "6904",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370020",
@@ -10324,12 +10324,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://anadarkohospital.com/",
+    "website": "https://rwanadarko.com/",
     "type": "Critical Access",
     "zip": "73005",
     "cmsId": "371314",
     "hifldId": "758",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370083",
@@ -10394,12 +10394,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.jpmc.org/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/bartlesville-ascension-st-john-jane-phillips-medical-center",
     "type": "Acute Care",
     "zip": "74006",
     "cmsId": "370018",
     "hifldId": "89",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371322",
@@ -10408,12 +10408,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.beavercountyhospitalauthority.org/",
+    "website": "https://beavercountyhospitalauthority.com/",
     "type": "Critical Access",
     "zip": "73932",
     "cmsId": "371322",
     "hifldId": "783",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370780",
@@ -10436,12 +10436,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cimarronmemorialhospital.org/",
+    "website": "https://cmhok.com/",
     "type": "Critical Access",
     "zip": "73933",
     "cmsId": "371307",
     "hifldId": "750",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370235",
@@ -10450,12 +10450,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stjohnbrokenarrow.com/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/broken-arrow-ascension-st-john-broken-arrow",
     "type": "Acute Care",
     "zip": "74012",
     "cmsId": "370235",
     "hifldId": "67",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370781",
@@ -10478,12 +10478,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://carnegiehospital.org/",
+    "website": "https://carnegiehospital.com/",
     "type": "Critical Access",
     "zip": "73015",
     "cmsId": "371334",
     "hifldId": "757",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371303",
@@ -10520,12 +10520,12 @@
     "state": "OK",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.ihs.gov/oklahoma/index.cfm?module=dsp_okao_su_claremore",
+    "website": "https://health.cherokee.gov/",
     "type": "Acute Care",
     "zip": "74017",
     "cmsId": "370173",
     "hifldId": "6910",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370039",
@@ -10576,12 +10576,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ccghospital.com/Hospital/",
+    "website": "https://www.ccghospital.com/",
     "type": "Critical Access",
     "zip": "74538",
     "cmsId": "371319",
     "hifldId": "6835",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371325",
@@ -10590,12 +10590,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://cordellmemorialhospital.com/public/",
+    "website": "https://cordellmemorialhospital.com/",
     "type": "Critical Access",
     "zip": "73632",
     "cmsId": "371325",
     "hifldId": "789",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370099",
@@ -10702,12 +10702,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.integris-health.com/",
+    "website": "https://integrishealth.org/locations/hospital/integris-health-enid-hospital",
     "type": "Acute Care",
     "zip": "73701",
     "cmsId": "370016",
     "hifldId": "693",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370026",
@@ -10730,12 +10730,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.hmccah.com/",
+    "website": "https://rwfairfax.com/",
     "type": "Critical Access",
     "zip": "74637",
     "cmsId": "371318",
     "hifldId": "746",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371329",
@@ -10744,7 +10744,7 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.fairviewregional.net/",
+    "website": null,
     "type": "Critical Access",
     "zip": "73737",
     "cmsId": "371329",
@@ -10758,12 +10758,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.integris-health.com/",
+    "website": "https://integrishealth.org/locations/hospital/grove-hospital",
     "type": "Acute Care",
     "zip": "74344",
     "cmsId": "370113",
     "hifldId": "686",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371317",
@@ -10800,12 +10800,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.mercy.net/location/mercy-hospital-healdton",
+    "website": "https://www.mercy.net/practice/mercy-hospital-healdton/",
     "type": "Critical Access",
     "zip": "73438",
     "cmsId": "371310",
     "hifldId": "762",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370183",
@@ -10842,12 +10842,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.holdenvillegeneral.org/",
+    "website": "https://holdenvillehospital.com/",
     "type": "Critical Access",
     "zip": "74848",
     "cmsId": "371321",
     "hifldId": "715",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371338",
@@ -10856,12 +10856,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://harmonhospital.com/",
+    "website": "https://www.harmonmemorial.com/",
     "type": "Critical Access",
     "zip": "73550",
     "cmsId": "371338",
     "hifldId": "720",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370100",
@@ -10912,12 +10912,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://lawton.oklahoma.ihs.gov/",
+    "website": "https://www.ihs.gov/oklahomacity/healthcarefacilities/lawton/",
     "type": "Acute Care",
     "zip": "73507",
     "cmsId": "370170",
     "hifldId": "6900",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370056",
@@ -10940,12 +10940,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.swmconline.com/",
+    "website": "https://www.memorialhealthswok.com/",
     "type": "Acute Care",
     "zip": "73505",
     "cmsId": "370097",
     "hifldId": "732",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370214",
@@ -10982,12 +10982,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://qmhealth.org/",
+    "website": "https://mangumregional.net/",
     "type": "Critical Access",
     "zip": "73554",
     "cmsId": "371330",
     "hifldId": "719",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371306",
@@ -11024,12 +11024,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.integris-health.com/",
+    "website": "https://integrishealth.org/locations/hospital/miami-hospital",
     "type": "Acute Care",
     "zip": "74355",
     "cmsId": "370004",
     "hifldId": "741",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370094",
@@ -11052,12 +11052,12 @@
     "state": "OK",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.muskogee.va.gov/",
+    "website": "https://www.va.gov/eastern-oklahoma-health-care/",
     "type": "Military / VA",
     "zip": "74401",
     "cmsId": "37012F",
     "hifldId": "1201",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370025",
@@ -11066,12 +11066,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.hugedomains.com/domain_profile.cfm?d=eastarhealth.com",
+    "website": "https://www.saintfrancis.com/location/saint-francis-hospital-muskogee",
     "type": "Acute Care",
     "zip": "74401",
     "cmsId": "370025",
     "hifldId": "684",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370008",
@@ -11094,12 +11094,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.jpmc.org/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/nowata-ascension-st-john-nowata",
     "type": "Critical Access",
     "zip": "74048",
     "cmsId": "371305",
     "hifldId": "727",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371327",
@@ -11178,12 +11178,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.integris-health.com/",
+    "website": "https://integrishealth.org/locations/hospital/integris-southwest-medical-center",
     "type": "Acute Care",
     "zip": "73109",
     "cmsId": "370106",
     "hifldId": "641",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370199",
@@ -11192,12 +11192,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.lakeside-wh.net/",
+    "website": "https://lakeside-wh.com/",
     "type": "Acute Care",
     "zip": "73120",
     "cmsId": "370199",
     "hifldId": "633",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370222",
@@ -11276,12 +11276,12 @@
     "state": "OK",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.oklahoma.va.gov/",
+    "website": "https://www.va.gov/oklahoma-city-health-care/",
     "type": "Military / VA",
     "zip": "73104",
     "cmsId": "37014F",
     "hifldId": "803",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370234",
@@ -11360,12 +11360,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.sh-ok.com/",
+    "website": "https://surgicalhospitalok.net/",
     "type": "Acute Care",
     "zip": "73129",
     "cmsId": "370201",
     "hifldId": "659",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370057",
@@ -11402,12 +11402,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stjohnowasso.com/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/owasso-ascension-st-john-owasso",
     "type": "Acute Care",
     "zip": "74055",
     "cmsId": "370227",
     "hifldId": "68",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370243",
@@ -11430,12 +11430,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.pawhuskahospital.org/",
+    "website": "https://pawhuskahospital.com/",
     "type": "Critical Access",
     "zip": "74056",
     "cmsId": "371309",
     "hifldId": "747",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370779",
@@ -11444,12 +11444,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.pmh-ok.org/",
+    "website": "https://www.stillwater-medical.org/locations/stillwater-medical-perry/",
     "type": "Specialty",
     "zip": "73077",
     "cmsId": "370779",
     "hifldId": "728",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370006",
@@ -11486,12 +11486,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.praguehospital.com/",
+    "website": "https://prague.hospital/",
     "type": "Critical Access",
     "zip": "74864",
     "cmsId": "371301",
     "hifldId": "705",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370015",
@@ -11528,12 +11528,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sequoyahmemorial.com/home.php",
+    "website": "https://nhssequoyah.com/",
     "type": "Acute Care",
     "zip": "74955",
     "cmsId": "370112",
     "hifldId": "782",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371312",
@@ -11542,12 +11542,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sjmc.org/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/sapulpa-ascension-st-john-sapulpa",
     "type": "Critical Access",
     "zip": "74066",
     "cmsId": "371312",
     "hifldId": "736",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371332",
@@ -11584,12 +11584,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.stanthonyshawnee.com/",
+    "website": "https://www.ssmhealth.com/locations/oklahoma/st-anthony-hospital-shawnee-seminole-campus",
     "type": "Acute Care",
     "zip": "74801",
     "cmsId": "370149",
     "hifldId": "1994",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371335",
@@ -11598,12 +11598,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.haskellhospital.com/",
+    "website": "https://haskellregionalhospital.com/",
     "type": "Critical Access",
     "zip": "74462",
     "cmsId": "371335",
     "hifldId": "709",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370049",
@@ -11626,12 +11626,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.stilwellmemorialhospital.com/",
+    "website": "https://stilwellmemorial.com/",
     "type": "Acute Care",
     "zip": "74960",
     "cmsId": "370178",
     "hifldId": "785",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370785",
@@ -11654,12 +11654,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://stroudhospital.com/",
+    "website": "https://rwstroud.com/",
     "type": "Critical Access",
     "zip": "74079",
     "cmsId": "371316",
     "hifldId": "706",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371328",
@@ -11682,12 +11682,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cherokee.org/Services/Health/30866/Information.aspx",
+    "website": "https://health.cherokee.gov/",
     "type": "Acute Care",
     "zip": "74464",
     "cmsId": "370171",
     "hifldId": "6899",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370089",
@@ -11696,12 +11696,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://nhs-ok.org/",
+    "website": "https://www.alwaysnhs.org/",
     "type": "Acute Care",
     "zip": "74465",
     "cmsId": "370089",
     "hifldId": "795",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370172",
@@ -11710,12 +11710,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://choctawnationhealth.com/1choctaw-nation-health-care-center.aspx",
+    "website": "https://www.cnhsa.com/",
     "type": "Acute Care",
     "zip": "74571",
     "cmsId": "370172",
     "hifldId": "6909",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371304",
@@ -11738,12 +11738,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sjmc.org/",
+    "website": "https://healthcare.ascension.org/locations/oklahoma/oktul/tulsa-ascension-st-john-medical-center",
     "type": "Acute Care",
     "zip": "74104",
     "cmsId": "370114",
     "hifldId": "56",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370244",
@@ -11794,12 +11794,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.osu-medcenter.com/",
+    "website": "https://osumc.com/",
     "type": "Acute Care",
     "zip": "74127",
     "cmsId": "370078",
     "hifldId": "770",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370210",
@@ -11836,12 +11836,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.saintfrancis.com/Pages/home.aspx",
+    "website": "https://www.saintfrancis.com/location/saint-francis-hospital",
     "type": "Acute Care",
     "zip": "74136",
     "cmsId": "370091",
     "hifldId": "771",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370216",
@@ -11864,12 +11864,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.craiggeneralhospital.com/",
+    "website": "https://www.saintfrancis.com/location/saint-francis-hospital-vinita",
     "type": "Acute Care",
     "zip": "74301",
     "cmsId": "370237",
     "hifldId": "737",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-370166",
@@ -11892,12 +11892,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.mercy.net/watongaok/practice/mercy-hospital-watonga",
+    "website": "https://www.mercy.net/practice/mercy-hospital-watonga/",
     "type": "Critical Access",
     "zip": "73772",
     "cmsId": "371302",
     "hifldId": "43",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-371311",
@@ -11948,12 +11948,12 @@
     "state": "OK",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.integris-health.com/",
+    "website": "https://integrishealth.org/locations/hospital/integris-canadian-valley-hospital",
     "type": "Acute Care",
     "zip": "73099",
     "cmsId": "370211",
     "hifldId": "759",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380022",
@@ -11990,12 +11990,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.columbiamemorial.com/",
+    "website": "https://www.columbiamemorial.org/",
     "type": "Critical Access",
     "zip": "97103",
     "cmsId": "381320",
     "hifldId": "423",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-381315",
@@ -12382,12 +12382,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.wvmcweb.com/",
+    "website": "https://www.willamettevalleymedical.com/",
     "type": "Acute Care",
     "zip": "97128",
     "cmsId": "380071",
     "hifldId": "453",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380018",
@@ -12564,12 +12564,12 @@
     "state": "OR",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.portland.va.gov/",
+    "website": "https://www.va.gov/portland-health-care/",
     "type": "Military / VA",
     "zip": "97239",
     "cmsId": "38003F",
     "hifldId": "2038",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380061",
@@ -12592,12 +12592,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.providence.org/portland/hospitals",
+    "website": "https://www.providence.org/locations/or/st-vincent-medical-center",
     "type": "Acute Care",
     "zip": "97225",
     "cmsId": "380004",
     "hifldId": "429",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-381313",
@@ -12620,12 +12620,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.lowerrumpquahhospital.com/",
+    "website": "https://www.lowerumpquahospital.org/",
     "type": "Critical Access",
     "zip": "97467",
     "cmsId": "381311",
     "hifldId": "1952",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380027",
@@ -12634,12 +12634,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.mercyrose.org/",
+    "website": "https://www.chimercyhealth.org/",
     "type": "Acute Care",
     "zip": "97471",
     "cmsId": "380027",
     "hifldId": "1953",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-38004F",
@@ -12648,12 +12648,12 @@
     "state": "OR",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.roseburg.va.gov/",
+    "website": "https://www.va.gov/roseburg-health-care/",
     "type": "Military / VA",
     "zip": "97471",
     "cmsId": "38004F",
     "hifldId": "1954",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380051",
@@ -12690,12 +12690,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://silvertonhealth.org/",
+    "website": "https://www.legacyhealth.org/doctors-and-locations/hospitals/legacy-silverton-medical-center",
     "type": "Acute Care",
     "zip": "97381",
     "cmsId": "380029",
     "hifldId": "456",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380020",
@@ -12760,12 +12760,12 @@
     "state": "OR",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.tcgh.com/",
+    "website": "https://www.adventisthealth.org/tillamook/",
     "type": "Critical Access",
     "zip": "97141",
     "cmsId": "381317",
     "hifldId": "444",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-380089",
@@ -12788,12 +12788,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ehendrick.org/Main/Home.aspx",
+    "website": "https://www.hendrickhealth.org/locations/hendrick-medical-center-south/",
     "type": "Acute Care",
     "zip": "79601",
     "cmsId": "450229",
     "hifldId": "1583",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670073",
@@ -12816,12 +12816,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.christusspohn.org/locations_alice.htm",
+    "website": "https://www.christushealth.org/locations/spohn-hospital-alice",
     "type": "Acute Care",
     "zip": "78332",
     "cmsId": "450828",
     "hifldId": "1134",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450840",
@@ -12900,12 +12900,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.amarillo.va.gov/",
+    "website": "https://www.va.gov/amarillo-health-care/",
     "type": "Military / VA",
     "zip": "79106",
     "cmsId": "45060F",
     "hifldId": "6322",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451320",
@@ -12956,12 +12956,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.baylorarlington.com/",
+    "website": "https://bswarlington.com/",
     "type": "Acute Care",
     "zip": "76015",
     "cmsId": "670067",
     "hifldId": "6531",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450675",
@@ -13026,12 +13026,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.smhdhealth.org/",
+    "website": "https://www.stonewallhospital.org/",
     "type": "Critical Access",
     "zip": "79502",
     "cmsId": "451318",
     "hifldId": "1181",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450389",
@@ -13054,12 +13054,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://bemcataubrey.com/locations/aubrey/hwy-380",
+    "website": "https://bsweh.org/locations/aubrey/",
     "type": "Acute Care",
     "zip": "76227",
     "cmsId": "670062",
     "hifldId": "1582",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450865",
@@ -13250,12 +13250,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.altusbaytownhospital.org/",
+    "website": "https://bmchospitals.care/bmc-baytown-hospital-location/",
     "type": "Acute Care",
     "zip": "77521",
     "cmsId": "670109",
     "hifldId": "6554",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450424",
@@ -13264,12 +13264,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.houstonmethodist.org/sjmh.cfm?id=36844",
+    "website": "https://www.houstonmethodist.org/locations/baytown/",
     "type": "Acute Care",
     "zip": "77521",
     "cmsId": "450424",
     "hifldId": "1598",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450346",
@@ -13292,12 +13292,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.christushospital.org/CHRISTUSHospital-StElizabethBeaumont",
+    "website": "https://www.christushealth.org/locations/southeast-texas-st-elizabeth",
     "type": "Acute Care",
     "zip": "77702",
     "cmsId": "450034",
     "hifldId": "808",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450639",
@@ -13376,12 +13376,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.smmccares.com/",
+    "website": "https://www.shannonhealth.com/big-spring/",
     "type": "Acute Care",
     "zip": "79720",
     "cmsId": "450653",
     "hifldId": "1186",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451370",
@@ -13446,12 +13446,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.swbrenham.org/",
+    "website": "https://www.bswhealth.com/locations/hospital/brenham",
     "type": "Critical Access",
     "zip": "77833",
     "cmsId": "451397",
     "hifldId": "1185",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670343",
@@ -13572,12 +13572,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.bayloremc.com/",
+    "website": "https://bsweh.org/locations/burleson/",
     "type": "Acute Care",
     "zip": "76028",
     "cmsId": "670107",
     "hifldId": "6850",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451365",
@@ -13740,12 +13740,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.colemantexas.org/hospital.html",
+    "website": "https://colemancountymc.com/",
     "type": "Critical Access",
     "zip": "76834",
     "cmsId": "451347",
     "hifldId": "6802",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670088",
@@ -13922,12 +13922,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cuerohosp.org/",
+    "website": "https://www.cueroregionalhospital.org/",
     "type": "Acute Care",
     "zip": "77954",
     "cmsId": "450597",
     "hifldId": "6826",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670342",
@@ -13950,12 +13950,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://dhchd.org/coon-memorial-hospital",
+    "website": "https://dhchd.org/",
     "type": "Critical Access",
     "zip": "79022",
     "cmsId": "451331",
     "hifldId": "843",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670321",
@@ -13964,12 +13964,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.walnuthillmc.com/",
+    "website": "https://advanceddallas.com/",
     "type": "Acute Care",
     "zip": "75231",
     "cmsId": "670321",
     "hifldId": "6793",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450851",
@@ -13978,12 +13978,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.baylorhearthospital.com/Dallas.html",
+    "website": "https://www.bswhealth.com/the-heart-hospital/locations/dallas",
     "type": "Acute Care",
     "zip": "75226",
     "cmsId": "450851",
     "hifldId": "6547",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450422",
@@ -13992,12 +13992,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.bmcuptown.com/",
+    "website": "https://bayloruptown.com/",
     "type": "Acute Care",
     "zip": "75204",
     "cmsId": "450422",
     "hifldId": "1126",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450021",
@@ -14034,12 +14034,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.northtexas.va.gov/",
+    "website": "https://www.va.gov/north-texas-health-care/",
     "type": "Military / VA",
     "zip": "75216",
     "cmsId": "45066F",
     "hifldId": "6326",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450647",
@@ -14202,12 +14202,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.ithdenton.com/",
+    "website": "https://www.bswhealth.com/the-heart-hospital/locations/denton",
     "type": "Acute Care",
     "zip": "76208",
     "cmsId": "670347",
     "hifldId": "7034",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450895",
@@ -14216,12 +14216,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.atriumhealthcare.net/",
+    "website": "https://www.bswhealth.com/the-heart-hospital/locations/denton",
     "type": "Acute Care",
     "zip": "76208",
     "cmsId": "450895",
     "hifldId": "6303",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670010",
@@ -14258,12 +14258,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.dentonhospital.com/",
+    "website": "https://www.texashealth.org/Locations/texas-health-denton",
     "type": "Acute Care",
     "zip": "76201",
     "cmsId": "450743",
     "hifldId": "868",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450893",
@@ -14272,12 +14272,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://denton.thehearthospitalbaylor.com/Pages/default.aspx",
+    "website": "https://www.bswhealth.com/the-heart-hospital/locations/denton",
     "type": "Acute Care",
     "zip": "76208",
     "cmsId": "450893",
     "hifldId": "6534",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451308",
@@ -14370,12 +14370,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.conchocountyhospital.com/",
+    "website": "https://conchocounty.hospital/",
     "type": "Critical Access",
     "zip": "76837",
     "cmsId": "451325",
     "hifldId": "4853",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450825",
@@ -14412,12 +14412,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.mcallenmedicalcenter.com/",
+    "website": "https://southtexashealthsystemedinburg.com/",
     "type": "Acute Care",
     "zip": "78539",
     "cmsId": "450119",
     "hifldId": "6839",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451363",
@@ -14440,12 +14440,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ecmh.org/",
+    "website": "https://midcoasthealthsystem.org/ecmh/",
     "type": "Acute Care",
     "zip": "77437",
     "cmsId": "450694",
     "hifldId": "892",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450107",
@@ -14496,12 +14496,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.sphn-pmh.com/en-US/Pages/default.aspx",
+    "website": "https://www.thehospitalsofprovidence.com/locations/detail/memorial-campus",
     "type": "Acute Care",
     "zip": "79902",
     "cmsId": "450002",
     "hifldId": "894",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670120",
@@ -14524,12 +14524,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.thomasoncares.org/",
+    "website": "https://www.umcelpaso.org/",
     "type": "Acute Care",
     "zip": "79905",
     "cmsId": "450024",
     "hifldId": "893",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-45068F",
@@ -14552,12 +14552,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.scmc.us/",
+    "website": "https://scmchealth.com/",
     "type": "Critical Access",
     "zip": "76936",
     "cmsId": "451304",
     "hifldId": "4855",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451343",
@@ -14608,12 +14608,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.connallymmc.org/%E2%80%8E",
+    "website": "https://www.connallymmc.org/",
     "type": "Acute Care",
     "zip": "78114",
     "cmsId": "450108",
     "hifldId": "902",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670068",
@@ -14650,12 +14650,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.bamc.amedd.army.mil/",
+    "website": "https://bamc.tricare.mil/",
     "type": "Acute Care",
     "zip": "78234",
     "cmsId": "45069F",
     "hifldId": "6321",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451389",
@@ -14804,12 +14804,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.hcmhs.org/",
+    "website": "https://www.sahealth.com/locations/methodist-hospital-hill-country/",
     "type": "Acute Care",
     "zip": "78624",
     "cmsId": "450604",
     "hifldId": "913",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451300",
@@ -14832,12 +14832,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.baylorhealth.com/PhysiciansLocations/centennial/Pages/Default.aspx",
+    "website": "https://www.bswhealth.com/locations/hospital/centennial",
     "type": "Acute Care",
     "zip": "75035",
     "cmsId": "450885",
     "hifldId": "911",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450853",
@@ -14916,12 +14916,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cmhos.org/",
+    "website": "https://coryellhealth.org/hospital/",
     "type": "Critical Access",
     "zip": "76528",
     "cmsId": "451379",
     "hifldId": "4858",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450451",
@@ -14972,12 +14972,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.lakegranburymedicalcenter.com/Lake-Granbury-Medical-Center/Home.aspx",
+    "website": "https://www.lakegranburymedicalcenter.com/",
     "type": "Acute Care",
     "zip": "76048",
     "cmsId": "450596",
     "hifldId": "6892",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450563",
@@ -15000,12 +15000,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.ethicusgrapevine.com/",
+    "website": "https://www.legenthealth.com/locations/legent-orthopedic-hospital",
     "type": "Acute Care",
     "zip": "76051",
     "cmsId": "670265",
     "hifldId": "7047",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450352",
@@ -15042,12 +15042,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.mmcportlavaca.com/%E2%80%8E",
+    "website": "https://www.lavacamedcen.com/",
     "type": "Critical Access",
     "zip": "77964",
     "cmsId": "451376",
     "hifldId": "923",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451392",
@@ -15084,12 +15084,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.chghospitals.com/harlingen/",
+    "website": "https://harlingenmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "78550",
     "cmsId": "450855",
     "hifldId": "7051",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450033",
@@ -15112,12 +15112,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://haskellhospital.com/",
+    "website": "https://haskellmemorialhospital.com/",
     "type": "Critical Access",
     "zip": "79521",
     "cmsId": "451341",
     "hifldId": "4863",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451361",
@@ -15224,7 +15224,7 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://adhealthcare.net/",
+    "website": null,
     "type": "Acute Care",
     "zip": "77015",
     "cmsId": "670102",
@@ -15266,12 +15266,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://easthoustonrmc.com/",
+    "website": "https://ehmct.com/",
     "type": "Acute Care",
     "zip": "77049",
     "cmsId": "670320",
     "hifldId": "1171",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450289",
@@ -15280,12 +15280,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.harrishealth.org/en/services/locations/pages/ben-taub.aspx",
+    "website": "https://www.harrishealth.org/locations-hh/Pages/ben-taub.aspx",
     "type": "Acute Care",
     "zip": "77030",
     "cmsId": "450289",
     "hifldId": "942",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450659",
@@ -15294,12 +15294,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.parkplazahospital.com/",
+    "website": "https://www.hcahoustonhealthcare.com/locations/medical-center/",
     "type": "Acute Care",
     "zip": "77004",
     "cmsId": "450659",
     "hifldId": "944",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450638",
@@ -15308,12 +15308,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.hnmc.com/",
+    "website": "https://www.hcahoustonhealthcare.com/locations/northwest/",
     "type": "Acute Care",
     "zip": "77090",
     "cmsId": "450638",
     "hifldId": "935",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450644",
@@ -15364,12 +15364,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.houstonmethodist.org/willowbrook-hospital",
+    "website": "https://www.houstonmethodist.org/locations/willowbrook/",
     "type": "Acute Care",
     "zip": "77070",
     "cmsId": "450844",
     "hifldId": "1143",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-45074F",
@@ -15378,12 +15378,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.houston.va.gov/",
+    "website": "https://www.va.gov/houston-health-care/",
     "type": "Military / VA",
     "zip": "77030",
     "cmsId": "45074F",
     "hifldId": "6335",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450068",
@@ -15518,7 +15518,7 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.ddhclv.com/",
+    "website": null,
     "type": "Acute Care",
     "zip": "77338",
     "cmsId": "670115",
@@ -15546,12 +15546,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.humble-surgical.com/",
+    "website": "https://www.townsenmemorial.com/",
     "type": "Acute Care",
     "zip": "77338",
     "cmsId": "670266",
     "hifldId": "952",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450347",
@@ -15658,12 +15658,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.tmfhc.org/maps-and-locations/locations-profile/?id=9",
+    "website": "https://www.christushealth.org/locations/jacksonville-hospital",
     "type": "Critical Access",
     "zip": "75766",
     "cmsId": "451319",
     "hifldId": "4866",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450194",
@@ -15770,12 +15770,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.co.winkler.tx.us/%E2%80%8E",
+    "website": "https://www2.wcmh.net/",
     "type": "Critical Access",
     "zip": "79745",
     "cmsId": "451314",
     "hifldId": "4868",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450007",
@@ -15784,12 +15784,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.petersonrmc.com/",
+    "website": "https://www.petersonhealth.com/",
     "type": "Acute Care",
     "zip": "78028",
     "cmsId": "450007",
     "hifldId": "964",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450152",
@@ -15868,12 +15868,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.knoxcountyhospital-texas.com/",
+    "website": "https://knoxhospital.org/",
     "type": "Critical Access",
     "zip": "79529",
     "cmsId": "451394",
     "hifldId": "4869",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670056",
@@ -15896,12 +15896,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.brhstx.org/",
+    "website": "https://www.commonspirit.org/find-a-location/commonspirit-stlukes-hospital-brazosport-758",
     "type": "Acute Care",
     "zip": "77566",
     "cmsId": "450072",
     "hifldId": "969",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450489",
@@ -15980,12 +15980,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.covenanthospitallevelland.com/",
+    "website": "https://www.providence.org/locations/covenant-health/levelland-hospital",
     "type": "Acute Care",
     "zip": "79336",
     "cmsId": "450755",
     "hifldId": "976",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450669",
@@ -16148,12 +16148,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.lubbockhearthospital.com/",
+    "website": "https://lubbockheart.com/",
     "type": "Acute Care",
     "zip": "79416",
     "cmsId": "450876",
     "hifldId": "6541",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450686",
@@ -16260,12 +16260,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.texashealthmansfield.org/",
+    "website": "https://www.texashealth.org/",
     "type": "Acute Care",
     "zip": "76063",
     "cmsId": "670309",
     "hifldId": null,
-    "source": "cms+wikidata"
+    "source": "cms+wikidata+web"
   },
   {
     "id": "cms-670108",
@@ -16400,12 +16400,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.midland-memorial.com/",
+    "website": "https://www.midlandhealth.org/",
     "type": "Acute Care",
     "zip": "79701",
     "cmsId": "450133",
     "hifldId": "1002",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670300",
@@ -16456,12 +16456,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.wardmemorial.org/",
+    "website": "https://www.wardmemorial.com/",
     "type": "Critical Access",
     "zip": "79756",
     "cmsId": "451373",
     "hifldId": "7011",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451366",
@@ -16512,12 +16512,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.mahdtx.org/",
+    "website": "https://muleshoehospital.com/",
     "type": "Critical Access",
     "zip": "79347",
     "cmsId": "451372",
     "hifldId": "6328",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450656",
@@ -16540,12 +16540,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.nacmem.org/",
+    "website": "https://www.nacmedicalcenter.com/",
     "type": "Acute Care",
     "zip": "75961",
     "cmsId": "450508",
     "hifldId": "1009",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450709",
@@ -16624,12 +16624,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.medicalcenterhealthsystem.com/Pages/default.aspx",
+    "website": "https://www.mchodessa.com/locations/medical-center-hospital/",
     "type": "Acute Care",
     "zip": "79761",
     "cmsId": "450132",
     "hifldId": "1015",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450661",
@@ -16666,12 +16666,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.alexandrie-montreal.com/",
+    "website": "https://midcoasthealthsystem.org/pcmc/",
     "type": "Critical Access",
     "zip": "77465",
     "cmsId": "451332",
     "hifldId": "4905",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450747",
@@ -16708,12 +16708,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.parisrmc.com/",
+    "website": "https://www.parisregionalhealth.com/",
     "type": "Acute Care",
     "zip": "75460",
     "cmsId": "450196",
     "hifldId": "1023",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450097",
@@ -16750,12 +16750,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.backsurgeryhouston.com/",
+    "website": "https://ssha.us.com/",
     "type": "Acute Care",
     "zip": "77504",
     "cmsId": "450831",
     "hifldId": "1026",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670106",
@@ -16792,12 +16792,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.reevescountyhospital.com/",
+    "website": "https://www.reevesregional.com/",
     "type": "Critical Access",
     "zip": "79772",
     "cmsId": "451377",
     "hifldId": "1032",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451359",
@@ -16890,12 +16890,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://starmedicalcenter.com/",
+    "website": "https://www.legenthealth.com/locations/legent-surgical-hospital-plano",
     "type": "Acute Care",
     "zip": "75075",
     "cmsId": "670322",
     "hifldId": "1187",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450651",
@@ -16974,12 +16974,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hcmhosp.com/",
+    "website": "https://hcmhosp.net/",
     "type": "Critical Access",
     "zip": "79252",
     "cmsId": "451352",
     "hifldId": "7026",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451380",
@@ -17002,12 +17002,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.rankincountyhospital.com/%E2%80%8E",
+    "website": "https://rankinhealth.org/",
     "type": "Critical Access",
     "zip": "79778",
     "cmsId": "451329",
     "hifldId": "4955",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451317",
@@ -17170,12 +17170,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.bswhealth.com/locations/lake-pointe/",
+    "website": "https://www.bswhealth.com/locations/hospital/lake-pointe",
     "type": "Acute Care",
     "zip": "75088",
     "cmsId": "450742",
     "hifldId": "1053",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450571",
@@ -17240,12 +17240,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.christussantarosa.org/medicalcenter",
+    "website": "https://www.christushealth.org/locations/santa-rosa-hospital-westover-hills",
     "type": "Acute Care",
     "zip": "78251",
     "cmsId": "450237",
     "hifldId": "6344",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670054",
@@ -17296,12 +17296,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.southtexas.va.gov/",
+    "website": "https://www.va.gov/south-texas-health-care/",
     "type": "Military / VA",
     "zip": "78229",
     "cmsId": "45090F",
     "hifldId": "6336",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670112",
@@ -17310,12 +17310,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://cumberlandsh.com/",
+    "website": "https://www.legenthealth.com/",
     "type": "Acute Care",
     "zip": "78249",
     "cmsId": "670112",
     "hifldId": "6550",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450856",
@@ -17394,12 +17394,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.memorialhealth.org/",
+    "website": "https://www.commonspirit.org/find-a-location/commonspirit-stlukes-hospital-san-augustine-3385",
     "type": "Specialty",
     "zip": "75972",
     "cmsId": "670783",
     "hifldId": "1066",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450272",
@@ -17590,12 +17590,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://woodlandsspecialtyhospital.com/",
+    "website": "https://wchh.care/woodlandsoakshospital/",
     "type": "Acute Care",
     "zip": "77386",
     "cmsId": "670267",
     "hifldId": "6844",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451333",
@@ -17618,12 +17618,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.texashealth.org/landing.cfm?id=108",
+    "website": "https://www.texashealth.org/Locations/texas-health-stephenville",
     "type": "Acute Care",
     "zip": "76401",
     "cmsId": "450351",
     "hifldId": "1085",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450820",
@@ -17632,12 +17632,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.houstonmethodist.org/mslh.cfm?id=37094",
+    "website": "https://www.houstonmethodist.org/locations/sugar-land/",
     "type": "Acute Care",
     "zip": "77479",
     "cmsId": "450820",
     "hifldId": "1083",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450848",
@@ -17674,12 +17674,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://emerus.com/locations/sugar-land",
+    "website": "https://www.24hrer.com/",
     "type": "Acute Care",
     "zip": "77479",
     "cmsId": "670314",
     "hifldId": "1075",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450860",
@@ -17688,12 +17688,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.oakbendmedcenter.org/surgical-excellence/",
+    "website": "https://oakbendmedcenter.org/",
     "type": "Acute Care",
     "zip": "77479",
     "cmsId": "450860",
     "hifldId": "1086",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450236",
@@ -17702,12 +17702,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hcmh.com/",
+    "website": "https://www.christushealth.org/locations/sulphur-springs-hospital",
     "type": "Acute Care",
     "zip": "75482",
     "cmsId": "450236",
     "hifldId": "7049",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670060",
@@ -17800,12 +17800,12 @@
     "state": "TX",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.centraltexas.va.gov/",
+    "website": "https://www.va.gov/central-texas-health-care/",
     "type": "Military / VA",
     "zip": "76504",
     "cmsId": "45086F",
     "hifldId": "6337",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450801",
@@ -17828,12 +17828,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "http://www.wadleyhealth.com/",
+    "website": "https://www.christushealth.org/",
     "type": "Acute Care",
     "zip": "75501",
     "cmsId": "450200",
     "hifldId": "1090",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-670059",
@@ -17884,12 +17884,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.tcmhtexas.com/",
+    "website": "https://throckmortonhospital.com/",
     "type": "Critical Access",
     "zip": "76483",
     "cmsId": "451339",
     "hifldId": "4923",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450670",
@@ -17940,7 +17940,7 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.swisherhospital.com/",
+    "website": null,
     "type": "Critical Access",
     "zip": "79088",
     "cmsId": "451349",
@@ -17968,12 +17968,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.tmfhs.org/MotherFrancesHospitalTyler",
+    "website": "https://www.christushealth.org/locations/tyler-hospital",
     "type": "Acute Care",
     "zip": "75701",
     "cmsId": "450102",
     "hifldId": "1101",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450690",
@@ -18108,12 +18108,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.baylorhealth.com/PhysiciansLocations/Waxahachie/Pages/Default.aspx",
+    "website": "https://www.bswhealth.com/locations/hospital/waxahachie",
     "type": "Acute Care",
     "zip": "75165",
     "cmsId": "450372",
     "hifldId": "6808",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-450203",
@@ -18206,12 +18206,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.urhcs.org/",
+    "website": "https://unitedregional.org/",
     "type": "Acute Care",
     "zip": "76301",
     "cmsId": "450010",
     "hifldId": "7067",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451328",
@@ -18220,12 +18220,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "profit",
-    "website": "https://www.winniehospital.com/",
+    "website": "https://www.ricelandhealthcare.com/locations/",
     "type": "Critical Access",
     "zip": "77665",
     "cmsId": "451328",
     "hifldId": "4840",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451381",
@@ -18234,12 +18234,12 @@
     "state": "TX",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.tmfhs.org/",
+    "website": "https://www.christushealth.org/locations/winnsboro",
     "type": "Critical Access",
     "zip": "75494",
     "cmsId": "451381",
     "hifldId": "4935",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-451315",
@@ -18556,12 +18556,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.intermountainhealthcare.com/",
+    "website": "https://www.intermountainhealth.org/locations/sanpete-valley-hospital",
     "type": "Critical Access",
     "zip": "84647",
     "cmsId": "461303",
     "hifldId": "4357",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-460010",
@@ -18584,12 +18584,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cvmed.net/",
+    "website": "https://www.centralvalleymedicalcenter.com/",
     "type": "Critical Access",
     "zip": "84648",
     "cmsId": "461304",
     "hifldId": "4081",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-460054",
@@ -18766,12 +18766,12 @@
     "state": "UT",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.ubmc.org/",
+    "website": "https://ubh.org/",
     "type": "Acute Care",
     "zip": "84066",
     "cmsId": "460019",
     "hifldId": "4175",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-460003",
@@ -18822,12 +18822,12 @@
     "state": "UT",
     "ownership": "state",
     "funding": "non-profit",
-    "website": "http://www.uuhsc.utah.edu/",
+    "website": "https://healthcare.utah.edu/locations/hospital",
     "type": "Acute Care",
     "zip": "84132",
     "cmsId": "460009",
     "hifldId": "4306",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-46002F",
@@ -18836,12 +18836,12 @@
     "state": "UT",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.saltlakecity.va.gov/",
+    "website": "https://www.va.gov/salt-lake-city-health-care/",
     "type": "Military / VA",
     "zip": "84148",
     "cmsId": "46002F",
     "hifldId": "6979",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-460044",
@@ -18948,12 +18948,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.ghchwa.org/",
+    "website": "https://www.ghcares.org/",
     "type": "Acute Care",
     "zip": "98520",
     "cmsId": "500031",
     "hifldId": "353",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500007",
@@ -18976,12 +18976,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cascadevalley.org/",
+    "website": "https://www.skagitregionalhealth.org/location-details/cascade-valley-hospital",
     "type": "Acute Care",
     "zip": "98223",
     "cmsId": "500060",
     "hifldId": "340",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500015",
@@ -18990,12 +18990,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.auburnregional.com/",
+    "website": "https://www.multicare.org/location/auburn-medical-center/",
     "type": "Acute Care",
     "zip": "98001",
     "cmsId": "500015",
     "hifldId": "369",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500051",
@@ -19046,12 +19046,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.highlinemedicalcenter.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-anne-hospital",
     "type": "Acute Care",
     "zip": "98166",
     "cmsId": "500011",
     "hifldId": "388",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500019",
@@ -19074,12 +19074,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://lakechelancommunityhospital.com/",
+    "website": "https://lakechelanhealth.org/",
     "type": "Critical Access",
     "zip": "98816",
     "cmsId": "501334",
     "hifldId": "272",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501309",
@@ -19116,12 +19116,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.whitmanhospital.com/",
+    "website": "https://www.whmc.org/locations/whitman-medical-clinic-colfax/",
     "type": "Critical Access",
     "zip": "99111",
     "cmsId": "501327",
     "hifldId": "317",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501326",
@@ -19144,12 +19144,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.whidbeygen.org/",
+    "website": "https://whidbeyhealth.org/locations/whidbeyhealth-medical-center/",
     "type": "Critical Access",
     "zip": "98239",
     "cmsId": "501339",
     "hifldId": "362",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500154",
@@ -19228,12 +19228,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://summitpacificmedicalcenter.org/wordpress/",
+    "website": "https://summitpacificmedicalcenter.org/",
     "type": "Critical Access",
     "zip": "98541",
     "cmsId": "501304",
     "hifldId": "166",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501335",
@@ -19242,12 +19242,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.fhshealth.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-elizabeth-hospital",
     "type": "Critical Access",
     "zip": "98022",
     "cmsId": "501335",
     "hifldId": "385",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501317",
@@ -19284,12 +19284,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.fhshealth.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-francis-hospital",
     "type": "Acute Care",
     "zip": "98003",
     "cmsId": "500141",
     "hifldId": "390",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501325",
@@ -19326,12 +19326,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.fhshealth.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-anthony-hospital",
     "type": "Acute Care",
     "zip": "98332",
     "cmsId": "500151",
     "hifldId": "313",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501316",
@@ -19424,12 +19424,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.evergreenhospital.org/",
+    "website": "https://www.evergreenhealth.com/",
     "type": "Acute Care",
     "zip": "98034",
     "cmsId": "500124",
     "hifldId": "373",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500021",
@@ -19438,12 +19438,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.fhshealth.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-clare-hospital",
     "type": "Acute Care",
     "zip": "98499",
     "cmsId": "500021",
     "hifldId": "311",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501313",
@@ -19536,12 +19536,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.phd1.org/",
+    "website": "https://newporthospitalandhealth.org/",
     "type": "Critical Access",
     "zip": "99156",
     "cmsId": "501310",
     "hifldId": "316",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501307",
@@ -19620,12 +19620,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.lourdesmed.org/",
+    "website": "https://www.yourlourdes.com/locations/lourdes-medical-center",
     "type": "Critical Access",
     "zip": "99301",
     "cmsId": "501337",
     "hifldId": "360",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501301",
@@ -19634,12 +19634,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.garfieldcountyphd.org/",
+    "website": "https://www.garfieldcountyhospital.com/",
     "type": "Critical Access",
     "zip": "99347",
     "cmsId": "501301",
     "hifldId": "359",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500072",
@@ -19690,12 +19690,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.pullmanhospital.org/",
+    "website": "https://www.pullmanregional.org/",
     "type": "Critical Access",
     "zip": "99163",
     "cmsId": "501331",
     "hifldId": "319",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500079",
@@ -19774,12 +19774,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.earh.com/",
+    "website": "https://www.earh.org/",
     "type": "Specialty",
     "zip": "99169",
     "cmsId": "500779",
     "hifldId": "411",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500138",
@@ -19788,12 +19788,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.seattlecca.org/",
+    "website": "https://www.fredhutch.org/",
     "type": "Specialty",
     "zip": "98109",
     "cmsId": "500138",
     "hifldId": "382",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500064",
@@ -19830,12 +19830,12 @@
     "state": "WA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "https://www.pugetsound.va.gov/",
+    "website": "https://www.va.gov/puget-sound-health-care/",
     "type": "Military / VA",
     "zip": "98108",
     "cmsId": "50030F",
     "hifldId": "378",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500027",
@@ -19928,12 +19928,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.harrisonmedical.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-michael-medical-center",
     "type": "Acute Care",
     "zip": "98383",
     "cmsId": "500039",
     "hifldId": "401",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501338",
@@ -19970,12 +19970,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.deaconessspokane.com/",
+    "website": "https://www.multicare.org/location/deaconess-hospital/",
     "type": "Acute Care",
     "zip": "99210",
     "cmsId": "500044",
     "hifldId": "334",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500054",
@@ -20012,12 +20012,12 @@
     "state": "WA",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.spokane.va.gov/",
+    "website": "https://www.va.gov/spokane-health-care/",
     "type": "Military / VA",
     "zip": "99205",
     "cmsId": "50011F",
     "hifldId": "338",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500119",
@@ -20026,12 +20026,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.spokanevalleyhospital.com/",
+    "website": "https://www.multicare.org/location/valley-hospital/",
     "type": "Acute Care",
     "zip": "99216",
     "cmsId": "500119",
     "hifldId": "336",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501330",
@@ -20040,12 +20040,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.sunnysidehospital.com/",
+    "website": "https://www.astria.health/locations/astria-sunnyside-hospital",
     "type": "Critical Access",
     "zip": "98944",
     "cmsId": "501330",
     "hifldId": "164",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500108",
@@ -20054,12 +20054,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.fhshealth.org/",
+    "website": "https://www.vmfh.org/our-hospitals/st-joseph-medical-center",
     "type": "Acute Care",
     "zip": "98405",
     "cmsId": "500108",
     "hifldId": "302",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500129",
@@ -20096,12 +20096,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.toppenishhospital.com/",
+    "website": "https://www.astria.health/locations/astria-toppenish-hospital",
     "type": "Acute Care",
     "zip": "98948",
     "cmsId": "500037",
     "hifldId": "320",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500150",
@@ -20152,12 +20152,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.cwhs.com/",
+    "website": "https://www.confluencehealth.org/locations/confluence-health-hospital-central-campus/",
     "type": "Acute Care",
     "zip": "98807",
     "cmsId": "500016",
     "hifldId": "273",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-501315",
@@ -20166,12 +20166,12 @@
     "state": "WA",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "https://www.skylinehospital.com/",
+    "website": "https://myskylinehealth.org/",
     "type": "Critical Access",
     "zip": "98672",
     "cmsId": "501315",
     "hifldId": "407",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-500036",
@@ -20236,12 +20236,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.wmcnet.org/",
+    "website": "https://www.bannerhealth.com/locations/casper/wyoming-medical-center",
     "type": "Acute Care",
     "zip": "82601",
     "cmsId": "530012",
     "hifldId": "2178",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-530034",
@@ -20264,12 +20264,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.crmcwy.org/",
+    "website": "https://www.cheyenneregional.org/",
     "type": "Acute Care",
     "zip": "82001",
     "cmsId": "530014",
     "hifldId": "2179",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-53004F",
@@ -20278,12 +20278,12 @@
     "state": "WY",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.cheyenne.va.gov/",
+    "website": "https://www.va.gov/cheyenne-health-care/",
     "type": "Military / VA",
     "zip": "82001",
     "cmsId": "53004F",
     "hifldId": "6980",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531312",
@@ -20488,12 +20488,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.sweetwatermedicalcenter.com/",
+    "website": "https://www.sweetwatermemorial.com/",
     "type": "Critical Access",
     "zip": "82901",
     "cmsId": "531318",
     "hifldId": "2176",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531317",
@@ -20530,12 +20530,12 @@
     "state": "WY",
     "ownership": "federal",
     "funding": "non-profit",
-    "website": "http://www.sheridan.va.gov/",
+    "website": "https://www.va.gov/sheridan-health-care/",
     "type": "Military / VA",
     "zip": "82801",
     "cmsId": "53005F",
     "hifldId": "6983",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531311",
@@ -20544,12 +20544,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.crookcountymedical.com/",
+    "website": "https://ccmsd.org/",
     "type": "Critical Access",
     "zip": "82729",
     "cmsId": "531311",
     "hifldId": "2202",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531304",
@@ -20558,12 +20558,12 @@
     "state": "WY",
     "ownership": "community",
     "funding": "non-profit",
-    "website": "http://www.hscmh.org/",
+    "website": "https://hotspringshealth.com/hsh-thermopolis/",
     "type": "Critical Access",
     "zip": "82443",
     "cmsId": "531304",
     "hifldId": "2175",
-    "source": "cms+hifld"
+    "source": "cms+hifld+web"
   },
   {
     "id": "cms-531307",
