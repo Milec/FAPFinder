@@ -1,0 +1,489 @@
+[
+  {
+    "domain": "browardhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+    "fapPdfUrls": [
+      {
+        "url": "https://cd.browardhealth.org/-/media/broward-health/files/patients-and-visitors/fa-program-policy-23.ashx",
+        "state": "FL",
+        "isPls": false,
+        "title": "Broward Health Financial Assistance Program GA-018-055"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2023-07",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "system_cdn",
+    "notes": "The English policy link serves a PDF via ASHX. Revised June 2023, effective July 2023. Income-based assistance for uninsured residents."
+  },
+  {
+    "domain": "keepingyouwell.com",
+    "rebrandedDomain": "uchicagomedicineadventhealth.org",
+    "billingHubUrl": "https://www.uchicagomedicineadventhealth.org/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.uchicagomedicineadventhealth.org/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "AdventHealth Financial Assistance CW-F-50.1"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "The Illinois hub identifies Bolingbrook, GlenOaks, Hinsdale and La Grange. The policy limits charges for uninsured patients."
+  },
+  {
+    "domain": "mymichigan.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mymichigan.org/patients-visitors/billing-insurance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.mymichigan.org/patients-visitors/billing-insurance/patient-notice-of-financial-aid/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "html_only",
+    "notes": "The patient notice describes full and partial discounts. The linked policy opens in PolicyStat."
+  },
+  {
+    "domain": "bryanhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.bryanhealth.com/patients-visitors/pricing-insurance-financial-assistance-billing/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.bryanhealth.com/app/files/public/566a96db-8cb1-4bc9-ab7d-859b725d09b5/Financial-Assistance-Policy-Bryan-Health-2016.pdf",
+        "state": "NE",
+        "isPls": false,
+        "title": "Bryan Health Financial Assistance BFI.PFS001"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2022-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Includes Merrick Medical Center. Section 3.16.1.5 addresses uninsured discounts, which vary by facility."
+  },
+  {
+    "domain": "abrazohealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "Charity Care and Compact with Uninsured discounts are described on the program page."
+  },
+  {
+    "domain": "lovelace.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://mychart.lovelace.com/Authentication/Login",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "not_found",
+    "notes": "The Lovelace site directs online bill payment to MyChart. No official English policy located."
+  },
+  {
+    "domain": "bronsonhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.bronsonhealth.com/services/medical-financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.bronsonhealth.com/services/medical-financial-assistance/financial-assistance-policy/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "html_only",
+    "notes": "Full HTML policy includes sliding fees for eligible insured and uninsured patients."
+  },
+  {
+    "domain": "excelahealth.org",
+    "rebrandedDomain": "wvumedicine.org",
+    "billingHubUrl": "https://www.independence.health/billing-and-insurance/frick-latrobe-westmoreland-billing/",
+    "fapPdfUrls": [
+      {
+        "url": "https://wvumedicine.org/wp-content/uploads/2026/10/Financial-Assistance-Policy-BCFLW-09.24.2026.pdf",
+        "state": "PA",
+        "isPls": false,
+        "title": "WVU Medicine Financial Assistance Policy for Butler, Clarion, Frick, Latrobe and Westmoreland"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-09",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Excela became part of Independence Health System (independence.health). The former Excela hospitals now link to WVU Medicine. Includes a courtesy discount."
+  },
+  {
+    "domain": "hf.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hf.org/healthcare-home/patients-visitors/price-estimates-and-financial-assistance",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://hf.widen.net/s/t8clvhkssv/financial-assistance-policy",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "html_only",
+    "notes": "Health First links its English policy through a Widen HTML viewer. Case-by-case assistance includes uninsured patients."
+  },
+  {
+    "domain": "hopkinsmedicine.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hopkinsmedicine.org/PATIENT-CARE/PATIENTS-VISITORS/BILLING-INSURANCE/FINANCIAL-ASSISTANCE",
+    "fapPdfUrls": [
+      {
+        "url": "https://hscrc.maryland.gov/Documents/Financial%20Assistance%20Policies/FY25%20Financial%20Assistance/Johns%20Hopkins/PFS035-Financial%20Assistance.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "Johns Hopkins Medicine Financial Assistance PFS035"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-04-08",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "Maryland HSCRC filing. Free care and income-based assistance are available to qualifying patients."
+  },
+  {
+    "domain": "leehealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.leehealth.org/billing/forms-and-brochures",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.leehealth.org/getmedia/edf6f82c-74a6-4380-aad1-58113ef7f7b6/M0500190-Financial-Assistance-October-2022-Pro-Fee-Clarification.pdf",
+        "state": "FL",
+        "isPls": false,
+        "title": "Lee Health Financial Assistance M0500190"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2022-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The English FAP linked under Forms and Brochures includes discounts for uninsured patients."
+  },
+  {
+    "domain": "phoebeputney.com",
+    "rebrandedDomain": "phoebehealth.com",
+    "billingHubUrl": "https://phoebehealth.com/patients-and-visitors/bill-pay-financial-assistance/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://phoebehealth.com/wp-content/uploads/2026/08/Financial-Assistance-Program.pdf",
+        "state": "GA",
+        "isPls": false,
+        "title": "Phoebe Putney Health System Financial Assistance Program"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08-11",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "notes": "The current Phoebe site links an updated policy covering free and reduced-cost care and sliding fees."
+  },
+  {
+    "domain": "spartanburgregional.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.spartanburgregional.com/patients-visitors/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.spartanburgregional.com/sites/default/files/2026-12/SRHS_Finance-Flyer_8-5x11in-BC_20261125.pdf",
+        "state": "SC",
+        "isPls": true,
+        "title": "Spartanburg Regional Financial Assistance Program – English summary"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "The English program flyer explains eligibility, full and partial assistance and how to apply."
+  },
+  {
+    "domain": "stbernards.info",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.stbernards.info/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.stbernards.info/app/files/public/35783393-fce6-4db8-ae9d-c513bb0dc1dd/Financial%20Assistance%20Policy%202023%20PDF.pdf",
+        "state": "AR",
+        "isPls": false,
+        "title": "St. Bernards Medical Center Financial Assistance #1206"
+      },
+      {
+        "url": "https://www.stbernards.info/app/files/public/5913e2c9-5b48-4a91-a7fd-afe893b89608/CrossRidge%20Financial%20Assistant%20Policy.pdf",
+        "state": "AR",
+        "isPls": false,
+        "title": "CrossRidge Community Hospital Financial Assistance #1506"
+      },
+      {
+        "url": "https://www.stbernards.info/app/files/public/774166e5-96cb-4f58-a42b-acbb67127e69/Financial%20Assistance%20Policy%20-%20Five%20Rivers.pdf",
+        "state": "AR",
+        "isPls": false,
+        "title": "St. Bernards Five Rivers Medical Center Financial Assistance #1253"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-02-23",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "Match by facility. Medical Center and Five Rivers revised February 2026. CrossRidge lists March 1, 2022."
+  },
+  {
+    "domain": "carondelet.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.carondelet.org/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.carondelet.org/patients/financial-assistance-program",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "The program page documents charity care and Compact with Uninsured discounts."
+  },
+  {
+    "domain": "thehospitalsofprovidence.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.thehospitalsofprovidence.com/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.thehospitalsofprovidence.com/patients/financial-assistance-program",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "The Hospitals of Providence describes charity care and its uninsured discount program."
+  },
+  {
+    "domain": "adventisthealthcare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.adventisthealthcare.com/patients-visitors/billing-financial/assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventisthealthcare.com/app/files/public/cecfe073-900d-4040-99bf-98e381c6452d/AHC-FinancialAssistance-Policy.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "Adventist HealthCare Financial Assistance AHC 3.19"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-04-30",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "The hospital copy has a more recent revision than the FY24 Maryland registry filing. Includes uninsured eligibility for charity care."
+  },
+  {
+    "domain": "bellin.org",
+    "rebrandedDomain": "emplifyhealth.org",
+    "billingHubUrl": "https://bellin.org/patients-visitors/billing-insurance-services/financial-assistance-options",
+    "fapPdfUrls": [
+      {
+        "url": "https://bellin.org/sites/bellin/files/acquiadam/2024-12/Financial-Assistance-Policy-2024.pdf",
+        "state": "WI",
+        "isPls": false,
+        "title": "Bellin Health Financial Assistance"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Bellin and Gundersen became Emplify Health. This Bellin-hosted revision includes an uninsured discount. The current hub opens a Widen viewer, so confirm version before reuse."
+  },
+  {
+    "domain": "billingsclinic.com",
+    "rebrandedDomain": "oneskyhealth.org",
+    "billingHubUrl": "https://www.billingsclinic.com/patients-visitors/billing-insurance-financial-options/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.billingsclinic.com/app/files/public/6fe8a68a-e0b6-4ce7-9a31-d2291f9328cc/billing%20financial%20assistance%20insurance/Financial%20Assistance%20Program%20and%20Emergency%20Medical%20Care%20Policy-%20O-136%20072026.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Billings Clinic Financial Assistance Program and Emergency Medical Care O-136"
+      },
+      {
+        "url": "https://stillwaterbillingsclinic.com/wp-content/uploads/O-136_Financial_Assistance_Stillwater.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Stillwater Billings Clinic Financial Assistance Program O-136"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-07",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "notes": "Billings Clinic and Logan Health became One Sky Health. The separate Stillwater policy is effective August 27, 2021. Match by facility."
+  },
+  {
+    "domain": "capecodhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.capecodhealth.org/patients-visitors/paying-for-care/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.capecodhealth.org/app/files/public/c6b6f858-73ef-445c-bfb0-86ff23f2f68d/financial-assistance-policy-english-may25.pdf",
+        "state": "MA",
+        "isPls": false,
+        "title": "Cape Cod Hospital and Falmouth Hospital Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The policy specifies Medicare rates for uninsured patients outside other assistance programs."
+  },
+  {
+    "domain": "dchsystem.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.dchsystem.com/patient-visitor/understanding-the-cost-of-your-care/information-for-the-uninsured/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.dchsystem.com/documents/DCH-Financial-Assistance-Charity-Care-Policy-2024.pdf",
+        "state": "AL",
+        "isPls": false,
+        "title": "DCH Financial Assistance Charity Care"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The hospital-hosted January 2024 policy covers charity care. The uninsured services page specifies a 50% reduction for eligible services."
+  },
+  {
+    "domain": "evergreenhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.evergreenhealth.com/patients-visitors/after-your-visit/billing-financial/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/EvergreenHealthCCP.pdf",
+        "state": "WA",
+        "isPls": false,
+        "title": "EvergreenHealth Charity Care Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.evergreenhealth.com/app/files/public/1d5b8114-886e-4bf8-ac70-9c10801696bb/pfs-charity-care-policy-eng.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2022-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "notes": "Washington DOH filing covers Kirkland and Monroe for care from July 1, 2022. The hospital also publishes the full policy."
+  },
+  {
+    "domain": "firelands.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "not_found",
+    "notes": "Ohio filings describe charity assistance but reference only the Firelands homepage. No verified policy or billing page found."
+  },
+  {
+    "domain": "henryfordhealth.org",
+    "rebrandedDomain": "henryford.com",
+    "billingHubUrl": "https://www.henryford.com/visitors/billing/financial-assistance/documents",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.henryford.com/-/media/files/henry-ford/patients-visitors/financial-assistance-program-documents/2024/english-program-policy-revised-8-14-24.pdf",
+        "state": "MI",
+        "isPls": false,
+        "title": "Henry Ford Health Patient Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-08-14",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Henry Ford Health uses henryford.com. The English policy references a separate uninsured rate and includes sliding discounts. Applies to Appendix A facilities."
+  },
+  {
+    "domain": "hhsc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hbmc.org/patients-and-visitors/patient-guide/insurance-and-billing/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.hbmc.org/wp-content/uploads/2018/05/Charity-Policy-Summary-for-CAH-FINAL-6.16.16.pdf",
+        "state": "HI",
+        "isPls": true,
+        "title": "HHSC East Hawaii Region Summary of Financial Assistance"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "notes": "East Hawaii only. Includes Hilo, Ka’u and Hale Ho’ola Hamakua. Do not apply statewide. The billing page links this one-page summary."
+  }
+]
