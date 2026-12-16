@@ -15346,7 +15346,7 @@
     "hifldId": "6210",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:01.336Z",
+      "checkedAt": "2026-12-16T05:43:05.602Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -15360,7 +15360,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -63226,11 +63226,11 @@
     "hifldId": "5230",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:25.465Z",
+      "checkedAt": "2026-12-16T05:43:05.618Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -63239,8 +63239,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
@@ -66331,11 +66331,11 @@
     "hifldId": "1523",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:46.020Z",
+      "checkedAt": "2026-12-16T05:43:05.620Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -66344,8 +66344,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "httpStatus": 200,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {

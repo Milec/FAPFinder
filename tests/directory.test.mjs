@@ -21,9 +21,11 @@ import {
   detectJsRendered,
   detectParkedDomain,
   detectWafBlock,
+  parseRetryAfterMs,
   savePdfWithArchive,
 } from '../scripts/crawl-policies.mjs';
 import { classifyPolicyPdfText, passesStrictFapGate } from '../scripts/audit-blobs.mjs';
+import { classifyWafDomainSolution } from '../scripts/generate-waf-queue.mjs';
 import { ingestSystemPdf } from '../scripts/ingest-system-pdf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -1012,5 +1014,21 @@ describe('policies schema, PDF files, and coverage', () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+
+  test('parseRetryAfterMs and classifyWafDomainSolution follow RFC 9110 and sanctioned queue rules', () => {
+    assert.equal(parseRetryAfterMs('5', { maxMs: 10000 }), 5000);
+    assert.equal(parseRetryAfterMs('120', { maxMs: 10000 }), 10000);
+    assert.equal(parseRetryAfterMs('0', { maxMs: 10000 }), 500);
+    const future = new Date(1_700_000_006_000).toUTCString();
+    assert.equal(parseRetryAfterMs(future, { maxMs: 10000, nowMs: 1_700_000_000_000 }), 6000);
+    assert.equal(parseRetryAfterMs(null, { defaultMs: 2500 }), 2500);
+
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 1, states: ['KS'] }).solution, 'polite_retry_429');
+    const sys = classifyWafDomainSolution({ count: 14, rateLimit429: 0, states: ['NY'] });
+    assert.equal(sys.solution, 'manual_system_ingest');
+    assert.deepEqual(sys.secondarySolutions, ['state_registry']);
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 0, states: ['CA'] }).solution, 'state_registry');
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 0, states: ['TX'] }).solution, 'manual_single_ingest');
   });
 });

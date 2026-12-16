@@ -1096,11 +1096,11 @@
     "hifldId": "1273",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:47:40.801Z",
+      "checkedAt": "2026-12-16T05:46:26.583Z",
       "billingHubUrl": "https://searhc.org/patient-resources/billing-financing/",
-      "systemLevelPolicy": true,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "systemLevelPolicy": false,
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -36093,11 +36093,11 @@
     "hifldId": "2401",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:59.208Z",
+      "checkedAt": "2026-12-16T05:46:26.601Z",
       "billingHubUrl": "https://www.altavistaregionalhospital.com/pricetransparency",
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -38373,11 +38373,11 @@
     "hifldId": "5218",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:13.213Z",
+      "checkedAt": "2026-12-16T05:46:26.602Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -39798,11 +39798,11 @@
     "hifldId": "1993",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:27.801Z",
+      "checkedAt": "2026-12-16T05:46:26.603Z",
       "billingHubUrl": "https://www.hcchospital.com/_files/ugd/4d0f50_ecea6ff4f0654b6ba64060274aa08bc6.docx?dn=2026%20financial%20assistance.docx",
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "playwright",
+      "accessNotes": "js_rendered",
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -39811,8 +39811,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
@@ -40197,11 +40197,11 @@
     "hifldId": "6835",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:32.721Z",
+      "checkedAt": "2026-12-16T05:47:02.845Z",
       "billingHubUrl": "https://www.ccghospital.com/price-transparency",
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -40210,8 +40210,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
@@ -41451,9 +41451,9 @@
     "hifldId": "700",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:38.935Z",
+      "checkedAt": "2026-12-16T05:47:03.873Z",
       "billingHubUrl": "https://www.mmhok.net/billing",
-      "systemLevelPolicy": false,
+      "systemLevelPolicy": true,
       "fetchStrategy": "waf_manual",
       "accessNotes": "rate_limit_429",
       "fap": {
@@ -41464,8 +41464,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
@@ -44543,8 +44543,8 @@
     "hifldId": "795",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:55.436Z",
-      "billingHubUrl": null,
+      "checkedAt": "2026-12-16T05:47:15.835Z",
+      "billingHubUrl": "https://www.alwaysnhs.org/nhsbilling",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
       "accessNotes": "rate_limit_429",
@@ -44556,8 +44556,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
         "archive": []
       },
       "charityCare": {
@@ -45398,7 +45398,7 @@
     "hifldId": "708",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:51:03.057Z",
+      "checkedAt": "2026-12-16T05:47:57.908Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -45412,7 +45412,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -66602,11 +66602,11 @@
     "hifldId": "6334",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:16.641Z",
+      "checkedAt": "2026-12-16T05:48:00.705Z",
       "billingHubUrl": "https://baptistneighborhoodhospital.com/oon-disclosure-notice/",
       "systemLevelPolicy": true,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -67172,11 +67172,11 @@
     "hifldId": "6342",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:18.162Z",
+      "checkedAt": "2026-12-16T05:48:18.330Z",
       "billingHubUrl": "https://baptistneighborhoodhospital.com/oon-disclosure-notice/",
       "systemLevelPolicy": true,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,

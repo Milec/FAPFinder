@@ -1780,11 +1780,11 @@
     "hifldId": "6570",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:47:44.464Z",
+      "checkedAt": "2026-12-16T05:43:47.126Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -4402,7 +4402,7 @@
     "hifldId": "2157",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:21.696Z",
+      "checkedAt": "2026-12-16T05:44:44.296Z",
       "billingHubUrl": "https://www.bullockcountyhospital.com/general-4",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -4415,8 +4415,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
-        "consecutiveFailures": 0,
+        "httpStatus": 429,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -4459,7 +4459,7 @@
     "hifldId": null,
     "source": "cms+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:21.873Z",
+      "checkedAt": "2026-12-16T05:44:44.989Z",
       "billingHubUrl": "https://www.bullockcountyhospital.com/general-4",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -4472,8 +4472,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
-        "consecutiveFailures": 0,
+        "httpStatus": 429,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -5200,11 +5200,11 @@
     "hifldId": null,
     "source": "cms+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:24.387Z",
+      "checkedAt": "2026-12-16T05:44:47.000Z",
       "billingHubUrl": "https://www.arheart.com/financial-information/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -7024,11 +7024,11 @@
     "hifldId": "3136",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:56:27.119Z",
+      "checkedAt": "2026-12-16T05:44:47.255Z",
       "billingHubUrl": "https://www.arheart.com/financial-information/price-transparency/",
       "systemLevelPolicy": false,
-      "fetchStrategy": "waf_manual",
-      "accessNotes": "rate_limit_429",
+      "fetchStrategy": "http",
+      "accessNotes": null,
       "fap": {
         "status": "not_found",
         "sourceUrl": null,
@@ -32503,7 +32503,7 @@
     "hifldId": "3005",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:49:56.773Z",
+      "checkedAt": "2026-12-16T05:43:47.143Z",
       "billingHubUrl": "https://www.mrcohosp.com/billing-payment",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -32517,7 +32517,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 200,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -33472,7 +33472,7 @@
     "hifldId": "3018",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:03.044Z",
+      "checkedAt": "2026-12-16T05:43:47.144Z",
       "billingHubUrl": "https://www.hanoverhospitalks.org/general-4",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -34555,7 +34555,7 @@
     "hifldId": "6890",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:11.486Z",
+      "checkedAt": "2026-12-16T05:43:47.145Z",
       "billingHubUrl": "https://www.kdhks.com/price-transparency",
       "systemLevelPolicy": true,
       "fetchStrategy": "waf_manual",
@@ -35695,7 +35695,7 @@
     "hifldId": "3058",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:19.839Z",
+      "checkedAt": "2026-12-16T05:44:21.941Z",
       "billingHubUrl": "https://www.avhealthsystem.com/financial",
       "systemLevelPolicy": true,
       "fetchStrategy": "waf_manual",
@@ -35709,7 +35709,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -37861,7 +37861,7 @@
     "hifldId": "1490",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:34.986Z",
+      "checkedAt": "2026-12-16T05:44:25.336Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -37875,7 +37875,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -38716,7 +38716,7 @@
     "hifldId": "1511",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:37.658Z",
+      "checkedAt": "2026-12-16T05:44:28.122Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -38730,7 +38730,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -40369,7 +40369,7 @@
     "hifldId": "5090",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:50:44.436Z",
+      "checkedAt": "2026-12-16T05:44:30.901Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -40383,7 +40383,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -46012,7 +46012,7 @@
     "hifldId": "7443",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:51:02.953Z",
+      "checkedAt": "2026-12-16T05:44:32.136Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -46026,7 +46026,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -48292,7 +48292,7 @@
     "hifldId": "6272",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:51:11.319Z",
+      "checkedAt": "2026-12-16T05:44:33.691Z",
       "billingHubUrl": "https://www.iberiamedicalcenter.com/patients/financial-assistance",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -48306,7 +48306,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -69952,7 +69952,7 @@
     "hifldId": "3730",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:10.324Z",
+      "checkedAt": "2026-12-16T05:44:47.837Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -69966,7 +69966,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -71790,7 +71790,7 @@
     "hifldId": "3742",
     "source": "cms+hifld+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:11.261Z",
+      "checkedAt": "2026-12-16T05:44:50.620Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -71804,7 +71804,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -71847,7 +71847,7 @@
     "hifldId": null,
     "source": "cms+web",
     "policies": {
-      "checkedAt": "2026-12-16T03:57:11.670Z",
+      "checkedAt": "2026-12-16T05:44:51.563Z",
       "billingHubUrl": "https://www.phghouston.com/billing-registration",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -71861,7 +71861,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -75609,7 +75609,7 @@
     "hifldId": "3249",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:30.207Z",
+      "checkedAt": "2026-12-16T05:44:34.916Z",
       "billingHubUrl": null,
       "systemLevelPolicy": true,
       "fetchStrategy": "waf_manual",
@@ -75622,8 +75622,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
-        "consecutiveFailures": 2,
+        "httpStatus": 429,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -76863,9 +76863,9 @@
     "hifldId": "3246",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:38.301Z",
+      "checkedAt": "2026-12-16T05:44:36.489Z",
       "billingHubUrl": "https://quickclick.com/cart/cart.php?key_id=13932792&action=process_variable&order_description=Web+Payment&language=en&url_finish=https%3A%2F%2Fwww.ndhc.net%2F&customer_receipt=true&hash=action%7Corder_description%7C64f5dfc036c2c8eed0e29401bbe32156&short_url=t6bztmg9aauuzwef716t5phedck6iq",
-      "systemLevelPolicy": true,
+      "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
       "accessNotes": "rate_limit_429",
       "fap": {
@@ -76876,8 +76876,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
-        "consecutiveFailures": 0,
+        "httpStatus": 429,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -77205,9 +77205,9 @@
     "hifldId": "3279",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:46.318Z",
+      "checkedAt": "2026-12-16T05:44:38.622Z",
       "billingHubUrl": "https://www.tiogahealth.org/surprise-billing",
-      "systemLevelPolicy": true,
+      "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
       "accessNotes": "rate_limit_429",
       "fap": {
@@ -77218,8 +77218,8 @@
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": null,
-        "consecutiveFailures": 0,
+        "httpStatus": 429,
+        "consecutiveFailures": 1,
         "archive": []
       },
       "charityCare": {
@@ -78972,7 +78972,7 @@
     "hifldId": "3315",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:54:59.227Z",
+      "checkedAt": "2026-12-16T05:44:39.274Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -78986,7 +78986,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {
@@ -88434,7 +88434,7 @@
     "hifldId": "1360",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:30.821Z",
+      "checkedAt": "2026-12-16T05:44:41.390Z",
       "billingHubUrl": "https://www.unitymedicalmanchester.com/price-transparency",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -88448,7 +88448,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -90144,7 +90144,7 @@
     "hifldId": "395",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:36.097Z",
+      "checkedAt": "2026-12-16T05:44:42.050Z",
       "billingHubUrl": "https://www.hardinmedicalcenter.org/question-about-a-bill-form",
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -90158,7 +90158,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 1,
+        "consecutiveFailures": 2,
         "archive": []
       },
       "charityCare": {
@@ -95502,7 +95502,7 @@
     "hifldId": "5848",
     "source": "cms+hifld",
     "policies": {
-      "checkedAt": "2026-12-16T03:55:51.609Z",
+      "checkedAt": "2026-12-16T05:44:44.216Z",
       "billingHubUrl": null,
       "systemLevelPolicy": false,
       "fetchStrategy": "waf_manual",
@@ -95516,7 +95516,7 @@
         "sha256": null,
         "etag": null,
         "httpStatus": 429,
-        "consecutiveFailures": 2,
+        "consecutiveFailures": 3,
         "archive": []
       },
       "charityCare": {

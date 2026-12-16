@@ -270,7 +270,27 @@ export function detectJsRendered({ url = '', text = '', links = [] } = {}) {
 /* ---------- Per-Host Polite Semaphore & Cached Fetch ---------- */
 
 const hostQueues = new Map();
-const MAX_PER_HOST = 3;
+const hostLastFinish = new Map();
+let maxPerHost = 3;
+let minHostDelayMs = 0;
+
+export function parseRetryAfterMs(headerVal, { maxMs = 10000, defaultMs = 2000, nowMs = Date.now() } = {}) {
+  if (headerVal == null || String(headerVal).trim() === '') return Math.min(defaultMs, maxMs);
+  const raw = String(headerVal).trim();
+  if (/^\d+$/.test(raw)) {
+    const ms = Number(raw) * 1000;
+    return Math.max(500, Math.min(ms, maxMs));
+  }
+  const parsed = Date.parse(raw);
+  if (!Number.isNaN(parsed)) {
+    const delta = parsed - nowMs;
+    if (delta <= 0) return Math.min(defaultMs, maxMs);
+    return Math.max(500, Math.min(delta, maxMs));
+  }
+  return Math.min(defaultMs, maxMs);
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function withHostLimit(urlStr, fn) {
   let host = 'unknown';
@@ -282,13 +302,19 @@ async function withHostLimit(urlStr, fn) {
     state = { active: 0, queue: [] };
     hostQueues.set(host, state);
   }
-  if (state.active >= MAX_PER_HOST) {
+  if (state.active >= maxPerHost) {
     await new Promise((r) => state.queue.push(r));
   }
   state.active++;
   try {
+    if (minHostDelayMs > 0) {
+      const prev = hostLastFinish.get(host) || 0;
+      const wait = prev + minHostDelayMs - Date.now();
+      if (wait > 0) await sleep(wait);
+    }
     return await fn();
   } finally {
+    if (minHostDelayMs > 0) hostLastFinish.set(host, Date.now());
     state.active--;
     const next = state.queue.shift();
     if (next) next();
@@ -331,7 +357,7 @@ async function fetchUrl(url, { timeoutMs = 12000, expectPdf = false, useCache = 
 
   const result = await withHostLimit(url, async () => {
     try {
-      const res = await fetch(url, {
+      let res = await fetch(url, {
         redirect: 'follow',
         signal: AbortSignal.timeout(timeoutMs),
         headers: {
@@ -342,6 +368,23 @@ async function fetchUrl(url, { timeoutMs = 12000, expectPdf = false, useCache = 
           'Accept-Language': 'en-US,en;q=0.9',
         },
       });
+      // Politely honor RFC 9110 Retry-After on HTTP 429 (single retry, capped at 10s; never bypass 403/WAF)
+      if (res.status === 429) {
+        const retryAfter = res.headers.get('retry-after');
+        try { await res.body?.cancel(); } catch {}
+        await sleep(parseRetryAfterMs(retryAfter, { maxMs: 10000, defaultMs: 2500 }));
+        res = await fetch(url, {
+          redirect: 'follow',
+          signal: AbortSignal.timeout(timeoutMs),
+          headers: {
+            'User-Agent': USER_AGENT,
+            Accept: expectPdf
+              ? 'application/pdf,application/octet-stream,*/*;q=0.8'
+              : 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
+            'Accept-Language': 'en-US,en;q=0.9',
+          },
+        });
+      }
       const finalUrl = normalizeUrl(res.url) || url;
       const contentType = (res.headers.get('content-type') || '').toLowerCase();
       const etag = res.headers.get('etag') || null;
@@ -1732,6 +1775,8 @@ function parseArgs(argv) {
     timeoutMs: 12000,
     checkpoint: 25,
     recheckNotFound: false,
+    only429: false,
+    hostDelayMs: 0,
     statsOut: null,
   };
   for (let i = 0; i < argv.length; i++) {
@@ -1744,6 +1789,8 @@ function parseArgs(argv) {
     else if (flag === '--timeout') opts.timeoutMs = Math.max(2000, Number(val()) || 12000);
     else if (flag === '--checkpoint') opts.checkpoint = Math.max(1, Number(val()) || 25);
     else if (flag === '--recheck-not-found') opts.recheckNotFound = true;
+    else if (flag === '--only-429') opts.only429 = true;
+    else if (flag === '--host-delay') opts.hostDelayMs = Math.max(0, Number(val()) || 0);
     else if (flag === '--stats-out') opts.statsOut = val();
     else if (flag === '-h' || flag === '--help') opts.help = true;
     else throw new Error(`Unknown argument: ${a}`);
@@ -1754,8 +1801,14 @@ function parseArgs(argv) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help || !['east', 'central', 'west'].includes(opts.shard)) {
-    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--stats-out path]');
+    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--host-delay ms] [--stats-out path]');
     process.exit(opts.help ? 0 : 2);
+  }
+  if (opts.only429) {
+    maxPerHost = 1;
+    minHostDelayMs = Math.max(1000, opts.hostDelayMs || 1500);
+  } else if (opts.hostDelayMs > 0) {
+    minHostDelayMs = opts.hostDelayMs;
   }
 
   const shardPath = join(ROOT, 'data', 'shards', `${opts.shard}.json`);
@@ -1767,6 +1820,12 @@ async function main() {
   for (let i = 0; i < records.length; i++) {
     const r = records[i];
     if (!r.website || isFederalMilitaryOrIhs(r)) continue;
+    if (opts.only429) {
+      if (r.policies?.accessNotes === 'rate_limit_429' && r.policies?.fap?.status === 'not_found') {
+        candidates.push({ idx: i, prio: targetPriority(r) });
+      }
+      continue;
+    }
     const unchecked = !r.policies || r.policies.checkedAt == null;
     const isNotFound = opts.recheckNotFound && r.policies?.fap?.status === 'not_found';
     if (unchecked || isNotFound) {
