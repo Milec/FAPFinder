@@ -22,11 +22,16 @@
 //        [--executable /path/to/chrome] [--no-sandbox] [--resume] [--max-minutes M]
 //   --resume skips domains already attempted in the log (a blocked host is never retried);
 //   --max-minutes stops cleanly between domains so long runs can be split into chunks.
+//   --collect-dir D: do not touch data/shards; save gate-passing PDFs as D/<sha256>.pdf and record
+//   them in the log (outcome "collected"), for parallel runs. Ingest later, serially, with
+//   node scripts/ingest-collected.mjs <log.json> <D>.   --domains-file F: domains to try (one per line).
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { classifyPolicyCandidate, detectWafBlock, registrableDomain } from './crawl-policies.mjs';
+import { createHash } from 'node:crypto';
+import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import { ingestSystemPdf } from './ingest-system-pdf.mjs';
 import { isValidHttpUrl } from './validate-data.mjs';
 
@@ -42,7 +47,7 @@ const hostOf = (u) => {
 };
 
 export function parseArgs(argv) {
-  const o = { profile: join(homedir(), '.fapfinder-browser'), delay: 45, hostDelay: 120, waitForHuman: 0, limit: Infinity, domains: null, maxPdfs: 3, dryRun: false, executable: process.env.FAP_CHROME || null, noSandbox: false, resume: false, maxMinutes: Infinity, logOut: join(ROOT, 'tmp', 'waf-headed-log.json') };
+  const o = { profile: join(homedir(), '.fapfinder-browser'), delay: 45, hostDelay: 120, waitForHuman: 0, limit: Infinity, domains: null, maxPdfs: 3, dryRun: false, executable: process.env.FAP_CHROME || null, collectDir: null, domainsFile: null, noSandbox: false, resume: false, maxMinutes: Infinity, logOut: join(ROOT, 'tmp', 'waf-headed-log.json') };
   for (let i = 0; i < argv.length; i++) {
     const [flag, inline] = argv[i].split('=', 2);
     const val = () => inline ?? argv[++i];
@@ -56,6 +61,8 @@ export function parseArgs(argv) {
     else if (flag === '--log-out') o.logOut = val();
     else if (flag === '--dry-run') o.dryRun = true;
     else if (flag === '--executable') o.executable = val();
+    else if (flag === '--collect-dir') o.collectDir = val();
+    else if (flag === '--domains-file') o.domains = new Set(readFileSync(val(), 'utf8').split(/[\s,]+/).map((d) => d.trim().toLowerCase()).filter(Boolean));
     else if (flag === '--no-sandbox') o.noSandbox = true;
     else if (flag === '--resume') o.resume = true;
     else if (flag === '--max-minutes') o.maxMinutes = Number(val());
@@ -197,6 +204,14 @@ async function main() {
     if (buf.subarray(0, 5).toString('latin1') !== '%PDF-') return { url, via, outcome: 'not a pdf' };
     const file = join(work, `doc-${log.length}-${Math.random().toString(36).slice(2)}.pdf`);
     writeFileSync(file, buf);
+    if (o.collectDir) {
+      const audit = auditPdfBuffer(buf);
+      if (!passesStrictFapGate(audit)) return { url, via, outcome: 'gate rejected' };
+      const sha256 = createHash('sha256').update(buf).digest('hex');
+      mkdirSync(o.collectDir, { recursive: true });
+      writeFileSync(join(o.collectDir, `${sha256}.pdf`), buf);
+      return { url, via, outcome: 'collected', sha256, ids, domain: t.domain, billingHubUrl: t.hubs[0] ?? null };
+    }
     try {
       const r = ingestSystemPdf({ domain: t.domain, ids, filePath: file, sourceUrl: url, type: 'fap', billingHubUrl: t.hubs[0] ?? null });
       return { url, via, outcome: 'ingested', updated: r.updatedCount, localPath: r.localPath };
@@ -220,8 +235,8 @@ async function main() {
         if (!ids.length) continue;
         const a = await tryPdf(t, c.url, ids, 'research');
         entry.attempts.push(a);
-        console.log(`    ${a.outcome === 'ingested' ? '✓' : '·'} ${a.outcome}  ${c.url.slice(0, 110)}`);
-        if (a.outcome === 'ingested') ids.forEach((id) => remaining.delete(id));
+        console.log(`    ${a.outcome === 'ingested' || a.outcome === 'collected' ? '✓' : '·'} ${a.outcome}  ${c.url.slice(0, 110)}`);
+        if (a.outcome === 'ingested' || a.outcome === 'collected') ids.forEach((id) => remaining.delete(id));
       }
       // 2. Billing hub / website pages, scored policy links
       // At most 3 pages per domain (billing hubs first, then one hospital website)
@@ -255,8 +270,8 @@ async function main() {
           seen.add(l.url);
           const a = await tryPdf(t, l.url, [...remaining], 'page');
           entry.attempts.push(a);
-          console.log(`    ${a.outcome === 'ingested' ? '✓' : '·'} ${a.outcome}  ${l.url.slice(0, 110)}`);
-          if (a.outcome === 'ingested') remaining = new Set();
+          console.log(`    ${a.outcome === 'ingested' || a.outcome === 'collected' ? '✓' : '·'} ${a.outcome}  ${l.url.slice(0, 110)}`);
+          if (a.outcome === 'ingested' || a.outcome === 'collected') remaining = new Set();
         }
       }
       entry.resolved = t.ids.filter((id) => !remaining.has(id));
