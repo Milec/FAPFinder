@@ -11,7 +11,33 @@
     "zip": "06405",
     "cmsId": "070038",
     "hifldId": null,
-    "source": "cms+web"
+    "source": "cms+web",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:25.076Z",
+      "billingHubUrl": "https://www.hospice.com/patients-caregivers/paying-for-care/",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "html_only",
+        "sourceUrl": "https://www.hospice.com/patients-caregivers/paying-for-care/",
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "not_found",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-070010",
@@ -25,7 +51,33 @@
     "zip": "06610",
     "cmsId": "070010",
     "hifldId": "4522",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:25.076Z",
+      "billingHubUrl": "https://www.bridgeporthospital.org/patients-visitors/billing-insurance/FAP-guidelines",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "html_only",
+        "sourceUrl": "https://www.ynhh.org/-/media/Files/YNHHS/financial-assistance-policy/2026/ENG226-YNHHS-Financial-Assistance-Program-Policyapprv-22825.ashx",
+        "localPath": null,
+        "lastUpdated": "2025-02-28",
+        "dateSource": "filename"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-070028",
@@ -39,7 +91,33 @@
     "zip": "06606",
     "cmsId": "070028",
     "hifldId": "4525",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:25.076Z",
+      "billingHubUrl": "https://hartfordhealthcare.org/financial-assistance",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://hartfordhealthcare.org/file%20library/fap/fap-policy-english.pdf",
+        "localPath": "policies/cms-070028/fap.pdf",
+        "lastUpdated": "2026-10-01",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-070029",
@@ -53,7 +131,33 @@
     "zip": "06010",
     "cmsId": "070029",
     "hifldId": "4517",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:25.076Z",
+      "billingHubUrl": "https://www.bristolhealth.org/patients-and-visitors/cost-care-and-financial-assistance",
+      "systemLevelPolicy": false,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.bristolhealth.org/application/files/3617/8034/0066/Financial_Assistance_Policy_2026.pdf",
+        "localPath": "policies/cms-070029/fap.pdf",
+        "lastUpdated": "2026-04-29",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "found",
+        "sourceUrl": "https://www.bristolhealth.org/application/files/8817/8034/0090/BH_Bed_Funds_Policy.pdf",
+        "localPath": "policies/cms-070029/charity.pdf",
+        "lastUpdated": "2026-04-29",
+        "dateSource": "document_text"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-070033",
@@ -67,7 +171,33 @@
     "zip": "06810",
     "cmsId": "070033",
     "hifldId": "4526",
-    "source": "cms+hifld"
+    "source": "cms+hifld",
+    "policies": {
+      "checkedAt": "2026-12-16T00:18:25.076Z",
+      "billingHubUrl": "https://www.northwell.edu/hudson-valley-connecticut-billing-insurance/patient-financial-assistance",
+      "systemLevelPolicy": true,
+      "fap": {
+        "status": "found",
+        "sourceUrl": "https://www.northwell.edu/sites/northwell.edu/files/2025-12/300.20-financial-assistance-policy-revised-9.29.25.pdf",
+        "localPath": "policies/cms-070033/fap.pdf",
+        "lastUpdated": "2025-09",
+        "dateSource": "document_text"
+      },
+      "charityCare": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      },
+      "uninsuredDiscount": {
+        "status": "combined_in_fap",
+        "sourceUrl": null,
+        "localPath": null,
+        "lastUpdated": null,
+        "dateSource": "none"
+      }
+    }
   },
   {
     "id": "cms-070031",
