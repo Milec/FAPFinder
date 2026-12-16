@@ -19,6 +19,9 @@
 // Usage:
 //   node scripts/crawl-waf-headed.mjs [--profile ~/.fapfinder-browser] [--delay 45] [--host-delay 120]
 //        [--wait-for-human 0] [--limit N] [--domains a.org,b.org] [--max-pdfs 3] [--dry-run]
+//        [--executable /path/to/chrome] [--no-sandbox] [--resume] [--max-minutes M]
+//   --resume skips domains already attempted in the log (a blocked host is never retried);
+//   --max-minutes stops cleanly between domains so long runs can be split into chunks.
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { homedir, tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -39,7 +42,7 @@ const hostOf = (u) => {
 };
 
 export function parseArgs(argv) {
-  const o = { profile: join(homedir(), '.fapfinder-browser'), delay: 45, hostDelay: 120, waitForHuman: 0, limit: Infinity, domains: null, maxPdfs: 3, dryRun: false, logOut: join(ROOT, 'tmp', 'waf-headed-log.json') };
+  const o = { profile: join(homedir(), '.fapfinder-browser'), delay: 45, hostDelay: 120, waitForHuman: 0, limit: Infinity, domains: null, maxPdfs: 3, dryRun: false, executable: process.env.FAP_CHROME || null, noSandbox: false, resume: false, maxMinutes: Infinity, logOut: join(ROOT, 'tmp', 'waf-headed-log.json') };
   for (let i = 0; i < argv.length; i++) {
     const [flag, inline] = argv[i].split('=', 2);
     const val = () => inline ?? argv[++i];
@@ -52,6 +55,10 @@ export function parseArgs(argv) {
     else if (flag === '--max-pdfs') o.maxPdfs = Number(val());
     else if (flag === '--log-out') o.logOut = val();
     else if (flag === '--dry-run') o.dryRun = true;
+    else if (flag === '--executable') o.executable = val();
+    else if (flag === '--no-sandbox') o.noSandbox = true;
+    else if (flag === '--resume') o.resume = true;
+    else if (flag === '--max-minutes') o.maxMinutes = Number(val());
     else if (flag === '-h' || flag === '--help') o.help = true;
     else throw new Error(`Unknown argument: ${argv[i]}`);
   }
@@ -111,9 +118,12 @@ async function main() {
   const records = SHARDS.flatMap((s) => JSON.parse(readFileSync(join(ROOT, 'data', 'shards', `${s}.json`), 'utf8')));
   let targets = planTargets(records, loadResearch());
   if (o.domains) targets = targets.filter((t) => o.domains.has(t.domain));
+  const priorLog = o.resume && existsSync(o.logOut) ? JSON.parse(readFileSync(o.logOut, 'utf8')) : [];
+  const attempted = new Set(priorLog.map((e) => e.domain));
+  if (attempted.size) targets = targets.filter((t) => !attempted.has(t.domain));
   targets = targets.slice(0, o.limit);
   const hospitals = targets.reduce((n, t) => n + t.ids.length, 0);
-  const estMin = Math.round((targets.reduce((n, t) => n + Math.min(t.pdfs.length + t.hubs.length + 1, 4), 0) * o.delay) / 60);
+  const estMin = Math.round((targets.reduce((n, t) => n + t.pdfs.length + Math.min(t.hubs.length + 1, 3), 0) * o.delay) / 60);
   console.log(`[headed] ${targets.length} domains / ${hospitals} hospitals; delay ${o.delay}s, per-host ${o.hostDelay}s; rough duration >= ${estMin} min`);
   if (o.dryRun) {
     for (const t of targets.slice(0, 20)) console.log(`  ${t.domain} [${t.ids.length}] pdfs=${t.pdfs.length} hubs=${t.hubs.length}`);
@@ -134,12 +144,19 @@ async function main() {
 
   mkdirSync(o.profile, { recursive: true });
   mkdirSync(dirname(o.logOut), { recursive: true });
-  const context = await playwright.chromium.launchPersistentContext(o.profile, { headless: false, acceptDownloads: true, viewport: null });
+  const context = await playwright.chromium.launchPersistentContext(o.profile, {
+    headless: false,
+    acceptDownloads: true,
+    viewport: null,
+    ...(o.executable ? { executablePath: o.executable } : {}),
+    ...(o.noSandbox ? { args: ['--no-sandbox'] } : {}),
+  });
   const page = context.pages()[0] || (await context.newPage());
   const work = mkdtempSync(join(tmpdir(), 'fap-headed-'));
   const lastHit = new Map();
   let lastAny = 0;
-  const log = [];
+  const log = [...priorLog];
+  const startedAt = Date.now();
   let found = 0;
 
   const pace = async (url) => {
@@ -190,6 +207,10 @@ async function main() {
 
   try {
     for (const [n, t] of targets.entries()) {
+      if (Date.now() - startedAt > o.maxMinutes * 60000) {
+        console.log(`[headed] --max-minutes reached; stopping before ${t.domain}. Re-run with --resume to continue.`);
+        break;
+      }
       console.log(`[${n + 1}/${targets.length}] ${t.domain} (${t.ids.length} hospital${t.ids.length > 1 ? 's' : ''})`);
       const entry = { domain: t.domain, ids: t.ids, attempts: [] };
       let remaining = new Set(t.ids);
@@ -203,7 +224,8 @@ async function main() {
         if (a.outcome === 'ingested') ids.forEach((id) => remaining.delete(id));
       }
       // 2. Billing hub / website pages, scored policy links
-      for (const pageUrl of [...t.hubs, ...t.sites]) {
+      // At most 3 pages per domain (billing hubs first, then one hospital website)
+      for (const pageUrl of [...new Set([...t.hubs, ...t.sites])].slice(0, 3)) {
         if (!remaining.size) break;
         await pace(pageUrl);
         let status = null;
