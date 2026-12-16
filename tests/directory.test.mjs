@@ -1141,6 +1141,22 @@ describe('policies schema, PDF files, and coverage', () => {
       assert.equal(untouched2.policies.fap.status, 'not_found');
       assert.equal(validatePolicyFiles([...eastAfter, ...westAfter], { rootDir: dir }).ok, true);
 
+      // ids filter: only the listed hospital on the domain is touched
+      writeFileSync(join(dir, 'data', 'shards', 'east.json'), JSON.stringify([h1, h2]));
+      writeFileSync(join(dir, 'data', 'shards', 'west.json'), JSON.stringify([h3]));
+      const scoped = ingestSystemPdf({
+        rootDir: dir,
+        domain: 'bannerhealth.com',
+        ids: ['cms-030001'],
+        filePath: validPdfPath,
+        sourceUrl: 'https://www.bannerhealth.com/docs/fap-2026.pdf',
+      });
+      assert.equal(scoped.matchedCount, 1);
+      const eastScoped = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'east.json'), 'utf8'));
+      const westScoped = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'west.json'), 'utf8'));
+      assert.equal(eastScoped.find((x) => x.id === 'cms-010001').policies.fap.status, 'not_found');
+      assert.equal(westScoped.find((x) => x.id === 'cms-030001').policies.fap.status, 'found');
+
       // Reject junk PDF (e.g. HIPAA notice)
       const junkStream =
         'BT /F1 12 Tf 72 720 Td (Notice of Privacy Practices under HIPAA. This notice describes medical records request ' +

@@ -55,6 +55,7 @@ export function ingestSystemPdf({
   sourceUrl,
   type = 'fap',
   state = null,
+  ids = null,
   billingHubUrl = null,
   dryRun = false,
   nowIso = new Date().toISOString(),
@@ -98,6 +99,7 @@ export function ingestSystemPdf({
   const localPath = `policies/sha256/${sha256}.pdf`;
   const combinedFlags = typeInfo.key === 'fap' ? checkCombinedInFap(pdfText) : { charity: false, discount: false };
   const stateFilter = state ? String(state).trim().toUpperCase() : null;
+  const idFilter = ids && ids.length ? new Set(ids) : null;
 
   let matchedCount = 0;
   let updatedCount = 0;
@@ -112,6 +114,7 @@ export function ingestSystemPdf({
     for (const rec of records) {
       if (!matchesDomain(rec.website, normDomain)) continue;
       if (stateFilter && rec.state !== stateFilter) continue;
+      if (idFilter && !idFilter.has(rec.id)) continue;
       matchedCount++;
 
       const prev = rec.policies || {
@@ -215,7 +218,7 @@ export function ingestSystemPdf({
 }
 
 function parseArgs(argv) {
-  const opts = { domain: null, file: null, sourceUrl: null, type: 'fap', state: null, billingHubUrl: null, dryRun: false };
+  const opts = { domain: null, file: null, sourceUrl: null, type: 'fap', state: null, ids: null, billingHubUrl: null, dryRun: false };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     const [flag, inline] = a.split('=', 2);
@@ -225,6 +228,7 @@ function parseArgs(argv) {
     else if (flag === '--source-url') opts.sourceUrl = val();
     else if (flag === '--type') opts.type = val();
     else if (flag === '--state') opts.state = val();
+    else if (flag === '--ids') opts.ids = val().split(',').map((x) => x.trim()).filter(Boolean);
     else if (flag === '--billing-hub-url') opts.billingHubUrl = val();
     else if (flag === '--dry-run') opts.dryRun = true;
     else if (flag === '-h' || flag === '--help') opts.help = true;
@@ -243,7 +247,7 @@ function main() {
   }
   if (opts.help || !opts.domain || !opts.file || !opts.sourceUrl) {
     console.log(
-      'Usage: node scripts/ingest-system-pdf.mjs --domain <domain> --file <path.pdf> --source-url <https://...> [--type fap|charityCare|uninsuredDiscount] [--state XX] [--billing-hub-url <https://...>] [--dry-run]',
+      'Usage: node scripts/ingest-system-pdf.mjs --domain <domain> --file <path.pdf> --source-url <https://...> [--type fap|charityCare|uninsuredDiscount] [--state XX] [--ids cms-1,cms-2] [--billing-hub-url <https://...>] [--dry-run]',
     );
     process.exit(opts.help ? 0 : 2);
   }
@@ -256,6 +260,7 @@ function main() {
       sourceUrl: opts.sourceUrl,
       type: opts.type,
       state: opts.state,
+      ids: opts.ids,
       billingHubUrl: opts.billingHubUrl,
       dryRun: opts.dryRun,
     });
