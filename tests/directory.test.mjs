@@ -107,12 +107,96 @@ describe('directory-logic', () => {
   });
 
   test('query params round-trip and sanitize', () => {
-    const f = { q: 'va medical', state: 'NY', ownership: 'federal', funding: 'non-profit', website: 'missing' };
+    const f = { ...logic.DEFAULT_FILTERS, q: 'va medical', state: 'NY', ownership: 'federal', funding: 'non-profit', website: 'missing', policy: 'has_fap' };
     const qs = logic.buildQueryString(f);
     assert.deepEqual(logic.parseQueryParams(qs), f);
     assert.equal(logic.buildQueryString(logic.DEFAULT_FILTERS), '');
-    assert.deepEqual(logic.parseQueryParams('?state=zzz1&ownership=evil&website=bogus&funding=profit'), { ...logic.DEFAULT_FILTERS, funding: 'profit' });
+    assert.deepEqual(logic.parseQueryParams('?state=zzz1&ownership=evil&website=bogus&policy=invalid&funding=profit'), { ...logic.DEFAULT_FILTERS, funding: 'profit' });
     assert.equal(logic.parseQueryParams('?state=ca').state, 'CA');
+    for (const mode of logic.POLICY_VALUES) {
+      const round = logic.parseQueryParams(logic.buildQueryString({ policy: mode }));
+      assert.equal(round.policy, mode, `policy=${mode} round-trip`);
+    }
+  });
+
+  test('policy filters, date outdated checks, sorting, and coverage stats', () => {
+    const refDate = new Date('2026-12-16T00:00:00.000Z');
+    const base = records.slice(0, 6);
+    const dataset = [
+      // 0: unchecked (no policies property)
+      { ...base[0] },
+      // 1: unchecked (checkedAt: null)
+      { ...base[1], policies: samplePolicies(base[1].id, { checkedAt: null }) },
+      // 2: checked, recent FAP found + combined charity + standalone discount found (recent)
+      {
+        ...base[2],
+        policies: samplePolicies(base[2].id, {
+          fap: { status: 'found', sourceUrl: 'https://a.org/fap.pdf', localPath: `policies/${base[2].id}/fap.pdf`, lastUpdated: '2026-01-15', dateSource: 'document_text' },
+          charityCare: { status: 'combined_in_fap', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'found', sourceUrl: 'https://a.org/disc.pdf', localPath: `policies/${base[2].id}/discount.pdf`, lastUpdated: '2025-06', dateSource: 'filename' },
+        }),
+      },
+      // 3: checked, html_only FAP undated + combined discount
+      {
+        ...base[3],
+        policies: samplePolicies(base[3].id, {
+          fap: { status: 'html_only', sourceUrl: 'https://b.org/fap', localPath: null, lastUpdated: null, dateSource: 'none' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'combined_in_fap', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        }),
+      },
+      // 4: checked, pls_only FAP outdated (2023) + html_only standalone discount
+      {
+        ...base[4],
+        policies: samplePolicies(base[4].id, {
+          fap: { status: 'pls_only', sourceUrl: 'https://c.org/pls.pdf', localPath: `policies/${base[4].id}/fap.pdf`, lastUpdated: '2023', dateSource: 'file_metadata_only' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'html_only', sourceUrl: 'https://c.org/discount', localPath: null, lastUpdated: '2025-11-01', dateSource: 'document_text' },
+        }),
+      },
+      // 5: checked, missing all
+      {
+        ...base[5],
+        policies: samplePolicies(base[5].id, {
+          fap: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        }),
+      },
+    ];
+
+    const ids = (policy) => logic.filterRecords(dataset, { policy }, null, refDate).map((r) => r.id);
+    assert.equal(ids('all').length, 6);
+    assert.deepEqual(ids('checked'), [base[2].id, base[3].id, base[4].id, base[5].id]);
+    assert.deepEqual(ids('has_fap'), [base[2].id, base[3].id, base[4].id]);
+    assert.deepEqual(ids('missing_fap'), [base[5].id]);
+    assert.deepEqual(ids('has_discount'), [base[2].id, base[4].id]);
+    assert.deepEqual(ids('undated_outdated'), [base[3].id, base[4].id]);
+
+    assert.equal(logic.isPolicyDateOutdated('2023-05-01', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2024-11', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2023', refDate), true);
+    assert.equal(logic.isPolicyDateOutdated('2025-01-01', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated('2025-06', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated('2026', refDate), false);
+    assert.equal(logic.isPolicyDateOutdated(null, refDate), false);
+
+    // Sort by policies puts unchecked last regardless of direction
+    for (const dir of ['asc', 'desc']) {
+      const sorted = logic.sortRecords(dataset, 'policies', dir);
+      assert.equal(logic.isPolicyChecked(sorted[4]), false, `unchecked last (${dir})`);
+      assert.equal(logic.isPolicyChecked(sorted[5]), false, `unchecked last (${dir})`);
+    }
+    assert.equal(logic.sortRecords(dataset, 'policies', 'asc')[0].id, base[2].id);
+
+    // Policy coverage stats
+    assert.deepEqual(logic.computeStats(dataset).policyCoverage, {
+      checked: 4,
+      withFap: 3,
+      withCharityCare: 1,
+      withUninsuredDiscount: 3,
+      missingAll: 1,
+    });
   });
 
   test('isNonS10Ccn excludes LTCH, Rehab, Childrens, and Psych CCN ranges', () => {
