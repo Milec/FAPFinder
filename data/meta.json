@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:19:30.435Z",
+  "generatedAt": "2026-12-16T00:40:58.154Z",
   "total": 4704,
   "statesCovered": 56,
   "withWebsite": 4654,
@@ -19,7 +19,8 @@
     "withFap": 11,
     "withCharityCare": 11,
     "withUninsuredDiscount": 10,
-    "missingAll": 4
+    "missingAll": 4,
+    "linkErrors": 0
   },
   "sources": [
     "CMS Hospital General Information",

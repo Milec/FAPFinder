@@ -21,21 +21,36 @@
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -61,21 +76,36 @@
         "sourceUrl": "https://www.hcadam.com/api/public/content/8d1b85f46e9840afa9f86d4683a0d8cd?v=8d855905",
         "localPath": "policies/cms-020017/fap.pdf",
         "lastUpdated": "2023-03-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "8e28c6eb7e2590829deee668c7bb175aeb524865f72efd4619e27e032d245e25",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "html_only",
         "sourceUrl": "https://www.alaskaregional.com/patient-resources/patient-financial-resources/financial-assistance",
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -101,21 +131,36 @@
         "sourceUrl": "https://www.providence.org/-/media/project/psjh/shared/files/financial-assistance/policy/ak/fa-policy-english.pdf?rev=ffc65c3229f749a98fcceb43225241cd",
         "localPath": "policies/cms-020001/fap.pdf",
         "lastUpdated": "2026-01-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "e3440884ff6f53a6b7b00948df3313ee347b1bb0bc185e25d16aea2950a30053",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -141,21 +186,36 @@
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -181,21 +241,36 @@
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },

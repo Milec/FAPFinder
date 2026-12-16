@@ -21,21 +21,36 @@
         "sourceUrl": "https://orlandohealth.getbynder.com/asset/87f94485-6964-4247-8adc-2ad1e494040f/Baptist-Health-Financial-Assistance-Policy-04-2026_English_508.pdf",
         "localPath": "policies/cms-010016/fap.pdf",
         "lastUpdated": "2026-04-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "0d81b3f3ee402a4bf08449192610c8ff1f9183f0ff34ffd5095398c81e10f818",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -61,21 +76,36 @@
         "sourceUrl": "https://www.russellcares.com/wp-content/uploads/Charity-Uninsured-2026-e33be79b-7999-4e48-b9ae-e41f8c1eef49.pdf",
         "localPath": "policies/cms-010065/fap.pdf",
         "lastUpdated": "2026-01-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "5b65735c5b44267ceb438d7e1bef860890911f202d3f543adac1917db3686dbf",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -101,21 +131,36 @@
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -141,21 +186,36 @@
         "sourceUrl": "https://rmccares.org/wp-content/uploads/Charity-Care-Policy-Admin-policy-112024-revision-2.pdf",
         "localPath": "policies/cms-010078/fap.pdf",
         "lastUpdated": "2024-11",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "cf09772648cb022a8c3ac1ee8cdb9f756ca158577bcef6e3aa24cdf4bd436311",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -181,21 +241,36 @@
         "sourceUrl": "https://www.claycountyhospital.com/docs/Financial_Assistance_Policy.pdf",
         "localPath": "policies/cms-010782/fap.pdf",
         "lastUpdated": "2025-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "53af07aaa618f79b74430eed5368a771b281dda1b759a075b966c4b2e1046431",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },

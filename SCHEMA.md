@@ -35,21 +35,43 @@ This document is the shared data contract for all scrapers, merge/validation scr
       "sourceUrl": "<https://... | null>",
       "localPath": "policies/<id>/fap.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
-      "dateSource": "document_text | filename | file_metadata_only | none"
+      "dateSource": "document_text | filename | file_metadata_only | none",
+      "sha256": "<64-char hex string | null>",
+      "etag": "<HTTP ETag header | null>",
+      "httpStatus": "<HTTP status code number | null>",
+      "consecutiveFailures": 0,
+      "archive": [
+        {
+          "localPath": "policies/<id>/archive/<YYYY-MM-DD>_fap.pdf",
+          "sha256": "<64-char hex string>",
+          "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
+          "archivedAt": "<ISO timestamp>"
+        }
+      ]
     },
     "charityCare": {
       "status": "found | combined_in_fap | html_only | not_found",
       "sourceUrl": "<https://... | null>",
       "localPath": "policies/<id>/charity.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
-      "dateSource": "document_text | filename | file_metadata_only | none"
+      "dateSource": "document_text | filename | file_metadata_only | none",
+      "sha256": "<64-char hex string | null>",
+      "etag": "<HTTP ETag header | null>",
+      "httpStatus": "<HTTP status code number | null>",
+      "consecutiveFailures": 0,
+      "archive": []
     },
     "uninsuredDiscount": {
       "status": "found | combined_in_fap | html_only | not_found",
       "sourceUrl": "<https://... | null>",
       "localPath": "policies/<id>/discount.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
-      "dateSource": "document_text | filename | file_metadata_only | none"
+      "dateSource": "document_text | filename | file_metadata_only | none",
+      "sha256": "<64-char hex string | null>",
+      "etag": "<HTTP ETag header | null>",
+      "httpStatus": "<HTTP status code number | null>",
+      "consecutiveFailures": 0,
+      "archive": []
     }
   }
 }
@@ -76,21 +98,31 @@ This document is the shared data contract for all scrapers, merge/validation scr
   - `fap` (`object`, required): Financial Assistance Policy entry:
     - `status`: `"found"` | `"html_only"` | `"pls_only"` | `"not_found"`
     - `sourceUrl`: valid `http(s)://...` URL or `null`
-    - `localPath`: `"policies/<id>/fap.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
+    - `localPath`: `"policies/<id>/fap.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`) or `null`
     - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
     - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
-  - `charityCare` (`object`, required): Standalone Charity Care Policy entry:
+    - `sha256`: 64-character lowercase hex SHA-256 digest of the local PDF (`^[0-9a-f]{64}$`) when `localPath` is non-null, otherwise `null`
+    - `etag`: HTTP `ETag` response header string or `null`
+    - `httpStatus`: HTTP status code integer (`100`–`599`) or `null`
+    - `consecutiveFailures`: non-negative integer (`>= 0`); `0` after a successful fetch, incremented on consecutive 4xx/5xx/timeout errors
+    - `archive`: array of archived snapshot objects (empty `[]` when none exist)
+  - `charityCare` (`object`, required): Standalone Charity Care Policy entry with the same fields as `fap`, except:
     - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
-    - `sourceUrl`: valid `http(s)://...` URL or `null`
-    - `localPath`: `"policies/<id>/charity.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
-    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
-    - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
-  - `uninsuredDiscount` (`object`, required): Standalone Uninsured / Self-Pay Discount Policy entry:
+    - `localPath`: `"policies/<id>/charity.pdf"` or `null`
+  - `uninsuredDiscount` (`object`, required): Standalone Uninsured / Self-Pay Discount Policy entry with the same fields as `fap`, except:
     - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
-    - `sourceUrl`: valid `http(s)://...` URL or `null`
-    - `localPath`: `"policies/<id>/discount.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
-    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
-    - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
+    - `localPath`: `"policies/<id>/discount.pdf"` or `null`
+
+### Archive Naming Convention
+
+When a previously downloaded active PDF changes its `sha256` hash on a subsequent crawl:
+1. Move the previous PDF from `policies/<id>/<fap|charity|discount>.pdf` to `policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf`.
+2. Append an archive entry to that policy's `archive[]` array:
+   - `localPath`: `"policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`)
+   - `sha256`: 64-character lowercase hex SHA-256 digest of the archived PDF
+   - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null` (the previous entry's `lastUpdated`)
+   - `archivedAt`: UTC ISO-8601 timestamp when the file was archived
+3. Write the new PDF to the active `localPath` and update `sha256`, `lastUpdated`, `dateSource`, `etag`, `httpStatus`, and `consecutiveFailures: 0`.
 
 ## Deterministic Ownership & Funding Mapping
 
@@ -123,7 +155,8 @@ This document is the shared data contract for all scrapers, merge/validation scr
     "withFap": 0,
     "withCharityCare": 0,
     "withUninsuredDiscount": 0,
-    "missingAll": 0
+    "missingAll": 0,
+    "linkErrors": 0
   },
   "sources": ["CMS Hospital General Information", "HIFLD Open Hospitals", "Wikidata"]
 }
@@ -136,3 +169,4 @@ This document is the shared data contract for all scrapers, merge/validation scr
 - `withCharityCare`: count of checked hospitals where `policies.charityCare.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
 - `withUninsuredDiscount`: count of checked hospitals where `policies.uninsuredDiscount.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
 - `missingAll`: count of checked hospitals where `fap.status`, `charityCare.status`, and `uninsuredDiscount.status` are all `"not_found"`.
+- `linkErrors`: count of policy entries (`fap`, `charityCare`, `uninsuredDiscount`) across checked hospitals with `consecutiveFailures >= 2`.

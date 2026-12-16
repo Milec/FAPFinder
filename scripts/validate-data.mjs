@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Validate a hospitals JSON array against SCHEMA.md.
 // Usage: node scripts/validate-data.mjs [path=data/hospitals.json] [--root <dir>]
-import { closeSync, existsSync, openSync, readdirSync, readFileSync, readSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -13,10 +14,12 @@ export const FAP_STATUS = ['found', 'html_only', 'pls_only', 'not_found'];
 export const SECONDARY_POLICY_STATUS = ['found', 'combined_in_fap', 'html_only', 'not_found'];
 export const DATE_SOURCE = ['document_text', 'filename', 'file_metadata_only', 'none'];
 export const LAST_UPDATED_RE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
+export const SHA256_RE = /^[0-9a-f]{64}$/;
+export const ISO_TIMESTAMP_RE = /^\d{4}-\d{2}-\d{2}T/;
 export const POLICY_SPECS = [
-  { key: 'fap', statuses: FAP_STATUS, filename: 'fap.pdf' },
-  { key: 'charityCare', statuses: SECONDARY_POLICY_STATUS, filename: 'charity.pdf' },
-  { key: 'uninsuredDiscount', statuses: SECONDARY_POLICY_STATUS, filename: 'discount.pdf' },
+  { key: 'fap', statuses: FAP_STATUS, filename: 'fap.pdf', slug: 'fap' },
+  { key: 'charityCare', statuses: SECONDARY_POLICY_STATUS, filename: 'charity.pdf', slug: 'charity' },
+  { key: 'uninsuredDiscount', statuses: SECONDARY_POLICY_STATUS, filename: 'discount.pdf', slug: 'discount' },
 ];
 export const MIN_PDF_BYTES = 1025; // strictly > 1 KB (1024 bytes)
 export const POLICIES_WARN_BYTES = 750 * 1024 * 1024; // 750 MB warning threshold for GitHub Pages
@@ -32,6 +35,14 @@ export function isValidHttpUrl(value) {
   }
 }
 
+export function isValidIsoTimestamp(value) {
+  return typeof value === 'string' && ISO_TIMESTAMP_RE.test(value) && !Number.isNaN(Date.parse(value));
+}
+
+export function sha256Buffer(buf) {
+  return createHash('sha256').update(buf).digest('hex');
+}
+
 const nonEmpty = (v) => typeof v === 'string' && v.trim().length > 0;
 const nullableString = (v) => v === null || nonEmpty(v);
 const isPlainObject = (v) => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
@@ -42,10 +53,8 @@ export function validatePolicies(p, recordId = null) {
   if (!isPlainObject(p)) return ['"policies" must be an object'];
 
   if (!('checkedAt' in p)) errs.push('missing field "policies.checkedAt"');
-  else if (p.checkedAt !== null) {
-    if (typeof p.checkedAt !== 'string' || !/^\d{4}-\d{2}-\d{2}T/.test(p.checkedAt) || Number.isNaN(Date.parse(p.checkedAt))) {
-      errs.push(`"policies.checkedAt" must be an ISO timestamp string or null (got ${JSON.stringify(p.checkedAt)})`);
-    }
+  else if (p.checkedAt !== null && !isValidIsoTimestamp(p.checkedAt)) {
+    errs.push(`"policies.checkedAt" must be an ISO timestamp string or null (got ${JSON.stringify(p.checkedAt)})`);
   }
 
   if (!('billingHubUrl' in p)) errs.push('missing field "policies.billingHubUrl"');
@@ -58,7 +67,7 @@ export function validatePolicies(p, recordId = null) {
     errs.push(`"policies.systemLevelPolicy" must be a boolean (got ${JSON.stringify(p.systemLevelPolicy)})`);
   }
 
-  for (const { key, statuses, filename } of POLICY_SPECS) {
+  for (const { key, statuses, filename, slug } of POLICY_SPECS) {
     const prefix = `policies.${key}`;
     if (!(key in p)) {
       errs.push(`missing field "${prefix}"`);
@@ -69,7 +78,7 @@ export function validatePolicies(p, recordId = null) {
       errs.push(`"${prefix}" must be an object`);
       continue;
     }
-    for (const f of ['status', 'sourceUrl', 'localPath', 'lastUpdated', 'dateSource']) {
+    for (const f of ['status', 'sourceUrl', 'localPath', 'lastUpdated', 'dateSource', 'sha256', 'etag', 'httpStatus', 'consecutiveFailures', 'archive']) {
       if (!(f in entry)) errs.push(`missing field "${prefix}.${f}"`);
     }
     if ('status' in entry && !statuses.includes(entry.status)) {
@@ -110,6 +119,62 @@ export function validatePolicies(p, recordId = null) {
         errs.push(`"${prefix}.dateSource" must be "none" when lastUpdated is null`);
       } else if (entry.lastUpdated !== null && entry.dateSource === 'none') {
         errs.push(`"${prefix}.dateSource" cannot be "none" when lastUpdated is non-null`);
+      }
+    }
+    if ('sha256' in entry) {
+      if (entry.sha256 !== null && (typeof entry.sha256 !== 'string' || !SHA256_RE.test(entry.sha256))) {
+        errs.push(`"${prefix}.sha256" must be a 64-char lowercase hex string or null (got ${JSON.stringify(entry.sha256)})`);
+      }
+      if ('localPath' in entry) {
+        if (entry.localPath !== null && entry.sha256 === null) {
+          errs.push(`"${prefix}.sha256" must be non-null when localPath is set`);
+        } else if (entry.localPath === null && entry.sha256 !== null) {
+          errs.push(`"${prefix}.sha256" must be null when localPath is null`);
+        }
+      }
+    }
+    if ('etag' in entry && entry.etag !== null && typeof entry.etag !== 'string') {
+      errs.push(`"${prefix}.etag" must be a string or null (got ${JSON.stringify(entry.etag)})`);
+    }
+    if ('httpStatus' in entry && entry.httpStatus !== null) {
+      if (!Number.isInteger(entry.httpStatus) || entry.httpStatus < 100 || entry.httpStatus > 599) {
+        errs.push(`"${prefix}.httpStatus" must be an HTTP status integer (100-599) or null (got ${JSON.stringify(entry.httpStatus)})`);
+      }
+    }
+    if ('consecutiveFailures' in entry) {
+      if (!Number.isInteger(entry.consecutiveFailures) || entry.consecutiveFailures < 0) {
+        errs.push(`"${prefix}.consecutiveFailures" must be a non-negative integer (got ${JSON.stringify(entry.consecutiveFailures)})`);
+      }
+    }
+    if ('archive' in entry) {
+      if (!Array.isArray(entry.archive)) {
+        errs.push(`"${prefix}.archive" must be an array`);
+      } else {
+        const archPattern = recordId
+          ? new RegExp(`^policies/${recordId.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}/archive/\\d{4}-\\d{2}-\\d{2}_${slug}\\.pdf$`)
+          : new RegExp(`^policies/[^/]+/archive/\\d{4}-\\d{2}-\\d{2}_${slug}\\.pdf$`);
+        entry.archive.forEach((item, idx) => {
+          const ap = `${prefix}.archive[${idx}]`;
+          if (!isPlainObject(item)) {
+            errs.push(`"${ap}" must be an object`);
+            return;
+          }
+          for (const af of ['localPath', 'sha256', 'lastUpdated', 'archivedAt']) {
+            if (!(af in item)) errs.push(`missing field "${ap}.${af}"`);
+          }
+          if ('localPath' in item && (typeof item.localPath !== 'string' || !archPattern.test(item.localPath))) {
+            errs.push(`"${ap}.localPath" must match policies/<id>/archive/YYYY-MM-DD_${slug}.pdf (got ${JSON.stringify(item.localPath)})`);
+          }
+          if ('sha256' in item && (typeof item.sha256 !== 'string' || !SHA256_RE.test(item.sha256))) {
+            errs.push(`"${ap}.sha256" must be a 64-char lowercase hex string (got ${JSON.stringify(item.sha256)})`);
+          }
+          if ('lastUpdated' in item && item.lastUpdated !== null && (typeof item.lastUpdated !== 'string' || !LAST_UPDATED_RE.test(item.lastUpdated))) {
+            errs.push(`"${ap}.lastUpdated" must be YYYY-MM-DD, YYYY-MM, YYYY, or null (got ${JSON.stringify(item.lastUpdated)})`);
+          }
+          if ('archivedAt' in item && !isValidIsoTimestamp(item.archivedAt)) {
+            errs.push(`"${ap}.archivedAt" must be an ISO timestamp string (got ${JSON.stringify(item.archivedAt)})`);
+          }
+        });
       }
     }
   }
@@ -162,8 +227,8 @@ export function validateRecords(data, { requireUniqueIds = true, label = '' } = 
   return { ok: errors.length === 0, errors };
 }
 
-/** Check a single PDF file on disk: exists, > 1 KB, starts with %PDF- magic bytes. */
-export function validatePdfFile(fullPath) {
+/** Check a single PDF file on disk: exists, > 1 KB, starts with %PDF- magic bytes, and matches sha256. */
+export function validatePdfFile(fullPath, expectedSha256 = null) {
   if (!existsSync(fullPath)) return 'file does not exist on disk';
   let stat;
   try {
@@ -173,23 +238,25 @@ export function validatePdfFile(fullPath) {
   }
   if (!stat.isFile()) return 'path is not a regular file';
   if (stat.size <= 1024) return `file is too small (${stat.size} bytes; must be > 1024 bytes)`;
-  const buf = Buffer.alloc(5);
-  let fd;
+  let buf;
   try {
-    fd = openSync(fullPath, 'r');
-    const bytesRead = readSync(fd, buf, 0, 5, 0);
-    if (bytesRead < 5 || buf.toString('ascii') !== '%PDF-') {
-      return `file does not start with %PDF- magic bytes (got ${JSON.stringify(buf.toString('utf8', 0, bytesRead))})`;
-    }
+    buf = readFileSync(fullPath);
   } catch (err) {
     return `cannot read file (${err.message})`;
-  } finally {
-    if (fd !== undefined) closeSync(fd);
+  }
+  if (buf.length < 5 || buf.subarray(0, 5).toString('ascii') !== '%PDF-') {
+    return `file does not start with %PDF- magic bytes (got ${JSON.stringify(buf.subarray(0, 5).toString('utf8'))})`;
+  }
+  if (expectedSha256 !== null) {
+    const actual = sha256Buffer(buf);
+    if (actual !== expectedSha256) {
+      return `sha256 mismatch (expected ${expectedSha256}, actual ${actual})`;
+    }
   }
   return null;
 }
 
-/** Validate all non-null localPath PDF references across records against disk. */
+/** Validate all active and archived non-null localPath PDF references across records against disk. */
 export function validatePolicyFiles(records, { rootDir = process.cwd() } = {}) {
   const errors = [];
   let checkedFiles = 0;
@@ -199,12 +266,25 @@ export function validatePolicyFiles(records, { rootDir = process.cwd() } = {}) {
     const id = r.id ?? null;
     for (const { key } of POLICY_SPECS) {
       const entry = r.policies[key];
-      if (!isPlainObject(entry) || !entry.localPath) continue;
-      checkedFiles++;
-      const fullPath = resolve(rootDir, entry.localPath);
-      const err = validatePdfFile(fullPath);
-      if (err) {
-        errors.push({ index, id, message: `policies.${key}.localPath (${entry.localPath}): ${err}` });
+      if (!isPlainObject(entry)) continue;
+      if (entry.localPath) {
+        checkedFiles++;
+        const fullPath = resolve(rootDir, entry.localPath);
+        const err = validatePdfFile(fullPath, entry.sha256 ?? null);
+        if (err) {
+          errors.push({ index, id, message: `policies.${key}.localPath (${entry.localPath}): ${err}` });
+        }
+      }
+      if (Array.isArray(entry.archive)) {
+        entry.archive.forEach((arch, aIdx) => {
+          if (!isPlainObject(arch) || !arch.localPath) return;
+          checkedFiles++;
+          const fullPath = resolve(rootDir, arch.localPath);
+          const err = validatePdfFile(fullPath, arch.sha256 ?? null);
+          if (err) {
+            errors.push({ index, id, message: `policies.${key}.archive[${aIdx}].localPath (${arch.localPath}): ${err}` });
+          }
+        });
       }
     }
   });

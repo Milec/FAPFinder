@@ -21,21 +21,36 @@
         "sourceUrl": "https://www.hospice.com/patients-caregivers/paying-for-care/",
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "not_found",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -61,21 +76,36 @@
         "sourceUrl": "https://www.ynhh.org/-/media/Files/YNHHS/financial-assistance-policy/2026/ENG226-YNHHS-Financial-Assistance-Program-Policyapprv-22825.ashx",
         "localPath": null,
         "lastUpdated": "2025-02-28",
-        "dateSource": "filename"
+        "dateSource": "filename",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -101,21 +131,36 @@
         "sourceUrl": "https://hartfordhealthcare.org/file%20library/fap/fap-policy-english.pdf",
         "localPath": "policies/cms-070028/fap.pdf",
         "lastUpdated": "2026-10-01",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "dc06d545589e6a881afe7f6806d77b0fb02035b7307c81853d09d47327825cf5",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -141,21 +186,36 @@
         "sourceUrl": "https://www.bristolhealth.org/application/files/3617/8034/0066/Financial_Assistance_Policy_2026.pdf",
         "localPath": "policies/cms-070029/fap.pdf",
         "lastUpdated": "2026-04-29",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "0ca9292a187861e0becd26fc9ae15019b8c6d8ccbb8217778aa1e90275f44b5c",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "found",
         "sourceUrl": "https://www.bristolhealth.org/application/files/8817/8034/0090/BH_Bed_Funds_Policy.pdf",
         "localPath": "policies/cms-070029/charity.pdf",
         "lastUpdated": "2026-04-29",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "994d2e04cad4b815f18832f0d7add5b46938e8bfe87a1b94bbceb3498a3dd907",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },
@@ -181,21 +241,36 @@
         "sourceUrl": "https://www.northwell.edu/sites/northwell.edu/files/2025-12/300.20-financial-assistance-policy-revised-9.29.25.pdf",
         "localPath": "policies/cms-070033/fap.pdf",
         "lastUpdated": "2025-09",
-        "dateSource": "document_text"
+        "dateSource": "document_text",
+        "sha256": "5aac965353b24a12d3cb0fc79efc8140b242b28592ea360ac92ce78fb107a01c",
+        "etag": null,
+        "httpStatus": 200,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "charityCare": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       },
       "uninsuredDiscount": {
         "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
-        "dateSource": "none"
+        "dateSource": "none",
+        "sha256": null,
+        "etag": null,
+        "httpStatus": null,
+        "consecutiveFailures": 0,
+        "archive": []
       }
     }
   },

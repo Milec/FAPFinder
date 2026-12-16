@@ -80,6 +80,7 @@ export function computePolicyCoverage(records) {
   let withCharityCare = 0;
   let withUninsuredDiscount = 0;
   let missingAll = 0;
+  let linkErrors = 0;
   for (const r of records) {
     const p = r.policies;
     if (!p || p.checkedAt == null) continue;
@@ -91,8 +92,13 @@ export function computePolicyCoverage(records) {
     if (hasCharity) withCharityCare++;
     if (hasDiscount) withUninsuredDiscount++;
     if (!hasFap && !hasCharity && !hasDiscount) missingAll++;
+    for (const k of ['fap', 'charityCare', 'uninsuredDiscount']) {
+      if (p[k] && typeof p[k].consecutiveFailures === 'number' && p[k].consecutiveFailures >= 2) {
+        linkErrors++;
+      }
+    }
   }
-  return { checked, withFap, withCharityCare, withUninsuredDiscount, missingAll };
+  return { checked, withFap, withCharityCare, withUninsuredDiscount, missingAll, linkErrors };
 }
 
 export function buildMeta(records, generatedAt = new Date().toISOString()) {
@@ -203,7 +209,7 @@ function main() {
     console.log(`  funding: ${Object.entries(meta.byFunding).map(([k, v]) => `${k}=${v}`).join(', ')}`);
     console.log(`  website coverage: ${meta.withWebsite}/${meta.total} (${pct}%)`);
     const pc = meta.policyCoverage;
-    console.log(`  policy coverage: checked=${pc.checked}, withFap=${pc.withFap}, withCharityCare=${pc.withCharityCare}, withUninsuredDiscount=${pc.withUninsuredDiscount}, missingAll=${pc.missingAll}`);
+    console.log(`  policy coverage: checked=${pc.checked}, withFap=${pc.withFap}, withCharityCare=${pc.withCharityCare}, withUninsuredDiscount=${pc.withUninsuredDiscount}, missingAll=${pc.missingAll}, linkErrors=${pc.linkErrors}`);
     console.log(`  wrote ${join(opts.outDir, 'hospitals.json')} and ${join(opts.outDir, 'meta.json')}`);
   } catch (err) {
     console.error(`✗ ${err.message}`);
