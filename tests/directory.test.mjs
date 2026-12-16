@@ -17,6 +17,7 @@ import {
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
 import { classifyPolicyCandidate, savePdfWithArchive } from '../scripts/crawl-policies.mjs';
+import { classifyPolicyPdfText } from '../scripts/audit-blobs.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -793,6 +794,15 @@ describe('policies schema, PDF files, and coverage', () => {
       { url: 'https://example.org/docs/agb-english.pdf', text: 'Financial Assistance' },
       { url: 'https://example.org/docs/amt-gen-billed-2026.pdf', text: 'Financial Assistance' },
       { url: 'https://example.org/docs/FinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/prescription-assistance-program.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/pharmacy-assistance.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/medication-assistance-policy.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/good-faith-estimate-notice.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/no-surprises-act.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/notice-of-privacy-practices.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/hipaa-notice.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/patient-rights-and-responsibilities.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/medical-records-request.pdf', text: 'Financial Assistance' },
     ];
     for (const item of rejected) {
       assert.equal(classifyPolicyCandidate(item), null, `expected rejected: ${item.url}`);
@@ -808,5 +818,50 @@ describe('policies schema, PDF files, and coverage', () => {
       const res = classifyPolicyCandidate(item);
       assert.ok(res && res.kind === item.kind, `expected ${item.kind} for ${item.url}, got ${JSON.stringify(res)}`);
     }
+  });
+
+  test('audit-blobs classifyPolicyPdfText distinguishes valid FAP, junk categories, and needs_ocr_check', () => {
+    const pad = ' Patients and families may review this document for hospital billing information and administrative details provided by the hospital.';
+    assert.equal(classifyPolicyPdfText('short scan').classification, 'needs_ocr_check');
+
+    const validFap =
+      'Financial Assistance Policy under IRC Section 501(r). Patients with household income at or below 200% of the Federal Poverty Guidelines (FPL) receive 100% Charity Care for emergency medical care and medically necessary services. Eligible patients are never charged more than Amounts Generally Billed (AGB).' +
+      pad;
+    assert.equal(classifyPolicyPdfText(validFap).classification, 'valid');
+
+    const rxJunk =
+      'Prescription Assistance Program Guide. Our pharmacy assistance and medication assistance team helps eligible outpatients obtain free or reduced-cost prescriptions and drug refills through pharmaceutical manufacturer programs.' +
+      pad;
+    const rxRes = classifyPolicyPdfText(rxJunk);
+    assert.equal(rxRes.classification, 'reject_junk');
+    assert.ok(rxRes.junkCategories.includes('prescription_pharmacy'));
+
+    const nsaJunk =
+      'Your Rights and Protections Against Surprise Medical Bills. Under the No Surprises Act, you have the right to receive a Good Faith Estimate explaining how much your medical care will cost and balance billing protection for out-of-network care.' +
+      pad;
+    const nsaRes = classifyPolicyPdfText(nsaJunk);
+    assert.equal(nsaRes.classification, 'reject_junk');
+    assert.ok(nsaRes.junkCategories.includes('price_transparency_nsa'));
+
+    const hipaaJunk =
+      'Notice of Privacy Practices under HIPAA. This notice describes how medical information about you may be used and disclosed and how you can get access to this information, including medical records request procedures and patient rights and responsibilities.' +
+      pad;
+    const hipaaRes = classifyPolicyPdfText(hipaaJunk);
+    assert.equal(hipaaRes.classification, 'reject_junk');
+    assert.ok(hipaaRes.junkCategories.includes('privacy_admin'));
+
+    const provListJunk =
+      'Regional Hospital Financial Assistance Policy Covered Providers. The following list of providers and participating physician practices are covered or not covered when rendering services at our medical center: Dr. Jane Smith, Dr. John Doe, Anesthesia Associates.' +
+      pad;
+    const provRes = classifyPolicyPdfText(provListJunk);
+    assert.equal(provRes.classification, 'reject_junk');
+    assert.ok(provRes.junkCategories.includes('provider_list_or_agb_sheet'));
+
+    const blankAppJunk =
+      'Financial Assistance Application Form. Please complete all fields: Applicant Signature, Date of Birth, Social Security Number, Employer Name, Monthly Income, Household Members, Marital Status, and attach recent pay stubs and your federal tax return.' +
+      pad;
+    const appRes = classifyPolicyPdfText(blankAppJunk);
+    assert.equal(appRes.classification, 'reject_junk');
+    assert.ok(appRes.junkCategories.includes('blank_application'));
   });
 });
