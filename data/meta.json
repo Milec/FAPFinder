@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:19:30.242Z",
+  "generatedAt": "2026-12-16T05:12:28.825Z",
   "total": 4504,
   "statesCovered": 56,
   "withWebsite": 4476,
@@ -16,15 +16,15 @@
   },
   "policyCoverage": {
     "checked": 4491,
-    "withFap": 2652,
-    "withCharityCare": 1691,
-    "withUninsuredDiscount": 2378,
-    "missingAll": 1810,
+    "withFap": 2860,
+    "withCharityCare": 1732,
+    "withUninsuredDiscount": 2443,
+    "missingAll": 1603,
     "linkErrors": 110,
     "byFetchStrategy": {
       "http": 3434,
-      "playwright": 206,
-      "waf_manual": 851
+      "playwright": 414,
+      "waf_manual": 643
     }
   },
   "sources": [
