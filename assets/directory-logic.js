@@ -209,6 +209,28 @@ export function isNonS10Ccn(cmsId) {
   );
 }
 
+/**
+ * Return true if a hospital record represents a Federal, Military / VA, or
+ * Indian Health Service (IHS) facility (excluded because they do not publish
+ * commercial 501(r) financial assistance policies).
+ */
+export function isFederalMilitaryOrIhs(record) {
+  if (!record || typeof record !== 'object') return false;
+  if (record.ownership === 'federal') return true;
+  if (record.type === 'Military / VA') return true;
+  const ccn = String(record.cmsId ?? '').trim();
+  if (/^[0-9A-Z]{5}F$/i.test(ccn)) return true;
+  const host = hostnameOf(record.website);
+  if (host && (/(^|\.)(va\.gov|ihs\.gov|health\.mil|tricare\.mil|army\.mil|navy\.mil|af\.mil)$/.test(host) || host.endsWith('.mil'))) {
+    return true;
+  }
+  const name = String(record.name ?? '');
+  if (/\b(indian\s+health\s+service|p\.?\s*h\.?\s*s\.?\s+indian\s+hospital|veterans?\s+affairs|va\s+medical\s+center)\b/i.test(name)) {
+    return true;
+  }
+  return false;
+}
+
 /** Precompute a lowercase search haystack per record (call once after load). */
 export function buildSearchIndex(records) {
   return records.map((r) =>

@@ -2,7 +2,7 @@
 
 This document is the shared data contract for all scrapers, merge/validation scripts, and the GitHub Pages frontend.
 
-**Scope:** FAPFinder tracks Medicare-certified S-10 hospitals from CMS Hospital General Information (`cmsId !== null`, `id` prefixed `cms-`), excluding non-S-10 facilities identified by the last four digits of their 6-digit CCN (`2000–2299` LTCH, `3025–3099` Rehab, `3300–3399` Children's, `4000–4499` Freestanding Psychiatric). External sources (HIFLD, Wikidata, CareCarta) are used strictly for website enrichment.
+**Scope:** FAPFinder tracks Medicare-certified S-10 hospitals from CMS Hospital General Information (`cmsId !== null`, `id` prefixed `cms-`), excluding non-S-10 facilities identified by the last four digits of their 6-digit CCN (`2000–2299` LTCH, `3025–3099` Rehab, `3300–3399` Children's, `4000–4499` Freestanding Psychiatric) as well as Federal, Military / VA, and Indian Health Service (IHS) facilities (which do not publish commercial 501(r) financial assistance policies). External sources (HIFLD, Wikidata, CareCarta) are used strictly for website enrichment.
 
 ## Shard & Merged Record Files
 
@@ -33,7 +33,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
     "fap": {
       "status": "found | html_only | pls_only | not_found",
       "sourceUrl": "<https://... | null>",
-      "localPath": "policies/<id>/fap.pdf | null",
+      "localPath": "policies/sha256/<sha256>.pdf | policies/<id>/fap.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
       "dateSource": "document_text | filename | file_metadata_only | none",
       "sha256": "<64-char hex string | null>",
@@ -42,7 +42,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
       "consecutiveFailures": 0,
       "archive": [
         {
-          "localPath": "policies/<id>/archive/<YYYY-MM-DD>_fap.pdf",
+          "localPath": "policies/sha256/<sha256>.pdf | policies/<id>/archive/<YYYY-MM-DD>_fap.pdf",
           "sha256": "<64-char hex string>",
           "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
           "archivedAt": "<ISO timestamp>"
@@ -52,7 +52,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
     "charityCare": {
       "status": "found | combined_in_fap | html_only | not_found",
       "sourceUrl": "<https://... | null>",
-      "localPath": "policies/<id>/charity.pdf | null",
+      "localPath": "policies/sha256/<sha256>.pdf | policies/<id>/charity.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
       "dateSource": "document_text | filename | file_metadata_only | none",
       "sha256": "<64-char hex string | null>",
@@ -64,7 +64,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
     "uninsuredDiscount": {
       "status": "found | combined_in_fap | html_only | not_found",
       "sourceUrl": "<https://... | null>",
-      "localPath": "policies/<id>/discount.pdf | null",
+      "localPath": "policies/sha256/<sha256>.pdf | policies/<id>/discount.pdf | null",
       "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
       "dateSource": "document_text | filename | file_metadata_only | none",
       "sha256": "<64-char hex string | null>",
@@ -98,7 +98,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
   - `fap` (`object`, required): Financial Assistance Policy entry:
     - `status`: `"found"` | `"html_only"` | `"pls_only"` | `"not_found"`
     - `sourceUrl`: valid `http(s)://...` URL or `null`
-    - `localPath`: `"policies/<id>/fap.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`) or `null`
+    - `localPath`: `"policies/sha256/<sha256>.pdf"` (content-addressed, preferred for deduplicating shared system-level PDFs) or legacy `"policies/<id>/fap.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`) or `null`
     - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
     - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
     - `sha256`: 64-character lowercase hex SHA-256 digest of the local PDF (`^[0-9a-f]{64}$`) when `localPath` is non-null, otherwise `null`
@@ -113,16 +113,18 @@ This document is the shared data contract for all scrapers, merge/validation scr
     - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
     - `localPath`: `"policies/<id>/discount.pdf"` or `null`
 
-### Archive Naming Convention
+### Content-Addressed Storage & Archive Naming Convention
+
+Downloaded PDFs are stored content-addressed by their 64-character lowercase SHA-256 hex digest at `policies/sha256/<sha256>.pdf` so that identical system-level policy PDFs shared across multiple hospitals are stored once on disk (keeping `policies/` well under GitHub Pages limits). Legacy per-hospital paths (`policies/<id>/<fap|charity|discount>.pdf` and `policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf`) remain valid in the schema.
 
 When a previously downloaded active PDF changes its `sha256` hash on a subsequent crawl:
-1. Move the previous PDF from `policies/<id>/<fap|charity|discount>.pdf` to `policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf`.
+1. Preserve the previous PDF (already immutable at `policies/sha256/<oldSha256>.pdf`, or moved from `policies/<id>/<fap|charity|discount>.pdf` to `policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf`).
 2. Append an archive entry to that policy's `archive[]` array:
-   - `localPath`: `"policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`)
+   - `localPath`: `"policies/sha256/<oldSha256>.pdf"` or `"policies/<id>/archive/<YYYY-MM-DD>_<fap|charity|discount>.pdf"` (must exist on disk, be > 1 KB, start with `%PDF-`, and match `sha256`)
    - `sha256`: 64-character lowercase hex SHA-256 digest of the archived PDF
    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null` (the previous entry's `lastUpdated`)
    - `archivedAt`: UTC ISO-8601 timestamp when the file was archived
-3. Write the new PDF to the active `localPath` and update `sha256`, `lastUpdated`, `dateSource`, `etag`, `httpStatus`, and `consecutiveFailures: 0`.
+3. Write the new PDF to `policies/sha256/<newSha256>.pdf` and update `localPath`, `sha256`, `lastUpdated`, `dateSource`, `etag`, `httpStatus`, and `consecutiveFailures: 0`.
 
 ## Deterministic Ownership & Funding Mapping
 

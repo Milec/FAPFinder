@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-16T01:05:12.677Z",
-  "total": 4704,
+  "generatedAt": "2026-12-16T01:23:47.042Z",
+  "total": 4502,
   "statesCovered": 56,
-  "withWebsite": 4654,
+  "withWebsite": 4489,
   "byOwnership": {
-    "community": 4442,
-    "federal": 198,
+    "community": 4438,
+    "federal": 0,
     "state": 64,
     "unknown": 0
   },
   "byFunding": {
-    "non-profit": 3913,
+    "non-profit": 3711,
     "profit": 791,
     "unknown": 0
   },
   "policyCoverage": {
-    "checked": 4654,
-    "withFap": 1975,
-    "withCharityCare": 1201,
-    "withUninsuredDiscount": 1737,
-    "missingAll": 2651,
+    "checked": 4489,
+    "withFap": 1973,
+    "withCharityCare": 1200,
+    "withUninsuredDiscount": 1735,
+    "missingAll": 2488,
     "linkErrors": 0
   },
   "sources": [

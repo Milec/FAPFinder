@@ -16,6 +16,7 @@ import {
   sha256Buffer,
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
+import { classifyPolicyCandidate, savePdfWithArchive } from '../scripts/crawl-policies.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -707,12 +708,105 @@ describe('policies schema, PDF files, and coverage', () => {
     }
   });
 
-  test('repo data/hospitals.json policy files and policies/ directory are valid', () => {
+  test('repo data/hospitals.json policy files, policies/ directory, and federal/IHS exclusion are valid', () => {
     const data = JSON.parse(readFileSync(join(ROOT, 'data', 'hospitals.json'), 'utf8'));
+    assert.equal(
+      data.filter((r) => logic.isFederalMilitaryOrIhs(r)).length,
+      0,
+      'data/hospitals.json must exclude Federal / Military / VA / IHS facilities',
+    );
     const fileRes = validatePolicyFiles(data, { rootDir: ROOT });
     assert.equal(fileRes.ok, true, fileRes.errors.map((e) => e.message).join('\n'));
     const sizeInfo = checkPoliciesDirSize(join(ROOT, 'policies'));
     assert.equal(sizeInfo.exists, true, 'policies/ directory must exist');
     if (sizeInfo.warning) console.warn(`⚠ ${sizeInfo.warning}`);
+  });
+
+  test('isFederalMilitaryOrIhs identifies Federal/VA/Military/IHS while keeping community memorials', () => {
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'federal', type: 'Acute Care', cmsId: '010001', name: 'Test', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Military / VA', cmsId: '010001', name: 'Test', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '01001F', name: 'VA Center', website: null }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '030074', name: 'Sells Hospital', website: 'http://www.ihs.gov/Tucson/' }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Acute Care', cmsId: '010001', name: 'Naval Hospital', website: 'https://camp.navy.mil/' }), true);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'state', type: 'Critical Access', cmsId: '121300', name: 'Kauai Veterans Memorial Hospital', website: 'https://www.kvmh.hhsc.org/' }), false);
+    assert.equal(logic.isFederalMilitaryOrIhs({ ownership: 'community', type: 'Critical Access', cmsId: '161318', name: 'Veterans Memorial Hospital', website: 'https://www.vmhospital.com/' }), false);
+  });
+
+  test('content-addressed policies/sha256/<sha256>.pdf validation, deduplication, and archiving', () => {
+    const dir = tmp();
+    try {
+      const pdfV1 = Buffer.concat([Buffer.from('%PDF-1.7\nv1'), Buffer.alloc(1200, 0x31)]);
+      const pdfV2 = Buffer.concat([Buffer.from('%PDF-1.7\nv2'), Buffer.alloc(1200, 0x32)]);
+      const sha1 = sha256Buffer(pdfV1);
+      const sha2 = sha256Buffer(pdfV2);
+
+      // Two hospitals saving identical PDF share one content-addressed blob
+      const s1 = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010001', slug: 'fap', pdfBuf: pdfV1, prevEntry: null, nowIso: '2026-12-16T00:00:00.000Z' });
+      const s2 = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010002', slug: 'fap', pdfBuf: pdfV1, prevEntry: null, nowIso: '2026-12-16T00:00:00.000Z' });
+      assert.equal(s1.localPath, `policies/sha256/${sha1}.pdf`);
+      assert.equal(s2.localPath, s1.localPath);
+      assert.equal(s1.sha256, sha1);
+
+      // Updating hospital 1 to v2 archives v1 content-addressed path and writes v2
+      const prevEntry = { localPath: s1.localPath, sha256: s1.sha256, lastUpdated: '2025-01-01', archive: [] };
+      const s1Updated = savePdfWithArchive({ rootDir: dir, hospitalId: 'cms-010001', slug: 'fap', pdfBuf: pdfV2, prevEntry, nowIso: '2026-12-16T01:00:00.000Z' });
+      assert.equal(s1Updated.localPath, `policies/sha256/${sha2}.pdf`);
+      assert.equal(s1Updated.archive.length, 1);
+      assert.equal(s1Updated.archive[0].localPath, `policies/sha256/${sha1}.pdf`);
+      assert.equal(s1Updated.archive[0].sha256, sha1);
+
+      const rec = {
+        ...good(),
+        policies: samplePolicies(good().id, {
+          fap: makePolicyEntry({
+            status: 'found',
+            sourceUrl: 'https://example.org/fap.pdf',
+            localPath: s1Updated.localPath,
+            lastUpdated: '2026-01-01',
+            dateSource: 'document_text',
+            sha256: sha2,
+            httpStatus: 200,
+            archive: s1Updated.archive,
+          }),
+        }),
+      };
+      assert.deepEqual(validateRecord(rec), []);
+      assert.deepEqual(validatePolicyFiles([rec], { rootDir: dir }), { ok: true, errors: [], checkedFiles: 2 });
+
+      // Reject mismatched sha256 filename vs entry.sha256
+      const badPathRec = structuredClone(rec);
+      badPathRec.policies.fap.localPath = `policies/sha256/${sha1}.pdf`;
+      assert.ok(validateRecord(badPathRec).some((e) => e.includes('does not match sha256')));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('crawl-policies EXCLUDED_DOC_RE and NON_ENGLISH_RE reject camelCase, provider lists, and AGB sheets', () => {
+    const rejected = [
+      { url: 'https://example.org/docs/BurmeseFinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/SpanishFinancialAssistancePolicy.pdf', text: 'Financial Assistance Policy' },
+      { url: 'https://example.org/docs/Providers-Not-Covered.pdf', text: 'Financial Assistance Providers' },
+      { url: 'https://example.org/docs/_Provider-List_2026.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/provider-exclusion-list.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/CoveredProviders.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/agb-english.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/amt-gen-billed-2026.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/FinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+    ];
+    for (const item of rejected) {
+      assert.equal(classifyPolicyCandidate(item), null, `expected rejected: ${item.url}`);
+    }
+
+    const accepted = [
+      { url: 'https://example.org/docs/FinancialAssistancePolicy.pdf', text: 'Financial Assistance Policy', kind: 'fap' },
+      { url: 'https://example.org/docs/fap-2026.pdf', text: 'Financial Assistance Policy', kind: 'fap' },
+      { url: 'https://example.org/docs/charity-care-policy.pdf', text: 'Charity Care Policy', kind: 'charityCare' },
+      { url: 'https://example.org/docs/uninsured-discount-policy.pdf', text: 'Uninsured Discount Policy', kind: 'uninsuredDiscount' },
+    ];
+    for (const item of accepted) {
+      const res = classifyPolicyCandidate(item);
+      assert.ok(res && res.kind === item.kind, `expected ${item.kind} for ${item.url}, got ${JSON.stringify(res)}`);
+    }
   });
 });

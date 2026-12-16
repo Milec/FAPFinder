@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileS
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
-import { compareCanonical } from '../assets/directory-logic.js';
+import { compareCanonical, isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
 import { isValidHttpUrl, sha256Buffer, validateRecord } from './validate-data.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
@@ -487,11 +487,20 @@ export function extractPolicyDate({ text = '', url = '', pdfBuf = null, lastModi
 
 /* ---------- Link Scoring & Classification ---------- */
 
-const NON_ENGLISH_RE =
-  /\b(spanish|espanol|español|chinese|vietnamese|russian|arabic|korean|tagalog|french|haitian|creole|portuguese|polish|somali|hmong|farsi|burmese|nepali|ukrainian|japanese|hindi|amharic|armenian|khmer|cambodian|lao|punjabi|thai|urdu|bengali|gujarati|italian|german|greek|hebrew|navajo|yupik|cantonese|mandarin|bosnian|croatian|serbian|albanian|karen|swahili|tigrinya|marshallese|chuukese|samoan|tongan|ilocano|en[\s_-]*espa)\b|(?:[\/_-](es|sp|zh|vi|ru|ar|ko|tl|fr|pt|pl|so|ht|ja|hi|de|it|uk|fa|ur|bn|gu|pa|th|lo|km|am|hy|my|ne|el|he|sr|hr|bs|sq)(?:[\/_.-]|$))/i;
+// Split camelCase and separators into word tokens alongside raw string matching so
+// filenames like BurmeseFinancialAssistanceApplication.pdf or _Provider-List_ are caught reliably.
+function expandForMatch(s) {
+  return String(s || '')
+    .replace(/([a-z])([A-Z])/g, '$1 $2')
+    .replace(/([A-Z]+)([A-Z][a-z])/g, '$1 $2')
+    .replace(/[_-]+/g, ' ');
+}
 
-const EXCLUDED_DOC_RE =
-  /\b(application|apply[\s_-]*for|apply[\s_-]*now|provider[\s_-]*list|covered[\s_-]*provider|participating[\s_-]*provider|physician[\s_-]*list|providers[\s_-]*list|list[\s_-]*of[\s_-]*providers|agb[\s_-]*calc|amount[\s_-]*generally[\s_-]*billed[\s_-]*calc|no[\s_-]*surprises|good[\s_-]*faith[\s_-]*estimate|privacy[\s_-]*practice|hipaa|notice[\s_-]*of[\s_-]*privacy|patient[\s_-]*rights|charity[\s_-]*application|financial[\s_-]*assistance[\s_-]*form|fap[\s_-]*application|fap[\s_-]*app\b|worksheet|attestation|affidavit|income[\s_-]*verification|charity[\s_-]*form|machine[\s_-]*readable|standard[\s_-]*charges|chargemaster|price[\s_-]*estimator|pay[\s_-]*online|mychart|patient[\s_-]*portal|bill[\s_-]*pay[\s_-]*portal)\b/i;
+export const NON_ENGLISH_RE =
+  /(?:spanish|espanol|español|chinese|vietnamese|russian|arabic|korean|tagalog|french|haitian|creole|portuguese|polish|somali|hmong|farsi|burmese|nepali|ukrainian|japanese|hindi|amharic|armenian|khmer|cambodian|punjabi|urdu|bengali|gujarati|italian|german|greek|hebrew|navajo|yupik|cantonese|mandarin|bosnian|croatian|serbian|albanian|swahili|tigrinya|marshallese|chuukese|samoan|tongan|ilocano|en[\s_-]*espa)|\b(lao|thai|karen)\b|(?:[\/_.-](es|sp|zh|vi|ru|ar|ko|tl|fr|pt|pl|so|ht|ja|hi|de|it|uk|fa|ur|bn|gu|pa|th|lo|km|am|hy|my|ne|el|he|sr|hr|bs|sq)(?:[\/_.-]|$))/i;
+
+export const EXCLUDED_DOC_RE =
+  /(?:application|apply[\s_-]*(?:for|now)|provider[\s_-]*(?:list|exclusion|exclusions|directory|roster|appendix|attachment)|providers?[\s_-]*(?:not[\s_-]*covered|excluded|covered|list)|(?:covered|participating|non[\s_-]*covered|excluded)[\s_-]*providers?|physician[\s_-]*list|list[\s_-]*of[\s_-]*providers|agb[\s_-]*(?:calc|calculation|english|rate|percent|percentage|summary|table|schedule|methodology|letter)|amt[\s_-]*gen[\s_-]*billed|amounts?[\s_-]*generally[\s_-]*billed[\s_-]*(?:calc|calculation|rate|percent|table|summary|english)|no[\s_-]*surprises|good[\s_-]*faith[\s_-]*estimate|privacy[\s_-]*practice|hipaa|notice[\s_-]*of[\s_-]*privacy|patient[\s_-]*rights|charity[\s_-]*(?:application|app\b|form)|financial[\s_-]*assistance[\s_-]*form|fap[\s_-]*(?:application|app\b)|worksheet|attestation|affidavit|income[\s_-]*verification|machine[\s_-]*readable|standard[\s_-]*charges|chargemaster|price[\s_-]*estimator|pay[\s_-]*online|mychart|patient[\s_-]*portal|bill[\s_-]*pay[\s_-]*portal)/i;
 
 const PLS_RE =
   /\b(plain[\s_-]*language|pls\b|summary[\s_-]*of[\s_-]*financial|financial[\s_-]*assistance[\s_-]*summary|brochure|flyer|fact[\s_-]*sheet|at[\s_-]*a[\s_-]*glance|quick[\s_-]*guide)\b/i;
@@ -504,7 +513,8 @@ function isLikelyPdfUrl(url) {
 }
 
 function scoreBillingHubLink({ url, text }) {
-  const hay = `${text} ${url}`.toLowerCase();
+  const rawHay = `${text} ${url}`;
+  const hay = `${rawHay} ${expandForMatch(rawHay)}`.toLowerCase();
   if (NON_ENGLISH_RE.test(hay)) return -100;
   if (/\.(jpg|jpeg|png|gif|svg|css|js|mp4|zip|csv|json|xlsx)(\?|$)/i.test(url)) return -100;
   if (/(facebook|twitter|instagram|linkedin|youtube|tiktok|yelp)\.com/i.test(url)) return -100;
@@ -525,14 +535,15 @@ function scoreBillingHubLink({ url, text }) {
   return score;
 }
 
-function classifyPolicyCandidate({ url, text }) {
-  const hay = `${text} ${decodeURIComponentSafe(url)}`;
+export function classifyPolicyCandidate({ url, text }) {
+  const decoded = `${text} ${decodeURIComponentSafe(url)}`;
+  const hay = `${decoded} ${expandForMatch(decoded)}`;
   if (NON_ENGLISH_RE.test(hay)) return null;
   if (/\.(jpg|jpeg|png|gif|svg|css|js|mp4|zip|csv|json|xlsx|docx?|pptx?)(\?|$)/i.test(url)) return null;
 
   const isPdf = isLikelyPdfUrl(url);
   const hasPolicyWord = /\b(policy|policies|fap\b|501\s*\(?r\)?|guidelines|program)\b/i.test(hay);
-  const isExcluded = EXCLUDED_DOC_RE.test(hay) && !(hasPolicyWord && /financial[\s_-]*assist.*policy/i.test(hay) && !/\bapplication\b/i.test(hay));
+  const isExcluded = EXCLUDED_DOC_RE.test(hay) && !(hasPolicyWord && /financial[\s_-]*assist.*policy/i.test(hay) && !/application/i.test(hay));
   if (isExcluded) return null;
 
   const isBillingCollOnly = BILLING_COLL_ONLY_RE.test(hay) && !/financial[\s_-]*assist/i.test(hay);
@@ -623,22 +634,24 @@ function emptyEntry(overrides = {}) {
   };
 }
 
-function savePdfWithArchive({ rootDir, hospitalId, slug, pdfBuf, prevEntry, nowIso }) {
-  const filename = `${slug}.pdf`;
-  const localPath = `policies/${hospitalId}/${filename}`;
-  const fullPath = join(rootDir, localPath);
+export function savePdfWithArchive({ rootDir, hospitalId, slug, pdfBuf, prevEntry, nowIso }) {
   const newSha = sha256Buffer(pdfBuf);
+  const localPath = `policies/sha256/${newSha}.pdf`;
+  const fullPath = join(rootDir, localPath);
   const archive = Array.isArray(prevEntry?.archive) ? [...prevEntry.archive] : [];
 
   if (prevEntry?.localPath && existsSync(join(rootDir, prevEntry.localPath))) {
-    const oldBuf = readFileSync(join(rootDir, prevEntry.localPath));
+    const oldFull = join(rootDir, prevEntry.localPath);
+    const oldBuf = readFileSync(oldFull);
     const oldSha = prevEntry.sha256 || sha256Buffer(oldBuf);
     if (oldSha !== newSha) {
-      const dateStamp = nowIso.slice(0, 10);
-      const archRel = `policies/${hospitalId}/archive/${dateStamp}_${slug}.pdf`;
-      const archFull = join(rootDir, archRel);
-      mkdirSync(dirname(archFull), { recursive: true });
-      renameSync(join(rootDir, prevEntry.localPath), archFull);
+      let archRel = prevEntry.localPath;
+      if (!archRel.startsWith('policies/sha256/')) {
+        archRel = `policies/sha256/${oldSha}.pdf`;
+        const archFull = join(rootDir, archRel);
+        mkdirSync(dirname(archFull), { recursive: true });
+        if (!existsSync(archFull)) writeFileSync(archFull, oldBuf);
+      }
       archive.push({
         localPath: archRel,
         sha256: oldSha,
@@ -649,7 +662,7 @@ function savePdfWithArchive({ rootDir, hospitalId, slug, pdfBuf, prevEntry, nowI
   }
 
   mkdirSync(dirname(fullPath), { recursive: true });
-  writeFileSync(fullPath, pdfBuf);
+  if (!existsSync(fullPath)) writeFileSync(fullPath, pdfBuf);
   return { localPath, sha256: newSha, archive };
 }
 
@@ -1132,7 +1145,7 @@ async function main() {
   const targetIndices = [];
   for (let i = 0; i < records.length; i++) {
     const r = records[i];
-    if (!r.website) continue;
+    if (!r.website || isFederalMilitaryOrIhs(r)) continue;
     const unchecked = !r.policies || r.policies.checkedAt == null;
     const isNotFound = opts.recheckNotFound && r.policies?.fap?.status === 'not_found';
     if (unchecked || isNotFound) {
@@ -1190,10 +1203,10 @@ async function main() {
         const errs = validateRecord(candidateRec);
         if (errs.length) {
           console.error(`[${opts.shard}] Schema error on ${rec.id}: ${errs.join('; ')}`);
-          // Clean up any partial file if invalid
+          // Clean up any non-shared per-hospital partial file if invalid
           for (const k of ['fap', 'charityCare', 'uninsuredDiscount']) {
             const lp = policies[k]?.localPath;
-            if (lp && existsSync(join(ROOT, lp))) {
+            if (lp && !lp.startsWith('policies/sha256/') && existsSync(join(ROOT, lp))) {
               try { unlinkSync(join(ROOT, lp)); } catch {}
             }
           }

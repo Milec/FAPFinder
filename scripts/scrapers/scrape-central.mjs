@@ -9,7 +9,8 @@ const getJSON = async (url, headers = {}) => {
 };
 const cmsPages = await Promise.all([0,1500,3000,4500].map(offset => getJSON(`https://data.cms.gov/provider-data/api/1/datastore/query/xubh-q36u/0?limit=1500&offset=${offset}`, {'Accept':'application/json','User-Agent':'curl/8.5.0'})));
 const isNonS10Ccn = ccn => { const s = String(ccn ?? '').trim(); if (s.length !== 6 || !/^\d{4}$/.test(s.slice(2))) return false; const n = Number(s.slice(2)); return (n >= 2000 && n <= 2299) || (n >= 3025 && n <= 3099) || (n >= 3300 && n <= 3399) || (n >= 4000 && n <= 4499); };
-const cms = cmsPages.flatMap(p => p.results).filter(x => states.includes(x.state) && !isNonS10Ccn(x.facility_id));
+const isFederalCms = x => /F$/i.test(String(x.facility_id ?? '').trim()) || /FEDERAL|DEFENSE|VETERANS HEALTH/i.test(String(x.hospital_ownership ?? '')) || /\b(INDIAN HEALTH SERVICE|P\.?\s*H\.?\s*S\.?\s+INDIAN)\b/i.test(String(x.facility_name ?? ''));
+const cms = cmsPages.flatMap(p => p.results).filter(x => states.includes(x.state) && !isNonS10Ccn(x.facility_id) && !isFederalCms(x));
 const hifld = [];
 for (let offset = 0;; offset += 1000) {
   const p = new URLSearchParams({where:`STATUS='OPEN' AND STATE IN (${states.map(s=>`'${s}'`).join(',')})`,outFields:'FID,ID,NAME,ADDRESS,CITY,STATE,OWNER,TYPE,STATUS,WEBSITE,TELEPHONE,ZIP',orderByFields:'FID',resultOffset:String(offset),resultRecordCount:'1000',f:'json'});
