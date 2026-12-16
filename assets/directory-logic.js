@@ -7,13 +7,16 @@ export const WEBSITE_VALUES = ['all', 'has', 'missing'];
 export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated', 'link_errors'];
 export const POLICY_FILTER_VALUES = POLICY_VALUES;
 export const PAGE_SIZES = [50, 100, 250];
-export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'website', 'policies'];
+export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'system', 'website', 'policies'];
+/** `system` filter value matching hospitals not grouped with any other hospital. */
+export const INDEPENDENT_SYSTEM = 'independent';
 
 export const DEFAULT_FILTERS = Object.freeze({
   q: '',
   state: 'all',
   ownership: 'all',
   funding: 'all',
+  system: 'all',
   website: 'all',
   policy: 'all',
 });
@@ -195,6 +198,71 @@ export function hostnameOf(url) {
   }
 }
 
+/**
+ * Registrable domain of a URL ("www.foo.bannerhealth.com" -> "bannerhealth.com",
+ * "x.nhs.co.uk" -> "nhs.co.uk"). Returns "" for missing/invalid URLs.
+ */
+export function registrableDomain(url) {
+  const host = url ? hostnameOf(url) : '';
+  if (!host || !host.includes('.')) return '';
+  const parts = host.split('.');
+  if (parts.length <= 2) return host;
+  const sld = parts[parts.length - 2];
+  const tld = parts[parts.length - 1];
+  if (['co', 'org', 'gov', 'edu', 'ac', 'com', 'net'].includes(sld) && tld.length === 2) return parts.slice(-3).join('.');
+  return parts.slice(-2).join('.');
+}
+
+// Shared hosting / social domains that never identify a health system.
+const NON_SYSTEM_DOMAINS = new Set([
+  'facebook.com', 'google.com', 'wixsite.com', 'squarespace.com', 'weebly.com', 'wordpress.com',
+  'godaddysites.com', 'business.site', 'blogspot.com', 'webs.com', 'site123.me', 'github.io',
+]);
+
+/**
+ * Derive each hospital's health system and store it on `record.system`
+ * (a registrable domain such as "commonspirit.org", or null when independent).
+ *
+ * The key is the hospital website's registrable domain. When the hospital's
+ * policies live on a parent system billing hub (`systemLevelPolicy`) whose domain
+ * is itself some hospital's website domain, that parent domain wins, so e.g. HCA
+ * facilities with local sites group under their division hub. Billing vendors
+ * (price-transparency / payment portals) are never hospital websites, so they are
+ * ignored. Only keys shared by 2+ hospitals become a system. Mutates and returns
+ * `records`.
+ */
+export function assignSystems(records) {
+  const websiteDomains = new Set();
+  for (const r of records) {
+    const d = registrableDomain(r.website);
+    if (d && !NON_SYSTEM_DOMAINS.has(d)) websiteDomains.add(d);
+  }
+  const keys = records.map((r) => {
+    const own = registrableDomain(r.website);
+    const p = r.policies;
+    if (p?.systemLevelPolicy && p.billingHubUrl) {
+      const hub = registrableDomain(p.billingHubUrl);
+      if (hub && hub !== own && websiteDomains.has(hub)) return hub;
+    }
+    return own && websiteDomains.has(own) ? own : null;
+  });
+  const counts = new Map();
+  for (const k of keys) if (k) counts.set(k, (counts.get(k) || 0) + 1);
+  records.forEach((r, i) => {
+    r.system = keys[i] && counts.get(keys[i]) > 1 ? keys[i] : null;
+  });
+  return records;
+}
+
+/** [{ key, count }] for the System dropdown, largest systems first. */
+export function systemOptions(records) {
+  const counts = new Map();
+  for (const r of records) if (r.system) counts.set(r.system, (counts.get(r.system) || 0) + 1);
+  return [...counts]
+    .map(([key, count]) => ({ key, count }))
+    .sort((a, b) => b.count - a.count || a.key.localeCompare(b.key));
+}
+
 /** Lowercase, strip diacritics and collapse non-alphanumerics to single spaces. */
 export function normalizeText(value) {
   return String(value ?? '')
@@ -271,6 +339,7 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
     if (state && r.state !== state) continue;
     if (f.ownership !== 'all' && r.ownership !== f.ownership) continue;
     if (f.funding !== 'all' && r.funding !== f.funding) continue;
+    if (f.system === INDEPENDENT_SYSTEM ? r.system : f.system !== 'all' && r.system !== f.system) continue;
     if (f.website === 'has' && !r.website) continue;
     if (f.website === 'missing' && r.website) continue;
     if (f.policy !== 'all' && !matchesPolicyFilter(r, f.policy, referenceDate)) continue;
@@ -286,6 +355,7 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
 
 function sortValue(r, key) {
+  if (key === 'system') return r.system || '';
   if (key === 'website') return r.website ? hostnameOf(r.website) : '';
   if (key === 'policies') {
     if (!isPolicyChecked(r)) return '';
@@ -382,7 +452,7 @@ export function stateOptions(records) {
     .map((code) => ({ code, count: counts[code] }));
 }
 
-export const CSV_COLUMNS = ['id', 'name', 'city', 'state', 'zip', 'ownership', 'funding', 'type', 'website', 'cmsId', 'hifldId', 'source'];
+export const CSV_COLUMNS = ['id', 'name', 'city', 'state', 'zip', 'ownership', 'funding', 'type', 'system', 'website', 'cmsId', 'hifldId', 'source'];
 
 /** RFC 4180 field escaping, with formula-injection guard for spreadsheet apps. */
 export function csvEscape(value) {
@@ -410,6 +480,8 @@ export function parseQueryParams(search) {
   if (own && [...OWNERSHIP_VALUES, 'unknown'].includes(own)) f.ownership = own;
   const fund = p.get('funding');
   if (fund && [...FUNDING_VALUES, 'unknown'].includes(fund)) f.funding = fund;
+  const sys = (p.get('system') || '').toLowerCase();
+  if (sys === INDEPENDENT_SYSTEM || (sys.length <= 100 && /^[a-z0-9-]+(\.[a-z0-9-]+)+$/.test(sys))) f.system = sys;
   const web = p.get('website');
   if (web && WEBSITE_VALUES.includes(web)) f.website = web;
   const policy = p.get('policy');
@@ -422,7 +494,7 @@ export function buildQueryString(filters = {}) {
   const f = { ...DEFAULT_FILTERS, ...filters };
   const p = new URLSearchParams();
   if (f.q && f.q.trim()) p.set('q', f.q.trim());
-  for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
+  for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
     if (f[k] && f[k] !== 'all') p.set(k, f[k]);
   }
   const s = p.toString();

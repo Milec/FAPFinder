@@ -73,6 +73,10 @@
           </select>
         </div>
         <div class="field">
+          <label for="system">Health System</label>
+          <select id="system" name="system"><option value="all">All systems</option></select>
+        </div>
+        <div class="field">
           <label for="website">Website</label>
           <select id="website" name="website">
             <option value="all">All</option>
@@ -121,12 +125,13 @@
               <th scope="col" data-sort="state"><button type="button">State</button></th>
               <th scope="col" data-sort="ownership"><button type="button">Ownership</button></th>
               <th scope="col" data-sort="funding"><button type="button">Funding</button></th>
+              <th scope="col" data-sort="system"><button type="button">System</button></th>
               <th scope="col" data-sort="website"><button type="button">Website</button></th>
               <th scope="col" data-sort="policies"><button type="button">Policies</button></th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr class="placeholder"><td colspan="8"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
+            <tr class="placeholder"><td colspan="9"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
           </tbody>
         </table>
       </div>

@@ -131,6 +131,45 @@ describe('directory-logic', () => {
     }
   });
 
+  test('health system: derivation, filter, sort, options, and query params', () => {
+    const recs = [
+      { id: 'a', name: 'Alpha', city: 'X', state: 'AZ', website: 'https://www.bannerhealth.com/locations/a' },
+      { id: 'b', name: 'Bravo', city: 'Y', state: 'AZ', website: 'https://bannerhealth.com/locations/b' },
+      { id: 'c', name: 'Charlie', city: 'Z', state: 'CA', website: 'https://dignityhealth.org/c' },
+      { id: 'd', name: 'Delta', city: 'Z', state: 'CA', website: 'https://commonspirit.org/d' },
+      // hub on another hospital's domain wins; vendor hub (claraprice.net) is ignored
+      { id: 'e', name: 'Echo', city: 'Z', state: 'CA', website: 'https://localsite.org/',
+        policies: { systemLevelPolicy: true, billingHubUrl: 'https://www.commonspirit.org/billing' } },
+      { id: 'f', name: 'Foxtrot', city: 'Q', state: 'TX', website: 'https://solo.org/',
+        policies: { systemLevelPolicy: true, billingHubUrl: 'https://claraprice.net/x' } },
+      { id: 'g', name: 'Golf', city: 'Q', state: 'TX', website: null },
+      { id: 'h', name: 'Hotel', city: 'Q', state: 'TX', website: 'https://sites.google.com/h' },
+      { id: 'i', name: 'India', city: 'Q', state: 'TX', website: 'https://sites.google.com/i' },
+    ];
+    logic.assignSystems(recs);
+    assert.deepEqual(recs.map((r) => r.system), ['bannerhealth.com', 'bannerhealth.com', null, 'commonspirit.org', 'commonspirit.org', null, null, null, null]);
+    assert.equal(logic.registrableDomain('https://a.b.nhs.co.uk/x'), 'nhs.co.uk');
+    assert.equal(logic.registrableDomain(null), '');
+    assert.deepEqual(logic.systemOptions(recs), [{ key: 'bannerhealth.com', count: 2 }, { key: 'commonspirit.org', count: 2 }]);
+
+    assert.deepEqual(logic.filterRecords(recs, { system: 'commonspirit.org' }).map((r) => r.id), ['d', 'e']);
+    assert.deepEqual(logic.filterRecords(recs, { system: logic.INDEPENDENT_SYSTEM }).map((r) => r.id), ['c', 'f', 'g', 'h', 'i']);
+    assert.equal(logic.filterRecords(recs, { system: 'all' }).length, recs.length);
+
+    assert.ok(logic.SORT_KEYS.includes('system'));
+    const asc = logic.sortRecords(recs, 'system', 'asc').map((r) => r.system);
+    assert.deepEqual(asc.slice(0, 4), ['bannerhealth.com', 'bannerhealth.com', 'commonspirit.org', 'commonspirit.org']);
+    const desc = logic.sortRecords(recs, 'system', 'desc').map((r) => r.system);
+    assert.deepEqual(desc.slice(0, 4), ['commonspirit.org', 'commonspirit.org', 'bannerhealth.com', 'bannerhealth.com']);
+    assert.equal(desc[desc.length - 1], null, 'independents sort last in both directions');
+
+    assert.equal(logic.buildQueryString({ system: 'bannerhealth.com' }), '?system=bannerhealth.com');
+    assert.equal(logic.parseQueryParams('?system=BannerHealth.com').system, 'bannerhealth.com');
+    assert.equal(logic.parseQueryParams('?system=independent').system, 'independent');
+    assert.equal(logic.parseQueryParams('?system=<script>').system, 'all');
+    assert.ok(logic.CSV_COLUMNS.includes('system'));
+  });
+
   test('policy filters, date outdated checks, sorting, and coverage stats', () => {
     const refDate = new Date('2026-12-16T00:00:00.000Z');
     const base = records.slice(0, 6);
