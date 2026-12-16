@@ -1,0 +1,469 @@
+[
+  {
+    "domain": "holzer.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.holzer.org/financial-assistance",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Schedule H identifies this assistance page and free and discounted care. The indexed billing and collections PDF is a separate policy."
+  },
+  {
+    "domain": "integrisok.com",
+    "rebrandedDomain": "integrishealth.org",
+    "billingHubUrl": "https://integrishealth.org/patient-information/billing-and-payment/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "state": "OK",
+        "isPls": false,
+        "title": "Financial Assistance, SYS-RCM-100"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "INTEGRIS Health publishes the system policy under its current domain."
+  },
+  {
+    "domain": "marywashingtonhealthcare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.marywashingtonhealthcare.com/about-us/regulatory-documents/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.marywashingtonhealthcare.com/documents/Patient-Financial-Assistance-Program-2026.pdf",
+        "state": "VA",
+        "isPls": false,
+        "title": "Patient Financial Assistance Program"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-04-21",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Mary Washington and Stafford hospitals. Date is final board approval."
+  },
+  {
+    "domain": "mhsystem.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://mhsystem.org/financialassistance",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Memorial Health System directs patients here for full or partial assistance. Only application and patient guide PDFs surfaced."
+  },
+  {
+    "domain": "mycmh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mycmh.org/patients-visitors/billing-insurance/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mycmh.org/documents/CMH_57365_Financial_Form_App_Eng_ts_r6-REL.pdf",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy HS-FIN303"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The official English packet starts with the full policy and includes the 2026 schedules and application."
+  },
+  {
+    "domain": "neshobageneral.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.neshobageneral.com/patient-visitors/financial-services/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Patient Financial Services offers individual assistance reviews. No English policy or eligibility schedule verified."
+  },
+  {
+    "domain": "nyc.gov",
+    "rebrandedDomain": "nychealthandhospitals.org",
+    "billingHubUrl": "https://www.nychealthandhospitals.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://hhinternet.blob.core.windows.net/uploads/2025/02/financial-assistance-operating-procedure.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "NYC Health + Hospitals Financial Assistance Operating Procedure"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-02-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Former HHC system. The procedure covers NYC Care and H+H Options."
+  },
+  {
+    "domain": "prohealthcare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.prohealthcare.org/patients-families/billing-and-insurance/financial-assistance-and-payment-plans/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.prohealthcare.org/app/files/public/0cf5b470-b8c4-470d-9c15-89657cf928c3/Financial_assistance_policy.pdf",
+        "state": "WI",
+        "isPls": false,
+        "title": "ProHealth Care Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2019-06-07",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "All ProHealth entities. Effective June 2019 and reviewed November 2025."
+  },
+  {
+    "domain": "ridgeviewmedical.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.ridgeviewmedical.org/patients-visitors/financial/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.ridgeviewmedical.org/app/files/public/264f2d22-0cc6-482f-bd6a-7cd75d9eabdd/P1225%20Financial%20Assistance%20Policy.pdf",
+        "state": "MN",
+        "isPls": false,
+        "title": "Ridgeview Financial Assistance Policy 1225"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Policy 1225 covers all locations including Ridgeview Le Sueur."
+  },
+  {
+    "domain": "ropersaintfrancis.com",
+    "rebrandedDomain": "rsfh.com",
+    "billingHubUrl": "https://www.rsfh.com/patients-visitors/billing-info-price-transparency/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.rsfh.com/getContentAsset/c0ea91a1-a6fa-408e-9bcf-36a92054ccfa/7ac1fecb-c286-4874-bc71-62e245e8a59a/2026-RSFH-Financial-Assistance-Policy-English.pdf?language=en",
+        "state": "SC",
+        "isPls": false,
+        "title": "Roper St. Francis Healthcare Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-04",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Current hospital policy includes self-pay discounts. Physician partners have a separate policy."
+  },
+  {
+    "domain": "sanlucaspr.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "San Lucas patient pages in Puerto Rico did not yield an English assistance policy or dedicated billing hub."
+  },
+  {
+    "domain": "sanluisvalleyhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.sanluisvalleyhealth.org/patient-center/billing-financial/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.sanluisvalleyhealth.org/documents/SLVH-Financial-Assistance-Policy-05.2026.pdf",
+        "state": "CO",
+        "isPls": false,
+        "title": "San Luis Valley Health Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Hospital financial assistance is separate from the La Jara clinic sliding fee policy."
+  },
+  {
+    "domain": "selectspecialtyhospitals.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.selectspecialtyhospitals.com/patients-and-caregivers/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "The system directs patients to individual hospitals. No Arizona or Ohio policy verified. California and Florida documents excluded."
+  },
+  {
+    "domain": "smrmc.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.smrmc.com/patients-visitors/pricing-information/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.smrmc.com/patients-visitors/pricing-information/",
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "Pricing information explicitly describes a discount on uninsured estimates. No full charity policy located."
+  },
+  {
+    "domain": "tfhd.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.tfhd.com/patients-visitors/help-paying-your-bill/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=4b618aa5-b3d0-483a-86b6-9863c18a3cbb",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Program Full Charity Care and Discount Payment Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "notes": "Limited to services under the Tahoe Forest Hospital acute care license. Nevada coverage not established."
+  },
+  {
+    "domain": "tidalhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.tidalhealth.org/patients-visitors/billing-insurance-medical-records/billing/tidalhealth-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tidalhealth.org/sites/default/files/2026-05/Financial-Assistance-policy-English.pdf",
+        "state": "MD",
+        "isPls": false,
+        "title": "TidalHealth Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The current English PDF is scanned. The May 2026 upload path does not establish a revision date. Earlier policy describes free and reduced-cost care."
+  },
+  {
+    "domain": "tidelandshealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.tidelandshealth.org/patients-visitors/billing-insurance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tidelandshealth.org/app/files/public/ee236571-5b4a-4a7d-a4b8-c0f17fe00030/Financial%20Assistance%20Policy%2008.2026.pdf",
+        "state": "SC",
+        "isPls": false,
+        "title": "Tidelands Health Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-08",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The full policy includes the plain language summary."
+  },
+  {
+    "domain": "unchealthappalachian.org",
+    "rebrandedDomain": "unchealth.org",
+    "billingHubUrl": "https://www.unchealth.org/records-insurance/financial-assistance-programs",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealth.org/pdfs/finance/pdf-system-Patient_Financial_Assistance_and_Hospital_Medical_Debt_Mitigation_Policy.pdf",
+        "state": "NC",
+        "isPls": false,
+        "title": "Patient Financial Assistance and Hospital Medical Debt Mitigation Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "UNC Health explicitly checks Appalachian Regional Healthcare System in its applicability table."
+  },
+  {
+    "domain": "usahealthsystem.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.usahealthsystem.com/bill-pay/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.usahealthsystem.com/uploads/pdfs/financial-assistance/usa-financial-assistance-policy-202505.pdf",
+        "state": "AL",
+        "isPls": false,
+        "title": "USA Health Patient Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-05",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The hospital scope expressly includes Providence in Mobile."
+  },
+  {
+    "domain": "cityofhope.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.cityofhope.org/locations/arizona/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.cityofhope.org/sites/www/files/2024-02/Arizona%20COH%20Financial%20Assistance%20Policy.pdf",
+        "state": "AZ",
+        "isPls": false,
+        "title": "City of Hope Arizona Financial Assistance Policy"
+      },
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=8b2222b0-7f3e-4b6d-9da6-ebc91faab3aa",
+        "state": "CA",
+        "isPls": false,
+        "title": "City of Hope Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Arizona effective 2022-09-02. California Foundation and Medical Center policy revised 2024-05-08 via HCAI. California billing page at https://www.cityofhope.org/locations/los-angeles/insurance-and-financial-options/pricing-billing-financial"
+  },
+  {
+    "domain": "nacmedicalcenter.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "The hospital explains charity eligibility and a separate uninsured discount program online."
+  },
+  {
+    "domain": "pihhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.pihhealth.org/patients-visitors/billing-financial-assistance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.pihhealth.org/app/files/public/ad9fde0b-9c04-4d93-9068-6fb73f16e2ef/Financial%20Assistance%20Policy%20-FAP-%20AKA%20Charity%20Care-Uncompensated%20Care%20Program%20-%20E-85300-600-No-Watermark_RemovedSignatures.pdf",
+        "state": "CA",
+        "isPls": false,
+        "title": "Financial Assistance Policy (FAP) AKA Charity Care/Uncompensated Care Program E.85300.600"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The newer hospital policy includes Whittier, Downey and Good Samaritan. PIH Health Physicians excluded."
+  },
+  {
+    "domain": "shannonhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.shannonhealth.com/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.shannonhealth.com/documents/Financial-Assistance-Policy-effective-10_1_23%5B1%5D.pdf",
+        "state": "TX",
+        "isPls": false,
+        "title": "Shannon Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-03-14",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Shannon Medical Center charity policy. The hub lists a separate uninsured discount policy. Big Spring applicability unconfirmed."
+  },
+  {
+    "domain": "cancercenter.com",
+    "rebrandedDomain": "cityofhope.org",
+    "billingHubUrl": "https://www.cityofhope.org/locations/chicago/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.cityofhope.org/sites/www/files/2025-09/COH%20Atlanta%20Financial%20Assistance%20Policy%202023.pdf",
+        "state": "GA",
+        "isPls": false,
+        "title": "City of Hope Atlanta Financial Assistance Policy"
+      },
+      {
+        "url": "https://www.cityofhope.org/sites/www/files/files/Illinois-COH-Financial-Assistance-Policy-012026.pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "City of Hope Illinois Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Cancer Treatment Centers of America rebranded to City of Hope. Illinois effective 2022-09-02 and Georgia effective 2023-07-01. Atlanta hub at https://www.cityofhope.org/locations/atlanta/becoming-a-patient/financial-assistance"
+  }
+]
