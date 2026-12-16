@@ -39,6 +39,7 @@
         <div class="kpi"><dt>Charity Care</dt><dd data-kpi="policy-charity">—</dd></div>
         <div class="kpi"><dt>Uninsured Discount</dt><dd data-kpi="policy-discount">—</dd></div>
         <div class="kpi"><dt>Missing All</dt><dd data-kpi="policy-missing">—</dd></div>
+        <div class="kpi"><dt>Link Errors</dt><dd data-kpi="policy-link-errors">—</dd></div>
       </dl>
     </section>
 
@@ -88,6 +89,7 @@
             <option value="missing_fap">Missing FAP</option>
             <option value="has_discount">Has standalone discount</option>
             <option value="undated_outdated">Undated / Outdated</option>
+            <option value="link_errors">Link Errors</option>
           </select>
         </div>
         <div class="field field-actions">
@@ -193,6 +195,10 @@
           <p id="pdf-modal-subtitle" class="modal-subtitle"></p>
         </div>
         <div class="modal-actions">
+          <div class="modal-version-wrap" id="pdf-modal-version-wrap" hidden>
+            <label for="pdf-modal-version" class="modal-version-label">Version</label>
+            <select id="pdf-modal-version" class="modal-version-select" aria-label="Select policy PDF version"></select>
+          </div>
           <a id="pdf-modal-open" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open PDF in New Tab</a>
           <a id="pdf-modal-source" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Original Source ↗</a>
           <button type="button" id="pdf-modal-close" class="btn btn-secondary btn-sm" aria-label="Close PDF preview">Close</button>
