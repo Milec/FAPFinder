@@ -7,6 +7,7 @@ import {
   debounce,
   filterRecords,
   hostnameOf,
+  isPolicyChecked,
   paginate,
   parseQueryParams,
   sortRecords,
@@ -24,6 +25,7 @@ const els = {
   ownership: $('#ownership'),
   funding: $('#funding'),
   website: $('#website'),
+  policy: $('#policy'),
   exportBtn: $('#export'),
   pageSize: $('#page-size'),
   status: $('#status'),
@@ -32,6 +34,13 @@ const els = {
   pageInfo: $('#page-info'),
   updated: $('#updated'),
   heads: [...document.querySelectorAll('th[data-sort]')],
+  modal: $('#pdf-modal'),
+  modalTitle: $('#pdf-modal-title'),
+  modalSubtitle: $('#pdf-modal-subtitle'),
+  modalOpen: $('#pdf-modal-open'),
+  modalSource: $('#pdf-modal-source'),
+  modalClose: $('#pdf-modal-close'),
+  modalFrame: $('#pdf-modal-frame'),
 };
 
 const state = {
@@ -43,6 +52,58 @@ const state = {
   page: 1,
   pageSize: 50,
 };
+
+let lastModalTrigger = null;
+
+/* ---------- PDF preview modal ---------- */
+
+function toLocalPdfHref(localPath) {
+  if (!localPath) return '';
+  if (localPath.startsWith('./') || localPath.startsWith('/')) return localPath;
+  return `./${localPath}`;
+}
+
+function openPdfModal({ hospitalName, policyTypeLabel, lastUpdated, dateSource, localPath, sourceUrl }, triggerEl = null) {
+  if (!localPath || !els.modal) return;
+  const pdfHref = toLocalPdfHref(localPath);
+  lastModalTrigger = triggerEl || document.activeElement;
+
+  els.modalTitle.textContent = hospitalName;
+  const dateText = lastUpdated
+    ? dateSource === 'file_metadata_only'
+      ? `Updated ${lastUpdated}* (file metadata only)`
+      : `Updated ${lastUpdated}`
+    : 'Undated';
+  els.modalSubtitle.textContent = `${policyTypeLabel} · ${dateText}`;
+  els.modalSubtitle.title = dateSource === 'file_metadata_only'
+    ? 'Date inferred from PDF/file metadata rather than document text'
+    : '';
+
+  els.modalOpen.href = pdfHref;
+  if (sourceUrl) {
+    els.modalSource.href = sourceUrl;
+    els.modalSource.hidden = false;
+  } else {
+    els.modalSource.removeAttribute('href');
+    els.modalSource.hidden = true;
+  }
+
+  els.modalFrame.src = pdfHref;
+  els.modal.hidden = false;
+  document.body.classList.add('modal-open');
+  els.modalClose.focus();
+}
+
+function closePdfModal() {
+  if (!els.modal || els.modal.hidden) return;
+  els.modal.hidden = true;
+  document.body.classList.remove('modal-open');
+  els.modalFrame.src = 'about:blank';
+  if (lastModalTrigger && typeof lastModalTrigger.focus === 'function') {
+    lastModalTrigger.focus();
+  }
+  lastModalTrigger = null;
+}
 
 /* ---------- rendering helpers ---------- */
 
@@ -61,7 +122,113 @@ const badge = (kind, value) =>
   el('span', { class: `badge ${kind}-${value}` }, LABELS[kind === 'own' ? 'ownership' : 'funding'][value] ?? value);
 
 function messageRow(text, cls = 'placeholder') {
-  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '7' }, text)));
+  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '8' }, text)));
+}
+
+function renderPolicyDate(entry) {
+  const status = entry?.status || 'not_found';
+  if (status === 'not_found' || status === 'combined_in_fap') return null;
+  if (!entry.lastUpdated) {
+    return el('span', { class: 'pol-date pol-date-undated' }, 'Undated');
+  }
+  if (entry.dateSource === 'file_metadata_only') {
+    return el(
+      'span',
+      {
+        class: 'pol-date pol-date-meta',
+        title: 'Date inferred from PDF/file metadata (not explicitly stated in document text)',
+      },
+      entry.lastUpdated,
+      el('sup', { class: 'meta-mark', 'aria-label': 'from file metadata' }, '*'),
+    );
+  }
+  return el('span', { class: 'pol-date' }, entry.lastUpdated);
+}
+
+function renderPolicyItem(record, key, shortLabel) {
+  const entry = record.policies?.[key] || { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' };
+  const status = entry.status || 'not_found';
+  const statusLabel = LABELS.policyStatus[status] || status;
+
+  const actions = [];
+  if (entry.localPath) {
+    const previewBtn = el('button', { type: 'button', class: 'pol-preview-btn' }, 'Preview');
+    previewBtn.addEventListener('click', () => {
+      openPdfModal(
+        {
+          hospitalName: record.name,
+          policyTypeLabel: LABELS.policyType[key] || shortLabel,
+          lastUpdated: entry.lastUpdated,
+          dateSource: entry.dateSource,
+          localPath: entry.localPath,
+          sourceUrl: entry.sourceUrl,
+        },
+        previewBtn,
+      );
+    });
+    actions.push(previewBtn);
+  }
+  if (entry.sourceUrl) {
+    actions.push(
+      el(
+        'a',
+        {
+          class: 'pol-link',
+          href: entry.sourceUrl,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          title: entry.sourceUrl,
+        },
+        'Source ↗',
+        el('span', { class: 'sr-only' }, ` for ${shortLabel} (opens in new tab)`),
+      ),
+    );
+  }
+
+  return el(
+    'li',
+    { class: 'policy-item' },
+    el('span', { class: 'pol-type' }, shortLabel),
+    el('span', { class: `badge pol-${status}` }, statusLabel),
+    renderPolicyDate(entry),
+    actions.length ? el('span', { class: 'pol-actions' }, ...actions) : null,
+  );
+}
+
+function renderPoliciesCell(r) {
+  if (!isPolicyChecked(r)) {
+    return el('span', { class: 'badge pol-unchecked', title: 'FAP, Charity Care, and Uninsured Discount policies have not been audited yet' }, 'Unchecked');
+  }
+  const items = [
+    renderPolicyItem(r, 'fap', 'FAP'),
+    renderPolicyItem(r, 'charityCare', 'Charity'),
+    renderPolicyItem(r, 'uninsuredDiscount', 'Discount'),
+  ];
+  const metaNodes = [];
+  if (r.policies.systemLevelPolicy) {
+    metaNodes.push(el('span', { class: 'pol-system-tag', title: 'Policies hosted on parent health system billing hub' }, 'System policy'));
+  }
+  if (r.policies.billingHubUrl) {
+    metaNodes.push(
+      el(
+        'a',
+        {
+          class: 'pol-hub-link',
+          href: r.policies.billingHubUrl,
+          target: '_blank',
+          rel: 'noopener noreferrer',
+          title: r.policies.billingHubUrl,
+        },
+        'Billing hub ↗',
+      ),
+    );
+  }
+  return el(
+    'div',
+    { class: 'policy-cell' },
+    el('ul', { class: 'policy-list' }, ...items),
+    metaNodes.length ? el('div', { class: 'pol-meta-row' }, ...metaNodes) : null,
+  );
 }
 
 function renderRow(r) {
@@ -80,10 +247,18 @@ function renderRow(r) {
     el('td', { 'data-label': 'Ownership' }, badge('own', r.ownership)),
     el('td', { 'data-label': 'Funding' }, badge('fund', r.funding)),
     el('td', { 'data-label': 'Website', class: 'col-site' }, site),
+    el('td', { 'data-label': 'Policies', class: 'col-policies' }, renderPoliciesCell(r)),
   );
 }
 
-function renderKPIs(stats) {
+function formatCoverageKPI(count, checked) {
+  const n = Number(count) || 0;
+  if (!checked) return fmt.format(n);
+  const pct = Math.round((n / checked) * 100);
+  return `${fmt.format(n)} (${pct}%)`;
+}
+
+function renderKPIs(stats, metaPolicyCoverage = null) {
   const set = (k, v) => { const n = document.querySelector(`[data-kpi="${k}"]`); if (n) n.textContent = v; };
   const o = stats.byOwnership;
   const f = stats.byFunding;
@@ -92,6 +267,16 @@ function renderKPIs(stats) {
   set('funding', `${fmt.format(f['non-profit'])} / ${fmt.format(f.profit)}`);
   set('ownership', `${fmt.format(o.community)} · ${fmt.format(o.federal)} · ${fmt.format(o.state)}`);
   set('website', `${stats.websiteCoverage.toFixed(1)}%`);
+
+  const cov = metaPolicyCoverage && typeof metaPolicyCoverage === 'object'
+    ? metaPolicyCoverage
+    : stats.policyCoverage || { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0 };
+  const checked = Number(cov.checked) || 0;
+  set('policy-checked', fmt.format(checked));
+  set('policy-fap', formatCoverageKPI(cov.withFap, checked));
+  set('policy-charity', formatCoverageKPI(cov.withCharityCare, checked));
+  set('policy-discount', formatCoverageKPI(cov.withUninsuredDiscount, checked));
+  set('policy-missing', formatCoverageKPI(cov.missingAll, checked));
 }
 
 function populateStateSelect() {
@@ -110,7 +295,7 @@ function addUnknownOptions(stats) {
 function syncControls() {
   const f = state.filters;
   els.q.value = f.q;
-  for (const k of ['state', 'ownership', 'funding', 'website']) {
+  for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
     const sel = els[k];
     sel.value = f[k];
     if (sel.value !== f[k]) { sel.value = 'all'; f[k] = 'all'; } // value not present in data
@@ -173,8 +358,18 @@ const onSearch = debounce(() => { state.filters.q = els.q.value; update(); }, 15
 els.q.addEventListener('input', onSearch);
 els.form.addEventListener('submit', (e) => e.preventDefault());
 
-for (const k of ['state', 'ownership', 'funding', 'website']) {
+for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
   els[k].addEventListener('change', () => { state.filters[k] = els[k].value; update(); });
+}
+
+if (els.modal) {
+  els.modalClose.addEventListener('click', closePdfModal);
+  els.modal.addEventListener('click', (e) => {
+    if (e.target === els.modal) closePdfModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && !els.modal.hidden) closePdfModal();
+  });
 }
 
 els.form.addEventListener('reset', (e) => {
@@ -247,7 +442,7 @@ async function init() {
     state.records = records;
     state.index = buildSearchIndex(records);
     const stats = computeStats(records);
-    renderKPIs(stats);
+    renderKPIs(stats, meta?.policyCoverage ?? null);
     populateStateSelect();
     addUnknownOptions(stats);
     syncControls();

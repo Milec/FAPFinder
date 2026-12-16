@@ -18,7 +18,7 @@
     <div class="wrap">
       <p class="eyebrow">U.S. Hospital Financial Assistance Policy Audit</p>
       <h1>FAPFinder <span class="h1-sub">National Hospital Directory</span></h1>
-      <p class="lede">Every U.S. hospital — where it is, who owns it, how it is funded, and where to find it online. Phase&nbsp;1 builds the directory; Phase&nbsp;2 audits each hospital's financial assistance policy.</p>
+      <p class="lede">Every U.S. hospital — where it is, who owns it, how it is funded, and the status of its Financial Assistance, Charity Care, and Uninsured Discount policies.</p>
       <p class="updated" id="updated" aria-live="polite"></p>
     </div>
   </header>
@@ -31,6 +31,14 @@
         <div class="kpi"><dt>Non-Profit <span aria-hidden="true">/</span><span class="sr-only">versus</span> For-Profit</dt><dd data-kpi="funding">—</dd></div>
         <div class="kpi"><dt>Community · Federal · State</dt><dd data-kpi="ownership">—</dd></div>
         <div class="kpi"><dt>Website Coverage</dt><dd data-kpi="website">—</dd></div>
+      </dl>
+      <div class="kpi-subhead">Policy Audit Coverage</div>
+      <dl class="kpi-grid kpi-grid-policy" id="policy-kpis">
+        <div class="kpi"><dt>Policies Checked</dt><dd data-kpi="policy-checked">—</dd></div>
+        <div class="kpi"><dt>With FAP</dt><dd data-kpi="policy-fap">—</dd></div>
+        <div class="kpi"><dt>Charity Care</dt><dd data-kpi="policy-charity">—</dd></div>
+        <div class="kpi"><dt>Uninsured Discount</dt><dd data-kpi="policy-discount">—</dd></div>
+        <div class="kpi"><dt>Missing All</dt><dd data-kpi="policy-missing">—</dd></div>
       </dl>
     </section>
 
@@ -71,6 +79,17 @@
             <option value="missing">Missing website</option>
           </select>
         </div>
+        <div class="field">
+          <label for="policy">Policy Status</label>
+          <select id="policy" name="policy">
+            <option value="all">All policies</option>
+            <option value="checked">Checked only</option>
+            <option value="has_fap">Has FAP</option>
+            <option value="missing_fap">Missing FAP</option>
+            <option value="has_discount">Has standalone discount</option>
+            <option value="undated_outdated">Undated / Outdated</option>
+          </select>
+        </div>
         <div class="field field-actions">
           <button type="reset" class="btn btn-secondary" id="reset">Reset</button>
           <button type="button" class="btn btn-primary" id="export" disabled>Export CSV</button>
@@ -101,10 +120,11 @@
               <th scope="col" data-sort="ownership"><button type="button">Ownership</button></th>
               <th scope="col" data-sort="funding"><button type="button">Funding</button></th>
               <th scope="col" data-sort="website"><button type="button">Website</button></th>
+              <th scope="col" data-sort="policies"><button type="button">Policies</button></th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr class="placeholder"><td colspan="7"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
+            <tr class="placeholder"><td colspan="8"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
           </tbody>
         </table>
       </div>
@@ -164,5 +184,24 @@
       <p><a href="data/hospitals.json">Download full dataset (JSON)</a> · <a href="data/meta.json">Dataset metadata</a></p>
     </div>
   </footer>
+
+  <div class="modal-backdrop" id="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" hidden>
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div class="modal-meta">
+          <h2 id="pdf-modal-title" class="modal-title"></h2>
+          <p id="pdf-modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <div class="modal-actions">
+          <a id="pdf-modal-open" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open PDF in New Tab</a>
+          <a id="pdf-modal-source" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Original Source ↗</a>
+          <button type="button" id="pdf-modal-close" class="btn btn-secondary btn-sm" aria-label="Close PDF preview">Close</button>
+        </div>
+      </header>
+      <div class="modal-body">
+        <iframe id="pdf-modal-frame" title="Hospital policy PDF preview"></iframe>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
