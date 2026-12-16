@@ -2,6 +2,7 @@
 // Resumable, concurrent hospital financial assistance policy crawler.
 // Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found]
 import { existsSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
+import { extractPdfPages } from './pdf-text.mjs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
@@ -560,6 +561,13 @@ function extractPdfStringsFromChunk(str) {
 export function extractPdfTextSample(buf) {
   if (!buf || buf.length < 100) return '';
   const pieces = [];
+  // Structured page-order text first (correct per-font decoding); legacy scan output follows.
+  try {
+    const structured = extractPdfPages(buf, { maxPages: 8 }).pages.join(' ');
+    if (structured.trim()) pieces.push(structured);
+  } catch {
+    /* fall through to legacy scan */
+  }
   const rawLatin = buf.toString('latin1');
 
   // 1. Decompress up to first 35 FlateDecode streams (usually covers pages 1-6 + headers/footers)

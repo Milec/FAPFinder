@@ -62,7 +62,15 @@ async function main() {
     console.log('Usage: node scripts/ingest-research-batch.mjs <output-batch.json>... [--dry-run]');
     process.exit(2);
   }
-  const jobs = files.flatMap((f) => planJobs(JSON.parse(readFileSync(f, 'utf8'))));
+  // Idempotent: skip hospitals whose document of that type is already stored.
+  const status = new Map();
+  for (const shard of ['east', 'central', 'west']) {
+    for (const r of JSON.parse(readFileSync(`data/shards/${shard}.json`, 'utf8'))) status.set(r.id, r.policies);
+  }
+  const jobs = files
+    .flatMap((f) => planJobs(JSON.parse(readFileSync(f, 'utf8'))))
+    .map((j) => ({ ...j, ids: j.ids.filter((id) => status.get(id)?.[j.type]?.status !== 'found') }))
+    .filter((j) => j.ids.length);
   const dir = mkdtempSync(join(tmpdir(), 'fap-research-'));
   const cache = new Map();
   const summary = { ingested: 0, hospitals: 0, rejected: 0, failed: 0 };

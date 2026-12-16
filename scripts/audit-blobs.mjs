@@ -6,6 +6,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
 import { compareCanonical } from '../assets/directory-logic.js';
+import { extractPdfPages } from './pdf-text.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const SHARDS = ['east', 'central', 'west'];
@@ -246,13 +247,31 @@ function extractTextFromContentStream(streamStr, cmaps) {
   return out.join(' ').replace(/\s+/g, ' ').trim();
 }
 
+const alphaCount = (t) => (t.match(/[a-zA-Z]/g) || []).length;
+
 /**
- * Extract readable text from up to the first `maxPages` pages (up to ~12 text-bearing
- * content streams, since multi-stream PDFs split headers/footers/body) of a PDF buffer,
- * decoding FlateDecode and ToUnicode CMaps.
+ * Extract readable text from the first `maxPages` pages of a PDF buffer.
+ * Primary path: the object-graph reader in scripts/pdf-text.mjs (page order, per-font
+ * ToUnicode/Differences decoding, width-based word spacing). Falls back to the legacy
+ * stream scan when that yields less readable text (malformed or unusual files).
  * Returns { fullText, page1Text, pageCount }.
  */
 export function extractFirstPagesText(buf, { maxPages = 3 } = {}) {
+  if (!buf || buf.length < 100) return { fullText: '', page1Text: '', pageCount: 0 };
+  const { pages } = extractPdfPages(buf, { maxPages });
+  const structured = pages.join('\n');
+  const legacy = legacyExtractFirstPagesText(buf, { maxPages });
+  if (alphaCount(structured) >= 200 && alphaCount(structured) >= alphaCount(legacy.fullText) * 0.5) {
+    const nonEmpty = pages.filter((p) => p.trim());
+    let page1Text = nonEmpty[0] || '';
+    if (page1Text.length < 1500 && nonEmpty[1]) page1Text += `\n${nonEmpty[1]}`;
+    return { fullText: structured.slice(0, 60000), page1Text: page1Text.slice(0, 4500), pageCount: nonEmpty.length };
+  }
+  return legacy;
+}
+
+/** Legacy stream-scan extractor (kept as a fallback for files the structured reader cannot parse). */
+export function legacyExtractFirstPagesText(buf, { maxPages = 3 } = {}) {
   if (!buf || buf.length < 100) return { fullText: '', page1Text: '', pageCount: 0 };
   const rawLatin = buf.toString('latin1');
 
@@ -558,7 +577,7 @@ export function classifyPolicyPdfText(fullText, page1Text = '') {
 
 /** Convenience wrapper for post-download validation in scripts/crawl-policies.mjs. */
 export function auditPdfBuffer(buf) {
-  const { fullText, page1Text, pageCount } = extractFirstPagesText(buf, { maxPages: 3 });
+  const { fullText, page1Text, pageCount } = extractFirstPagesText(buf, { maxPages: 10 });
   return { ...classifyPolicyPdfText(fullText, page1Text), pageCount };
 }
 
@@ -570,17 +589,25 @@ const HARD_JUNK_CATEGORIES = new Set([
   'blank_application',
 ]);
 
+// Topics a real FAP often mentions in passing on page 1 (HIPAA, prescription programs, No Surprises Act)
+const INCIDENTAL_JUNK_CATEGORIES = new Set(['prescription_pharmacy', 'price_transparency_nsa', 'privacy_admin']);
+const CORE_FAP_SIGNALS = new Set(['501r', 'federal_poverty', 'fpl', 'fpg', 'poverty_guidelines']);
+
 /**
  * Strict post-download FAP validation gate:
  * requires positive 501(r)/FPL/AGB/charity signals (`classification === 'valid'`)
  * and zero hard junk category matches (Rx assistance, NSA, HIPAA, non-English, blank form).
+ * Exception: Rx/NSA/HIPAA mentions are treated as incidental when the document is
+ * unmistakably a FAP (a core 501(r)/poverty-guideline signal and >= 6 positive signals).
+ * Non-English and blank-application matches are always fatal.
  */
 export function passesStrictFapGate(audit) {
   if (!audit || audit.classification !== 'valid') return false;
-  if (Array.isArray(audit.junkCategories) && audit.junkCategories.some((c) => HARD_JUNK_CATEGORIES.has(c))) {
-    return false;
-  }
-  return true;
+  const hard = (audit.junkCategories || []).filter((c) => HARD_JUNK_CATEGORIES.has(c));
+  if (!hard.length) return true;
+  const unmistakableFap =
+    (audit.strongSignals || []).some((s) => CORE_FAP_SIGNALS.has(s)) && (audit.positiveSignals || []).length >= 6;
+  return unmistakableFap && hard.every((c) => INCIDENTAL_JUNK_CATEGORIES.has(c));
 }
 
 /* ---------- CLI Runner ---------- */
