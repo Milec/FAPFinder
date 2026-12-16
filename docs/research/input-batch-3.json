@@ -1,0 +1,198 @@
+[
+  {
+    "domain": "holzer.org",
+    "hospitals": 2,
+    "states": [
+      "OH"
+    ],
+    "sampleWebsite": "https://www.holzer.org/"
+  },
+  {
+    "domain": "integrisok.com",
+    "hospitals": 2,
+    "states": [
+      "OK"
+    ],
+    "sampleWebsite": "https://integrisok.com/edmond"
+  },
+  {
+    "domain": "marywashingtonhealthcare.com",
+    "hospitals": 2,
+    "states": [
+      "VA"
+    ],
+    "sampleWebsite": "https://www.marywashingtonhealthcare.com/"
+  },
+  {
+    "domain": "mhsystem.org",
+    "hospitals": 2,
+    "states": [
+      "OH"
+    ],
+    "sampleWebsite": "https://www.mhsystem.org/locations/hospital/marietta-memorial/"
+  },
+  {
+    "domain": "mycmh.org",
+    "hospitals": 2,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.mycmh.org/locations/community-memorial-hospital-ojai/"
+  },
+  {
+    "domain": "neshobageneral.com",
+    "hospitals": 2,
+    "states": [
+      "MS"
+    ],
+    "sampleWebsite": "https://www.neshobageneral.com/"
+  },
+  {
+    "domain": "nyc.gov",
+    "hospitals": 2,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.nyc.gov/html/hhc/jacobi/home.html"
+  },
+  {
+    "domain": "prohealthcare.org",
+    "hospitals": 2,
+    "states": [
+      "WI"
+    ],
+    "sampleWebsite": "http://www.prohealthcare.org/locations/locations-v2-detail/?id=1123"
+  },
+  {
+    "domain": "ridgeviewmedical.org",
+    "hospitals": 2,
+    "states": [
+      "MN"
+    ],
+    "sampleWebsite": "https://www.ridgeviewmedical.org/location/profile/ridgeview-le-sueur-medical-center-le-sueur/"
+  },
+  {
+    "domain": "ropersaintfrancis.com",
+    "hospitals": 2,
+    "states": [
+      "SC"
+    ],
+    "sampleWebsite": "https://www.ropersaintfrancis.com/"
+  },
+  {
+    "domain": "sanlucaspr.org",
+    "hospitals": 2,
+    "states": [
+      "PR"
+    ],
+    "sampleWebsite": "https://www.sanlucaspr.org/"
+  },
+  {
+    "domain": "sanluisvalleyhealth.org",
+    "hospitals": 2,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "https://www.sanluisvalleyhealth.org/"
+  },
+  {
+    "domain": "selectspecialtyhospitals.com",
+    "hospitals": 2,
+    "states": [
+      "AZ",
+      "OH"
+    ],
+    "sampleWebsite": "https://warren.selectspecialtyhospitals.com/"
+  },
+  {
+    "domain": "smrmc.com",
+    "hospitals": 2,
+    "states": [
+      "MS"
+    ],
+    "sampleWebsite": "https://www.smrmc.com/"
+  },
+  {
+    "domain": "tfhd.com",
+    "hospitals": 2,
+    "states": [
+      "CA",
+      "NV"
+    ],
+    "sampleWebsite": "https://www.tfhd.com/"
+  },
+  {
+    "domain": "tidalhealth.org",
+    "hospitals": 2,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "https://www.tidalhealth.org/"
+  },
+  {
+    "domain": "tidelandshealth.org",
+    "hospitals": 2,
+    "states": [
+      "SC"
+    ],
+    "sampleWebsite": "https://www.tidelandshealth.org/locations/profile/?id=3"
+  },
+  {
+    "domain": "unchealthappalachian.org",
+    "hospitals": 2,
+    "states": [
+      "NC"
+    ],
+    "sampleWebsite": "https://www.unchealthappalachian.org/locations/profile/watauga-medical-center/"
+  },
+  {
+    "domain": "usahealthsystem.com",
+    "hospitals": 2,
+    "states": [
+      "AL"
+    ],
+    "sampleWebsite": "https://www.usahealthsystem.com/locations/providence"
+  },
+  {
+    "domain": "cityofhope.org",
+    "hospitals": 2,
+    "states": [
+      "AZ",
+      "CA"
+    ],
+    "sampleWebsite": "https://www.cityofhope.org/locations/phoenix/phoenix-cancer-center"
+  },
+  {
+    "domain": "nacmedicalcenter.com",
+    "hospitals": 2,
+    "states": [
+      "TX"
+    ],
+    "sampleWebsite": "https://www.nacmedicalcenter.com/"
+  },
+  {
+    "domain": "pihhealth.org",
+    "hospitals": 2,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.pihhealth.org/"
+  },
+  {
+    "domain": "shannonhealth.com",
+    "hospitals": 2,
+    "states": [
+      "TX"
+    ],
+    "sampleWebsite": "https://www.shannonhealth.com/big-spring/"
+  },
+  {
+    "domain": "cancercenter.com",
+    "hospitals": 2,
+    "states": [
+      "GA",
+      "IL"
+    ],
+    "sampleWebsite": "https://www.cancercenter.com/southeastern/"
+  }
+]

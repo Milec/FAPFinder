@@ -1,0 +1,912 @@
+[
+  {
+    "domain": "rrmc.org",
+    "hospitals": 1,
+    "states": [
+      "VT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Rutland Regional Medical Center (Rutland, VT)"
+    ],
+    "sampleWebsite": "https://www.rrmc.org/"
+  },
+  {
+    "domain": "rsfh.com",
+    "hospitals": 1,
+    "states": [
+      "SC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Roper St. Francis Hospital-Berkeley Inc (Summerville, SC)"
+    ],
+    "sampleWebsite": "https://www.rsfh.com/berkeley-hospital/"
+  },
+  {
+    "domain": "rushmemorial.com",
+    "hospitals": 1,
+    "states": [
+      "IN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Rush Memorial Hospital (Rushville, IN)"
+    ],
+    "sampleWebsite": "http://www.rushmemorial.com/"
+  },
+  {
+    "domain": "saintfrancisbartlett.com",
+    "hospitals": 1,
+    "states": [
+      "TN"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Saint Francis Bartlett Medical Center (Bartlett, TN)"
+    ],
+    "sampleWebsite": "http://www.saintfrancisbartlett.com/en-US/Pages/default.aspx"
+  },
+  {
+    "domain": "saintfrancishosp.com",
+    "hospitals": 1,
+    "states": [
+      "TN"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "St Francis Hospital (Memphis, TN)"
+    ],
+    "sampleWebsite": "http://www.saintfrancishosp.com/en-US/Pages/default.aspx"
+  },
+  {
+    "domain": "satantahospital.org",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Satanta District Hospital, Clinics, & Ltcu (Satanta, KS)"
+    ],
+    "sampleWebsite": "http://www.satantahospital.org/"
+  },
+  {
+    "domain": "saukprairiehealthcare.org",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Sauk Prairie Hospital (Prairie Du Sac, WI)"
+    ],
+    "sampleWebsite": "http://www.saukprairiehealthcare.org/Clinic-Details/location/Sauk-Prairie-Hospital"
+  },
+  {
+    "domain": "scbh.org",
+    "hospitals": 1,
+    "states": [
+      "MN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Centracare - Benson (Benson, MN)"
+    ],
+    "sampleWebsite": "http://www.scbh.org/"
+  },
+  {
+    "domain": "scrmc.org",
+    "hospitals": 1,
+    "states": [
+      "WI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "St Croix Regional Medical Center (Saint Croix Falls, WI)"
+    ],
+    "sampleWebsite": "http://www.scrmc.org/"
+  },
+  {
+    "domain": "scvmc.scvh.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Santa Clara Valley Medical Center (San Jose, CA)"
+    ],
+    "sampleWebsite": "https://scvmc.scvh.org/home"
+  },
+  {
+    "domain": "sharonregional.com",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Sharon Regional Medical Center (Sharon, PA)"
+    ],
+    "sampleWebsite": "https://www.sharonregional.com/"
+  },
+  {
+    "domain": "shawneemission.org",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Adventhealth Shawnee Mission (Shawnee Mission, KS)"
+    ],
+    "sampleWebsite": "http://www.shawneemission.org/"
+  },
+  {
+    "domain": "sibley.org",
+    "hospitals": 1,
+    "states": [
+      "DC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Sibley Memorial Hospital (Washington, DC)"
+    ],
+    "sampleWebsite": "http://www.sibley.org/"
+  },
+  {
+    "domain": "sinaigrace.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Sinai-Grace Hospital (Detroit, MI)"
+    ],
+    "sampleWebsite": "https://www.sinaigrace.org/"
+  },
+  {
+    "domain": "sireading.com",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Surgical Institute Of Reading (Wyomissing, PA)"
+    ],
+    "sampleWebsite": "https://sireading.com/"
+  },
+  {
+    "domain": "siuh.northwell.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Staten Island University Hospital (Staten Island, NY)"
+    ],
+    "sampleWebsite": "https://siuh.northwell.edu/"
+  },
+  {
+    "domain": "somc.org",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Southern Ohio Medical Center (Portsmouth, OH)"
+    ],
+    "sampleWebsite": "https://www.somc.org/"
+  },
+  {
+    "domain": "sphn.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Sierra Medical Center (El Paso, TX)"
+    ],
+    "sampleWebsite": "https://www.sphn.com/"
+  },
+  {
+    "domain": "srmc.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Southeastern Regional Medical Center (Lumberton, NC)"
+    ],
+    "sampleWebsite": "https://www.srmc.org/main/"
+  },
+  {
+    "domain": "stamfordhealth.org",
+    "hospitals": 1,
+    "states": [
+      "CT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Stamford Hospital (Stamford, CT)"
+    ],
+    "sampleWebsite": "https://www.stamfordhealth.org/"
+  },
+  {
+    "domain": "stanleyhealth.org",
+    "hospitals": 1,
+    "states": [
+      "ND"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mountrail County Medical Center Inc (Stanley, ND)"
+    ],
+    "sampleWebsite": "https://www.stanleyhealth.org/"
+  },
+  {
+    "domain": "stclair.org",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "St. Clair Hospital (Pittsburgh, PA)"
+    ],
+    "sampleWebsite": "https://www.stclair.org/"
+  },
+  {
+    "domain": "stjameshhc.org",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Franciscan Health Olympia & Chicago Heights (Olympia Fields, IL)"
+    ],
+    "sampleWebsite": "https://www.stjameshhc.org/"
+  },
+  {
+    "domain": "stmarysmc.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "St. Mary's Medical Center (West Palm Beach, FL)"
+    ],
+    "sampleWebsite": "https://www.stmarysmc.com/"
+  },
+  {
+    "domain": "straubhealth.org",
+    "hospitals": 1,
+    "states": [
+      "HI"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Straub Clinic And Hospital (Honolulu, HI)"
+    ],
+    "sampleWebsite": "http://www.straubhealth.org/"
+  },
+  {
+    "domain": "stvincenthospital.com",
+    "hospitals": 1,
+    "states": [
+      "MA"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "St. Vincent Hospital (Worcester, MA)"
+    ],
+    "sampleWebsite": "https://www.stvincenthospital.com/"
+  },
+  {
+    "domain": "surgeryatsouthwoods.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Surgical Hospital At Southwoods (Youngstown, OH)"
+    ],
+    "sampleWebsite": "https://surgeryatsouthwoods.com/"
+  },
+  {
+    "domain": "swgeneral.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Southwest General Health Center (Middleburg Heights, OH)"
+    ],
+    "sampleWebsite": "https://www.swgeneral.com/"
+  },
+  {
+    "domain": "tcmh.org",
+    "hospitals": 1,
+    "states": [
+      "MO"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Texas County Memorial Hospital (Houston, MO)"
+    ],
+    "sampleWebsite": "https://www.tcmh.org/"
+  },
+  {
+    "domain": "tetonhospital.org",
+    "hospitals": 1,
+    "states": [
+      "WY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "St Johns Medical Center (Jackson, WY)"
+    ],
+    "sampleWebsite": "https://www.tetonhospital.org/"
+  },
+  {
+    "domain": "tetonmedicalcenter.net",
+    "hospitals": 1,
+    "states": [
+      "MT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Benefis Teton Medical Center (Choteau, MT)"
+    ],
+    "sampleWebsite": "http://www.tetonmedicalcenter.net/"
+  },
+  {
+    "domain": "tgmc.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Terrebonne General Medical Center - Parish (Houma, LA)"
+    ],
+    "sampleWebsite": "https://www.tgmc.com/"
+  },
+  {
+    "domain": "thibodaux.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Thibodaux Regional Medical Center (Thibodaux, LA)"
+    ],
+    "sampleWebsite": "https://www.thibodaux.com/"
+  },
+  {
+    "domain": "thomashospital.com",
+    "hospitals": 1,
+    "states": [
+      "AL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Thomas Hospital (Fairhope, AL)"
+    ],
+    "sampleWebsite": "http://www.thomashospital.com/"
+  },
+  {
+    "domain": "threerivershealth.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Three Rivers Health (Three Rivers, MI)"
+    ],
+    "sampleWebsite": "http://www.threerivershealth.org/"
+  },
+  {
+    "domain": "tops-hospital.com",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Tops Surgical Specialty Hospital (Houston, TX)"
+    ],
+    "sampleWebsite": "https://www.tops-hospital.com/"
+  },
+  {
+    "domain": "touro.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Touro Infirmary (New Orleans, LA)"
+    ],
+    "sampleWebsite": "https://www.touro.com/"
+  },
+  {
+    "domain": "umcno.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "University Medical Center New Orleans (New Orleans, LA)"
+    ],
+    "sampleWebsite": "https://www.umcno.org/"
+  },
+  {
+    "domain": "umhtx.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Uvalde Memorial Hospital (Uvalde, TX)"
+    ],
+    "sampleWebsite": "https://www.umhtx.org/"
+  },
+  {
+    "domain": "unchealthcare.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "UNC Hospitals (Chapel Hill, NC)"
+    ],
+    "sampleWebsite": "https://www.unchealthcare.org/"
+  },
+  {
+    "domain": "unclenoir.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "UNC Lenoir Health Care (Kinston, NC)"
+    ],
+    "sampleWebsite": "https://www.unclenoir.org/"
+  },
+  {
+    "domain": "unitedregional.org",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "United Regional Health Care System (Wichita Falls, TX)"
+    ],
+    "sampleWebsite": "https://unitedregional.org/"
+  },
+  {
+    "domain": "utmedicalcenter.org",
+    "hospitals": 1,
+    "states": [
+      "TN"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "University Health System, Inc (Knoxville, TN)"
+    ],
+    "sampleWebsite": "http://www.utmedicalcenter.org/"
+  },
+  {
+    "domain": "valleybaptist.net",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Valley Baptist Medical Center- Brownsville (Brownsville, TX)"
+    ],
+    "sampleWebsite": "https://www.valleybaptist.net/brownsville/index.htm"
+  },
+  {
+    "domain": "virginiahospitalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "VA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Virginia Hospital Center (Arlington, VA)"
+    ],
+    "sampleWebsite": "https://www.virginiahospitalcenter.com/"
+  },
+  {
+    "domain": "wabashgeneral.com",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Wabash General Hospital 1 (Mount Carmel, IL)"
+    ],
+    "sampleWebsite": "https://www.wabashgeneral.com/"
+  },
+  {
+    "domain": "wallacethomson.com",
+    "hospitals": 1,
+    "states": [
+      "SC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Union Medical Center (Union, SC)"
+    ],
+    "sampleWebsite": "https://www.wallacethomson.com/"
+  },
+  {
+    "domain": "warmemorialhospital.org",
+    "hospitals": 1,
+    "states": [
+      "MI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Chippewa County War Memorial Hospital (Sault Ste Marie, MI)"
+    ],
+    "sampleWebsite": "https://www.warmemorialhospital.org/"
+  },
+  {
+    "domain": "warmspringsmc.org",
+    "hospitals": 1,
+    "states": [
+      "GA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Warm Springs Medical Center (Warm Springs, GA)"
+    ],
+    "sampleWebsite": "https://www.warmspringsmc.org/"
+  },
+  {
+    "domain": "warren.selectspecialtyhospitals.com",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Mh St. Joseph Warren Hospital (Warren, OH)"
+    ],
+    "sampleWebsite": "https://warren.selectspecialtyhospitals.com/"
+  },
+  {
+    "domain": "washingtoncountyhospital.com",
+    "hospitals": 1,
+    "states": [
+      "KS"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Washington County Hospital (Washington, KS)"
+    ],
+    "sampleWebsite": "https://www.washingtoncountyhospital.com/"
+  },
+  {
+    "domain": "waynehealth.org",
+    "hospitals": 1,
+    "states": [
+      "NC"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "UNC Health Care Wayne (Goldsboro, NC)"
+    ],
+    "sampleWebsite": "https://www.waynehealth.org/"
+  },
+  {
+    "domain": "waynehealthcare.org",
+    "hospitals": 1,
+    "states": [
+      "OH"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Wayne Hospital (Greenville, OH)"
+    ],
+    "sampleWebsite": "https://www.waynehealthcare.org/"
+  },
+  {
+    "domain": "wcch.com",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "West Calcasieu Cameron Hospital (Sulphur, LA)"
+    ],
+    "sampleWebsite": "https://www.wcch.com/"
+  },
+  {
+    "domain": "weisshospital.com",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "Louis A Weiss Memorial Hospital (Chicago, IL)"
+    ],
+    "sampleWebsite": "https://www.weisshospital.com/"
+  },
+  {
+    "domain": "westbocamedctr.com",
+    "hospitals": 1,
+    "states": [
+      "FL"
+    ],
+    "funding": [
+      "profit"
+    ],
+    "hospitalNames": [
+      "West Boca Medical Center (Boca Raton, FL)"
+    ],
+    "sampleWebsite": "https://www.westbocamedctr.com/"
+  },
+  {
+    "domain": "westerlyhospital.org",
+    "hospitals": 1,
+    "states": [
+      "RI"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Westerly Hospital (Westerly, RI)"
+    ],
+    "sampleWebsite": "https://www.westerlyhospital.org/"
+  },
+  {
+    "domain": "westparkhospital.org",
+    "hospitals": 1,
+    "states": [
+      "WY"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Cody Regional Health (Cody, WY)"
+    ],
+    "sampleWebsite": "https://www.westparkhospital.org/"
+  },
+  {
+    "domain": "westsuburbanmc.com",
+    "hospitals": 1,
+    "states": [
+      "IL"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "West Suburban Medical Center (Oak Park, IL)"
+    ],
+    "sampleWebsite": "https://www.westsuburbanmc.com/Home.aspx"
+  },
+  {
+    "domain": "wfph.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "West Feliciana Parish Hospital (Saint Francisville, LA)"
+    ],
+    "sampleWebsite": "https://www.wfph.org/"
+  },
+  {
+    "domain": "windbercare.org",
+    "hospitals": 1,
+    "states": [
+      "PA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Chan Soon- Shiong Medical Center At Windber (Windber, PA)"
+    ],
+    "sampleWebsite": "https://www.windbercare.org/"
+  },
+  {
+    "domain": "winnmed.org",
+    "hospitals": 1,
+    "states": [
+      "IA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Winnmed (Decorah, IA)"
+    ],
+    "sampleWebsite": "https://winnmed.org/"
+  },
+  {
+    "domain": "wjmc.org",
+    "hospitals": 1,
+    "states": [
+      "LA"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "West Jefferson Medical Center (Marrero, LA)"
+    ],
+    "sampleWebsite": "https://www.wjmc.org/"
+  },
+  {
+    "domain": "ych.us",
+    "hospitals": 1,
+    "states": [
+      "TX"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Yoakum County Hospital (Denver City, TX)"
+    ],
+    "sampleWebsite": "https://ych.us/"
+  },
+  {
+    "domain": "ynhh.org",
+    "hospitals": 1,
+    "states": [
+      "CT"
+    ],
+    "funding": [
+      "non-profit"
+    ],
+    "hospitalNames": [
+      "Yale-New Haven Hospital (New Haven, CT)"
+    ],
+    "sampleWebsite": "https://www.ynhh.org/"
+  }
+]

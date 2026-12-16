@@ -144,6 +144,7 @@ export function matchesPolicyFilter(record, policyFilter, referenceDate = new Da
       });
     }
     case 'link_errors': {
+      if (pol.fetchStrategy === 'waf_manual') return false;
       const entries = [pol.fap, pol.charityCare, pol.uninsuredDiscount];
       return entries.some(hasPolicyLinkError);
     }
@@ -154,10 +155,20 @@ export function matchesPolicyFilter(record, policyFilter, referenceDate = new Da
 
 /** Compute policyCoverage summary counts matching SCHEMA.md rules. */
 export function computePolicyCoverage(records) {
-  const cov = { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 };
+  const cov = {
+    checked: 0,
+    withFap: 0,
+    withCharityCare: 0,
+    withUninsuredDiscount: 0,
+    missingAll: 0,
+    linkErrors: 0,
+    byFetchStrategy: { http: 0, playwright: 0, waf_manual: 0 },
+  };
   for (const r of records) {
     if (!isPolicyChecked(r)) continue;
     cov.checked++;
+    const strat = r.policies.fetchStrategy || 'http';
+    if (strat in cov.byFetchStrategy) cov.byFetchStrategy[strat]++;
     const fap = r.policies.fap?.status;
     const charity = r.policies.charityCare?.status;
     const discount = r.policies.uninsuredDiscount?.status;
@@ -165,8 +176,10 @@ export function computePolicyCoverage(records) {
     if (charity === 'found' || charity === 'combined_in_fap' || charity === 'html_only') cov.withCharityCare++;
     if (discount === 'found' || discount === 'combined_in_fap' || discount === 'html_only') cov.withUninsuredDiscount++;
     if (fap === 'not_found' && charity === 'not_found' && discount === 'not_found') cov.missingAll++;
-    for (const entry of [r.policies.fap, r.policies.charityCare, r.policies.uninsuredDiscount]) {
-      if (hasPolicyLinkError(entry)) cov.linkErrors++;
+    if (strat !== 'waf_manual') {
+      for (const entry of [r.policies.fap, r.policies.charityCare, r.policies.uninsuredDiscount]) {
+        if (hasPolicyLinkError(entry)) cov.linkErrors++;
+      }
     }
   }
   return cov;

@@ -16,7 +16,17 @@ import {
   sha256Buffer,
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
-import { classifyPolicyCandidate, savePdfWithArchive } from '../scripts/crawl-policies.mjs';
+import {
+  classifyPolicyCandidate,
+  detectJsRendered,
+  detectParkedDomain,
+  detectWafBlock,
+  parseRetryAfterMs,
+  savePdfWithArchive,
+} from '../scripts/crawl-policies.mjs';
+import { classifyPolicyPdfText, passesStrictFapGate } from '../scripts/audit-blobs.mjs';
+import { classifyWafDomainSolution } from '../scripts/generate-waf-queue.mjs';
+import { ingestSystemPdf } from '../scripts/ingest-system-pdf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -199,6 +209,7 @@ describe('directory-logic', () => {
       withUninsuredDiscount: 3,
       missingAll: 1,
       linkErrors: 0,
+      byFetchStrategy: { http: 4, playwright: 0, waf_manual: 0 },
     });
   });
 
@@ -403,7 +414,15 @@ describe('merge-shards', () => {
       assert.equal(meta.total, 7);
       assert.equal(meta.statesCovered, 5);
       assert.equal(meta.withWebsite, 5);
-      assert.deepEqual(meta.policyCoverage, { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 });
+      assert.deepEqual(meta.policyCoverage, {
+        checked: 0,
+        withFap: 0,
+        withCharityCare: 0,
+        withUninsuredDiscount: 0,
+        missingAll: 0,
+        linkErrors: 0,
+        byFetchStrategy: { http: 0, playwright: 0, waf_manual: 0 },
+      });
       assert.ok(!Number.isNaN(Date.parse(meta.generatedAt)));
       assert.deepEqual(meta, { ...buildMeta(data, meta.generatedAt) });
       assert.equal(res.inputCount, 9);
@@ -464,6 +483,8 @@ function samplePolicies(id, overrides = {}) {
     checkedAt: '2026-12-16T00:00:00.000Z',
     billingHubUrl: 'https://example.org/billing',
     systemLevelPolicy: false,
+    fetchStrategy: 'http',
+    accessNotes: null,
     fap: makePolicyEntry({
       status: 'found',
       sourceUrl: 'https://example.org/fap.pdf',
@@ -577,6 +598,17 @@ describe('policies schema, PDF files, and coverage', () => {
     assert.ok(archErrs.some((e) => e.includes('archive[0].localPath')));
     assert.ok(archErrs.some((e) => e.includes('archive[0].sha256')));
     assert.ok(archErrs.some((e) => e.includes('archive[0].archivedAt')));
+
+    // fetchStrategy and accessNotes enum validation
+    for (const fetchStrategy of ['http', 'playwright', 'waf_manual']) {
+      for (const accessNotes of ['waf_403', 'rate_limit_429', 'js_rendered', 'parked_domain', null]) {
+        assert.deepEqual(validateRecord({ ...base, policies: samplePolicies(base.id, { fetchStrategy, accessNotes }) }), []);
+      }
+    }
+    const badStrategy = { ...base, policies: samplePolicies(base.id, { fetchStrategy: 'curl' }) };
+    assert.ok(validateRecord(badStrategy).some((e) => e.includes('policies.fetchStrategy')));
+    const badNotes = { ...base, policies: samplePolicies(base.id, { accessNotes: 'captcha' }) };
+    assert.ok(validateRecord(badNotes).some((e) => e.includes('policies.accessNotes')));
   });
 
   test('validatePolicyFiles checks existence, > 1 KB size, %PDF- magic bytes, and sha256 for active and archived PDFs', () => {
@@ -682,25 +714,43 @@ describe('policies schema, PDF files, and coverage', () => {
       const r2 = {
         ...load('east')[0],
         policies: samplePolicies(load('east')[0].id, {
+          fetchStrategy: 'playwright',
+          accessNotes: 'js_rendered',
           fap: makePolicyEntry({ status: 'not_found', httpStatus: 503, consecutiveFailures: 3 }),
+          charityCare: makePolicyEntry({ status: 'not_found' }),
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
+        }),
+      };
+      const rWaf = {
+        ...load('west')[1],
+        policies: samplePolicies(load('west')[1].id, {
+          fetchStrategy: 'waf_manual',
+          accessNotes: 'waf_403',
+          fap: makePolicyEntry({ status: 'not_found', httpStatus: 403, consecutiveFailures: 4 }),
           charityCare: makePolicyEntry({ status: 'not_found' }),
           uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
         }),
       };
       const r3 = { ...load('west')[0] }; // unchecked
       writeFileSync(join(inp, 'shards', 'east.json'), JSON.stringify([r1, r2]));
-      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3]));
+      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3, rWaf]));
       const res = mergeShards({ inputDir: join(inp, 'shards'), outDir: out, log: () => {} });
       const merged = JSON.parse(readFileSync(join(out, 'hospitals.json'), 'utf8'));
       const mergedR1 = merged.find((x) => x.id === r1.id);
+      const mergedWaf = merged.find((x) => x.id === rWaf.id);
       assert.deepEqual(mergedR1.policies, r1.policies);
+      assert.equal(mergedWaf.policies.fetchStrategy, 'waf_manual');
+      assert.equal(mergedWaf.policies.accessNotes, 'waf_403');
+      // WAF records are excluded from linkErrors and link_errors filter
+      assert.equal(logic.matchesPolicyFilter(mergedWaf, 'link_errors'), false);
       assert.deepEqual(res.meta.policyCoverage, {
-        checked: 2,
+        checked: 3,
         withFap: 1,
         withCharityCare: 1,
         withUninsuredDiscount: 0,
-        missingAll: 1,
+        missingAll: 2,
         linkErrors: 2,
+        byFetchStrategy: { http: 1, playwright: 1, waf_manual: 1 },
       });
       assert.deepEqual(computePolicyCoverage(merged), res.meta.policyCoverage);
     } finally {
@@ -793,6 +843,15 @@ describe('policies schema, PDF files, and coverage', () => {
       { url: 'https://example.org/docs/agb-english.pdf', text: 'Financial Assistance' },
       { url: 'https://example.org/docs/amt-gen-billed-2026.pdf', text: 'Financial Assistance' },
       { url: 'https://example.org/docs/FinancialAssistanceApplication.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/prescription-assistance-program.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/pharmacy-assistance.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/medication-assistance-policy.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/good-faith-estimate-notice.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/no-surprises-act.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/notice-of-privacy-practices.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/hipaa-notice.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/patient-rights-and-responsibilities.pdf', text: 'Financial Assistance' },
+      { url: 'https://example.org/docs/medical-records-request.pdf', text: 'Financial Assistance' },
     ];
     for (const item of rejected) {
       assert.equal(classifyPolicyCandidate(item), null, `expected rejected: ${item.url}`);
@@ -808,5 +867,168 @@ describe('policies schema, PDF files, and coverage', () => {
       const res = classifyPolicyCandidate(item);
       assert.ok(res && res.kind === item.kind, `expected ${item.kind} for ${item.url}, got ${JSON.stringify(res)}`);
     }
+  });
+
+  test('audit-blobs classifyPolicyPdfText distinguishes valid FAP, junk categories, and needs_ocr_check', () => {
+    const pad = ' Patients and families may review this document for hospital billing information and administrative details provided by the hospital.';
+    assert.equal(classifyPolicyPdfText('short scan').classification, 'needs_ocr_check');
+
+    const validFap =
+      'Financial Assistance Policy under IRC Section 501(r). Patients with household income at or below 200% of the Federal Poverty Guidelines (FPL) receive 100% Charity Care for emergency medical care and medically necessary services. Eligible patients are never charged more than Amounts Generally Billed (AGB).' +
+      pad;
+    assert.equal(classifyPolicyPdfText(validFap).classification, 'valid');
+
+    const rxJunk =
+      'Prescription Assistance Program Guide. Our pharmacy assistance and medication assistance team helps eligible outpatients obtain free or reduced-cost prescriptions and drug refills through pharmaceutical manufacturer programs.' +
+      pad;
+    const rxRes = classifyPolicyPdfText(rxJunk);
+    assert.equal(rxRes.classification, 'reject_junk');
+    assert.ok(rxRes.junkCategories.includes('prescription_pharmacy'));
+
+    const nsaJunk =
+      'Your Rights and Protections Against Surprise Medical Bills. Under the No Surprises Act, you have the right to receive a Good Faith Estimate explaining how much your medical care will cost and balance billing protection for out-of-network care.' +
+      pad;
+    const nsaRes = classifyPolicyPdfText(nsaJunk);
+    assert.equal(nsaRes.classification, 'reject_junk');
+    assert.ok(nsaRes.junkCategories.includes('price_transparency_nsa'));
+
+    const hipaaJunk =
+      'Notice of Privacy Practices under HIPAA. This notice describes how medical information about you may be used and disclosed and how you can get access to this information, including medical records request procedures and patient rights and responsibilities.' +
+      pad;
+    const hipaaRes = classifyPolicyPdfText(hipaaJunk);
+    assert.equal(hipaaRes.classification, 'reject_junk');
+    assert.ok(hipaaRes.junkCategories.includes('privacy_admin'));
+
+    const provListJunk =
+      'Regional Hospital Financial Assistance Policy Covered Providers. The following list of providers and participating physician practices are covered or not covered when rendering services at our medical center: Dr. Jane Smith, Dr. John Doe, Anesthesia Associates.' +
+      pad;
+    const provRes = classifyPolicyPdfText(provListJunk);
+    assert.equal(provRes.classification, 'reject_junk');
+    assert.ok(provRes.junkCategories.includes('provider_list_or_agb_sheet'));
+
+    const blankAppJunk =
+      'Financial Assistance Application Form. Please complete all fields: Applicant Signature, Date of Birth, Social Security Number, Employer Name, Monthly Income, Household Members, Marital Status, and attach recent pay stubs and your federal tax return.' +
+      pad;
+    const appRes = classifyPolicyPdfText(blankAppJunk);
+    assert.equal(appRes.classification, 'reject_junk');
+    assert.ok(appRes.junkCategories.includes('blank_application'));
+    assert.equal(passesStrictFapGate(classifyPolicyPdfText(validFap)), true);
+    assert.equal(passesStrictFapGate(rxRes), false);
+    assert.equal(passesStrictFapGate(nsaRes), false);
+    assert.equal(passesStrictFapGate(hipaaRes), false);
+    assert.equal(passesStrictFapGate(provRes), false);
+    assert.equal(passesStrictFapGate(appRes), false);
+    assert.equal(passesStrictFapGate(classifyPolicyPdfText('short scan')), false);
+  });
+
+  test('crawl-policies detects WAF blocks, parked domains, and JS-rendered shells', () => {
+    assert.equal(detectWafBlock({ httpStatus: 403, text: '' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 429, text: '' }), 'rate_limit_429');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><title>Attention Required! | Cloudflare</title></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body>Access Denied Reference #18.a1b2c3.edgesuite.net</body></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body><script src="/_Incapsula_Resource"></script></body></html>' }), 'waf_403');
+    assert.equal(detectWafBlock({ httpStatus: 200, text: '<html><body><h1>Welcome to Regional Hospital</h1></body></html>' }), null);
+
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', errCode: 'ENOTFOUND' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://www.hugedomains.com/domain_profile.cfm?d=hospital.org', origDomain: 'hospital.org', text: '' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', text: '<html><body>This domain is for sale. Courtesy of GoDaddy.</body></html>' }), true);
+    assert.equal(detectParkedDomain({ url: 'https://hospital.org', origDomain: 'hospital.org', text: '<html><body>Welcome to Community Hospital billing page.</body></html>' }), false);
+
+    assert.equal(detectJsRendered({ url: 'https://www.novanthealth.org', text: '<html></html>', links: Array(30).fill({ url: 'https://a.org', text: 'x' }) }), true);
+    assert.equal(detectJsRendered({ url: 'https://www.carilionclinic.org', text: '<html></html>', links: [] }), true);
+    assert.equal(detectJsRendered({ url: 'https://example-hospital.org', text: '<html><body><div id="root"></div></body></html>', links: [{ url: 'https://example-hospital.org/a', text: 'Home' }] }), true);
+    assert.equal(
+      detectJsRendered({
+        url: 'https://example-hospital.org',
+        text: '<html><body>' + 'Hospital content '.repeat(200) + '</body></html>',
+        links: Array.from({ length: 12 }, (_, i) => ({ url: `https://example-hospital.org/p${i}`, text: 'Billing' })),
+      }),
+      false,
+    );
+  });
+
+  test('ingest-system-pdf validates %PDF- + content gate, hashes to policies/sha256, and propagates across matching shards', () => {
+    const dir = tmp();
+    try {
+      mkdirSync(join(dir, 'data', 'shards'), { recursive: true });
+      const h1 = { ...good(), id: 'cms-010001', website: 'https://www.bannerhealth.com/locations/phoenix', policies: samplePolicies('cms-010001', { fetchStrategy: 'waf_manual', accessNotes: 'waf_403', fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      const h2 = { ...good(), id: 'cms-010002', name: 'Other Hospital', website: 'https://www.otherhospital.org', policies: samplePolicies('cms-010002', { fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      const h3 = { ...good(), id: 'cms-030001', state: 'AZ', website: 'https://locations.bannerhealth.com/tucson', policies: samplePolicies('cms-030001', { fetchStrategy: 'waf_manual', accessNotes: 'waf_403', fap: makePolicyEntry(), charityCare: makePolicyEntry(), uninsuredDiscount: makePolicyEntry() }) };
+      writeFileSync(join(dir, 'data', 'shards', 'east.json'), JSON.stringify([h1, h2]));
+      writeFileSync(join(dir, 'data', 'shards', 'central.json'), JSON.stringify([]));
+      writeFileSync(join(dir, 'data', 'shards', 'west.json'), JSON.stringify([h3]));
+
+      // Build a minimal valid PDF with readable BT...ET stream containing 501(r)/FPL/AGB/charity/date text
+      const streamBody =
+        'BT /F1 12 Tf 72 720 Td (Financial Assistance Policy under IRC Section 501(r). Effective Date: January 15, 2026. ' +
+        'Patients at or below 200% of the Federal Poverty Guidelines (FPL) receive 100% Charity Care and Uninsured Discount ' +
+        'not exceeding Amounts Generally Billed (AGB) for medically necessary and emergency medical care.) Tj ET';
+      const validPdfBuf = Buffer.from(
+        `%PDF-1.4\n1 0 obj\n<< /Length ${streamBody.length} >>\nstream\n${streamBody}\nendstream\nendobj\n` + ' '.repeat(1100) + '\n%%EOF\n',
+      );
+      const validPdfPath = join(dir, 'banner-fap.pdf');
+      writeFileSync(validPdfPath, validPdfBuf);
+
+      const res = ingestSystemPdf({
+        rootDir: dir,
+        domain: 'bannerhealth.com',
+        filePath: validPdfPath,
+        sourceUrl: 'https://www.bannerhealth.com/docs/fap-2026.pdf',
+        type: 'fap',
+      });
+      assert.equal(res.matchedCount, 2);
+      assert.equal(res.updatedCount, 2);
+      assert.equal(res.lastUpdated, '2026-01-15');
+      assert.equal(res.dateSource, 'document_text');
+      assert.match(res.localPath, /^policies\/sha256\/[0-9a-f]{64}\.pdf$/);
+
+      const eastAfter = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'east.json'), 'utf8'));
+      const westAfter = JSON.parse(readFileSync(join(dir, 'data', 'shards', 'west.json'), 'utf8'));
+      const updated1 = eastAfter.find((x) => x.id === 'cms-010001');
+      const untouched2 = eastAfter.find((x) => x.id === 'cms-010002');
+      const updated3 = westAfter.find((x) => x.id === 'cms-030001');
+      assert.equal(updated1.policies.systemLevelPolicy, true);
+      assert.equal(updated1.policies.fap.status, 'found');
+      assert.equal(updated1.policies.fap.localPath, res.localPath);
+      assert.equal(updated1.policies.charityCare.status, 'combined_in_fap');
+      assert.equal(updated1.policies.uninsuredDiscount.status, 'combined_in_fap');
+      assert.equal(updated3.policies.fap.localPath, res.localPath);
+      assert.equal(untouched2.policies.fap.status, 'not_found');
+      assert.equal(validatePolicyFiles([...eastAfter, ...westAfter], { rootDir: dir }).ok, true);
+
+      // Reject junk PDF (e.g. HIPAA notice)
+      const junkStream =
+        'BT /F1 12 Tf 72 720 Td (Notice of Privacy Practices under HIPAA. This notice describes medical records request ' +
+        'procedures and patient rights and responsibilities at our hospital facility for administrative compliance.) Tj ET';
+      const junkPdfPath = join(dir, 'hipaa.pdf');
+      writeFileSync(junkPdfPath, Buffer.from(`%PDF-1.4\n1 0 obj\n<< /Length ${junkStream.length} >>\nstream\n${junkStream}\nendstream\nendobj\n` + ' '.repeat(1100) + '\n%%EOF\n'));
+      assert.throws(() =>
+        ingestSystemPdf({
+          rootDir: dir,
+          domain: 'bannerhealth.com',
+          filePath: junkPdfPath,
+          sourceUrl: 'https://www.bannerhealth.com/docs/hipaa.pdf',
+        }),
+        /content validation gate/,
+      );
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('parseRetryAfterMs and classifyWafDomainSolution follow RFC 9110 and sanctioned queue rules', () => {
+    assert.equal(parseRetryAfterMs('5', { maxMs: 10000 }), 5000);
+    assert.equal(parseRetryAfterMs('120', { maxMs: 10000 }), 10000);
+    assert.equal(parseRetryAfterMs('0', { maxMs: 10000 }), 500);
+    const future = new Date(1_700_000_006_000).toUTCString();
+    assert.equal(parseRetryAfterMs(future, { maxMs: 10000, nowMs: 1_700_000_000_000 }), 6000);
+    assert.equal(parseRetryAfterMs(null, { defaultMs: 2500 }), 2500);
+
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 1, states: ['KS'] }).solution, 'polite_retry_429');
+    const sys = classifyWafDomainSolution({ count: 14, rateLimit429: 0, states: ['NY'] });
+    assert.equal(sys.solution, 'manual_system_ingest');
+    assert.deepEqual(sys.secondarySolutions, ['state_registry']);
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 0, states: ['CA'] }).solution, 'state_registry');
+    assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 0, states: ['TX'] }).solution, 'manual_single_ingest');
   });
 });
