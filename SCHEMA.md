@@ -30,6 +30,8 @@ This document is the shared data contract for all scrapers, merge/validation scr
     "checkedAt": "<ISO timestamp | null>",
     "billingHubUrl": "<https://... | null>",
     "systemLevelPolicy": false,
+    "fetchStrategy": "http | playwright | waf_manual",
+    "accessNotes": "waf_403 | rate_limit_429 | js_rendered | parked_domain | null",
     "fap": {
       "status": "found | html_only | pls_only | not_found",
       "sourceUrl": "<https://... | null>",
@@ -95,6 +97,8 @@ This document is the shared data contract for all scrapers, merge/validation scr
   - `checkedAt` (`string | null`, required): UTC ISO-8601 timestamp when the hospital was last audited, or `null` if not yet checked.
   - `billingHubUrl` (`string | null`, required): Normalized `http(s)://...` URL of the hospital's billing/financial-assistance landing page, or `null`.
   - `systemLevelPolicy` (`boolean`, required): `true` if policies are hosted on a parent health system billing hub, otherwise `false`.
+  - `fetchStrategy` (`string`, required, default `"http"`): `"http"` | `"playwright"` | `"waf_manual"` indicating how this hospital's website should be fetched/monitored.
+  - `accessNotes` (`string | null`, required, default `null`): `"waf_403"` | `"rate_limit_429"` | `"js_rendered"` | `"parked_domain"` | `null` capturing access or rendering classification notes.
   - `fap` (`object`, required): Financial Assistance Policy entry:
     - `status`: `"found"` | `"html_only"` | `"pls_only"` | `"not_found"`
     - `sourceUrl`: valid `http(s)://...` URL or `null`
@@ -158,7 +162,8 @@ When a previously downloaded active PDF changes its `sha256` hash on a subsequen
     "withCharityCare": 0,
     "withUninsuredDiscount": 0,
     "missingAll": 0,
-    "linkErrors": 0
+    "linkErrors": 0,
+    "byFetchStrategy": { "http": 0, "playwright": 0, "waf_manual": 0 }
   },
   "sources": ["CMS Hospital General Information", "HIFLD Open Hospitals", "Wikidata"]
 }
@@ -171,4 +176,5 @@ When a previously downloaded active PDF changes its `sha256` hash on a subsequen
 - `withCharityCare`: count of checked hospitals where `policies.charityCare.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
 - `withUninsuredDiscount`: count of checked hospitals where `policies.uninsuredDiscount.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
 - `missingAll`: count of checked hospitals where `fap.status`, `charityCare.status`, and `uninsuredDiscount.status` are all `"not_found"`.
-- `linkErrors`: count of policy entries (`fap`, `charityCare`, `uninsuredDiscount`) across checked hospitals with `consecutiveFailures >= 2`.
+- `linkErrors`: count of policy entries (`fap`, `charityCare`, `uninsuredDiscount`) across checked hospitals with `consecutiveFailures >= 2`, excluding records where `policies.fetchStrategy === "waf_manual"`.
+- `byFetchStrategy`: breakdown of checked hospitals by `policies.fetchStrategy` (`"http"`, `"playwright"`, `"waf_manual"`).

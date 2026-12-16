@@ -200,6 +200,7 @@ describe('directory-logic', () => {
       withUninsuredDiscount: 3,
       missingAll: 1,
       linkErrors: 0,
+      byFetchStrategy: { http: 4, playwright: 0, waf_manual: 0 },
     });
   });
 
@@ -404,7 +405,15 @@ describe('merge-shards', () => {
       assert.equal(meta.total, 7);
       assert.equal(meta.statesCovered, 5);
       assert.equal(meta.withWebsite, 5);
-      assert.deepEqual(meta.policyCoverage, { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 });
+      assert.deepEqual(meta.policyCoverage, {
+        checked: 0,
+        withFap: 0,
+        withCharityCare: 0,
+        withUninsuredDiscount: 0,
+        missingAll: 0,
+        linkErrors: 0,
+        byFetchStrategy: { http: 0, playwright: 0, waf_manual: 0 },
+      });
       assert.ok(!Number.isNaN(Date.parse(meta.generatedAt)));
       assert.deepEqual(meta, { ...buildMeta(data, meta.generatedAt) });
       assert.equal(res.inputCount, 9);
@@ -465,6 +474,8 @@ function samplePolicies(id, overrides = {}) {
     checkedAt: '2026-12-16T00:00:00.000Z',
     billingHubUrl: 'https://example.org/billing',
     systemLevelPolicy: false,
+    fetchStrategy: 'http',
+    accessNotes: null,
     fap: makePolicyEntry({
       status: 'found',
       sourceUrl: 'https://example.org/fap.pdf',
@@ -578,6 +589,17 @@ describe('policies schema, PDF files, and coverage', () => {
     assert.ok(archErrs.some((e) => e.includes('archive[0].localPath')));
     assert.ok(archErrs.some((e) => e.includes('archive[0].sha256')));
     assert.ok(archErrs.some((e) => e.includes('archive[0].archivedAt')));
+
+    // fetchStrategy and accessNotes enum validation
+    for (const fetchStrategy of ['http', 'playwright', 'waf_manual']) {
+      for (const accessNotes of ['waf_403', 'rate_limit_429', 'js_rendered', 'parked_domain', null]) {
+        assert.deepEqual(validateRecord({ ...base, policies: samplePolicies(base.id, { fetchStrategy, accessNotes }) }), []);
+      }
+    }
+    const badStrategy = { ...base, policies: samplePolicies(base.id, { fetchStrategy: 'curl' }) };
+    assert.ok(validateRecord(badStrategy).some((e) => e.includes('policies.fetchStrategy')));
+    const badNotes = { ...base, policies: samplePolicies(base.id, { accessNotes: 'captcha' }) };
+    assert.ok(validateRecord(badNotes).some((e) => e.includes('policies.accessNotes')));
   });
 
   test('validatePolicyFiles checks existence, > 1 KB size, %PDF- magic bytes, and sha256 for active and archived PDFs', () => {
@@ -683,25 +705,43 @@ describe('policies schema, PDF files, and coverage', () => {
       const r2 = {
         ...load('east')[0],
         policies: samplePolicies(load('east')[0].id, {
+          fetchStrategy: 'playwright',
+          accessNotes: 'js_rendered',
           fap: makePolicyEntry({ status: 'not_found', httpStatus: 503, consecutiveFailures: 3 }),
+          charityCare: makePolicyEntry({ status: 'not_found' }),
+          uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
+        }),
+      };
+      const rWaf = {
+        ...load('west')[1],
+        policies: samplePolicies(load('west')[1].id, {
+          fetchStrategy: 'waf_manual',
+          accessNotes: 'waf_403',
+          fap: makePolicyEntry({ status: 'not_found', httpStatus: 403, consecutiveFailures: 4 }),
           charityCare: makePolicyEntry({ status: 'not_found' }),
           uninsuredDiscount: makePolicyEntry({ status: 'not_found' }),
         }),
       };
       const r3 = { ...load('west')[0] }; // unchecked
       writeFileSync(join(inp, 'shards', 'east.json'), JSON.stringify([r1, r2]));
-      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3]));
+      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3, rWaf]));
       const res = mergeShards({ inputDir: join(inp, 'shards'), outDir: out, log: () => {} });
       const merged = JSON.parse(readFileSync(join(out, 'hospitals.json'), 'utf8'));
       const mergedR1 = merged.find((x) => x.id === r1.id);
+      const mergedWaf = merged.find((x) => x.id === rWaf.id);
       assert.deepEqual(mergedR1.policies, r1.policies);
+      assert.equal(mergedWaf.policies.fetchStrategy, 'waf_manual');
+      assert.equal(mergedWaf.policies.accessNotes, 'waf_403');
+      // WAF records are excluded from linkErrors and link_errors filter
+      assert.equal(logic.matchesPolicyFilter(mergedWaf, 'link_errors'), false);
       assert.deepEqual(res.meta.policyCoverage, {
-        checked: 2,
+        checked: 3,
         withFap: 1,
         withCharityCare: 1,
         withUninsuredDiscount: 0,
-        missingAll: 1,
+        missingAll: 2,
         linkErrors: 2,
+        byFetchStrategy: { http: 1, playwright: 1, waf_manual: 1 },
       });
       assert.deepEqual(computePolicyCoverage(merged), res.meta.policyCoverage);
     } finally {

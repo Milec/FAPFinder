@@ -13,6 +13,8 @@ export const SOURCE_RE = /^(cms\+hifld|cms|hifld)(\+wikidata)?(\+web)?$/;
 export const FAP_STATUS = ['found', 'html_only', 'pls_only', 'not_found'];
 export const SECONDARY_POLICY_STATUS = ['found', 'combined_in_fap', 'html_only', 'not_found'];
 export const DATE_SOURCE = ['document_text', 'filename', 'file_metadata_only', 'none'];
+export const FETCH_STRATEGY = ['http', 'playwright', 'waf_manual'];
+export const ACCESS_NOTES = ['waf_403', 'rate_limit_429', 'js_rendered', 'parked_domain'];
 export const LAST_UPDATED_RE = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 export const SHA256_RE = /^[0-9a-f]{64}$/;
 export const CONTENT_ADDRESSED_PDF_RE = /^policies\/sha256\/([0-9a-f]{64})\.pdf$/;
@@ -66,6 +68,16 @@ export function validatePolicies(p, recordId = null) {
   if (!('systemLevelPolicy' in p)) errs.push('missing field "policies.systemLevelPolicy"');
   else if (typeof p.systemLevelPolicy !== 'boolean') {
     errs.push(`"policies.systemLevelPolicy" must be a boolean (got ${JSON.stringify(p.systemLevelPolicy)})`);
+  }
+
+  if (!('fetchStrategy' in p)) errs.push('missing field "policies.fetchStrategy"');
+  else if (!FETCH_STRATEGY.includes(p.fetchStrategy)) {
+    errs.push(`"policies.fetchStrategy" must be one of ${FETCH_STRATEGY.join('|')} (got ${JSON.stringify(p.fetchStrategy)})`);
+  }
+
+  if (!('accessNotes' in p)) errs.push('missing field "policies.accessNotes"');
+  else if (p.accessNotes !== null && !ACCESS_NOTES.includes(p.accessNotes)) {
+    errs.push(`"policies.accessNotes" must be one of ${ACCESS_NOTES.join('|')} or null (got ${JSON.stringify(p.accessNotes)})`);
   }
 
   for (const { key, statuses, filename, slug } of POLICY_SPECS) {
