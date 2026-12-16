@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 
 import * as logic from '../assets/directory-logic.js';
 import { validateRecord, validateRecords, isValidHttpUrl } from '../scripts/validate-data.mjs';
-import { dedupe, mergeShards, buildMeta } from '../scripts/merge-shards.mjs';
+import { dedupe, mergeShards, buildMeta, tidyText } from '../scripts/merge-shards.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -192,6 +192,16 @@ describe('validate-data', () => {
 });
 
 describe('merge-shards', () => {
+  test('tidyText collapses whitespace and lowercases connectives in names', () => {
+    const name = (v) => tidyText(v, { minorWords: true });
+    assert.equal(name('  Pacifica Hospital Of The  Valley '), 'Pacifica Hospital of the Valley');
+    assert.equal(name('Brigham And Women\'s Hospital'), "Brigham and Women's Hospital");
+    assert.equal(name("St Luke's The Woodlands Hospital"), "St Luke's The Woodlands Hospital");
+    assert.equal(name('The Hospital At Westlake'), 'The Hospital at Westlake');
+    assert.equal(name('Of Course Hospital IN'), 'Of Course Hospital IN');
+    assert.equal(tidyText('Fort  Of Worth'), 'Fort Of Worth');
+  });
+
   test('dedupe by id and by name|city|state preferring CMS', () => {
     const { records, idCollisions, keyCollisions } = dedupe(ALL);
     assert.equal(idCollisions, 1);

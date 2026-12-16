@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FAPFinder — U.S. Hospital Directory</title>
-  <meta name="description" content="FAPFinder: a national directory of U.S. hospitals with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
+  <meta name="description" content="FAPFinder: a national directory of Medicare-certified U.S. hospitals with CMS Certification Number, ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3d91'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preload" href="data/hospitals.json" as="fetch" crossorigin>
@@ -18,7 +18,7 @@
     <div class="wrap">
       <p class="eyebrow">U.S. Hospital Financial Assistance Policy Audit</p>
       <h1>FAPFinder <span class="h1-sub">National Hospital Directory</span></h1>
-      <p class="lede">Every U.S. hospital — where it is, who owns it, how it is funded, and where to find it online. Phase&nbsp;1 builds the directory; Phase&nbsp;2 audits each hospital's financial assistance policy.</p>
+      <p class="lede">Every Medicare-certified U.S. hospital (excluding long-term care, rehabilitation, children's and psychiatric facilities) — where it is, who owns it, how it is funded, and where to find it online. Phase&nbsp;1 builds the directory; Phase&nbsp;2 audits each hospital's financial assistance policy.</p>
       <p class="updated" id="updated" aria-live="polite"></p>
     </div>
   </header>
@@ -128,7 +128,7 @@
             <li><strong>HIFLD Open Hospitals</strong> — used strictly to match and enrich official website links for CMS hospitals.</li>
             <li><strong>Wikidata &amp; CareCarta</strong> — used to fill remaining missing official website links.</li>
           </ul>
-          <p>Regional extracts are merged, validated against a strict schema, de-duplicated by facility ID and by normalized name + city + state, and sorted by state, city and name.</p>
+          <p>Regional extracts are merged, validated against a strict schema, de-duplicated by CCN and by normalized name + city + state, and sorted by state, city and name.</p>
         </div>
         <div>
           <h3>Ownership &amp; funding taxonomy</h3>
@@ -138,7 +138,7 @@
             <dt><span class="badge own-federal">Federal</span></dt>
             <dd>Veterans Health Administration, Department of Defense / military, Indian Health Service and other federal facilities.</dd>
             <dt><span class="badge own-state">State</span></dt>
-            <dd>State-government hospitals, including state psychiatric and university hospitals.</dd>
+            <dd>State-government hospitals, including state university hospitals.</dd>
             <dt><span class="badge fund-non-profit">Non-Profit</span> <span class="badge fund-profit">For-Profit</span></dt>
             <dd>Proprietary and physician-owned hospitals are for-profit; voluntary non-profit and all government hospitals are non-profit.</dd>
           </dl>

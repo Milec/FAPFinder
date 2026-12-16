@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T22:29:33.429Z",
+  "generatedAt": "2026-12-16T21:46:38.714Z",
   "total": 4704,
   "statesCovered": 56,
   "withWebsite": 4654,
@@ -17,6 +17,7 @@
   "sources": [
     "CMS Hospital General Information",
     "HIFLD Open Hospitals",
-    "Wikidata"
+    "Wikidata",
+    "CareCarta"
   ]
 }

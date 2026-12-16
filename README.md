@@ -16,8 +16,11 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `assets/directory-logic.js` | Pure filter, sort, paginate, stats, CSV and query-param functions (ES module, imported by both the browser and the tests) |
 | `data/shards/{east,central,west}.json` | Regional scraper output (input) |
 | `data/hospitals.json`, `data/meta.json` | Merged dataset the site loads (generated) |
-| `scripts/merge-shards.mjs` | Validates, de-duplicates, sorts and merges the shards, then writes the dataset and metadata |
-| `scripts/validate-data.mjs` | Validates a dataset file against the schema |
+| `scripts/scrapers/scrape-{east,central,west}.mjs` | Build each regional shard from CMS, HIFLD and CareCarta (network access required) |
+| `scripts/enrich/enrich-{east,west}.mjs` | Fill missing websites and ownership/funding in a shard from web sources |
+| `scripts/merge-shards.mjs` | Validates, tidies names, de-duplicates, sorts and merges the shards, then writes the dataset and metadata |
+| `scripts/validate-data.mjs` | Validates a dataset file against the schema (including the S-10 CCN scope) |
+| `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
 | `tests/` | `node:test` suite and tiny fixture shards |
 
 ## Usage (Node 24, no npm install)
@@ -38,10 +41,12 @@ If a record breaks the schema, both scripts exit with a non-zero code and list e
 
 When records are combined, the CMS-backed record wins. Blank fields (website, zip, IDs) are filled in from the other record, and `source` is updated to match.
 
+Before de-duplicating, the merge collapses repeated whitespace in names and cities and lowercases connective words inside names (`Hospital Of The Valley` → `Hospital of the Valley`), so casing is consistent across shards.
+
 ## Local preview
 
 ```sh
-npx --yes http-server -c-1 .      # or: python3 -m http.server
+npx --yes http-server -c-1 .      # serves on :8080 (or: python3 -m http.server, which serves on :8000)
 ```
 
 Open `http://localhost:8080/`. The page fetches `./data/*.json`, so it has to be served over HTTP. Opening it with `file://` won't work.
@@ -50,14 +55,14 @@ The filters are saved in the URL as `?q=&state=&ownership=&funding=&website=`, s
 
 ## Deploy
 
-`.github/workflows/pages.yml` deploys on every push to `main`, or when run manually. It runs the tests, then validates `data/hospitals.json` if that file exists. It then stages `index.html`, `.nojekyll`, `assets/` and the top-level `data/*.json` into `_site/` and publishes that folder with `actions/deploy-pages`. The shards are build inputs, so they are not published.
+The workflow is kept at `docs/github-pages-workflow.yml`. To enable it, copy it to `.github/workflows/pages.yml` and commit; pushing workflow files needs a token with the `workflow` scope. Once installed, it deploys on every push to `main`, or when run manually. It runs the tests, then validates `data/hospitals.json` if that file exists. It then stages `index.html`, `.nojekyll`, `assets/` and the top-level `data/*.json` into `_site/` and publishes that folder with `actions/deploy-pages`. The shards are build inputs, so they are not published.
 
-To turn it on, go to the repository's **Settings → Pages** and set **Source** to **GitHub Actions**.
+Then, in the repository's **Settings → Pages**, set **Source** to **GitHub Actions**.
 
 ## Data sources
 
 - CMS Hospital General Information
 - HIFLD Open Hospitals
-- Wikidata (used to fill in missing websites)
+- Wikidata and CareCarta (used to fill in missing websites)
 
 The mapping from ownership to funding is described in `SCHEMA.md` and on the site's Methodology section.
