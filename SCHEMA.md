@@ -25,7 +25,33 @@ This document is the shared data contract for all scrapers, merge/validation scr
   "zip": "36301",
   "cmsId": "010001",
   "hifldId": "1234",
-  "source": "cms+hifld"
+  "source": "cms+hifld",
+  "policies": {
+    "checkedAt": "<ISO timestamp | null>",
+    "billingHubUrl": "<https://... | null>",
+    "systemLevelPolicy": false,
+    "fap": {
+      "status": "found | html_only | pls_only | not_found",
+      "sourceUrl": "<https://... | null>",
+      "localPath": "policies/<id>/fap.pdf | null",
+      "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
+      "dateSource": "document_text | filename | file_metadata_only | none"
+    },
+    "charityCare": {
+      "status": "found | combined_in_fap | html_only | not_found",
+      "sourceUrl": "<https://... | null>",
+      "localPath": "policies/<id>/charity.pdf | null",
+      "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
+      "dateSource": "document_text | filename | file_metadata_only | none"
+    },
+    "uninsuredDiscount": {
+      "status": "found | combined_in_fap | html_only | not_found",
+      "sourceUrl": "<https://... | null>",
+      "localPath": "policies/<id>/discount.pdf | null",
+      "lastUpdated": "YYYY-MM-DD | YYYY-MM | YYYY | null",
+      "dateSource": "document_text | filename | file_metadata_only | none"
+    }
+  }
 }
 ```
 
@@ -43,6 +69,28 @@ This document is the shared data contract for all scrapers, merge/validation scr
 - `cmsId` (`string | null`, required): string CMS `facility_id` or `null`.
 - `hifldId` (`string | null`, required): string HIFLD `FID` (unique feature ID) or `null`.
 - `source` (`string`, required): `"cms+hifld"` | `"cms"` | `"hifld"` (optionally append `"+wikidata"` or `"+web"` if website/fields were enriched).
+- `policies` (`object`, optional): Policy audit metadata populated once a hospital has been checked. When present, must include:
+  - `checkedAt` (`string | null`, required): UTC ISO-8601 timestamp when the hospital was last audited, or `null` if not yet checked.
+  - `billingHubUrl` (`string | null`, required): Normalized `http(s)://...` URL of the hospital's billing/financial-assistance landing page, or `null`.
+  - `systemLevelPolicy` (`boolean`, required): `true` if policies are hosted on a parent health system billing hub, otherwise `false`.
+  - `fap` (`object`, required): Financial Assistance Policy entry:
+    - `status`: `"found"` | `"html_only"` | `"pls_only"` | `"not_found"`
+    - `sourceUrl`: valid `http(s)://...` URL or `null`
+    - `localPath`: `"policies/<id>/fap.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
+    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
+    - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
+  - `charityCare` (`object`, required): Standalone Charity Care Policy entry:
+    - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
+    - `sourceUrl`: valid `http(s)://...` URL or `null`
+    - `localPath`: `"policies/<id>/charity.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
+    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
+    - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
+  - `uninsuredDiscount` (`object`, required): Standalone Uninsured / Self-Pay Discount Policy entry:
+    - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
+    - `sourceUrl`: valid `http(s)://...` URL or `null`
+    - `localPath`: `"policies/<id>/discount.pdf"` (must exist on disk, be > 1 KB, and start with `%PDF-`) or `null`
+    - `lastUpdated`: `"YYYY-MM-DD"` | `"YYYY-MM"` | `"YYYY"` | `null`
+    - `dateSource`: `"document_text"` | `"filename"` | `"file_metadata_only"` | `"none"`
 
 ## Deterministic Ownership & Funding Mapping
 
@@ -70,6 +118,21 @@ This document is the shared data contract for all scrapers, merge/validation scr
   "withWebsite": 0,
   "byOwnership": { "community": 0, "federal": 0, "state": 0, "unknown": 0 },
   "byFunding": { "non-profit": 0, "profit": 0, "unknown": 0 },
+  "policyCoverage": {
+    "checked": 0,
+    "withFap": 0,
+    "withCharityCare": 0,
+    "withUninsuredDiscount": 0,
+    "missingAll": 0
+  },
   "sources": ["CMS Hospital General Information", "HIFLD Open Hospitals", "Wikidata"]
 }
 ```
+
+### `policyCoverage` Rules
+
+- `checked`: count of hospitals where `policies` is present and `policies.checkedAt !== null`.
+- `withFap`: count of checked hospitals where `policies.fap.status` is `"found"`, `"html_only"`, or `"pls_only"`.
+- `withCharityCare`: count of checked hospitals where `policies.charityCare.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
+- `withUninsuredDiscount`: count of checked hospitals where `policies.uninsuredDiscount.status` is `"found"`, `"combined_in_fap"`, or `"html_only"`.
+- `missingAll`: count of checked hospitals where `fap.status`, `charityCare.status`, and `uninsuredDiscount.status` are all `"not_found"`.

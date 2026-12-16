@@ -7,8 +7,14 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import * as logic from '../assets/directory-logic.js';
-import { validateRecord, validateRecords, isValidHttpUrl } from '../scripts/validate-data.mjs';
-import { dedupe, mergeShards, buildMeta } from '../scripts/merge-shards.mjs';
+import {
+  validateRecord,
+  validateRecords,
+  validatePolicyFiles,
+  checkPoliciesDirSize,
+  isValidHttpUrl,
+} from '../scripts/validate-data.mjs';
+import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const FIX = join(ROOT, 'tests', 'fixtures');
@@ -221,10 +227,11 @@ describe('merge-shards', () => {
       const metaRaw = readFileSync(join(out, 'meta.json'), 'utf8');
       assert.ok(metaRaw.includes('\n  "total"'), 'pretty');
       const meta = JSON.parse(metaRaw);
-      assert.deepEqual(Object.keys(meta), ['generatedAt', 'total', 'statesCovered', 'withWebsite', 'byOwnership', 'byFunding', 'sources']);
+      assert.deepEqual(Object.keys(meta), ['generatedAt', 'total', 'statesCovered', 'withWebsite', 'byOwnership', 'byFunding', 'policyCoverage', 'sources']);
       assert.equal(meta.total, 7);
       assert.equal(meta.statesCovered, 5);
       assert.equal(meta.withWebsite, 5);
+      assert.deepEqual(meta.policyCoverage, { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0 });
       assert.ok(!Number.isNaN(Date.parse(meta.generatedAt)));
       assert.deepEqual(meta, { ...buildMeta(data, meta.generatedAt) });
       assert.equal(res.inputCount, 9);
@@ -258,5 +265,167 @@ describe('merge-shards', () => {
     } finally {
       rmSync(out, { recursive: true, force: true });
     }
+  });
+});
+
+function samplePolicies(id, overrides = {}) {
+  return {
+    checkedAt: '2026-12-16T00:00:00.000Z',
+    billingHubUrl: 'https://example.org/billing',
+    systemLevelPolicy: false,
+    fap: {
+      status: 'found',
+      sourceUrl: 'https://example.org/fap.pdf',
+      localPath: `policies/${id}/fap.pdf`,
+      lastUpdated: '2025-07-01',
+      dateSource: 'document_text',
+    },
+    charityCare: {
+      status: 'combined_in_fap',
+      sourceUrl: null,
+      localPath: null,
+      lastUpdated: null,
+      dateSource: 'none',
+    },
+    uninsuredDiscount: {
+      status: 'not_found',
+      sourceUrl: null,
+      localPath: null,
+      lastUpdated: null,
+      dateSource: 'none',
+    },
+    ...overrides,
+  };
+}
+
+describe('policies schema, PDF files, and coverage', () => {
+  test('accepts valid policies object and rejects invalid enums/fields', () => {
+    const base = good();
+    const okRec = { ...base, policies: samplePolicies(base.id) };
+    assert.deepEqual(validateRecord(okRec), []);
+
+    const badStatus = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: { status: 'combined_in_fap', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+      }),
+    };
+    assert.ok(validateRecord(badStatus).some((e) => e.includes('policies.fap.status')));
+
+    const badDateSource = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: { status: 'found', sourceUrl: 'https://example.org/f.pdf', localPath: `policies/${base.id}/fap.pdf`, lastUpdated: null, dateSource: 'document_text' },
+      }),
+    };
+    assert.ok(validateRecord(badDateSource).some((e) => e.includes('policies.fap.dateSource')));
+
+    const badLocalPath = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        fap: { status: 'html_only', sourceUrl: 'https://example.org/fap', localPath: `policies/${base.id}/fap.pdf`, lastUpdated: '2025', dateSource: 'document_text' },
+      }),
+    };
+    assert.ok(validateRecord(badLocalPath).some((e) => e.includes('policies.fap.localPath')));
+
+    const badCombined = {
+      ...base,
+      policies: samplePolicies(base.id, {
+        charityCare: { status: 'combined_in_fap', sourceUrl: 'https://example.org/c', localPath: null, lastUpdated: null, dateSource: 'none' },
+      }),
+    };
+    assert.ok(validateRecord(badCombined).some((e) => e.includes('policies.charityCare.sourceUrl')));
+  });
+
+  test('validatePolicyFiles checks existence, > 1 KB size, and %PDF- magic bytes', () => {
+    const dir = tmp();
+    try {
+      const id = good().id;
+      const pdfDir = join(dir, 'policies', id);
+      mkdirSync(pdfDir, { recursive: true });
+      const validPdf = Buffer.concat([Buffer.from('%PDF-1.7\n'), Buffer.alloc(1200, 0x20)]);
+      writeFileSync(join(pdfDir, 'fap.pdf'), validPdf);
+      const rec = { ...good(), policies: samplePolicies(id) };
+      assert.deepEqual(validatePolicyFiles([rec], { rootDir: dir }), { ok: true, errors: [], checkedFiles: 1 });
+
+      // Too small (<= 1 KB)
+      writeFileSync(join(pdfDir, 'fap.pdf'), Buffer.from('%PDF-1.4\nsmall'));
+      const smallRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(smallRes.ok, false);
+      assert.match(smallRes.errors[0].message, /too small/);
+
+      // HTML disguised as PDF
+      writeFileSync(join(pdfDir, 'fap.pdf'), Buffer.from('<!DOCTYPE html><html><body>403 Forbidden' + ' '.repeat(1200) + '</body></html>'));
+      const htmlRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(htmlRes.ok, false);
+      assert.match(htmlRes.errors[0].message, /%PDF-/);
+
+      // Missing file
+      rmSync(join(pdfDir, 'fap.pdf'));
+      const missingRes = validatePolicyFiles([rec], { rootDir: dir });
+      assert.equal(missingRes.ok, false);
+      assert.match(missingRes.errors[0].message, /does not exist/);
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('checkPoliciesDirSize warns when exceeding threshold', () => {
+    const dir = tmp();
+    try {
+      const polDir = join(dir, 'policies', 'cms-010001');
+      mkdirSync(polDir, { recursive: true });
+      writeFileSync(join(polDir, 'fap.pdf'), Buffer.alloc(2048, 0x41));
+      const okSize = checkPoliciesDirSize(join(dir, 'policies'), { warnBytes: 10000 });
+      assert.equal(okSize.totalBytes, 2048);
+      assert.equal(okSize.warning, null);
+      const warnSize = checkPoliciesDirSize(join(dir, 'policies'), { warnBytes: 1024 });
+      assert.ok(warnSize.warning && warnSize.warning.includes('exceeds'));
+    } finally {
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  test('mergeShards preserves policies and computes policyCoverage', () => {
+    const inp = tmp();
+    const out = join(inp, 'out');
+    try {
+      mkdirSync(join(inp, 'shards'));
+      const r1 = { ...load('east')[1], policies: samplePolicies(load('east')[1].id) };
+      const r2 = {
+        ...load('east')[0],
+        policies: samplePolicies(load('east')[0].id, {
+          fap: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          charityCare: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+          uninsuredDiscount: { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none' },
+        }),
+      };
+      const r3 = { ...load('west')[0] }; // unchecked
+      writeFileSync(join(inp, 'shards', 'east.json'), JSON.stringify([r1, r2]));
+      writeFileSync(join(inp, 'shards', 'west.json'), JSON.stringify([r3]));
+      const res = mergeShards({ inputDir: join(inp, 'shards'), outDir: out, log: () => {} });
+      const merged = JSON.parse(readFileSync(join(out, 'hospitals.json'), 'utf8'));
+      const mergedR1 = merged.find((x) => x.id === r1.id);
+      assert.deepEqual(mergedR1.policies, r1.policies);
+      assert.deepEqual(res.meta.policyCoverage, {
+        checked: 2,
+        withFap: 1,
+        withCharityCare: 1,
+        withUninsuredDiscount: 0,
+        missingAll: 1,
+      });
+      assert.deepEqual(computePolicyCoverage(merged), res.meta.policyCoverage);
+    } finally {
+      rmSync(inp, { recursive: true, force: true });
+    }
+  });
+
+  test('repo data/hospitals.json policy files and policies/ directory are valid', () => {
+    const data = JSON.parse(readFileSync(join(ROOT, 'data', 'hospitals.json'), 'utf8'));
+    const fileRes = validatePolicyFiles(data, { rootDir: ROOT });
+    assert.equal(fileRes.ok, true, fileRes.errors.map((e) => e.message).join('\n'));
+    const sizeInfo = checkPoliciesDirSize(join(ROOT, 'policies'));
+    assert.equal(sizeInfo.exists, true, 'policies/ directory must exist');
+    if (sizeInfo.warning) console.warn(`⚠ ${sizeInfo.warning}`);
   });
 });
