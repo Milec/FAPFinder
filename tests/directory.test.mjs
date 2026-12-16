@@ -175,23 +175,39 @@ describe('directory-logic', () => {
       ['E5', '010005', '9000000005', 'SOLO COMMUNITY HOSPITAL'],
       ['E6', '01S005', '9000000005', 'SOLO COMMUNITY HOSPITAL'], // psych unit of the same hospital
       ['E7', '010007', '9000000007', 'LONE HOSPITAL'],
+      ['E8', '010008', '9000000008', 'JOINT VENTURE HOSPITAL'],
+      ['E9', '010009', '9000000009', 'BIG MINORITY OWNER HOSPITAL A'],
+      ['E10', '010010', '9000000010', 'BIG MINORITY OWNER HOSPITAL B'],
+      ['E11', '010011', '9000000011', 'BIG MINORITY OWNER HOSPITAL C'],
     ]));
     const owners = sys.parseCsv(csv([
-      ['ENROLLMENT ID', 'TYPE - OWNER', 'ROLE CODE - OWNER', 'ASSOCIATE ID - OWNER', 'ORGANIZATION NAME - OWNER'],
+      ['ENROLLMENT ID', 'TYPE - OWNER', 'ROLE CODE - OWNER', 'ASSOCIATE ID - OWNER', 'ORGANIZATION NAME - OWNER', 'PERCENTAGE OWNERSHIP'],
       ['E1', 'O', '34', '8000000001', 'REGIONAL HOLDCO LLC'],
       ['E1', 'O', '35', '8000000009', 'IHC HEALTH SERVICES, INC.'],
       ['E2', 'O', '35', '8000000009', 'IHC HEALTH SERVICES INC'],
       ['E2', 'O', '43', '8000000077', 'SOME MANAGEMENT CO'], // managerial control is not ownership
       ['E2', 'I', '35', '7000000000', ''], // individuals are ignored
       ['E7', 'O', '34', '8000000077', 'SOME MANAGEMENT CO'],
+      // JV: a 5% owner that owns many other hospitals must not outrank the 47.5% owners
+      ['E8', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '5.00'],
+      ['E8', 'O', '34', '8000000009', 'IHC HEALTH SERVICES INC', '47.50'],
+      ['E8', 'O', '34', '8000000066', 'OTHER PARTNER', '47.50'],
+      ['E9', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      ['E10', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      ['E11', 'O', '34', '8000000055', 'BIG MINORITY HEALTH', '100.00'],
+      // a 51% indirect parent is compared with indirect owners, not with the 100% direct subsidiary
+      ['E11', 'O', '35', '8000000099', 'TOP PARENT', '51.00'],
     ]));
-    const eligibleCcns = new Set(['010001', '010002', '010003', '010004', '010005', '010007']);
+    const eligibleCcns = new Set(['010001', '010002', '010003', '010004', '010005', '010007', '010008', '010009', '010010', '010011']);
     const idx = sys.buildSystemIndex(enrollments, owners, { eligibleCcns });
     assert.deepEqual(idx.get('010001'), { systemId: '8000000009', system: 'Intermountain Health' });
     assert.deepEqual(idx.get('010002'), { systemId: '8000000009', system: 'Intermountain Health' });
     assert.deepEqual(idx.get('010003'), { systemId: '9000000003', system: 'Kaiser Permanente' });
     assert.deepEqual(idx.get('010005'), { systemId: null, system: null }, 'own sub-unit CCN does not make a system');
     assert.deepEqual(idx.get('010007'), { systemId: null, system: null }, 'parent with a single directory hospital is not a system');
+    assert.deepEqual(idx.get('010008'), { systemId: '8000000009', system: 'Intermountain Health' }, '5% minority owner never wins');
+    assert.equal(idx.get('010009').system, 'Big Minority Health');
+    assert.equal(idx.get('010011').system, 'Big Minority Health', 'TOP PARENT controls only 1 hospital, so it is not a system');
 
     const recs = [{ cmsId: '010001' }, { cmsId: '010005' }, { cmsId: null }];
     assert.deepEqual(sys.applySystems(recs, idx), { matched: 2, withSystem: 1, independent: 1, noCcnMatch: 1 });
