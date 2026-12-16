@@ -120,3 +120,27 @@ describe('pdf-text structured reader', () => {
     assert.equal(passesStrictFapGate(auditPdfBuffer(mk(hipaa))), false);
   });
 });
+
+describe('crawl-waf-headed planning', async () => {
+  const { planTargets, parseArgs } = await import('../scripts/crawl-waf-headed.mjs');
+  test('targets only waf_manual hospitals without a FAP, grouped by domain, with research PDFs and overrides', () => {
+    const rec = (id, website, fetchStrategy, fap, hub = null) => ({ id, website, policies: { fetchStrategy, billingHubUrl: hub, fap: { status: fap } } });
+    const records = [
+      rec('cms-1', 'https://www.sys.org/a', 'waf_manual', 'not_found', 'https://www.sys.org/billing'),
+      rec('cms-2', 'https://sys.org/b', 'waf_manual', 'html_only'),
+      rec('cms-3', 'https://sys.org/c', 'waf_manual', 'found'),
+      rec('cms-4', 'https://other.org', 'http', 'not_found'),
+    ];
+    const research = [{ domain: 'sys.org', billingHubUrl: 'https://sys.org/fa', fapPdfUrls: [{ url: 'https://cdn.sys.org/fap.pdf', isPls: false }, { url: 'https://cdn.sys.org/pls.pdf', isPls: true }], hospitalOverrides: [{ id: 'cms-2', fapPdfUrl: 'https://sys.org/b.pdf' }] }];
+    const [t, ...rest] = planTargets(records, research);
+    assert.equal(rest.length, 0);
+    assert.equal(t.domain, 'sys.org');
+    assert.deepEqual(t.ids, ['cms-1', 'cms-2']);
+    assert.deepEqual(t.pdfs, [{ url: 'https://cdn.sys.org/fap.pdf', ids: ['cms-1'] }, { url: 'https://sys.org/b.pdf', ids: ['cms-2'] }]);
+    assert.deepEqual(t.hubs, ['https://www.sys.org/billing', 'https://sys.org/fa']);
+  });
+  test('refuses fast pacing', () => {
+    assert.throws(() => parseArgs(['--delay', '2']), /deliberately slow/);
+    assert.equal(parseArgs([]).delay, 45);
+  });
+});

@@ -22,6 +22,7 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/validate-data.mjs` | Validates a dataset file against the schema (including the S-10 CCN scope) |
 | `scripts/pdf-text.mjs` | Dependency-free PDF text reader used by the policy content gate (page order, per-font ToUnicode/encodings, object streams, width-based word spacing) |
 | `scripts/ingest-research-batch.mjs` | Ingests PDFs located by web-search research batches (`docs/research/output-batch-N.json`), scoped by hospital id; idempotent |
+| `scripts/crawl-waf-headed.mjs` | Slow, visible-browser (persistent profile) retry of WAF-blocked hospitals; never solves challenges, optionally pauses for a person (`--wait-for-human`). Needs a display + Playwright |
 | `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
 | `tests/` | `node:test` suite and tiny fixture shards |
 
