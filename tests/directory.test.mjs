@@ -131,6 +131,87 @@ describe('directory-logic', () => {
     }
   });
 
+  test('health system: filter, sort, search, options, and query params use the stored system field', () => {
+    const recs = [
+      { id: 'a', name: 'Alpha', city: 'X', state: 'AZ', system: 'Banner Health', systemId: '1111111111' },
+      { id: 'b', name: 'Bravo', city: 'Y', state: 'AZ', system: 'Banner Health', systemId: '1111111111' },
+      { id: 'c', name: 'Charlie', city: 'Z', state: 'CA', system: null, systemId: null },
+      { id: 'd', name: 'Delta', city: 'Z', state: 'CA', system: 'CommonSpirit Health', systemId: '2222222222' },
+      { id: 'e', name: 'Echo', city: 'Z', state: 'CA', system: 'CommonSpirit Health', systemId: '2222222222' },
+      { id: 'f', name: 'Foxtrot', city: 'Q', state: 'TX' }, // field absent (e.g. HIFLD-only) -> independent
+    ];
+    assert.deepEqual(logic.systemOptions(recs), [{ key: 'Banner Health', count: 2 }, { key: 'CommonSpirit Health', count: 2 }]);
+
+    assert.deepEqual(logic.filterRecords(recs, { system: 'CommonSpirit Health' }).map((r) => r.id), ['d', 'e']);
+    assert.deepEqual(logic.filterRecords(recs, { system: logic.INDEPENDENT_SYSTEM }).map((r) => r.id), ['c', 'f']);
+    assert.equal(logic.filterRecords(recs, { system: 'all' }).length, recs.length);
+    assert.deepEqual(logic.filterRecords(recs, { q: 'commonspirit' }, logic.buildSearchIndex(recs)).map((r) => r.id), ['d', 'e']);
+
+    assert.ok(logic.SORT_KEYS.includes('system'));
+    const asc = logic.sortRecords(recs, 'system', 'asc').map((r) => r.system ?? null);
+    assert.deepEqual(asc.slice(0, 4), ['Banner Health', 'Banner Health', 'CommonSpirit Health', 'CommonSpirit Health']);
+    const desc = logic.sortRecords(recs, 'system', 'desc').map((r) => r.system ?? null);
+    assert.deepEqual(desc.slice(0, 4), ['CommonSpirit Health', 'CommonSpirit Health', 'Banner Health', 'Banner Health']);
+    assert.deepEqual(desc.slice(4), [null, null], 'independents sort last in both directions');
+
+    assert.equal(logic.buildQueryString({ system: 'Banner Health' }), '?system=Banner+Health');
+    assert.equal(logic.parseQueryParams('?system=Banner+Health').system, 'Banner Health');
+    assert.equal(logic.parseQueryParams("?system=St.+Luke's+University+Health+Network").system, "St. Luke's University Health Network");
+    assert.equal(logic.parseQueryParams('?system=NYC+Health+%2B+Hospitals').system, 'NYC Health + Hospitals');
+    assert.equal(logic.parseQueryParams('?system=independent').system, 'independent');
+    assert.equal(logic.parseQueryParams('?system=<script>').system, 'all');
+    assert.ok(logic.CSV_COLUMNS.includes('system'));
+  });
+
+  test('add-systems: CMS enrollments + owners joined on CCN pick the top-level parent', async () => {
+    const sys = await import('../scripts/enrich/add-systems.mjs');
+    const csv = (rows) => rows.map((r) => r.map((v) => `"${v}"`).join(',')).join('\n') + '\n';
+    const enrollments = sys.parseCsv(csv([
+      ['ENROLLMENT ID', 'CCN', 'ASSOCIATE ID', 'ORGANIZATION NAME'],
+      ['E1', '010001', '9000000001', 'ALPHA HOSPITAL INC'],
+      ['E2', '010002', '9000000002', 'BRAVO HOSPITAL INC'],
+      ['E3', '010003', '9000000003', 'KAISER FOUNDATION HOSPITALS'],
+      ['E4', '010004', '9000000003', 'KAISER FOUNDATION HOSPITALS'],
+      ['E5', '010005', '9000000005', 'SOLO COMMUNITY HOSPITAL'],
+      ['E6', '01S005', '9000000005', 'SOLO COMMUNITY HOSPITAL'], // psych unit of the same hospital
+      ['E7', '010007', '9000000007', 'LONE HOSPITAL'],
+    ]));
+    const owners = sys.parseCsv(csv([
+      ['ENROLLMENT ID', 'TYPE - OWNER', 'ROLE CODE - OWNER', 'ASSOCIATE ID - OWNER', 'ORGANIZATION NAME - OWNER'],
+      ['E1', 'O', '34', '8000000001', 'REGIONAL HOLDCO LLC'],
+      ['E1', 'O', '35', '8000000009', 'IHC HEALTH SERVICES, INC.'],
+      ['E2', 'O', '35', '8000000009', 'IHC HEALTH SERVICES INC'],
+      ['E2', 'O', '43', '8000000077', 'SOME MANAGEMENT CO'], // managerial control is not ownership
+      ['E2', 'I', '35', '7000000000', ''], // individuals are ignored
+      ['E7', 'O', '34', '8000000077', 'SOME MANAGEMENT CO'],
+    ]));
+    const eligibleCcns = new Set(['010001', '010002', '010003', '010004', '010005', '010007']);
+    const idx = sys.buildSystemIndex(enrollments, owners, { eligibleCcns });
+    assert.deepEqual(idx.get('010001'), { systemId: '8000000009', system: 'Intermountain Health' });
+    assert.deepEqual(idx.get('010002'), { systemId: '8000000009', system: 'Intermountain Health' });
+    assert.deepEqual(idx.get('010003'), { systemId: '9000000003', system: 'Kaiser Permanente' });
+    assert.deepEqual(idx.get('010005'), { systemId: null, system: null }, 'own sub-unit CCN does not make a system');
+    assert.deepEqual(idx.get('010007'), { systemId: null, system: null }, 'parent with a single directory hospital is not a system');
+
+    const recs = [{ cmsId: '010001' }, { cmsId: '010005' }, { cmsId: null }];
+    assert.deepEqual(sys.applySystems(recs, idx), { matched: 2, withSystem: 1, independent: 1, noCcnMatch: 1 });
+    assert.deepEqual(recs.map((r) => [r.system, r.systemId]), [['Intermountain Health', '8000000009'], [null, null], [null, null]]);
+
+    assert.equal(sys.normLegalName("St. Luke's Health Network, Inc."), 'ST LUKES HEALTH NETWORK');
+    assert.equal(sys.systemDisplayName('BANNER HEALTH`'), 'Banner Health');
+    assert.equal(sys.systemDisplayName('UNIVERSITY OF NORTH CAROLINA HEALTH CARE SYSTEM'), 'University of North Carolina Health Care System');
+  });
+
+  test('validateRecord: system / systemId', () => {
+    const base = { id: 'cms-010001', name: 'A', city: 'B', state: 'AL', ownership: 'community', funding: 'non-profit', website: null, type: 'Acute Care', zip: null, cmsId: '010001', hifldId: null, source: 'cms' };
+    assert.deepEqual(validateRecord(base), []);
+    assert.deepEqual(validateRecord({ ...base, system: 'Banner Health', systemId: '1234567890' }), []);
+    assert.deepEqual(validateRecord({ ...base, system: null, systemId: null }), []);
+    assert.ok(validateRecord({ ...base, system: '', systemId: '1234567890' }).length);
+    assert.ok(validateRecord({ ...base, system: 'X', systemId: 'abc' }).length);
+    assert.ok(validateRecord({ ...base, system: 'X', systemId: null }).length);
+  });
+
   test('policy filters, date outdated checks, sorting, and coverage stats', () => {
     const refDate = new Date('2026-12-16T00:00:00.000Z');
     const base = records.slice(0, 6);

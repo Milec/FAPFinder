@@ -7,13 +7,16 @@ export const WEBSITE_VALUES = ['all', 'has', 'missing'];
 export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated', 'link_errors'];
 export const POLICY_FILTER_VALUES = POLICY_VALUES;
 export const PAGE_SIZES = [50, 100, 250];
-export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'website', 'policies'];
+export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'system', 'website', 'policies'];
+/** `system` filter value matching hospitals not grouped with any other hospital. */
+export const INDEPENDENT_SYSTEM = 'independent';
 
 export const DEFAULT_FILTERS = Object.freeze({
   q: '',
   state: 'all',
   ownership: 'all',
   funding: 'all',
+  system: 'all',
   website: 'all',
   policy: 'all',
 });
@@ -195,6 +198,15 @@ export function hostnameOf(url) {
   }
 }
 
+/** [{ key, count }] for the Health System dropdown (from the CMS-derived `system` field), largest first. */
+export function systemOptions(records) {
+  const counts = new Map();
+  for (const r of records) if (r.system) counts.set(r.system, (counts.get(r.system) || 0) + 1);
+  return [...counts]
+    .map(([key, count]) => ({ key, count }))
+    .sort((a, b) => b.count - a.count || a.key.localeCompare(b.key));
+}
+
 /** Lowercase, strip diacritics and collapse non-alphanumerics to single spaces. */
 export function normalizeText(value) {
   return String(value ?? '')
@@ -247,7 +259,7 @@ export function isFederalMilitaryOrIhs(record) {
 /** Precompute a lowercase search haystack per record (call once after load). */
 export function buildSearchIndex(records) {
   return records.map((r) =>
-    normalizeText([r.name, r.cmsId, r.city, r.state, r.zip, hostnameOf(r.website), r.type].filter(Boolean).join(' ')),
+    normalizeText([r.name, r.cmsId, r.city, r.state, r.zip, hostnameOf(r.website), r.type, r.system].filter(Boolean).join(' ')),
   );
 }
 
@@ -258,7 +270,7 @@ function matchesQuery(haystack, tokens) {
 
 /**
  * Filter records. Every whitespace-separated query token must appear in the
- * record's name/city/state/zip/domain/type haystack (AND semantics).
+ * record's name/city/state/zip/domain/type/system haystack (AND semantics).
  * `index` is optional (from buildSearchIndex) for speed on large datasets.
  */
 export function filterRecords(records, filters = {}, index = null, referenceDate = new Date()) {
@@ -271,6 +283,7 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
     if (state && r.state !== state) continue;
     if (f.ownership !== 'all' && r.ownership !== f.ownership) continue;
     if (f.funding !== 'all' && r.funding !== f.funding) continue;
+    if (f.system === INDEPENDENT_SYSTEM ? r.system : f.system !== 'all' && r.system !== f.system) continue;
     if (f.website === 'has' && !r.website) continue;
     if (f.website === 'missing' && r.website) continue;
     if (f.policy !== 'all' && !matchesPolicyFilter(r, f.policy, referenceDate)) continue;
@@ -286,6 +299,7 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
 
 function sortValue(r, key) {
+  if (key === 'system') return r.system || '';
   if (key === 'website') return r.website ? hostnameOf(r.website) : '';
   if (key === 'policies') {
     if (!isPolicyChecked(r)) return '';
@@ -382,7 +396,7 @@ export function stateOptions(records) {
     .map((code) => ({ code, count: counts[code] }));
 }
 
-export const CSV_COLUMNS = ['id', 'name', 'city', 'state', 'zip', 'ownership', 'funding', 'type', 'website', 'cmsId', 'hifldId', 'source'];
+export const CSV_COLUMNS = ['id', 'name', 'city', 'state', 'zip', 'ownership', 'funding', 'type', 'system', 'website', 'cmsId', 'hifldId', 'source'];
 
 /** RFC 4180 field escaping, with formula-injection guard for spreadsheet apps. */
 export function csvEscape(value) {
@@ -410,6 +424,8 @@ export function parseQueryParams(search) {
   if (own && [...OWNERSHIP_VALUES, 'unknown'].includes(own)) f.ownership = own;
   const fund = p.get('funding');
   if (fund && [...FUNDING_VALUES, 'unknown'].includes(fund)) f.funding = fund;
+  const sys = (p.get('system') || '').trim();
+  if (sys && sys.length <= 120 && /^[\p{L}\p{N} .,'&+\-/()]+$/u.test(sys)) f.system = sys;
   const web = p.get('website');
   if (web && WEBSITE_VALUES.includes(web)) f.website = web;
   const policy = p.get('policy');
@@ -422,7 +438,7 @@ export function buildQueryString(filters = {}) {
   const f = { ...DEFAULT_FILTERS, ...filters };
   const p = new URLSearchParams();
   if (f.q && f.q.trim()) p.set('q', f.q.trim());
-  for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
+  for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
     if (f[k] && f[k] !== 'all') p.set(k, f[k]);
   }
   const s = p.toString();

@@ -14,6 +14,8 @@ import {
   parseQueryParams,
   sortRecords,
   stateOptions,
+  systemOptions,
+  INDEPENDENT_SYSTEM,
   toCSV,
 } from './directory-logic.js';
 
@@ -26,6 +28,7 @@ const els = {
   state: $('#state'),
   ownership: $('#ownership'),
   funding: $('#funding'),
+  system: $('#system'),
   website: $('#website'),
   policy: $('#policy'),
   exportBtn: $('#export'),
@@ -186,7 +189,7 @@ const badge = (kind, value) =>
   el('span', { class: `badge ${kind}-${value}` }, LABELS[kind === 'own' ? 'ownership' : 'funding'][value] ?? value);
 
 function messageRow(text, cls = 'placeholder') {
-  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '8' }, text)));
+  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '9' }, text)));
 }
 
 function renderPolicyDate(entry) {
@@ -326,6 +329,10 @@ function renderRow(r) {
     el('td', { 'data-label': 'State' }, el('abbr', { class: 'state', title: r.state }, r.state)),
     el('td', { 'data-label': 'Ownership' }, badge('own', r.ownership)),
     el('td', { 'data-label': 'Funding' }, badge('fund', r.funding)),
+    el('td', { 'data-label': 'System', class: 'col-system' },
+      r.system
+        ? el('button', { type: 'button', class: 'system-link', 'data-system': r.system, title: `Show all ${r.system} hospitals` }, r.system)
+        : el('span', { class: 'muted' }, 'Independent')),
     el('td', { 'data-label': 'Website', class: 'col-site' }, site),
     el('td', { 'data-label': 'Policies', class: 'col-policies' }, renderPoliciesCell(r)),
   );
@@ -371,6 +378,17 @@ function populateStateSelect() {
   els.state.replaceChildren(el('option', { value: 'all' }, `All states (${fmt.format(state.records.length)})`), ...opts);
 }
 
+function populateSystemSelect() {
+  const opts = systemOptions(state.records).map(({ key, count }) =>
+    el('option', { value: key }, `${key} (${fmt.format(count)})`));
+  const independent = state.records.filter((r) => !r.system).length;
+  els.system.replaceChildren(
+    el('option', { value: 'all' }, 'All systems'),
+    el('option', { value: INDEPENDENT_SYSTEM }, `Independent (${fmt.format(independent)})`),
+    ...opts,
+  );
+}
+
 /** Add an "Unknown" option only when the dataset actually contains unknowns. */
 function addUnknownOptions(stats) {
   for (const [select, count] of [[els.ownership, stats.byOwnership.unknown], [els.funding, stats.byFunding.unknown]]) {
@@ -381,7 +399,7 @@ function addUnknownOptions(stats) {
 function syncControls() {
   const f = state.filters;
   els.q.value = f.q;
-  for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
+  for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
     const sel = els[k];
     sel.value = f[k];
     if (sel.value !== f[k]) { sel.value = 'all'; f[k] = 'all'; } // value not present in data
@@ -444,9 +462,19 @@ const onSearch = debounce(() => { state.filters.q = els.q.value; update(); }, 15
 els.q.addEventListener('input', onSearch);
 els.form.addEventListener('submit', (e) => e.preventDefault());
 
-for (const k of ['state', 'ownership', 'funding', 'website', 'policy']) {
+for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
   els[k].addEventListener('change', () => { state.filters[k] = els[k].value; update(); });
 }
+
+// Clicking a hospital's system narrows the directory to that system.
+els.rows.addEventListener('click', (e) => {
+  const btn = e.target.closest('button.system-link');
+  if (!btn) return;
+  state.filters.system = btn.dataset.system;
+  syncControls();
+  update();
+  els.system.focus();
+});
 
 if (els.modal) {
   els.modalClose.addEventListener('click', closePdfModal);
@@ -538,6 +566,7 @@ async function init() {
     const stats = computeStats(records);
     renderKPIs(stats, meta?.policyCoverage ?? null);
     populateStateSelect();
+    populateSystemSelect();
     addUnknownOptions(stats);
     syncControls();
     if (meta?.generatedAt) {

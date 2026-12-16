@@ -26,6 +26,8 @@ This document is the shared data contract for all scrapers, merge/validation scr
   "cmsId": "010001",
   "hifldId": "1234",
   "source": "cms+hifld",
+  "system": "Southeast Health",
+  "systemId": "1234567890",
   "policies": {
     "checkedAt": "<ISO timestamp | null>",
     "billingHubUrl": "<https://... | null>",
@@ -93,6 +95,8 @@ This document is the shared data contract for all scrapers, merge/validation scr
 - `cmsId` (`string | null`, required): string CMS `facility_id` or `null`.
 - `hifldId` (`string | null`, required): string HIFLD `FID` (unique feature ID) or `null`.
 - `source` (`string`, required): `"cms+hifld"` | `"cms"` | `"hifld"` (optionally append `"+wikidata"` or `"+web"` if website/fields were enriched).
+- `system` (`string | null`, optional): health-system (top-level parent organization) display name, or `null` when the hospital is independent or its CCN has no CMS enrollment. Populated by `scripts/enrich/add-systems.mjs` from CMS PECOS data joined on `cmsId` (see below).
+- `systemId` (`string | null`, optional): 10-digit CMS PECOS associate ID of that parent organization; `null` exactly when `system` is `null`.
 - `policies` (`object`, optional): Policy audit metadata populated once a hospital has been checked. When present, must include:
   - `checkedAt` (`string | null`, required): UTC ISO-8601 timestamp when the hospital was last audited, or `null` if not yet checked.
   - `billingHubUrl` (`string | null`, required): Normalized `http(s)://...` URL of the hospital's billing/financial-assistance landing page, or `null`.
@@ -145,6 +149,17 @@ When a previously downloaded active PDF changes its `sha256` hash on a subsequen
 - `GOVERNMENT - STATE` -> `ownership: "state"`, `funding: "non-profit"`
 - `GOVERNMENT - FEDERAL` (or `TYPE === "MILITARY"`) -> `ownership: "federal"`, `funding: "non-profit"`
 - `NOT AVAILABLE`: use matched CMS record first; else infer obvious `VA/Veterans/Army/Navy/Naval/Air Force/Military/Indian Health` -> `ownership: "federal"`, `funding: "non-profit"`; `State Hospital` -> `ownership: "state"`, `funding: "non-profit"`; else `"unknown"`.
+
+## Health System Affiliation (`system` / `systemId`)
+
+Source: CMS **Hospital Enrollments** (CCN → enrollment, enrolling organization) and **Hospital All Owners** (enrollment → organizational owners) from data.cms.gov, joined on `cmsId`.
+
+1. Candidate parents for a hospital = its enrolling organization plus every organizational owner with a 5%+ direct (role 34) or indirect (role 35) ownership interest.
+2. The candidate that controls the most directory hospitals (CCNs in `data/shards/*.json`) is the top-level parent; ties prefer indirect owners, then direct owners, then the enrolling organization.
+3. The parent's name is its most frequent CMS legal name, title-cased, or a reviewed brand alias from `SYSTEM_ALIASES` when the legal name differs from the brand (e.g. `IHC HEALTH SERVICES` → `Intermountain Health`). Aliased legal entities sharing a brand count as one system.
+4. A parent becomes a `system` only when 2+ directory hospitals resolve to it; otherwise `system` and `systemId` are `null` (independent).
+
+Refresh with `timeout 600 node scripts/enrich/add-systems.mjs && npm run merge` (downloads the latest monthly CMS files; pass `--enrollments <csv> --owners <csv>` to use local copies, `--dry-run` to preview).
 
 ## Merged Metadata File (`data/meta.json`)
 

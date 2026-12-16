@@ -80,7 +80,7 @@ section { margin-top: 2.5rem; }
 .section-title { font-family: var(--serif); font-size: 1.6rem; margin: 0 0 1rem; padding-bottom: .35rem; border-bottom: 1px solid var(--rule); }
 
 /* Controls */
-.controls { display: grid; grid-template-columns: minmax(210px, 2fr) repeat(5, minmax(115px, 1fr)) auto; gap: .75rem; align-items: end; }
+.controls { display: grid; grid-template-columns: minmax(210px, 2fr) repeat(6, minmax(110px, 1fr)) auto; gap: .75rem; align-items: end; }
 .field { display: flex; flex-direction: column; gap: .3rem; min-width: 0; }
 .field label { font-size: .8rem; font-weight: 700; color: var(--ink-2); }
 .field-actions { flex-direction: row; gap: .5rem; }
@@ -134,6 +134,8 @@ table.directory { width: 100%; border-collapse: collapse; font-size: .95rem; }
 }
 abbr.state { text-decoration: none; font-weight: 600; }
 .col-site a { word-break: break-all; }
+.system-link { padding: 0; border: 0; background: none; font: inherit; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; cursor: pointer; text-align: left; }
+.system-link:hover, .system-link:focus-visible { text-decoration-thickness: 2px; }
 .placeholder td { padding: 2.5rem .75rem; text-align: center; color: var(--muted); }
 .placeholder.error td { color: var(--error); font-weight: 600; }
 
