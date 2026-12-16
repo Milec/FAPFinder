@@ -14,10 +14,12 @@ import {
   checkPoliciesDirSize,
   isValidHttpUrl,
   sha256Buffer,
+  htmlPolicyUrlProblem,
 } from '../scripts/validate-data.mjs';
 import { dedupe, mergeShards, buildMeta, computePolicyCoverage } from '../scripts/merge-shards.mjs';
 import {
   classifyPolicyCandidate,
+  isAssistancePage,
   detectJsRendered,
   detectParkedDomain,
   detectWafBlock,
@@ -927,6 +929,43 @@ describe('policies schema, PDF files, and coverage', () => {
     } finally {
       rmSync(dir, { recursive: true, force: true });
     }
+  });
+
+  test('branded FAP PDFs are candidates only on financial-assistance pages (Allina "Partners Care")', () => {
+    const hub = 'https://www.allinahealth.org/patient-services/billing-insurance/financial-assistance';
+    assert.equal(isAssistancePage(hub, ''), true);
+    assert.equal(isAssistancePage('https://www.example.org/about', '<title>Financial Assistance | Example</title>'), true);
+    assert.equal(isAssistancePage('https://www.example.org/', '<title>Example Health</title>'), false);
+    const A = 'https://assets.allinahealth.org/asset/x/';
+    const branded = { url: A + 'Billing_Allina-Partners-Care_Policy.pdf', text: 'Read the Allina Health Partners Care Program system-wide policy' };
+    assert.equal(classifyPolicyCandidate(branded), null, 'without page context the link has no FAP words');
+    assert.equal(classifyPolicyCandidate({ ...branded, onAssistancePage: true })?.kind, 'fap');
+    for (const [file, text] of [
+      ['Allina-Partners-Care-Form.pdf', ''],
+      ['Billing_Statement-of-Support_Flier.pdf', 'Statement of Support'],
+      ['Privacy-Policy.pdf', 'Privacy policy'],
+      ['Billing-and-Collections-Policy.pdf', 'Billing and collections policy'],
+      ['Prescription-Assistance-Program.pdf', 'Prescription assistance program'],
+    ]) assert.equal(classifyPolicyCandidate({ url: A + file, text, onAssistancePage: true }), null, file);
+    assert.equal(classifyPolicyCandidate({ url: 'https://www.example.org/partners-care-program', text: 'Partners Care program', onAssistancePage: true }), null, 'HTML pages still need FAP words');
+  });
+
+  test('htmlPolicyUrlProblem / validateRecord reject html_only policies that are not policy pages', () => {
+    const rx = 'https://www.allinahealth.org/patient-services/billing-insurance/financial-assistance/prescription-assistance';
+    assert.equal(htmlPolicyUrlProblem(rx), 'prescription');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/price-transparency/'), 'price transparen');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/financial-assistance-application/'), 'application');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/patient-forms'), 'forms');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/wp-content/FA-Summary.doc'), 'office document');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/price-estimates-and-financial-assistance'), null, 'combined hub is allowed');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/billing-insurance-and-medical-records/pay-your-bill/financial-assistance'), null, 'only the last segment counts');
+    assert.equal(htmlPolicyUrlProblem('https://x.org/financial-assistance'), null);
+    const entry = (sourceUrl) => ({ status: 'html_only', sourceUrl, localPath: null, lastUpdated: null, dateSource: 'none', sha256: null, etag: null, httpStatus: 200, consecutiveFailures: 0, archive: [] });
+    const none = { status: 'not_found', sourceUrl: null, localPath: null, lastUpdated: null, dateSource: 'none', sha256: null, etag: null, httpStatus: null, consecutiveFailures: 0, archive: [] };
+    const rec = (url) => ({ id: 'cms-240057', name: 'A', city: 'B', state: 'MN', ownership: 'community', funding: 'non-profit', website: null, type: 'Acute Care', zip: null, cmsId: '240057', hifldId: null, source: 'cms',
+      policies: { checkedAt: '2026-12-16T00:00:00.000Z', billingHubUrl: null, systemLevelPolicy: false, fetchStrategy: 'http', accessNotes: null, fap: entry(url), charityCare: none, uninsuredDiscount: none } });
+    assert.ok(validateRecord(rec(rx)).some((e) => e.includes('not a policy page')));
+    assert.ok(!validateRecord(rec('https://x.org/financial-assistance')).some((e) => e.includes('not a policy page')));
   });
 
   test('crawl-policies EXCLUDED_DOC_RE and NON_ENGLISH_RE reject camelCase, provider lists, and AGB sheets', () => {

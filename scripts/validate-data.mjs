@@ -125,6 +125,10 @@ export function validatePolicies(p, recordId = null) {
       if (entry.status === 'combined_in_fap' && entry.sourceUrl !== null) {
         errs.push(`"${prefix}.sourceUrl" must be null when status is "combined_in_fap"`);
       }
+      if (entry.status === 'html_only' && typeof entry.sourceUrl === 'string') {
+        const problem = htmlPolicyUrlProblem(entry.sourceUrl);
+        if (problem) errs.push(`"${prefix}.sourceUrl" is not a policy page (matched "${problem}"): ${entry.sourceUrl}`);
+      }
     }
     if ('lastUpdated' in entry && entry.lastUpdated !== null) {
       if (typeof entry.lastUpdated !== 'string' || !LAST_UPDATED_RE.test(entry.lastUpdated)) {
@@ -211,6 +215,33 @@ export function validatePolicies(p, recordId = null) {
   }
 
   return errs;
+}
+
+/**
+ * Pages that are never a policy, judged by the policy page's own (last) URL path segment: Rx/pharmacy help,
+ * application forms, price transparency / standard charges, No Surprises notices, privacy/HIPAA, provider lists.
+ * Catches html_only entries recorded before the crawler's exclusion rules covered them (they have no PDF for
+ * the content audit to re-check).
+ */
+export const HTML_POLICY_JUNK_RE =
+  /prescription|pharmacy|medication[\s_-]*assist|applications?\b|apply[\s_-]*(?:for|now|online)|\bforms?\b|standard[\s_-]*charges|chargemaster|price[\s_-]*(?:estimat|transparen)|no[\s_-]*surprises|good[\s_-]*faith[\s_-]*estimate|privacy|hipaa|patient[\s_-]*rights|provider[\s_-]*(?:list|directory)/i;
+
+/** Returns the offending term when an html_only sourceUrl is clearly not a policy page, else null. */
+export function htmlPolicyUrlProblem(url) {
+  let seg = '';
+  try {
+    const parts = new URL(url).pathname.split('/').filter(Boolean);
+    seg = decodeURIComponent(parts[parts.length - 1] || '');
+  } catch {
+    return null;
+  }
+  if (/\.(docx?|xlsx?|pptx?)$/i.test(seg)) return 'office document';
+  const words = seg.replace(/([a-z])([A-Z])/g, '$1 $2').replace(/[_-]+/g, ' ');
+  const m = words.match(HTML_POLICY_JUNK_RE);
+  if (!m) return null;
+  // Combined pages such as "price-estimates-and-financial-assistance" are legitimate policy hubs.
+  if (/price|charges/i.test(m[0]) && /financial\s*assist|charity/i.test(words)) return null;
+  return m[0];
 }
 
 /** Validate one record. Returns a list of human-readable error strings. */
