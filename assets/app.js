@@ -38,6 +38,7 @@ const els = {
   pager: $('#pager'),
   pageInfo: $('#page-info'),
   updated: $('#updated'),
+  kpiScope: $('#kpi-scope'),
   heads: [...document.querySelectorAll('th[data-sort]')],
   modal: $('#pdf-modal'),
   modalTitle: $('#pdf-modal-title'),
@@ -345,7 +346,8 @@ function formatCoverageKPI(count, checked) {
   return `${fmt.format(n)} (${pct}%)`;
 }
 
-function renderKPIs(stats, metaPolicyCoverage = null) {
+/** Render the summary KPIs for the hospitals currently in view (the filtered set). */
+function renderKPIs(stats) {
   const set = (k, v) => { const n = document.querySelector(`[data-kpi="${k}"]`); if (n) n.textContent = v; };
   const o = stats.byOwnership;
   const f = stats.byFunding;
@@ -355,11 +357,9 @@ function renderKPIs(stats, metaPolicyCoverage = null) {
   set('ownership', `${fmt.format(o.community)} · ${fmt.format(o.federal)} · ${fmt.format(o.state)}`);
   set('website', `${stats.websiteCoverage.toFixed(1)}%`);
 
-  const cov = metaPolicyCoverage && typeof metaPolicyCoverage === 'object'
-    ? metaPolicyCoverage
-    : stats.policyCoverage || { checked: 0, withFap: 0, withCharityCare: 0, withUninsuredDiscount: 0, missingAll: 0, linkErrors: 0 };
-  const checked = Number(cov.checked) || 0;
-  const linkErrors = cov.linkErrors != null ? Number(cov.linkErrors) || 0 : Number(stats.policyCoverage?.linkErrors) || 0;
+  const cov = stats.policyCoverage;
+  const checked = cov.checked;
+  const linkErrors = cov.linkErrors;
   set('policy-checked', fmt.format(checked));
   set('policy-fap', formatCoverageKPI(cov.withFap, checked));
   set('policy-charity', formatCoverageKPI(cov.withCharityCare, checked));
@@ -369,6 +369,15 @@ function renderKPIs(stats, metaPolicyCoverage = null) {
   if (linkErrEl) {
     linkErrEl.textContent = fmt.format(linkErrors);
     linkErrEl.classList.toggle('kpi-has-errors', linkErrors > 0);
+  }
+
+  if (els.kpiScope) {
+    const all = state.records.length;
+    const narrowed = stats.total < all;
+    els.kpiScope.textContent = narrowed
+      ? `Statistics below reflect the ${fmt.format(stats.total)} of ${fmt.format(all)} hospitals matching your current filters.`
+      : '';
+    els.kpiScope.hidden = !narrowed;
   }
 }
 
@@ -453,6 +462,7 @@ function update({ resetPage = true } = {}) {
   state.filtered = sortRecords(filtered, state.sort.key, state.sort.dir);
   if (resetPage) state.page = 1;
   syncURL();
+  renderKPIs(computeStats(state.filtered));
   renderTable();
 }
 
@@ -564,7 +574,6 @@ async function init() {
     state.records = records;
     state.index = buildSearchIndex(records);
     const stats = computeStats(records);
-    renderKPIs(stats, meta?.policyCoverage ?? null);
     populateStateSelect();
     populateSystemSelect();
     addUnknownOptions(stats);

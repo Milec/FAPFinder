@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FAPFinder — U.S. Hospital Directory</title>
-  <meta name="description" content="FAPFinder: a national directory of U.S. hospitals with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
+  <meta name="description" content="FAPFinder: a national directory of every U.S. hospital eligible to file a Medicare cost report, with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3d91'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preload" href="data/hospitals.json" as="fetch" crossorigin>
@@ -18,13 +18,14 @@
     <div class="wrap">
       <p class="eyebrow">U.S. Hospital Financial Assistance Policy Audit</p>
       <h1>FAPFinder <span class="h1-sub">National Hospital Directory</span></h1>
-      <p class="lede">Every U.S. hospital — where it is, who owns it, how it is funded, and the status of its Financial Assistance, Charity Care, and Uninsured Discount policies.</p>
+      <p class="lede">Every U.S. hospital that is eligible to file a Medicare cost report — where it is, who owns it, how it is funded, and the status of its Financial Assistance, Charity Care, and Uninsured Discount policies.</p>
       <p class="updated" id="updated" aria-live="polite"></p>
     </div>
   </header>
 
   <main>
     <section class="wrap kpis" aria-label="Summary statistics">
+      <p class="kpi-scope" id="kpi-scope" aria-live="polite" hidden></p>
       <dl class="kpi-grid" id="kpis">
         <div class="kpi"><dt>Total Hospitals</dt><dd data-kpi="total">—</dd></div>
         <div class="kpi"><dt>States &amp; Territories</dt><dd data-kpi="states">—</dd></div>
