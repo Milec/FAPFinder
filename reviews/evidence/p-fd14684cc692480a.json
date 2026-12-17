@@ -1,0 +1,79 @@
+{
+  "docId": "p-fd14684cc692480a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:12.198Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients who are not eligible for financial assistance will be provided a discount based on the discount provided to the highest-paying payor",
+      "will be eligible for 100% charity care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Saint Thomas Health FINANCIAL ASSISTANCE POLICY July 1, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patients who are not eligible for financial assistance will be provided a discount based on the discount provided to the highest-paying payor for that Organization."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% charity care"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients between 251% FPL and 300% FPL will receive 86% assistance Patients between 301% FPL and 350% FPL will receive 81% assistance Patients between 351% FPL and 400% FPL will receive 79% assistance"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "on that portion of the charges for services for which the Patient is responsible following payment by an insurer, if any"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "a Patient with income greater than 400% of the FPL may be eligible for financial assistance under a \"Means Test\" for some discount of Patient's charges"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "may include the use of presumptive scoring for a Patient with a sufficient unpaid balance within the first 240 days after the Patient's first discharge bill to determine eligibility for 100% charity care"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For a Patient that participates in certain insurance plans that deem the Organization to be \"out-of-network,\" the Organization may reduce or deny the financial assistance that would otherwise be available to Patient"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "A Patient with such assets that exceed that exceed 250% of such Patient's FPL amount may not be eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all emergency and other medically necessary care provided by the Organization, including employed physician services and behavioral health."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Uninsured and insured Patients who are not eligible for financial assistance may receive a prompt pay discount."
+      ],
+      "page": 5
+    }
+  }
+}

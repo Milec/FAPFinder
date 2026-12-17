@@ -1,0 +1,64 @@
+{
+  "file_name": "p-fd14684cc692480a.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "discount of highest-paying payor"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 86%–79% assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, medical debt >= household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ascension Saint Thomas (Tennessee) Financial Assistance Policy dated July 1, 2025, limited to residents of 13 Middle Tennessee counties. Free care at or below 250% FPL; sliding scale 251–400% FPL (86%/81%/79% assistance); means test above 400% when total medical debt is at least household income. Applies after insurer payment, with an asset test. Uninsured patients not eligible for FA get a payor-based discount, listed as 'other assistance' not subject to 501(r); counted as in-policy but borderline. Red flag Yes: assistance may be reduced or denied for out-of-network plans or refusal to assign insurance proceeds."
+}

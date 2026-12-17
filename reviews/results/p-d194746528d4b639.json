@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d194746528d4b639.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2016",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "case-by-case, catastrophic illness or injury"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income"
+    }
+  },
+  "summary": "Rochester Regional Health (Rochester General) Financial Assistance Program for NYS residents. Uninsured patients get a 100% discount at or below 400% FPG; insured/underinsured get 100% to 200% FPG, 90% to 300%, then 80% to 400% off patient liability. Assets are not considered. Covers employed physicians; payment plans capped at 5% of gross monthly income; presumptive eligibility via analytics. Hard calls: effective date given as 2016 (last revised 7/14/2026); policy text implies uninsured partial discounts at 201–400% FPG but the table shows 100%, so no uninsured sliding scale; non-NYS residents are only case-by-case (not clearly international)."
+}

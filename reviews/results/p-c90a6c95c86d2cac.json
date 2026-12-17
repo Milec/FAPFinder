@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c90a6c95c86d2cac.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "May 2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "300.5–400% FPG: sliding scale"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "case-by-case, no income ceiling stated"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "MultiCare Health System (Washington) Financial Assistance policy for hospital-based services, effective 05/2026. 100% assistance at or below 300% FPL, sliding scale from 300.5% to 400% FPL (rates in Appendix A, not in the text). Covers balances after third-party coverage, including deductibles and coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances apply. Hard calls: catastrophic discount has no stated income ceiling, so Yes; physician list names both accepting and non-accepting providers, so No; international patients only considered case by case for non-medically necessary care."
+}

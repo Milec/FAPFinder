@@ -1,0 +1,30 @@
+{
+  "docId": "h-ecf85df086da85df",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:10.726Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "uninsured Minnesota and Wisconsin residents will be eligible for the uninsured discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "uninsured Minnesota and Wisconsin residents will be eligible for the uninsured discount"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This discount is based on the Attorney General Collection Standards agreement and is not a charity care program."
+      ]
+    }
+  }
+}

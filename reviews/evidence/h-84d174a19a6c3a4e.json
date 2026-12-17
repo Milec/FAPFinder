@@ -1,0 +1,29 @@
+{
+  "docId": "h-84d174a19a6c3a4e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:10.665Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The pricing information on this site reflects the typical price for uninsured or self-pay patients for hospital services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "All prices posted on this site already reflect the hospital’s uninsured discount. The prices do not reflect additional financial assistance discounts which patients may be eligible for."
+      ]
+    }
+  }
+}

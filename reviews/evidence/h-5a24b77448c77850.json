@@ -1,0 +1,35 @@
+{
+  "docId": "h-5a24b77448c77850",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:12.198Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance and counselors are available to our patients who are uninsured or underinsured, and have difficulty paying for care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding discount fee scale is available and is based on family income and number of family dependents."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance and counselors are available to our patients who are uninsured or underinsured, and have difficulty paying for care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance and counselors are available to our patients who are uninsured or underinsured, and have difficulty paying for care."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
