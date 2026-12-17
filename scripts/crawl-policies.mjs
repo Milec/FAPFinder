@@ -865,8 +865,10 @@ export function isSubstantivePolicyHtml(htmlText, kind) {
 // assistance", "eligible for 100% adjustment", "Account Balance Adjusted 100%", "liability will be $0".
 const CHARITY_IN_FAP_RE = new RegExp(
   [
-    String.raw`\bcharity(?:\s+care)?\b`,
-    String.raw`\bfree\s+(?:health\s*care|healthcare|medical\s+care|care|of\s+charge)\b`,
+    // Not a bare "charity" (URLs, "501(r) charity requirements") nor "free of charge" (copies of the policy are free).
+    String.raw`\bcharity\s+(?:care|discount|assistance|adjustment|write[\s-]*off|program)\b`,
+    String.raw`\b(?:eligible|qualif(?:y|ies|ied))\s+for\s+charity\b`,
+    String.raw`\bfree\s+(?:health\s*care|healthcare|medical\s+care|care)\b`,
     String.raw`\b100\s*(?:%|percent)\s+(?:of\s+(?:the\s+)?(?:charges|balance)\s+)?(?:discount|assistance|financial\s+assistance|write[\s-]*off|adjustment|reduction|charity|free|coverage)`,
     String.raw`\b(?:adjusted|discounted|reduced|written\s+off)\s+(?:by\s+)?100\s*(?:%|percent)`,
     String.raw`\b(?:liability|balance|responsibility)\s+(?:will\s+be|is|of)\s+\$\s?0(?:\.00)?\b`,
@@ -891,6 +893,14 @@ export function combinedFlagsForPdf(pdfBuf, extraText = '') {
     full = extractPdfPages(pdfBuf, { maxPages: 60 }).pages.join('\n');
   } catch {}
   return checkCombinedInFap(`${full}\n${extractPdfTextSample(pdfBuf)}\n${extraText}`);
+}
+
+/** Flags for a resolved FAP entry: the whole stored PDF when there is one, else the page/hub text. */
+export function fapEntryCombinedFlags(entry, text, rootDir = ROOT) {
+  if (!entry || entry.status === 'not_found') return { charity: false, discount: false };
+  const pdfPath = entry.localPath ? join(rootDir, entry.localPath) : null;
+  if (pdfPath && existsSync(pdfPath)) return combinedFlagsForPdf(readFileSync(pdfPath), text);
+  return checkCombinedInFap(text);
 }
 
 /* ---------- Entry Construction & Archiving ---------- */
@@ -1738,7 +1748,7 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
   const fapOut = await resolveKind('fap', 'fap', prev?.fap);
   const fapUrl = fapOut.entry.sourceUrl;
   const combinedText = `${fapOut.policyText} ${billingHubHtmlText}`;
-  const combinedFlags = fapOut.entry.status !== 'not_found' ? checkCombinedInFap(combinedText) : { charity: false, discount: false };
+  const combinedFlags = fapEntryCombinedFlags(fapOut.entry, combinedText, rootDir);
 
   let charityOut =
     prev?.charityCare && prev.charityCare.status !== 'not_found'

@@ -25,6 +25,7 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/crawl-waf-headed.mjs` | Slow, visible-browser (persistent profile) retry of WAF-blocked hospitals; never solves challenges, optionally pauses for a person (`--wait-for-human`). Needs a display + Playwright |
 | `scripts/ingest-collected.mjs` | Serially ingests PDFs saved by parallel `crawl-waf-headed.mjs --collect-dir` runs |
 | `scripts/refresh-policies.mjs` | Re-checks already-located policies at their stored URL (no discovery): one conditional GET per unique URL, new versions gate-checked and the old one archived; `--browser --only <report>` retries just the WAF-blocked URLs in the headed browser |
+| `scripts/backfill-combined.mjs` | Re-reads every stored FAP and marks charity care / uninsured discount `combined_in_fap` where the full document covers them (upgrades `not_found` only) |
 | `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
 | `tests/` | `node:test` suite and tiny fixture shards |
 

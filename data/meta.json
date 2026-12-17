@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:21:34.706Z",
+  "generatedAt": "2026-12-17T02:34:07.661Z",
   "total": 4504,
   "statesCovered": 56,
   "withWebsite": 4476,
@@ -17,8 +17,8 @@
   "policyCoverage": {
     "checked": 4491,
     "withFap": 3307,
-    "withCharityCare": 2140,
-    "withUninsuredDiscount": 2795,
+    "withCharityCare": 2467,
+    "withUninsuredDiscount": 2946,
     "missingAll": 1131,
     "linkErrors": 111,
     "byFetchStrategy": {

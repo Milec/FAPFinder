@@ -78,3 +78,37 @@ describe('crawl-policies re-crawl', () => {
     }
   });
 });
+
+describe('charity care / uninsured discount inside the FAP', () => {
+  test('checkCombinedInFap recognises real free-care wording and ignores look-alikes', async () => {
+    const { checkCombinedInFap } = await import('../scripts/crawl-policies.mjs');
+    for (const t of [
+      'households at or below 200% FPG are eligible for 100% financial assistance',
+      'Tidelands Health provides free healthcare to patients at or below 300% of FPL',
+      'they could be eligible for 100% adjustment for medically necessary care',
+      'Account Balance Adjusted 100% for household income at 100% of FPG',
+      'a patient is presumed eligible for charity when adequate information is provided',
+      'the patient liability will be $0.',
+    ]) assert.equal(checkCombinedInFap(t).charity, true, t);
+    for (const t of [
+      'Copies of this policy are available free of charge at registration.',
+      'See https://example.org/patients/charity/ for the 501(r) charity requirements.',
+    ]) assert.equal(checkCombinedInFap(t).charity, false, t);
+    assert.equal(checkCombinedInFap('a sliding scale applies to uninsured patients').discount, true);
+  });
+
+  test('backfillCombined upgrades not_found only, never downgrades or touches own documents', async () => {
+    const { backfillCombined } = await import('../scripts/backfill-combined.mjs');
+    const a = rec('cms-1');
+    a.policies.charityCare = { ...none(), status: 'not_found' };
+    a.policies.uninsuredDiscount = { ...entry({ sourceUrl: 'https://sys.org/ud.pdf' }) };
+    const b = rec('cms-2');
+    b.policies.charityCare = { ...none(), status: 'not_found' };
+    b.policies.uninsuredDiscount = { ...none(), status: 'not_found' };
+    const counts = backfillCombined([a, b], { flagsFor: () => ({ charity: true, discount: false }) });
+    assert.deepEqual(counts, { charity: 2, discount: 0 });
+    assert.equal(a.policies.charityCare.status, 'combined_in_fap');
+    assert.equal(a.policies.uninsuredDiscount.status, 'found');
+    assert.equal(b.policies.uninsuredDiscount.status, 'not_found');
+  });
+});

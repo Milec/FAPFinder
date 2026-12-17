@@ -562,7 +562,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -574,7 +574,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -2997,7 +2997,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -3721,7 +3721,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -3733,7 +3733,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -3780,7 +3780,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -3839,7 +3839,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -3851,7 +3851,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4429,7 +4429,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4488,7 +4488,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4500,7 +4500,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4547,7 +4547,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4559,7 +4559,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -4783,7 +4783,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -5739,7 +5739,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -8807,7 +8807,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -9090,7 +9090,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -9102,7 +9102,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -9208,7 +9208,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -9928,7 +9928,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -11804,7 +11804,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -12984,14 +12984,14 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -13468,7 +13468,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -19313,7 +19313,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -23207,7 +23207,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -23219,7 +23219,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -25890,7 +25890,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -26008,7 +26008,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -26173,7 +26173,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -26244,7 +26244,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -27719,7 +27719,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -29477,7 +29477,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -29949,14 +29949,14 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -30008,7 +30008,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -30126,7 +30126,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -30480,7 +30480,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -31955,7 +31955,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -32557,7 +32557,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -33147,7 +33147,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -33371,7 +33371,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -33560,7 +33560,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -33607,7 +33607,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -33725,7 +33725,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -34374,7 +34374,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -34610,7 +34610,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -34622,7 +34622,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -34728,7 +34728,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -35625,7 +35625,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -35731,7 +35731,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36097,7 +36097,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36144,7 +36144,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36616,7 +36616,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36628,7 +36628,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36970,7 +36970,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -36982,7 +36982,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -37855,14 +37855,14 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
@@ -39861,7 +39861,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -41867,7 +41867,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -43649,7 +43649,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -44357,7 +44357,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -45242,7 +45242,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -47370,7 +47370,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -47901,7 +47901,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -47913,7 +47913,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -48078,7 +48078,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -48090,7 +48090,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -50320,7 +50320,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -50332,7 +50332,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -50379,7 +50379,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -52031,7 +52031,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -52149,7 +52149,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -52208,7 +52208,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -55748,7 +55748,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -58875,7 +58875,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -60055,7 +60055,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -65365,7 +65365,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -65377,7 +65377,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -65660,7 +65660,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -68669,7 +68669,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -72858,7 +72858,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -76339,7 +76339,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -76351,7 +76351,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -76705,7 +76705,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -77578,7 +77578,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -77590,7 +77590,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -78109,7 +78109,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -78121,7 +78121,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -78168,7 +78168,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -78180,7 +78180,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -78345,7 +78345,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -79289,7 +79289,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -79938,7 +79938,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -79950,7 +79950,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -80186,7 +80186,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -80646,19 +80646,19 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
         "dateSource": "none",
         "sha256": null,
         "etag": null,
-        "httpStatus": 200,
+        "httpStatus": null,
         "consecutiveFailures": 0,
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -80823,7 +80823,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -80835,7 +80835,7 @@
         "archive": []
       },
       "uninsuredDiscount": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -81413,7 +81413,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,
@@ -82357,7 +82357,7 @@
         "archive": []
       },
       "charityCare": {
-        "status": "not_found",
+        "status": "combined_in_fap",
         "sourceUrl": null,
         "localPath": null,
         "lastUpdated": null,

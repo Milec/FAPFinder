@@ -8,7 +8,7 @@ import { isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
 import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import {
   atomicWriteShard,
-  checkCombinedInFap,
+  fapEntryCombinedFlags,
   classifyPolicyCandidate,
   isAssistancePage,
   detectWafBlock,
@@ -541,7 +541,7 @@ async function discoverWithPlaywright(record, { context, rootDir, timeoutMs }) {
     const fapOut = await resolveKind('fap', 'fap', prev?.fap);
     const fapUrl = fapOut.entry.sourceUrl;
     const combinedText = `${fapOut.policyText} ${billingHubText}`;
-    const combinedFlags = fapOut.entry.status !== 'not_found' ? checkCombinedInFap(combinedText) : { charity: false, discount: false };
+    const combinedFlags = fapEntryCombinedFlags(fapOut.entry, combinedText, rootDir);
 
     let charityOut =
       prev?.charityCare && prev.charityCare.status !== 'not_found'
