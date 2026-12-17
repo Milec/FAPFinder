@@ -1,0 +1,24 @@
+{
+  "docId": "h-d4386e830a78bf90",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:07.676Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "DISCOUNTING POLICY FOR UNINSURED:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

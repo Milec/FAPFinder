@@ -1,0 +1,68 @@
+{
+  "docId": "p-d6e631e0f58bb0d4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:42.470Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BayCare Health System hospitals will provide financial assistance for patients who are determined unable to pay for services due to financial hardship."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Issued: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Hardship charity, under guidelines established by BayCare, extends beyond AHCA charity limits and includes patients with gross family income up to 250 percent of the federal poverty level. Patients who have submitted a financial assistance application with complete information and who have qualified for financial assistance will receive a 100 percent discount."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For insured patients (non-Medicare): If available liquid assets exceed five times the patient responsibility amount, the patient may not be eligible for BayCare financial assistance."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Gross family income for the 12 months preceding the determination doesn't exceed 200 percent of the current federal poverty guidelines, and/or the unpaid portion of the hospital bill due from the patient exceeds 25 percent of the annual family income",
+        "The total gross family income can't exceed four times the federal poverty level for a family of four, regardless of the charges due from the patient."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance decisions for uninsured emergency room patients within three months of date of service may be determined based on third party analytics, using a credit inquiry process"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Other AHCA-eligible patients include those who are Medicaid eligible, patients under county assistance programs and those who are Medicare/Medicaid eligible who have exhausted benefits or receiving non-covered services.",
+        "Charges not covered under Medicaid as part of the patient's Medicaid share of cost"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals who are eligible for other third-party coverage but choose not to use their coverage, or patients who seek care outside their provider network or from outside the service area for non- emergency services"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "All Medicare recipients must provide proof of income and assets to be considered for financial assistance. If available liquid assets are over $50,000 for the household, the patient may not be eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Uninsured patients not qualifying for financial assistance will qualify for a 40 percent discount from billed charges and an additional 10 percent discount if paid in full within 30 days of the first statement in accordance with the Uninsured Patient Discount Policy. These 40 percent and 10 percent discounts don't constitute \"financial assistance\" under this policy."
+      ],
+      "page": 4
+    }
+  }
+}

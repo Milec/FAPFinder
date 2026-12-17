@@ -1,0 +1,85 @@
+{
+  "docId": "p-6e38016b2eb07094",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:47.122Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care And Uninsured Patient Discount Policy",
+      "Uninsured patients will be provided an uninsured patient discount for emergency services or medically necessary services performed at its hospital locations."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 1/18/2017"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For hospital facility charges, the uninsured patient discount is based on the average rate of the respective Franciscan hospital facility's average allowed rates for private health care payers, including Medicare."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual Family Income Amount of Write-Off ≤ 200% of FPG 100% 201-250% of FPG 80% 251-300% of FPG 60% 301-350% of FPG 40% 351-400% of FPG 20%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Annual Family Income Amount of Write-Off ≤ 200% of FPG 100% 201-250% of FPG 80% 251-300% of FPG 60% 301-350% of FPG 40% 351-400% of FPG 20%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care will be available to uninsured or underinsured persons who receive emergency services or uninsured/underinsured patients located in the respective Franciscan facility's primary service area"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Uninsured and underinsured patients/guarantors who do not qualify for charity care, but have medical bills that exceed 20% of their annual income (unless they have qualifying assets) may be given a medical financial hardship adjustment"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There are circumstances where a patient may meet criteria for Presumptive Eligibility for financial assistance. These individuals will be eligible for financial assistance without further scrutiny."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured - patients having some level of insurance or third party assistance but still having out-of-pocket expenses that exceed his/her financial abilities."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "a patient/guarantor who is otherwise eligible for charity care may have the amount of charity care reduced or eliminated by the amount of qualified assets (if any) that would not send the family into medical indigence"
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Franciscan charity discount applies to all medically necessary hospital facility charges and physician services from Franciscan employed or contracted physicians."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The uninsured discount is a contractual discount and is not considered a charity care write off, unless the patient also qualifies for charity."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans will not exceed 10% of the patient's / guarantor's family income per year unless the family has qualified assets for which a higher payment plan may be established. The minimum monthly payment amount is $25."
+      ],
+      "page": 7
+    }
+  }
+}

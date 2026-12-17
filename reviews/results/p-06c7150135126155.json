@@ -1,0 +1,64 @@
+{
+  "file_name": "p-06c7150135126155.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-03-26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "300–400% FPG: 80%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "bills >100% of household income: balance reduced to 25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "50%"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Sentara Health Financial Assistance Policy #2247, revised 3/26/2026, for Virginia hospitals, urgent care and medical groups. Uninsured, self-pay and insured patients at or below 300% FPG with under $50,000 in available assets get 100% write-off; uninsured and self-pay patients at 300-400% FPG get 80% off. Above 400% FPG a 50% uninsured discount applies under a separate Uninsured and Self-Pay Discount Policy (treated as outside the FAP, so Combined was not used). Catastrophic tier reduces the balance to 25% of household income when it exceeds 100% of income. Self-pay insureds who choose not to bill insurance remain eligible."
+}

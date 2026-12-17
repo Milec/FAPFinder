@@ -1,0 +1,71 @@
+{
+  "docId": "p-2a8c62f922e49264",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:18.927Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY TITLE: Financial Assistance to Patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: February 20, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is at or below 200% of the Federal Poverty Level (FPL) will be eligible for a 100% discount on the charges for services received."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is above 200% of the FPL and does not exceed 400% of the FPL (or the higher % required by state law, if applicable) will be eligible for a discount on the charges for services received. A Patient eligible for this level of Financial Assistance will not be charged more than the calculated Amounts Generally Billed (AGB)."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts provided that contractual arrangements with the patient's insurer do not prohibit providing such assistance."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A medically indigent patient is an insured patient who applies for Financial Assistance, and due to catastrophic circumstances",
+        "medical expenses for an episode of care exceed 20% of Family Income The amount in excess of 20% of Family Income (or the lower % required by state law, if applicable) will qualify the insured patient's co-pays, co-insurances, and deductibles for Financial Assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Trinity Health will utilize a predictive model to qualify patients for Financial Assistance presumptively."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Ministries may exclude services that are covered by an insurance program at another provider location but are not covered at Trinity Health Ministry hospitals"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the Ministry's acute and physician AGB will be calculated utilizing the look back methodology"
+      ],
+      "page": 6
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The other types of assistance are not need-based and are not part of the Financial Assistance Policy and provided at the discretion of the Ministry."
+      ],
+      "page": 5
+    }
+  }
+}

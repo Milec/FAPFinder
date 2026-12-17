@@ -1,0 +1,74 @@
+{
+  "docId": "p-2aede17aa8d8b543",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:35.229Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SUBJECT: UMMS Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 09/18/19 REVISION DATE(S): 07/01/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free Care - Those with income up to 200% of the income eligibility limits established by the Maryland Department of Health are eligible for free care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Reduced Cost Care - Those between 200% and 300% of the income eligibility limits established by the Maryland Department of Health are eligible for discounts on a sliding scale"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "committed to providing financial assistance to persons who have health care needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay",
+        "Medical Debt Out-of-pocket expenses, including co -payments, coinsurance, and deductibles, incurred at UMMS member organizations for medically necessary treatment."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Those who otherwise do not qualify for financial assistance under the primary guidelines of this policy, but for whom their medical debt incurred at all UMMS member organizations exceeds 25% of the Family Annual Household Income, are eligible for financial hardship assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "UMMS will award free care to pat ients deemed presumptively eligible for financial assistance."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medical Assistance and Medicaid Managed Care patients for services provided in the ER beyond the coverage of these programs",
+        "Non-Eligible Medical Assistance services for Medical Assistance eligible patients"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If they have insurance coverage (e.g., HMO, PPO, or Workers Compensation, Medicaid, or other insurance programs), that denies access to UMMS due to insurance plan restrictions/limits."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "UMMS may consider household monetary assets in determining eligibility for free and reduced-cost care under the financial assistance policy in addition to income -based criteria."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial assistance for professional charges awarded under this policy applies to the UM Physician N etwork (UMPN)."
+      ],
+      "page": 7
+    }
+  }
+}

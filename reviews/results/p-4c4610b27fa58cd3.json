@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4c4610b27fa58cd3.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "25% (40% Wentworth-Douglass)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150.1–300% FPG: 85%–70%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG: bills >30% of income (>40% above 600% FPG)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100% (HSN Full); 70% (HSN Partial) for Physician Orgs"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "<201% FPG"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mass General Brigham FY2026 Financial Assistance and Uninsured Patient Discount Policy, effective 1/1/2026. Acute hospitals: 100% at 0-150% FPG, 85% at 150.1-250%, 70% at 251-300%; above 300% FPG only if medical bills exceed 30% (40% above 600% FPG) of income. All uninsured patients also get a flat 25% discount (40% at Wentworth-Douglass) regardless of income. Presumptive via Health Safety Net. Red flag: patients who knowingly go out of network are typically not eligible. Medicare bad debt path for <201% FPG with asset declaration. Non-residents of MA/NH only for emergencies."
+}

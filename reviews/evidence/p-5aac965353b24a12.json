@@ -1,0 +1,76 @@
+{
+  "docId": "p-5aac965353b24a12",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:07:10.009Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY TITLE: Financial Assistance Policy and Procedures"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 02/2004"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For Emergency Medical Care or other Medically Necessary Services, all Uninsured patients, regardless of their means, will automatically receive a reduction from total charges to Northwell's payment rate from its highest volume commercial payor"
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose Family Income is at or below 200% of the FPG are eligible to receive Emergency Medical Care or Medically Necessary Services at no charge"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income as % of FPG Uninsured Patient Responsibility (% of AGB) Underinsured Patient Responsibility (% of Patient's Cost Sharing) 200% or less $0 $0 201% to 250% 5% 5% 251% to 300% 10% 10% 301% to 350% 15% 15% 351% to 400% 20% 20% 401% to 500% 100% 100%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Cost Sharing: The total amount owed by an Underinsured patient following the application of such patient's insurance coverage, including, but not limited to, deductibles, copayments, coinsurance, and balance after insurance."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured: The patient is not Uninsured and has paid out-of-pocket medical costs for Emergency Medical Care or other Medically Necessary Services in the past 12 months in an amount in excess of 10% of the individual's annual gross income."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Northwell Health may utilize soft credit inquiries that have no impact on the patient's credit status or ability to obtain future credit to determine eligibility for Financial Assistance on a presumptive basis."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Northwell provides services at a reduced cost to patients who are determined to be eligible based on financial need, whether or not they have insurance"
+      ],
+      "page": 11
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Policy is in effect for all Northwell Health tax-exempt hospital facilities exempt under 501(c)(3) of the Internal Revenue Code and for services provided by Northwell Health-employed"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Eligibility for Financial Assistance for non-residents of New York State for Emergency Medical Care or other Medically Necessary Services will be determined on a case -by-case basis and requires senior leadership approval."
+      ],
+      "page": 5
+    }
+  }
+}

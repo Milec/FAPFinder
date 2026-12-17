@@ -1,0 +1,64 @@
+{
+  "file_name": "p-db61ff74cd6247dd.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-05-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": ">250% FPG: up to 90%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of household income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Avera Health System Financial Assistance and Billing Practices Policy, effective 5/20/2025. Uninsured and under-insured patients up to 250% FPG get 100% charity care; above 250% FPG a sliding scale up to 90% applies, with discretionary non-charity discounts above 400% FPG. Under-insured means out-of-pocket costs of 10% or more of household income. Red flag: patients 'Uninsured by Choice' are denied charity. Asset test uses liquid assets 'unnecessary for the patient's essential daily living expenses' (counted as the 413.89-style test, borderline). Self-pay reduction is in a separate Avera Discount Policy."
+}

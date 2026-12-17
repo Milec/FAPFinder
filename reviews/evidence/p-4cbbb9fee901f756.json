@@ -1,0 +1,67 @@
+{
+  "docId": "p-4cbbb9fee901f756",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:58.365Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Aspirus is committed to providing financial assistance (charity care) to persons who have healthcare needs and are uninsured, underinsured, ineligible for a governmental program, or otherwise unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal Poverty Adjustment Percent 0%-200% = 100% 200%-300% = 75%"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal Poverty Adjustment Percent 0%-200% = 100% 200%-300% = 75%"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for all medically necessary outstanding balances those individuals who are uninsured, underinsured, ineligible for any government health care benefit program, and who are unable to pay for their care"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients are eligible for a catastrophic discount when the patient responsibility portion of Aspirus medical bills exceeds 25% of income (calculated without regard for Excess Assets)."
+      ],
+      "page": 11
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility is determined by a Financial Counselor's independent review and use of third-party information to verify the patient's income, assets, and expenses in accordance with Aspirus policy.",
+        "These accounts are approved for 100% discount."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Aspirus Financial Aid is limited to insurance plans that are in-network or contracted with Aspirus or for those with no insurance. Insurance plans that are out of network or are limited benefit plans are excluded from receiving Aspirus Financial Aid."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Total net assets cannot exceed 800% of federal poverty guidelines. This includes all assets including those under 2 above."
+      ],
+      "page": 9
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "ADDENDUM 5: Non-Aspirus Provider Group(s) Participating in Policy"
+      ],
+      "page": 15
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "docId": "p-db61ff74cd6247dd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:01:59.665Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy is specifically targeted at low-income, uninsured and under-insured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 5/20/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income does not exceed 250% of the current Federal Poverty Guidelines may be granted 100% forgiveness of their charges"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income is greater than 250% of the Federal Poverty Guidelines may be granted up to 90% forgiveness of their charges for emergent or medically necessary care based on a sliding scale."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income does not exceed 250% of the current Federal Poverty Guidelines may be granted 100% forgiveness of their charges"
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Patients/guarantors who are insured all year are determined under-insured if their out-of-pocket costs, excluding premiums, over the prior 12 months are equal to 10 percent (10%) or more of household income."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient determined to have presumptive financial assistance will be provided 100% financial assistance",
+        "Food stamp eligibility"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "then the patient/guarantor will be denied charity as they are UC"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Avera may evaluate and require documented proof of any assets that are categorized as liquid assets and unnecessary for the patient's essential daily living expenses."
+      ],
+      "page": 6
+    }
+  }
+}

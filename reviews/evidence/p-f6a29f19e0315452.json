@@ -1,0 +1,62 @@
+{
+  "docId": "p-f6a29f19e0315452",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:06:43.733Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NORTH MISSISSIPPI HEALTH SERVICES, INC. CHARITY CARE FINANCIAL ASSISTANCE POLICY AND APPLICATION GUIDELINES"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 10/01/2024 08/01/2025 02/01/2026 05/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose gross family income is at or below 200% (between 0% and 200%) of the FPL are eligible to receive free (charity)."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family gross income is equal to or greater than 200% of the FPL may be eligible to receive discounted rates on a case-by-case basis based on their specific circumstances",
+        "However, the discounted balance shall not be greater than the Hospitals' AGB."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients may apply for financial assistance when the balance is such that",
+        "The Hospitals shall determine whether or not patients are eligible to receive charity or financial assistance for deductibles, coinsurance, or copayment responsibilities."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "such as catastrophic illness or medical indigence, insurance deductible at a high percentage of income, at the discretion of the Hospitals."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined in the basis of individual life circumstances and may include such information as: state funded prescription programs; homeless or received care from a homeless clinic(s)"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The NMHS FAP does not cover charges for patients or treatments with the following conditions: a. i. The patient has any third-party insurance coverage. A discretionary exception may be made for insured patients is the provision for the medically under-insured."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "consider the patient's available assets and all other financial resources available to the patient."
+      ],
+      "page": 6
+    }
+  }
+}
