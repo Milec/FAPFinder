@@ -9,6 +9,7 @@ import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import {
   atomicWriteShard,
   fapEntryCombinedFlags,
+  keepBetterPolicies,
   classifyPolicyCandidate,
   isAssistancePage,
   detectWafBlock,
@@ -679,8 +680,9 @@ async function main() {
     }
   };
 
-  const applyResult = (t, policies, outcome) => {
+  const applyResult = (t, discovered, outcome) => {
     const rec = t.record;
+    const policies = keepBetterPolicies(rec.policies, discovered);
     const prevFap = rec.policies?.fap?.status ?? 'not_found';
     const prevCharity = rec.policies?.charityCare?.status ?? 'not_found';
     const prevDiscount = rec.policies?.uninsuredDiscount?.status ?? 'not_found';

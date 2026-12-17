@@ -127,3 +127,14 @@ test('refresh: a changed FAP that now covers free care upgrades charityCare not_
   applyVerdict({ job, verdict: { outcome: 'changed', httpStatus: 200, etag: null, sha256: sha256Buffer(buf) }, res: { buf, url: 'https://sys.org/fap.pdf' }, shardRecords: shards, rootDir: mkdtempSync(join(tmpdir(), 'fap-refresh-')), nowIso: '2026-12-17T00:00:00.000Z' });
   assert.equal(shards.west[0].policies.charityCare.status, 'combined_in_fap');
 });
+
+test('keepBetterPolicies: a re-crawl never downgrades the stored FAP', async () => {
+  const { keepBetterPolicies } = await import('../scripts/crawl-policies.mjs');
+  const prev = rec('cms-4').policies;
+  const worse = { ...prev, checkedAt: '2026-12-18T00:00:00.000Z', fap: { ...none(), status: 'not_found' } };
+  const kept = keepBetterPolicies(prev, worse);
+  assert.equal(kept.fap.status, 'found');
+  assert.equal(kept.checkedAt, '2026-12-18T00:00:00.000Z');
+  const better = { ...prev, fap: entry({ sha256: 'b'.repeat(64) }) };
+  assert.equal(keepBetterPolicies({ ...prev, fap: { ...none(), status: 'html_only' } }, better), better);
+});

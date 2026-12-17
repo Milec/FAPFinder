@@ -903,6 +903,20 @@ export function fapEntryCombinedFlags(entry, text, rootDir = ROOT) {
   return checkCombinedInFap(text);
 }
 
+/* ---------- Re-crawl safety ---------- */
+
+const FAP_RANK = { not_found: 0, html_only: 1, pls_only: 1, found: 2 };
+
+/**
+ * A re-crawl must never make a record worse: if the new FAP result ranks below the stored one
+ * (found > html_only/pls_only > not_found), keep the stored policies and only refresh checkedAt.
+ */
+export function keepBetterPolicies(prev, next) {
+  if (!prev?.fap || !next?.fap) return next;
+  if ((FAP_RANK[next.fap.status] ?? 0) >= (FAP_RANK[prev.fap.status] ?? 0)) return next;
+  return { ...prev, checkedAt: next.checkedAt ?? prev.checkedAt };
+}
+
 /* ---------- Entry Construction & Archiving ---------- */
 
 export function emptyEntry(overrides = {}) {
@@ -1865,6 +1879,7 @@ function parseArgs(argv) {
     else if (flag === '--checkpoint') opts.checkpoint = Math.max(1, Number(val()) || 25);
     else if (flag === '--recheck-not-found') opts.recheckNotFound = true;
     else if (flag === '--only-429') opts.only429 = true;
+    else if (flag === '--non-waf') opts.nonWaf = true;
     else if (flag === '--host-delay') opts.hostDelayMs = Math.max(0, Number(val()) || 0);
     else if (flag === '--stats-out') opts.statsOut = val();
     else if (flag === '--ids') opts.ids = new Set(String(val() || '').split(',').map((x) => x.trim()).filter(Boolean));
@@ -1877,7 +1892,7 @@ function parseArgs(argv) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help || !['east', 'central', 'west'].includes(opts.shard)) {
-    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--host-delay ms] [--stats-out path] [--ids id1,id2 (re-crawl these records whatever their status)]');
+    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--non-waf] [--host-delay ms] [--stats-out path] [--ids id1,id2 (re-crawl these records whatever their status)]');
     process.exit(opts.help ? 0 : 2);
   }
   if (opts.only429) {
@@ -1898,6 +1913,16 @@ async function main() {
     if (!r.website || isFederalMilitaryOrIhs(r)) continue;
     if (opts.ids) {
       if (opts.ids.has(r.id)) candidates.push({ idx: i, prio: targetPriority(r) });
+      continue;
+    }
+    if (opts.nonWaf) {
+      // Recheck every hospital without a WAF block whose FAP is not yet a stored PDF. JS-rendered
+      // not_found sites go to crawl-playwright.mjs; stored PDFs are re-checked by refresh-policies.mjs.
+      const p = r.policies;
+      const st = p?.fap?.status ?? 'not_found';
+      if (p?.fetchStrategy === 'waf_manual' || p?.accessNotes === 'parked_domain' || st === 'found') continue;
+      if (p?.fetchStrategy === 'playwright' && st === 'not_found') continue;
+      candidates.push({ idx: i, prio: targetPriority(r) });
       continue;
     }
     if (opts.only429) {
@@ -1926,6 +1951,7 @@ async function main() {
     targeted: targetIndices.length,
     processed: 0,
     byMethod: {
+      kept_previous: 0,
       system_propagation: 0,
       http_discovery: 0,
       waf_blocked: 0,
@@ -1977,11 +2003,13 @@ async function main() {
       const prevCharity = rec.policies?.charityCare?.status ?? 'not_found';
       const prevDiscount = rec.policies?.uninsuredDiscount?.status ?? 'not_found';
       try {
-        const { policies, resolutionMethod } = await discoverForHospital(rec, {
+        const discovered = await discoverForHospital(rec, {
           rootDir: ROOT,
           timeoutMs: opts.timeoutMs,
           systemMap,
         });
+        const policies = keepBetterPolicies(rec.policies, discovered.policies);
+        const resolutionMethod = policies === discovered.policies ? discovered.resolutionMethod : 'kept_previous';
         const candidateRec = { ...rec, policies };
         const errs = validateRecord(candidateRec);
         if (errs.length) {
