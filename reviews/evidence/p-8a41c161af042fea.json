@@ -1,0 +1,58 @@
+{
+  "docId": "p-8a41c161af042fea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:26.443Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Osceola Regional Health Center Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 1/28/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the individual will qualify for 100% financial assistance. The individual's remaining liability will be $0."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If an individual's total income is greater than 100% of FPG but less than 200% of FPG"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The financial assistance discount will apply to the individual responsibility aher any insurance payments."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless or received care from a homeless clinic;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The financial assistance discount will apply to the individual responsibility aher any insurance payments."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Any provider that is not listed here is eligible for financial assistance under this policy."
+      ],
+      "page": 7
+    }
+  }
+}

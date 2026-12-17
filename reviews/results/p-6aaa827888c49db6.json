@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6aaa827888c49db6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "September 2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "case-by-case, extreme financial difficulty"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mayo Clinic (Minnesota) FAP. 100% adjustment of self-pay balance at or below 200% FPG and 50% up to 400% FPG, on income and assets, for uninsured and underinsured patients. Date is only the form revision code 'rev0924', read as September 2024 (no explicit date). Red flag: insured patients are ineligible if Mayo is out-of-network, and assistance may be denied to those who decline coverage. Presumptive eligibility via Medicaid enrollment. Non-residents eligible only via discretionary humanitarian/special-circumstance exceptions. Asset test is generic (No)."
+}

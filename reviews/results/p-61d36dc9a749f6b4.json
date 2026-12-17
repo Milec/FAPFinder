@@ -1,0 +1,64 @@
+{
+  "file_name": "p-61d36dc9a749f6b4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-06-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–20% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">200% FPG, liability generally capped at 25% of gross family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "SSM Health system FAP (original effective 10/31/2012; most recent revision 6/10/2025 used as date). Sliding scale for uninsured and underinsured: 100% at 0-200% FPG, 80% to 20% (of amount over $2,000 above 300%) up to 400% FPG, plus a case-by-case medical indigence path (liability ~25% of family income). Presumptive eligibility via PARO score. Non-emergent out-of-network care is excluded (red flag). International patients excluded except emergencies. Asset test is generic, not 413.89 (No). 'Uninsured discount' is mentioned but never specified (No). Provider list claimed as covered (borderline)."
+}

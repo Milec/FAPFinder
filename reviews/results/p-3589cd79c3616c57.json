@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3589cd79c3616c57.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 87% (NorCal), 85% (SoCal), not above AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "first $100,000 of assets disregarded, 50% above"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly income minus living costs, no interest"
+    }
+  },
+  "summary": "Providence California FAP (implementation date 1/1/2026). 100% write-off at or below 300% FPG; 85% (SoCal) or 87% (NorCal) discount at 301-400% FPG, capped at AGB; most generous (NorCal) reported. Open to uninsured and insured patients. Catastrophic path (expenses over 20% of income, income up to 400% FPG) is within the 400% ceiling, so catastrophic_tier is No (borderline). Medicaid non-covered/denied days are written off. Asset info is collected for Medicare patients per CMS and Medicare bad-debt deductibles are excluded from FA reporting. Payment plan capped at 10% of income. A Providence bad debt policy is appended."
+}

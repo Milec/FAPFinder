@@ -1,0 +1,58 @@
+{
+  "docId": "p-ebf261b8c5cf6cc3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:37.473Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance - North Carolina Hospitals (Provider-based clinics)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised/Reviewed Effective Date: Jan26+"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients meeting the requirements above and any uninsured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a 100% adjustment to any charges for services covered under this Policy."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients meeting the requirements above and any insured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a discount on the applicable patient responsibility"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be extended based on certain non-income-based criteria as follows: homelessness; mental incapacitation with no one to act on the patient's behalf; enrollment in Medicaid"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients meeting the requirements above and any insured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a discount on the applicable patient responsibility"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Each NH facility maintains a list of providers that deliver emergency or other medically necessary care in the NH facility, which identifies which providers are covered under this Policy"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a payment plan is available, with no interest charged, with a term of no more than thirty-six (36) months and payments no greater than five percent (5%) of monthly household income"
+      ],
+      "page": 2
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-6aaa827888c49db6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:16.386Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy Mayo Clinic and Affiliated Hospitals and Clinics in Minnesota"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "MC5815-03rev0924 Financial Assistance Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% adjustment of the self-pay balance for applicants with household income and assets of equal to or less than 200% of the federal poverty guidelines"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "50% adjustment of the self-pay balance for applicants with household income and assets of up to 400% of the federal poverty guidelines"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy serves to establish and ensure a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Circumstances: Mayo Clinic retains the right to offer financial assistance on a case-by-case basis when the patient has experienced extreme financial difficulties"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient does not need to complete an application for financial assistance and will automatically be deemed eligible for 100% adjustment of the self-pay balance, if any"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients are not eligible for financial assistance if the applicable health insurance lists Mayo Clinic as out-of-network",
+        "Mayo Clinic reserves the right to deny financial assistance to individuals who decline insurance coverage even though eligible"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Mayo Clinic employed medical providers rendering care at Mayo Clinic in Minnesota are covered under this policy."
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "those who reside in another country and require specialized medical care that is not accessible in their country, and Mayo Clinic agrees in advance to the financial assistance"
+      ],
+      "page": 3
+    }
+  }
+}
