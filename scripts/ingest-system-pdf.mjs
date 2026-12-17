@@ -11,7 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import {
   atomicWriteShard,
-  checkCombinedInFap,
+  combinedFlagsForPdf,
   emptyEntry,
   extractPdfTextSample,
   extractPolicyDate,
@@ -97,7 +97,7 @@ export function ingestSystemPdf({
   const { lastUpdated, dateSource } = extractPolicyDate({ text: pdfText, url: sourceUrl, pdfBuf });
   const sha256 = sha256Buffer(pdfBuf);
   const localPath = `policies/sha256/${sha256}.pdf`;
-  const combinedFlags = typeInfo.key === 'fap' ? checkCombinedInFap(pdfText) : { charity: false, discount: false };
+  const combinedFlags = typeInfo.key === 'fap' ? combinedFlagsForPdf(pdfBuf) : { charity: false, discount: false };
   const stateFilter = state ? String(state).trim().toUpperCase() : null;
   const idFilter = ids && ids.length ? new Set(ids) : null;
 

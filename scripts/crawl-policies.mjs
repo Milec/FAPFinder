@@ -861,12 +861,36 @@ export function isSubstantivePolicyHtml(htmlText, kind) {
   return false;
 }
 
+// Free care is phrased many ways in real FAPs: "charity care", "free healthcare", "qualify for 100% financial
+// assistance", "eligible for 100% adjustment", "Account Balance Adjusted 100%", "liability will be $0".
+const CHARITY_IN_FAP_RE = new RegExp(
+  [
+    String.raw`\bcharity(?:\s+care)?\b`,
+    String.raw`\bfree\s+(?:health\s*care|healthcare|medical\s+care|care|of\s+charge)\b`,
+    String.raw`\b100\s*(?:%|percent)\s+(?:of\s+(?:the\s+)?(?:charges|balance)\s+)?(?:discount|assistance|financial\s+assistance|write[\s-]*off|adjustment|reduction|charity|free|coverage)`,
+    String.raw`\b(?:adjusted|discounted|reduced|written\s+off)\s+(?:by\s+)?100\s*(?:%|percent)`,
+    String.raw`\b(?:liability|balance|responsibility)\s+(?:will\s+be|is|of)\s+\$\s?0(?:\.00)?\b`,
+    String.raw`\bindigent\s+care\b`,
+    String.raw`\bmedically\s+indigent\b`,
+  ].join('|'),
+  'i',
+);
+const DISCOUNT_IN_FAP_RE =
+  /\b(uninsured|self[\s-]*pay|amounts?\s+generally\s+billed|agb|sliding[\s-]*scale(?:\s+discount)?|partial\s+discount)\b/i;
+
 export function checkCombinedInFap(fapText) {
-  const lower = (fapText || '').toLowerCase();
-  if (!lower) return { charity: false, discount: false };
-  const charity = /\b(charity\s+care|free\s+care|100%\s+(?:discount|assistance|write[\s-]*off)|indigent\s+care|medically\s+indigent)\b/i.test(lower);
-  const discount = /\b(uninsured|self[\s-]*pay|amounts?\s+generally\s+billed|\bagb\b|sliding[\s-]*scale\s+discount|partial\s+discount)\b/i.test(lower);
-  return { charity, discount };
+  const text = fapText || '';
+  if (!text) return { charity: false, discount: false };
+  return { charity: CHARITY_IN_FAP_RE.test(text), discount: DISCOUNT_IN_FAP_RE.test(text) };
+}
+
+/** Combined-in-FAP flags from the whole document (the sample used for dates stops after a few pages). */
+export function combinedFlagsForPdf(pdfBuf, extraText = '') {
+  let full = '';
+  try {
+    full = extractPdfPages(pdfBuf, { maxPages: 60 }).pages.join('\n');
+  } catch {}
+  return checkCombinedInFap(`${full}\n${extractPdfTextSample(pdfBuf)}\n${extraText}`);
 }
 
 /* ---------- Entry Construction & Archiving ---------- */
