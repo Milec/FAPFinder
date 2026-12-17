@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3a79f51b2b3567fb.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "lesser of 110% of Medicare or AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: discounted care"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "max 12 months"
+    }
+  },
+  "summary": "RWJBarnabas Health combined FAP and Billing/Collection policy, effective 1/1/2026 (14 NJ hospitals). Charity care is the NJ Charity Care program: free at or below 200% FPL, discounted to 300% FPL, for uninsured and underinsured NJ residents. Separately all uninsured patients pay no more than the lesser of 110% of Medicare or AGB. Medicaid non-covered services and days over length-of-stay limits are charity care. Red flag: insured patients are not eligible for self-pay rates and those electing not to use insurance are billed their plan rate. Payment arrangements max 12 months."
+}

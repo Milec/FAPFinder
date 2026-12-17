@@ -1,0 +1,47 @@
+{
+  "docId": "p-f809351fcda1c9bc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:03.915Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "IMPLEMENTATION OF TENET'S COMPACT WITH UNINSURED PATIENTS"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 10-01-16"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This policy, together with Regulatory Compliance policy COMP-RCC 4.57 Cash Pay Rates, is part of Regulatory Compliance policy COMP-RCC 4.53 Financial Assistance for Uninsured Patients.",
+        "The Compact Rate for Emergent Services shall be a rate no higher than any applicable Managed Care Rate at the Tenet Facility."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Compact Rates are available to Patients who are Uninsured, regardless of income level."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The Compact Rate is not meant to overlap with other policies and should not be used in conjunction with other policies."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "No interest shall be charged in connection with any payment plan that is established and agreed to by the patient within one hundred and twenty (120) days of the time of discharge."
+      ],
+      "page": 4
+    }
+  }
+}

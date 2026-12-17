@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8a41c161af042fea.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-28",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Osceola Regional Health Center FAP, effective 1/28/2026. Income up to 100% FPG gets 100% assistance; over 100% to under 200% FPG gets 50%; nothing above 200%. The discount applies to the patient's liability after insurance, so insured patients are covered. Presumptive 100% eligibility for homeless, WIC, food stamps and similar (despite a sentence saying third-party data is not used). Physician fees covered except a named list of excluded providers. Recreational vehicles may have to be sold first (generic asset test). Insured: no red flag."
+}

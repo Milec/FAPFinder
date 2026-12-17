@@ -1,0 +1,75 @@
+{
+  "docId": "p-9ce27002800cf17b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:06:17.796Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy serves to establish and ensure a fair and consistent method for Uninsured and Under-insured Patients to apply and be considered for Financial Assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients approved for Financial Assistance with an annual Family Income of 250% of FPL guidelines or less will receive a 100% discount on gross charges for care covered by this policy."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients approved for Financial Assistance with an annual Family Income between 251% and 400% of FPL guidelines will receive a discount on gross charges as outlined in Appendix"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The Patient is Uninsured or Under-insured; and",
+        "Guarantor's annual Family Income (\"Family Income\") is not more than four hundred percent (400%) of the current federal poverty level (FPL) guidelines."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The Patient's outstanding single account balance due after all insurance or third-party payments and/or discounts (including the application of Financial Assistance based on family income alone) is greater than 50% of the Patient's total annual Family Income and Financial Resources combined."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients granted Presumptive Eligibility for Financial Assistance will receive a 100% discount on gross charges for care covered by this policy."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Patient is Uninsured or Under-insured; and"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "UCHealth maintains a document separate from the FAP that lists the physicians working at each facility who are and who are not covered by UCHealth's FAP."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Health care services related to a transplant procedure, self-pay package, single case agreement, grants & research"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "For unscheduled emergency services, UCHealth may, at its sole discretion, make an exception to the residency requirement."
+      ],
+      "page": 2
+    }
+  }
+}

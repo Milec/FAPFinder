@@ -1,0 +1,80 @@
+{
+  "docId": "p-c6623441d6342973",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:10.106Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This is the official Financial Assistance (Charity Care) Policy (FAP) and Emergency Medical Care Policy for each Providence hospital in Washington."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Implementation Date: 1/ 27 / 202 5"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients without insurance will receive a discount."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient is determined to be financially indigent and qualifies for financial assistance 100% write-off on patient responsibility amounts for Eligible Services."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The patient is eligible for a discount of 80% from original charges on patient responsibility amounts for Eligible Services, and in no event will be charged in excess of AGB."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy.",
+        "coinsurance, deductible, and co-payment amounts related to insured patients"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The patient is presumptively eligible for financial assistance 100% write-off on patient responsibility amounts for Eligible Services."
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "non- reimbursable by Medicaid or other government-sponsored low-income assistance programs may be eligible for full presumptive write-off",
+        "Denied inpatient days of care"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Providence will consider and collect information related to assets as required by the Centers for Medicare and Medicaid Services (CMS) for Medicare cost reporting, which applies to Medicare patients who do not also have Medicaid insurance."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Each Providence hospital has a list of those physicians, medical groups, or other healthcare providers who are and who are not covered by this policy."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The payment plan will include monthly payments (without interest or late fees) that are not more than 10% of a patient's or their family's monthly income"
+      ],
+      "page": 5
+    }
+  }
+}

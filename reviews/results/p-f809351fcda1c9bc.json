@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f809351fcda1c9bc.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2016-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "rate no higher than Managed Care Rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free if agreed within 120 days; max 10%/yr after"
+    }
+  },
+  "summary": "Tenet COMP-RCC 4.56, standalone Compact with Uninsured Patients (effective 10-01-16). Uninsured patients, regardless of income, get a Compact Rate no higher than managed care rates, but only for emergent services; says it is part of policy 4.53 Financial Assistance for Uninsured Patients (counted as part of the FAP, borderline). Federal program beneficiaries are excluded and the rate cannot be combined with other policies. Professional fees not included. Interest-free payment plan if agreed within 120 days, else max 10% interest (counted as a plan cap)."
+}

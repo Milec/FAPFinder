@@ -1,0 +1,81 @@
+{
+  "docId": "p-56b9864e71e5c02e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:46.317Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Assistance and Hospital Medical Debt Mitigation Policy",
+      "Patients will be eligible for a 40% uninsured discount when they have no health insurance coverage"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 08/2017 Last Approved 01/2026 Effective 01/2026 Last Revised 01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients will be eligible for a 40% uninsured discount when they have no health insurance coverage",
+        "The uninsured discount will be given regardless of income or North Carolina residency."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discount of 100% of the patient's balance owed for household incomes at or below 200% of the Federal Poverty Guideline for their household size."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount of 75% of the patient's balance owed for household incomes between 201%-250% of the Federal Poverty Guideline for their household size.",
+        "Discount of 50% of the patient's balance owed for household incomes between 251% - 300% of the Federal Poverty Guideline for their household size."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the Financial Assistance application is approved, Financial Assistance will apply to balances after all third-party coverage has been collected."
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients denied Financial Assistance based on income exceeding 300% of the Federal Poverty Guidelines or based on non-North Carolina residency status will be considered for Catastrophic Financial Assistance."
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility for patient financial assistance may be determined based on non-income-based criteria due to life circumstances.",
+        "Patients are not required to complete an application or provide supporting documentation to determine presumptive eligibility."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance will apply to balances after all third-party coverage has been collected and will not apply to health insurance co-pays.",
+        "UNC Health will not provide Financial Assistance adjustments for services when an insured patient chooses to use a UNC Health facility or provider on an OON (non- contracted) basis for non-emergent services."
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "this policy includes (Appendix D) a list generally identifying which providers at UNC Health will and will not honor this Financial Assistance Policy (FAP)."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "UNC Health will offer a payment plan that does not exceed a duration of 36 months with monthly payments no greater than 5% of monthly household income"
+      ],
+      "page": 9
+    }
+  }
+}
