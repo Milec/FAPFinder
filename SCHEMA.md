@@ -101,7 +101,7 @@ This document is the shared data contract for all scrapers, merge/validation scr
   - `checkedAt` (`string | null`, required): UTC ISO-8601 timestamp when the hospital was last audited, or `null` if not yet checked.
   - `billingHubUrl` (`string | null`, required): Normalized `http(s)://...` URL of the hospital's billing/financial-assistance landing page, or `null`.
   - `systemLevelPolicy` (`boolean`, required): `true` if policies are hosted on a parent health system billing hub, otherwise `false`.
-  - `fetchStrategy` (`string`, required, default `"http"`): `"http"` | `"playwright"` | `"waf_manual"` indicating how this hospital's website should be fetched/monitored.
+  - `fetchStrategy` (`string`, required, default `"http"`): `"http"` | `"playwright"` | `"waf_manual"` indicating how this hospital's website should be fetched/monitored. `"playwright"` marks sites that need a real browser (JavaScript-rendered, or reached only through the browser). `"waf_manual"` marks hospitals whose site blocks automated requests and that still have no stored FAP; a found FAP is never `"waf_manual"`.
   - `accessNotes` (`string | null`, required, default `null`): `"waf_403"` | `"rate_limit_429"` | `"js_rendered"` | `"parked_domain"` | `null` capturing access or rendering classification notes.
   - `fap` (`object`, required): Financial Assistance Policy entry:
     - `status`: `"found"` | `"html_only"` | `"pls_only"` | `"not_found"`
@@ -116,10 +116,12 @@ This document is the shared data contract for all scrapers, merge/validation scr
     - `archive`: array of archived snapshot objects (empty `[]` when none exist)
   - `charityCare` (`object`, required): Standalone Charity Care Policy entry with the same fields as `fap`, except:
     - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
-    - `localPath`: `"policies/<id>/charity.pdf"` or `null`
+    - `localPath`: `"policies/sha256/<sha256>.pdf"`, legacy `"policies/<id>/charity.pdf"`, or `null`
   - `uninsuredDiscount` (`object`, required): Standalone Uninsured / Self-Pay Discount Policy entry with the same fields as `fap`, except:
     - `status`: `"found"` | `"combined_in_fap"` | `"html_only"` | `"not_found"`
-    - `localPath`: `"policies/<id>/discount.pdf"` or `null`
+    - `localPath`: `"policies/sha256/<sha256>.pdf"`, legacy `"policies/<id>/discount.pdf"`, or `null`
+  - Status meanings: `found` = a PDF that passed the content gate is stored; `html_only` = the policy is published only as a web page (`sourceUrl`); `pls_only` (FAP only) = only a plain-language summary was found; `combined_in_fap` = no separate document, but the stored FAP itself covers free care / uninsured discounts (detected from the full FAP text); `not_found` = nothing located yet.
+  - Updates never downgrade: a re-crawl or refresh that finds less than what is stored keeps the stored entry (only `checkedAt`, `httpStatus` and `consecutiveFailures` change).
 
 ### Content-Addressed Storage & Archive Naming Convention
 

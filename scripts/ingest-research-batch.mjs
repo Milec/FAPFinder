@@ -12,7 +12,8 @@
 // Usage: node scripts/ingest-research-batch.mjs docs/research/output-batch-9.json [...more] [--dry-run]
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { ingestSystemPdf } from './ingest-system-pdf.mjs';
 import { isValidHttpUrl } from './validate-data.mjs';
 
@@ -101,4 +102,4 @@ async function main() {
   console.log(`\n${dryRun ? '[DRY RUN] ' : ''}${summary.ingested} document(s) ingested; FAP now found for ${summary.hospitals} hospital(s); ${summary.rejected} rejected by content gate; ${summary.failed} failed to download.`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main();
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

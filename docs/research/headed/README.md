@@ -17,3 +17,5 @@ content-addressed copies live in `policies/sha256/`.
 
 Result: 73 hospitals moved from `waf_manual` to `playwright`; WAF queue
 289 → 216 hospitals (see `docs/waf-manual-queue.md`).
+
+Afterwards, a recheck of every non-WAF hospital (`crawl-policies.mjs --non-waf`) found 13 more sites that now block automated requests, so the queue stood at 229 at the end of December 17.

@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Controlled headless-Chromium Playwright crawler for JS-rendered hospital billing hubs.
-// Usage: node scripts/crawl-playwright.mjs [--concurrency 4] [--limit N] [--timeout 18000] [--stats-out tmp/wave2-stats-playwright.json]
+// Usage: node scripts/crawl-playwright.mjs [--concurrency 4] [--limit N] [--timeout 18000] [--stats-out path]
+// Targets fetchStrategy "playwright" hospitals with no FAP. FAP_CHROME=/path/to/chrome uses an installed browser
+// instead of Playwright's bundled headless shell. A re-crawl never downgrades a stored FAP.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';

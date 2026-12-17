@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Resumable, concurrent hospital financial assistance policy crawler.
-// Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found]
+// Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25]
+//          [--recheck-not-found | --non-waf | --only-429 | --ids a,b] [--host-delay ms] [--stats-out path]
+// A re-crawl never downgrades a stored FAP (keepBetterPolicies).
 import { existsSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { extractPdfPages } from './pdf-text.mjs';
 import { dirname, join, resolve } from 'node:path';

@@ -69,3 +69,40 @@ Several states legally require acute care hospitals to file their current Financ
 | **NY** | New York State Dept. of Health — Hospital Financial Assistance Law (HFAL) | https://profiles.health.ny.gov/ |
 | **OR** | Oregon Health Authority — Hospital Financial Assistance | https://www.oregon.gov/oha/HPA/HP/Pages/hospital-financial-assistance.aspx |
 | **WA** | Washington State Dept. of Health — Hospital Charity Care Policies | https://doh.wa.gov/data-and-statistical-reports/healthcare-in-washington/hospital-and-patient-data/hospital-policies |
+
+---
+
+## 4. Web-Search Research Batches
+
+Agents (or people) with a web-search tool look up each blocked hospital's official FAP and record publicly downloadable URLs — often on a state portal or a parent-system CDN that is not behind the hospital's WAF. Input/output files live in `docs/research/` (`input-batch-N.json` → `output-batch-N.json`; brief: [`docs/research/waf-websearch-batches-9-12.md`](research/waf-websearch-batches-9-12.md)).
+
+```bash
+node scripts/ingest-research-batch.mjs docs/research/output-batch-N.json [--dry-run]
+```
+
+Every PDF still goes through the content gate, and each one is applied only to the hospital ids the research named (`--ids` scoping, so shared domains are never over-written). The script is idempotent.
+
+## 5. Slow Headed-Browser Retry
+
+`scripts/crawl-waf-headed.mjs` opens a **visible** Chromium with a persistent profile, one tab, strictly sequential, ≥ 45 s between requests and ≥ 120 s per host, at most 3 pages per domain, with the browser's own user agent and no stealth flags. Challenge pages are **never solved**: the domain is skipped, or with `--wait-for-human N` the run pauses so a person at the screen can deal with it.
+
+```bash
+# needs a display (X11/Wayland/WSLg) and: npm install --no-save playwright
+node scripts/crawl-waf-headed.mjs --resume --max-minutes 100
+# parallel workers: give each its own --domains-file, --profile and --collect-dir, then ingest serially
+node scripts/crawl-waf-headed.mjs --domains-file D.txt --collect-dir C --log-out C/log.json --profile P
+node scripts/ingest-collected.mjs C/log.json C
+```
+
+Hospitals resolved this way are tagged `fetchStrategy: "playwright"`. Run logs are kept in `docs/research/headed/` (see its README for the December 2026 results).
+
+## 6. Keeping Resolved Policies Current
+
+A located policy does not need to be found again. `scripts/refresh-policies.mjs` re-requests each stored PDF at its `sourceUrl` (one conditional request per unique URL). URLs that answer 403 or a challenge can then be retried in the headed browser:
+
+```bash
+node scripts/refresh-policies.mjs --report tmp/refresh.json
+node scripts/refresh-policies.mjs --browser --only tmp/refresh.json
+```
+
+A blocked or failed refresh only increments `consecutiveFailures`; it never removes a stored policy, and a re-crawl never downgrades one.
