@@ -5,7 +5,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "rate no higher than Managed Care Rate"
+      "percentage": "Managed Care Rate (emergent services only)"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "No",
@@ -36,7 +36,7 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
@@ -60,5 +60,5 @@
       "percentage": "interest-free if agreed within 120 days; max 10%/yr after"
     }
   },
-  "summary": "Tenet COMP-RCC 4.56, standalone Compact with Uninsured Patients (effective 10-01-16). Uninsured patients, regardless of income, get a Compact Rate no higher than managed care rates, but only for emergent services; says it is part of policy 4.53 Financial Assistance for Uninsured Patients (counted as part of the FAP, borderline). Federal program beneficiaries are excluded and the rate cannot be combined with other policies. Professional fees not included. Interest-free payment plan if agreed within 120 days, else max 10% interest (counted as a plan cap)."
+  "summary": "Tenet policy COMP-RCC 4.56 implementing its Compact with Uninsured Patients, effective 10-01-16. Uninsured patients, regardless of income, get Compact Rates (no higher than the managed-care rate) but only for emergent services; Federal health care program beneficiaries are excluded. States it is part of policy 4.53 Financial Assistance for Uninsured Patients (scored Yes for in-FAP, somewhat ambiguous) yet also says it is not to be used with other policies. Professional fees are not included. No income tiers, charity care, or presumptive eligibility."
 }

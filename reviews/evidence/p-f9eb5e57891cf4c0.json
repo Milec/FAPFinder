@@ -1,11 +1,12 @@
 {
   "docId": "p-f9eb5e57891cf4c0",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:48.908Z",
+  "reviewed_at": "2026-12-17T21:11:24.186Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "POLICY TITLE: Financial Assistance to Patients"
+      "The other types of assistance are not need-based and are not part of the Financial Assistance Policy and provided at the discretion of the Ministry."
     ]
   },
   "effective_or_approval_date": {
@@ -34,7 +35,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "A medically indigent patient is an insured patient who applies for Financial Assistance, and due to catastrophic circumstances medical expenses for an episode of care exceed 20% of Family Income"
+        "due to catastrophic circumstances medical expenses for an episode of care exceed 20% of Family Income"
       ],
       "page": 2
     },
@@ -53,12 +54,6 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "A list of the providers who are delivering Emergency Medical Care or Medically Necessary Care in the hospital facility that specifies which providers offer Financial Assistance, as described in the FAP, and those who do not"
-      ],
-      "page": 5
     },
     "excludes_cash_pay_special_pricing": {
       "quotes": [

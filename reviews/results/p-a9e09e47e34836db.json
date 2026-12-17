@@ -1,7 +1,7 @@
 {
   "file_name": "p-a9e09e47e34836db.md",
   "policy_type": "Combined",
-  "effective_or_approval_date": "2026-07-01",
+  "effective_or_approval_date": "2026-05-07",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "balance >$5,000; pay no more than 20% of annual income"
+      "percentage": "any income, balance >$5,000, patient pays ≤20% of annual income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Essentia Health FAP with an embedded Uninsured Discount (UID) for all uninsured patients, plus Minnesota limit-on-charges for income under $125,000. Charity care from July 1, 2026: free at or below 200% FPG, 50% at 201-300% FPG, plus catastrophic care (balance over $5,000, pay at most 20% of income). The doc gives no single effective date; July 1, 2026 is used (last review 5/6/2026). Red flag: out-of-network insured patients get emergent services only. Non-U.S. nationals possible with approval. Liquid-asset test is generic (not Medicare)."
+  "summary": "Essentia Health FAP (last reviewed/amended 5/6/2026; latest board approval 5/7/2026; tiers effective July 1, 2026). Traditional charity care: free at or below 200% FPG, 50% at 201-300% FPG, plus a liquid-asset test. Separate Uninsured Discount for all uninsured regardless of income (no percentage stated; MN limit for income under $125,000). Catastrophic charity care: any income with balance over $5,000, patient pays at most 20% of annual income. Insured must be in-network for ongoing assistance (out-of-network emergent only). 'Foreign National' residents may be approved; scored Yes though they reside in the U.S. (ambiguous)."
 }

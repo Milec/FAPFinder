@@ -9,15 +9,15 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "100% FPG"
+      "percentage": "≤100% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "101–200% FPG: 50%"
+      "percentage": "100–200% FPG: 50%"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Osceola Regional Health Center FAP, effective 1/28/2026. Income up to 100% FPG gets 100% assistance; over 100% to under 200% FPG gets 50%; nothing above 200%. The discount applies to the patient's liability after insurance, so insured patients are covered. Presumptive 100% eligibility for homeless, WIC, food stamps and similar (despite a sentence saying third-party data is not used). Physician fees covered except a named list of excluded providers. Recreational vehicles may have to be sold first (generic asset test). Insured: no red flag."
+  "summary": "Osceola Regional Health Center (Iowa) FAP, effective 1/28/2026. 100% assistance at or below 100% FPG and 50% partial assistance between 100% and 200% FPG; above 200% FPG no assistance. Discount applies to balances after insurance, so insured patients qualify. Presumptive 100% eligibility for homelessness, WIC, food stamps, etc. Attachment B lists only providers NOT covered and says any unlisted provider is eligible (scored Yes, somewhat ambiguous). Non-U.S. residents not addressed."
 }

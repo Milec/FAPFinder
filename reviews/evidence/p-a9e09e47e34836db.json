@@ -1,17 +1,19 @@
 {
   "docId": "p-a9e09e47e34836db",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:33.451Z",
+  "reviewed_at": "2026-12-17T21:12:28.843Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Title: Financial Assistance Program Policy",
-      "Essentia Health offers discounts to patients who are uninsured and who require medically necessary services"
+      "Essentia Health offers discounts to patients who are uninsured and who require medically necessary services",
+      "Traditional Charity Care (All Patients)"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Effective July 1, 2026, Essentia Health Charity Care is a complete or partial write-off"
+      "Amendment Dates: 06/30/2016; 6/20/2017; 6/2/2020; 2/16/2021, minor revisions 7/18/2023, 1/8/2024, 11/1/2024, 5/6/2026",
+      "East Market Board: 2/6/2025, 5/7/2026"
     ]
   },
   "criteria": {
@@ -36,21 +38,20 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "Essentia Health is committed to providing financial assistance to eligible patients who are uninsured or underinsured",
-        "Traditional Charity Care (All Patients)"
+        "Financial assistance will be considered for those Patients who are uninsured, Underinsured and/or unable to pay for their care"
       ],
-      "page": 1
+      "page": 2
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Patient, or their Guarantor will pay no more than 20% of annual income on all eligible charges."
+        "has met all criteria listed under \"Eligibility Criteria\" with the exception of household income",
+        "will pay no more than 20% of annual income on all eligible charges"
       ],
       "page": 3
     },
     "presumptive_eligibility": {
       "quotes": [
-        "The patient may be eligible for presumptive charity care based on the determination of the presumptive score from Experian",
-        "deceased patients with no known estate, homeless patients with no insurance coverage"
+        "Presumptive Charity Care eligibility is the process of proactively classifying eligibility for financial assistance on the basis of limited financial information."
       ],
       "page": 3
     },
@@ -66,13 +67,13 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "Services provided by all facilities within the Essentia Health system, including both facility and professional services will be eligible unless otherwise noted in Attachment A."
+        "including both facility and professional services will be eligible unless otherwise noted in Attachment A"
       ],
       "page": 4
     },
     "includes_international_patients": {
       "quotes": [
-        "Foreign National Patients: A patient who is (1) residing in the United States but is not a citizen (2) is sponsored by a provider's family, and/or (3) is receiving services at any Essentia Health facility may be granted eligibility for assistance based on market president approval."
+        "Foreign National Patients: A patient who is (1) residing in the United States but is not a citizen"
       ],
       "page": 4
     }

@@ -1,6 +1,6 @@
 {
   "file_name": "p-3589cd79c3616c57.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2026-01-01",
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -9,15 +9,15 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "301–400% FPG: 87% (NorCal), 85% (SoCal), not above AGB"
+      "percentage": "301–400% FPG: 87% discount (SoCal 85%), capped at AGB"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -41,10 +41,10 @@
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
-      "percentage": "first $100,000 of assets disregarded, 50% above"
+      "percentage": "first $100,000 of assets disregarded"
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "10% of monthly income minus living costs, no interest"
+      "percentage": "≤10% of monthly income less living costs, no interest"
     }
   },
-  "summary": "Providence California FAP (implementation date 1/1/2026). 100% write-off at or below 300% FPG; 85% (SoCal) or 87% (NorCal) discount at 301-400% FPG, capped at AGB; most generous (NorCal) reported. Open to uninsured and insured patients. Catastrophic path (expenses over 20% of income, income up to 400% FPG) is within the 400% ceiling, so catastrophic_tier is No (borderline). Medicaid non-covered/denied days are written off. Asset info is collected for Medicare patients per CMS and Medicare bad-debt deductibles are excluded from FA reporting. Payment plan capped at 10% of income. A Providence bad debt policy is appended."
+  "summary": "Providence California FAP (Charity Care/Discount Payment), dated 12/1/2025 with implementation date 1/1/2026 (used as effective date). Free care at or below 300% FPL; 301-400% FPL discounted payment (85% SoCal, 87% NorCal; most generous reported) capped at AGB. Covers uninsured and insured cost-sharing. Catastrophic path applies only at or below 400% FPL so scored No. Medi-Cal non-covered services/denied days are charity; presumptive eligibility via screening tool. Typed Combined because 'Patients without insurance will receive a discount' is stated generally; borderline vs FAP. Physician list is referenced only."
 }
