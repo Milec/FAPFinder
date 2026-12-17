@@ -1,0 +1,60 @@
+{
+  "docId": "p-0d5e55de234c36d4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:24.741Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy",
+      "MHC will offer patients with no insurance and patients who indicate an inability to pay their out-of-pocket costs after insurance, the opportunity to apply for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 7/1/2016 Last Approved 3/16/2026 Effective 3/16/2026 Last Revised 3/16/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial assistance guidelines are based on 400% of the Federal Poverty Guidelines (FPL) published annually in the Federal Register.",
+        "1 $0 $63,840 100%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are approved for Financial Assistance, regardless of whether they are insured or not, will have charges evaluated so that the maximum patient responsibility will be less than the AGB."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who are denied for Financial Assistance, but have balances at McLaren facilities in excess of 30% of their annual Household Income, may appeal to have their balance reduced to 30% of their annual Household Income amount."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance may be applied based on third party information, a prior financial assistance determination, approval of government programs based on income"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients must seek non-emergency care within their established insurance networks. Financial assistance approval is not intended to replace insurance benefits."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy refers to all persons seeking services at an MHC facility or owned professional services entities only."
+      ],
+      "page": 1
+    }
+  }
+}

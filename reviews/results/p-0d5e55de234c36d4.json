@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0d5e55de234c36d4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-03-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "balance >30% of annual Household Income, reduced to 30%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "McLaren Health Care FAP, effective 3/16/2026. 100% discount up to 400% FPG (family size table), for uninsured and insured patients, subject to a $100,000 non-excluded asset limit (generic, not Medicare). Denied applicants with balances over 30% of income can appeal to have the balance reduced to 30% of income (counted as catastrophic). Red flag (borderline): non-emergency care must be sought within insurance networks. Presumptive eligibility via third-party data/Medicaid programs. Residency in the U.S. required (international No). NHSC clinic sliding scale gives free care at 250% FPG."
+}

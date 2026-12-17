@@ -1,0 +1,64 @@
+{
+  "file_name": "p-24158772ece395d2.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "reduction to AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "75%–100% reduction for non-covered services; hardship cap 5% of income"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "no income ceiling; balance >5% of income, reduced to 5%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "IU Health FAP, effective 1/1/2026. All uninsured hospital patients get an automatic reduction to AGB regardless of income (Combined; the AGB-only rule makes this borderline). Financial-hardship eligibility uses FPL thresholds of 200%/250%/300% by household makeup but the policy never states the discount amount, so free-care and sliding criteria are No. Personal hardship caps balances at 5% of income for uninsured/underinsured (no income ceiling). Insured non-covered services get 75% or 100% reductions. Presumptive via Medicaid and scoring. Humanitarian international aid by committee."
+}

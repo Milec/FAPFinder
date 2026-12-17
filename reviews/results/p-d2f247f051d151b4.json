@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d2f247f051d151b4.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "up to 40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 30 months, no interest"
+    }
+  },
+  "summary": "ARH (Kentucky/Virginia) Patient Financial Assistance policy E-III-10A; the ADOPTED field is blank, so no date. Within the same policy uninsured patients automatically get a self-pay discount of up to 40%, and a Sliding Fee Scale gives 'free or discounted care', but the scale's thresholds are not in the text (free/sliding marked Yes with no number, ambiguous). Eligibility requires being uninsured; insured out-of-network patients are excluded (red flag). Presumptive 100% for WIC/SNAP/homeless, etc. Payment plans up to 30 months, interest-free."
+}

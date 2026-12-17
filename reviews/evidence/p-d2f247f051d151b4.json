@@ -1,0 +1,65 @@
+{
+  "docId": "p-d2f247f051d151b4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:06:31.698Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY DESCRIPTION: Patient Financial Assistance",
+      "Uninsured patients will automatically qualify for a Self-Pay Discount of up to 40% of charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will automatically qualify for a Self-Pay Discount of up to 40% of charges"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "ARH will use the Sliding Fee Scale, which is linked to this policy, to determine eligibility for Financial Assistance and, if the patient is eligible, the amount of such assistance, which may result in the patient receiving free or discounted care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Sliding Fee Scale is based on household income compared to the FPG for the current year."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "ARH will provide a 100% discount to patients deemed presumptively eligible for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "To qualify for Financial Assistance under this Policy, the patient must:",
+        "A. Be Uninsured;",
+        "is covered by an HMO or PPO and ARH is not an in-network provider, then the patient will be directed to seek care from his or her participating providers and will not be eligible for Financial Assistance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A list identifying these providers and whether the care they provide is (or is not) covered by this Policy is available in the office of the Facility Revenue Cycle Manager and on the ARH website."
+      ],
+      "page": 14
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payment plans lasting up to 30 months will be established for individuals receiving partial Financial Assistance, including those who are Uninsured. No interest will accrue to account balances while payments are being made."
+      ],
+      "page": 10
+    }
+  }
+}

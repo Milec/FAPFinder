@@ -1,0 +1,72 @@
+{
+  "docId": "p-24158772ece395d2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:52.182Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy is to establish consistent guidelines for providing Financial Assistance to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients",
+      "Financial Assistance via a reduction in Patient Responsibility to the Amounts Generally Billed is available to all Uninsured Patients presenting for services at an IU Health hospital facility."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "01/01/2026 Effective Date"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Financial Assistance via a reduction in Patient Responsibility to the Amounts Generally Billed is available to all Uninsured Patients presenting for services at an IU Health hospital facility."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "IU Health may extend Financial Assistance via a reduction in Patient Responsibility to Insured Patients receiving Non- Covered Services, as follows:",
+        "An Uninsured or Underinsured patient or their guarantor may be eligible for Financial Assistance if the Household's outstanding Patient Responsibility exceeds 5% of the patient's or their guarantor's annual household income."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If approved, the Household's balance will be reduced to 5% of the patient or guarantor's annual household income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "IU Health will deem patients or their guarantors presumptively eligible for Financial Assistance if they are found to be eligible for one of the following programs and the patient received Qualifying Care"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The purpose of this Financial Assistance Policy is to establish consistent guidelines for providing Financial Assistance to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "it only covers charges for services rendered by providers employed by IUHMG"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "IU Health may offer additional reductions in the cost of care not specifically defined within this Policy. These discounts are not reported as financial assistance on Schedule H of IU Health's Form 990."
+      ],
+      "page": 3
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "International humanitarian aid; and"
+      ],
+      "page": 4
+    }
+  }
+}
