@@ -1,0 +1,72 @@
+{
+  "docId": "p-731cb96f01a2a259",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:27.967Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Providence will provide Eligible Services at no cost, or at a lower cost, to qualifying patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Implementation Date: 4/7/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients without insurance will receive a discount."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "is at or below 300% of the current FPL guidelines, The patient is determined to be financially indigent and qualifies for financial assistance 100% write-off"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "is between 301% and 400% of the current FPL guidelines, The patient is eligible for a discount of 70% from original charges"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Providence may approve a patient for a charity adjustment to his or her account balance without a full Financial Assistance Application"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "coinsurance, deductible, and copayment amounts related to insured patients"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Providence will consider and collect information related to assets as required by the Centers for Medicare and Medicaid Services (CMS) for Medicare cost reporting, which applies to Medicare patients who do not also have Medicaid insurance"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "this policy applies to the employees of covered facilities"
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments (without interest or late fees) that are not more than 10% of a patient's or their family's monthly income"
+      ],
+      "page": 5
+    }
+  }
+}

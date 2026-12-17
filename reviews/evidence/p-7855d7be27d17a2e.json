@@ -1,0 +1,68 @@
+{
+  "docId": "p-7855d7be27d17a2e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:48.960Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients with a gross family income over 301% of FPL will be provided a significant discount",
+      "Uninsured patients with family gross income less than or equal to 300% of FPL may be eligible, based upon verification, for 100% financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 01/05/06, 4/20/06, 12/01/08, 10/10, 9/11, 10/12, 04/1/2014, 5/11/2016, 8/5/2016, 8/1/2017, 1/29/2019, 3/19/2020, 4/16/2021, 7/27/2022, 6/30/2023, 1/2/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients with a gross family income over 301% of FPL will be provided a significant discount, in accordance with the New Jersey Uninsured Discount, and will be billed 115% of the Medicare rate"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients with family gross income less than or equal to 300% of FPL may be eligible, based upon verification, for 100% financial assistance."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Greater than 200% but less than or equal to 225% 20% Greater than 225% but less than or equal to 250% 40% Greater than 250% but less than or equal to 275% 60%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "committed to providing financial assistance to persons who have healthcare needs and are uninsured, underinsured, ineligible for government assistance, or otherwise unable to pay"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients whose family income exceeds 300% of the FPL may be eligible to receive discounted rates on a case-by-case basis based on their specific circumstances, such as catastrophic illness or medical indigence"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstance that may include"
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "St. Luke's University Health Network also maintains a separate written policy for insured patients who have a balance remaining after insurance which is not part of this financial assistance policy",
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, ineligible for any government healthcare benefit program"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "A patient's individual assets cannot exceed $7,500 and family assets cannot exceed $15,000 as of the date of service to be eligible."
+      ],
+      "page": 6
+    }
+  }
+}
