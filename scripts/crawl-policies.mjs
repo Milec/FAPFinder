@@ -2,6 +2,7 @@
 // Resumable, concurrent hospital financial assistance policy crawler.
 // Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found]
 import { existsSync, mkdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
+import { extractPdfPages } from './pdf-text.mjs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { inflateRawSync, inflateSync } from 'node:zlib';
@@ -560,6 +561,13 @@ function extractPdfStringsFromChunk(str) {
 export function extractPdfTextSample(buf) {
   if (!buf || buf.length < 100) return '';
   const pieces = [];
+  // Structured page-order text first (correct per-font decoding); legacy scan output follows.
+  try {
+    const structured = extractPdfPages(buf, { maxPages: 8 }).pages.join(' ');
+    if (structured.trim()) pieces.push(structured);
+  } catch {
+    /* fall through to legacy scan */
+  }
   const rawLatin = buf.toString('latin1');
 
   // 1. Decompress up to first 35 FlateDecode streams (usually covers pages 1-6 + headers/footers)
@@ -853,12 +861,60 @@ export function isSubstantivePolicyHtml(htmlText, kind) {
   return false;
 }
 
+// Free care is phrased many ways in real FAPs: "charity care", "free healthcare", "qualify for 100% financial
+// assistance", "eligible for 100% adjustment", "Account Balance Adjusted 100%", "liability will be $0".
+const CHARITY_IN_FAP_RE = new RegExp(
+  [
+    // Not a bare "charity" (URLs, "501(r) charity requirements") nor "free of charge" (copies of the policy are free).
+    String.raw`\bcharity\s+(?:care|discount|assistance|adjustment|write[\s-]*off|program)\b`,
+    String.raw`\b(?:eligible|qualif(?:y|ies|ied))\s+for\s+charity\b`,
+    String.raw`\bfree\s+(?:health\s*care|healthcare|medical\s+care|care)\b`,
+    String.raw`\b100\s*(?:%|percent)\s+(?:of\s+(?:the\s+)?(?:charges|balance)\s+)?(?:discount|assistance|financial\s+assistance|write[\s-]*off|adjustment|reduction|charity|free|coverage)`,
+    String.raw`\b(?:adjusted|discounted|reduced|written\s+off)\s+(?:by\s+)?100\s*(?:%|percent)`,
+    String.raw`\b(?:liability|balance|responsibility)\s+(?:will\s+be|is|of)\s+\$\s?0(?:\.00)?\b`,
+    String.raw`\bindigent\s+care\b`,
+    String.raw`\bmedically\s+indigent\b`,
+  ].join('|'),
+  'i',
+);
+const DISCOUNT_IN_FAP_RE =
+  /\b(uninsured|self[\s-]*pay|amounts?\s+generally\s+billed|agb|sliding[\s-]*scale(?:\s+discount)?|partial\s+discount)\b/i;
+
 export function checkCombinedInFap(fapText) {
-  const lower = (fapText || '').toLowerCase();
-  if (!lower) return { charity: false, discount: false };
-  const charity = /\b(charity\s+care|free\s+care|100%\s+(?:discount|assistance|write[\s-]*off)|indigent\s+care|medically\s+indigent)\b/i.test(lower);
-  const discount = /\b(uninsured|self[\s-]*pay|amounts?\s+generally\s+billed|\bagb\b|sliding[\s-]*scale\s+discount|partial\s+discount)\b/i.test(lower);
-  return { charity, discount };
+  const text = fapText || '';
+  if (!text) return { charity: false, discount: false };
+  return { charity: CHARITY_IN_FAP_RE.test(text), discount: DISCOUNT_IN_FAP_RE.test(text) };
+}
+
+/** Combined-in-FAP flags from the whole document (the sample used for dates stops after a few pages). */
+export function combinedFlagsForPdf(pdfBuf, extraText = '') {
+  let full = '';
+  try {
+    full = extractPdfPages(pdfBuf, { maxPages: 60 }).pages.join('\n');
+  } catch {}
+  return checkCombinedInFap(`${full}\n${extractPdfTextSample(pdfBuf)}\n${extraText}`);
+}
+
+/** Flags for a resolved FAP entry: the whole stored PDF when there is one, else the page/hub text. */
+export function fapEntryCombinedFlags(entry, text, rootDir = ROOT) {
+  if (!entry || entry.status === 'not_found') return { charity: false, discount: false };
+  const pdfPath = entry.localPath ? join(rootDir, entry.localPath) : null;
+  if (pdfPath && existsSync(pdfPath)) return combinedFlagsForPdf(readFileSync(pdfPath), text);
+  return checkCombinedInFap(text);
+}
+
+/* ---------- Re-crawl safety ---------- */
+
+const FAP_RANK = { not_found: 0, html_only: 1, pls_only: 1, found: 2 };
+
+/**
+ * A re-crawl must never make a record worse: if the new FAP result ranks below the stored one
+ * (found > html_only/pls_only > not_found), keep the stored policies and only refresh checkedAt.
+ */
+export function keepBetterPolicies(prev, next) {
+  if (!prev?.fap || !next?.fap) return next;
+  if ((FAP_RANK[next.fap.status] ?? 0) >= (FAP_RANK[prev.fap.status] ?? 0)) return next;
+  return { ...prev, checkedAt: next.checkedAt ?? prev.checkedAt };
 }
 
 /* ---------- Entry Construction & Archiving ---------- */
@@ -1279,6 +1335,12 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
 
   // Check WAF block or parked/expired domain immediately before probing subpaths
   const homeWaf = detectWafBlock(homeRes);
+  // A re-crawl (--ids) of a hospital whose policy was already located (often by the headed browser
+  // or research) must not throw that policy away just because the homepage now challenges us.
+  // Stored policies are re-checked at their sourceUrl by scripts/refresh-policies.mjs instead.
+  if (homeWaf && prev?.fap && prev.fap.status !== 'not_found') {
+    return { policies: { ...prev, checkedAt: nowIso }, resolutionMethod: 'waf_blocked' };
+  }
   if (homeWaf) {
     const prevFails = typeof prev?.fap?.consecutiveFailures === 'number' ? prev.fap.consecutiveFailures : 0;
     return {
@@ -1700,7 +1762,7 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
   const fapOut = await resolveKind('fap', 'fap', prev?.fap);
   const fapUrl = fapOut.entry.sourceUrl;
   const combinedText = `${fapOut.policyText} ${billingHubHtmlText}`;
-  const combinedFlags = fapOut.entry.status !== 'not_found' ? checkCombinedInFap(combinedText) : { charity: false, discount: false };
+  const combinedFlags = fapEntryCombinedFlags(fapOut.entry, combinedText, rootDir);
 
   let charityOut =
     prev?.charityCare && prev.charityCare.status !== 'not_found'
@@ -1817,6 +1879,7 @@ function parseArgs(argv) {
     else if (flag === '--checkpoint') opts.checkpoint = Math.max(1, Number(val()) || 25);
     else if (flag === '--recheck-not-found') opts.recheckNotFound = true;
     else if (flag === '--only-429') opts.only429 = true;
+    else if (flag === '--non-waf') opts.nonWaf = true;
     else if (flag === '--host-delay') opts.hostDelayMs = Math.max(0, Number(val()) || 0);
     else if (flag === '--stats-out') opts.statsOut = val();
     else if (flag === '--ids') opts.ids = new Set(String(val() || '').split(',').map((x) => x.trim()).filter(Boolean));
@@ -1829,7 +1892,7 @@ function parseArgs(argv) {
 async function main() {
   const opts = parseArgs(process.argv.slice(2));
   if (opts.help || !['east', 'central', 'west'].includes(opts.shard)) {
-    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--host-delay ms] [--stats-out path] [--ids id1,id2 (re-crawl these records whatever their status)]');
+    console.log('Usage: node scripts/crawl-policies.mjs --shard east|central|west [--concurrency 20] [--limit N] [--timeout 12000] [--checkpoint 25] [--recheck-not-found] [--only-429] [--non-waf] [--host-delay ms] [--stats-out path] [--ids id1,id2 (re-crawl these records whatever their status)]');
     process.exit(opts.help ? 0 : 2);
   }
   if (opts.only429) {
@@ -1850,6 +1913,16 @@ async function main() {
     if (!r.website || isFederalMilitaryOrIhs(r)) continue;
     if (opts.ids) {
       if (opts.ids.has(r.id)) candidates.push({ idx: i, prio: targetPriority(r) });
+      continue;
+    }
+    if (opts.nonWaf) {
+      // Recheck every hospital without a WAF block whose FAP is not yet a stored PDF. JS-rendered
+      // not_found sites go to crawl-playwright.mjs; stored PDFs are re-checked by refresh-policies.mjs.
+      const p = r.policies;
+      const st = p?.fap?.status ?? 'not_found';
+      if (p?.fetchStrategy === 'waf_manual' || p?.accessNotes === 'parked_domain' || st === 'found') continue;
+      if (p?.fetchStrategy === 'playwright' && st === 'not_found') continue;
+      candidates.push({ idx: i, prio: targetPriority(r) });
       continue;
     }
     if (opts.only429) {
@@ -1878,6 +1951,7 @@ async function main() {
     targeted: targetIndices.length,
     processed: 0,
     byMethod: {
+      kept_previous: 0,
       system_propagation: 0,
       http_discovery: 0,
       waf_blocked: 0,
@@ -1929,11 +2003,13 @@ async function main() {
       const prevCharity = rec.policies?.charityCare?.status ?? 'not_found';
       const prevDiscount = rec.policies?.uninsuredDiscount?.status ?? 'not_found';
       try {
-        const { policies, resolutionMethod } = await discoverForHospital(rec, {
+        const discovered = await discoverForHospital(rec, {
           rootDir: ROOT,
           timeoutMs: opts.timeoutMs,
           systemMap,
         });
+        const policies = keepBetterPolicies(rec.policies, discovered.policies);
+        const resolutionMethod = policies === discovered.policies ? discovered.resolutionMethod : 'kept_previous';
         const candidateRec = { ...rec, policies };
         const errs = validateRecord(candidateRec);
         if (errs.length) {

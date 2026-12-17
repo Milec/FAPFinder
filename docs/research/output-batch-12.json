@@ -1,0 +1,1628 @@
+[
+  {
+    "domain": "centracare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.centracare.com/patient-visitor-resources/financial-assistance/income-based/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.centracare.com/app/files/public/0093f50d-7846-41f1-88fa-b01def0825ed/Financial-Assistance-Policy-English.pdf",
+        "title": "CentraCare Financial Assistance Policy",
+        "state": "MN",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-241326",
+      "cms-241330",
+      "cms-241362",
+      "cms-241349",
+      "cms-241351",
+      "cms-240036",
+      "cms-241368",
+      "cms-240088"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "CentraCare income-based assistance hub links the English full policy for the system and lists its covered entities."
+  },
+  {
+    "domain": "northwell.edu",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-policy",
+    "fapPdfUrls": [
+      {
+        "url": "https://ag.ny.gov/sites/default/files/settlements-agreements/northwell-health-best-practices-agreement-2024.pdf",
+        "title": "Northwell Financial Assistance Policy (Appendix B of NY Attorney General agreement)",
+        "state": "NY",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      },
+      {
+        "url": "https://www.nuvancehealth.org/sites/default/files/2025-10/251024Nuvance%20-%20Financial%20Assistance%20Policy%20-%20FINAL.pdf",
+        "title": "Northwell Health | Nuvance Health Financial Assistance Policy",
+        "state": "NY",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "hospitalIds": [
+      "cms-330043",
+      "cms-330273",
+      "cms-330181",
+      "cms-330045",
+      "cms-330195",
+      "cms-330023",
+      "cms-330049"
+    ],
+    "hospitalOverrides": [
+      {
+        "id": "cms-330273",
+        "fapPdfUrl": "https://www.nuvancehealth.org/sites/default/files/2025-10/251024Nuvance%20-%20Financial%20Assistance%20Policy%20-%20FINAL.pdf",
+        "reason": "Former Nuvance facility governed by the Nuvance Financial Assistance Policy."
+      },
+      {
+        "id": "cms-330023",
+        "fapPdfUrl": "https://www.nuvancehealth.org/sites/default/files/2025-10/251024Nuvance%20-%20Financial%20Assistance%20Policy%20-%20FINAL.pdf",
+        "reason": "Former Nuvance facility governed by the Nuvance Financial Assistance Policy."
+      },
+      {
+        "id": "cms-330049",
+        "fapPdfUrl": "https://www.nuvancehealth.org/sites/default/files/2025-10/251024Nuvance%20-%20Financial%20Assistance%20Policy%20-%20FINAL.pdf",
+        "reason": "Former Nuvance facility governed by the Nuvance Financial Assistance Policy."
+      }
+    ],
+    "result": "pdf_downloadable",
+    "notes": "New York Attorney General filing contains the Northwell financial assistance policy as Appendix B. Use the separate Nuvance policy for Putnam, Vassar Brothers and Northern Dutchess following the 2025 merger. The filed policy starts on page 31. The Nuvance PDF was refused, leaving its three hospitals without verified PDF downloads."
+  },
+  {
+    "domain": "promedica.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.promedica.org/pay-my-bill/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.promedica.org/_media/documents/patient-resources2/uninsured_discount_policy.pdf",
+        "title": "Acute Care Uninsured/Underinsured Financial Assistance and Billing and Collection",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2024-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-230005",
+      "cms-230099",
+      "cms-361328",
+      "cms-361318",
+      "cms-360156",
+      "cms-360259",
+      "cms-360068"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The ProMedica billing hub links CP02.03.06 as the uninsured discount policy. The full 29-page document is also the acute-care FAP and names all seven input hospitals. The eligibility link is a plain-language summary."
+  },
+  {
+    "domain": "integrishealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://integrishealth.org/patient-information/billing-and-payment/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "title": "INTEGRIS Health Financial Assistance Policy",
+        "state": "OK",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-370016",
+      "cms-370113",
+      "cms-370004",
+      "cms-370106",
+      "cms-370211"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "INTEGRIS billing hub publishes the full system policy and its covered hospital and provider lists."
+  },
+  {
+    "domain": "northside.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.northside.com/patients-visitors/billing-and-insurance/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.northside.com/docs/default-source/billing-and-insurance-documents/financial-assistance-policy9e30a4bdc7474dfb943c28fbc8a06bba.pdf",
+        "title": "Northside Hospital Financial Assistance Policy",
+        "state": "GA",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-110161",
+      "cms-110008",
+      "cms-110005",
+      "cms-110252",
+      "cms-110087"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Northside financial assistance hub and the full system policy cover eligible hospital services at Northside facilities."
+  },
+  {
+    "domain": "locations.avera.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.avera.org/app/files/public/6b12ae61-682d-4d4e-83e9-9294397befb7/avera-financial-assistance-policy.pdf",
+        "title": "Avera Financial Assistance and Billing Practices",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-161321",
+      "cms-241343",
+      "cms-241359",
+      "cms-431327"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Avera system hub links the Financial Assistance and Billing Practices policy. The system documents a Minnesota-specific uninsured discount eligibility process."
+  },
+  {
+    "domain": "carondelet.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.carondelet.org/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://www.carondelet.org/patients/financial-assistance-program",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-031313",
+      "cms-030011",
+      "cms-030010"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "Carondelet publishes program terms covering charity care and the Compact with Uninsured discounts. Searches of Carondelet and Tenet located the program page but no full policy PDF."
+  },
+  {
+    "domain": "thehospitalsofprovidence.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.thehospitalsofprovidence.com/patients/financial-assistance-program",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://www.thehospitalsofprovidence.com/patients/financial-assistance-program",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-670047",
+      "cms-450002",
+      "cms-670120"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "The Hospitals of Providence publishes charity care and uninsured discount program terms. Searches of the hospital and Tenet sites located the program page but no full policy PDF."
+  },
+  {
+    "domain": "evergreenhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.evergreenhealth.com/patients-visitors/after-your-visit/billing-financial/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/EvergreenHealthCCP.pdf",
+        "title": "EvergreenHealth Charity Care Policy",
+        "state": "WA",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "state_registry",
+    "hospitalIds": [
+      "cms-500124",
+      "cms-500084"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Washington Department of Health files this charity-care policy for EvergreenHealth Kirkland and Monroe. It establishes eligibility and full or partial financial assistance. The state registry copy was refused in the plain download check."
+  },
+  {
+    "domain": "mhsystem.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://mhsystem.org/financialassistance",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-360147",
+      "cms-361319"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Memorial Health System publishes a financial assistance application and patient guide. Searches for a full policy for Marietta Memorial and Selby found no official text."
+  },
+  {
+    "domain": "pihhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://hcai.ca.gov/affordability/hospital-billing-policies/pih-health-hospital-downey/",
+    "fapPdfUrls": [
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=9125e0c4-219e-4bcb-bac6-ea1eb6cd6d0e",
+        "title": "PIH Health Financial Assistance Policy / Charity Care (Downey filing)",
+        "state": "CA",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      },
+      {
+        "url": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=b860c079-feb6-4080-a3bb-f9ded1fe8bae",
+        "title": "PIH Health Financial Assistance Policy / Charity Care (Good Samaritan filing)",
+        "state": "CA",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-07-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "state_registry",
+    "hospitalIds": [
+      "cms-050393",
+      "cms-050471"
+    ],
+    "hospitalOverrides": [
+      {
+        "id": "cms-050471",
+        "fapPdfUrl": "https://api.hdc.hcai.ca.gov/Public/Extract/Attachment?id=b860c079-feb6-4080-a3bb-f9ded1fe8bae",
+        "reason": "HCAI Good Samaritan facility filing."
+      }
+    ],
+    "result": "pdf_downloadable",
+    "notes": "The July 2026 HCAI filings for Downey and Good Samaritan are facility-specific copies of E.85300.600. Each registry uses the same filing in both its charity care and discount payment sections."
+  },
+  {
+    "domain": "smrmc.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.smrmc.com/patients-visitors/pricing-information/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.smrmc.com/patients-visitors/pricing-information/",
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-250097",
+      "cms-251305"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Southwest Mississippi Regional pricing page describes a discount on uninsured estimates. Hospital and linked pricing portal searches located no full FAP applicable to the two facilities."
+  },
+  {
+    "domain": "alwaysnhs.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.alwaysnhs.org/nhsbilling",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-370089"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The Northeastern Health System billing page describes a 25% prompt-pay discount. Hospital searches located no full charity care or uninsured discount policy."
+  },
+  {
+    "domain": "auxiliomutuo.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.auxiliomutuo.com/en/billing/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-400016"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "English billing and Spanish financial assistance searches for Auxilio Mutuo in San Juan located no official full policy."
+  },
+  {
+    "domain": "averaqueenofpeace.org",
+    "rebrandedDomain": "avera.org",
+    "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.avera.org/app/files/public/6b12ae61-682d-4d4e-83e9-9294397befb7/avera-financial-assistance-policy.pdf",
+        "title": "Avera Financial Assistance and Billing Practices",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-431340"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The Avera parent financial assistance hub publishes the system policy for Avera Queen of Peace."
+  },
+  {
+    "domain": "azspineandjoint.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://azspineandjoint.com/Financial-Information",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://azspineandjoint.com/Financial-Information",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-030107"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "The hospital Financial Information page presents financial assistance terms and limits coverage to hospital services. No standalone policy PDF surfaced."
+  },
+  {
+    "domain": "blueridgehealth.org",
+    "rebrandedDomain": "unchealthblueridge.org",
+    "billingHubUrl": "https://www.unchealth.org/records-insurance/financial-assistance-programs",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealth.org/pdfs/legal-documents/pdf-system-patient-financial-assistance-and-hospital-medical-debt-mitigation-policy.pdf",
+        "title": "UNC Health Patient Financial Assistance and Hospital Medical Debt Mitigation Policy",
+        "state": "NC",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-340075"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "UNC Health policy names Blue Ridge and the companion appendices list Blue Ridge HealthCare System."
+  },
+  {
+    "domain": "caldwellmemorial.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.unchealth.org/records-insurance/financial-assistance-programs",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealth.org/pdfs/legal-documents/pdf-system-patient-financial-assistance-and-hospital-medical-debt-mitigation-policy.pdf",
+        "title": "UNC Health Patient Financial Assistance and Hospital Medical Debt Mitigation Policy",
+        "state": "NC",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-340041"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "Caldwell is covered by the current UNC Health system medical-debt mitigation and financial assistance policy."
+  },
+  {
+    "domain": "chicotmemorial.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://chicotmemorial.com/financial-services/",
+    "fapPdfUrls": [
+      {
+        "url": "https://chicotmemorial.com/wp-content/uploads/2024/06/Financial-Assistance-Application-rev2024.pdf",
+        "title": "Chicot Memorial Financial Assistance Policy (in policy and application packet)",
+        "state": "AR",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-041328"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Chicot Memorial publishes substantive financial assistance policy text in its packet alongside the application. The policy defines eligibility and the hospital’s duties to publicize and administer assistance."
+  },
+  {
+    "domain": "cnhsa.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.cnhsa.com/services/benefit-coordination/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-370172"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The Choctaw Nation health authority explains its tribal benefits and referral coordination on the agency site. No full FAP or separate charity or uninsured discount policy appeared."
+  },
+  {
+    "domain": "cottagehospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.cottagehospital.org/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.cottagehospital.org/uploads/files/Financial%20Assistance%20Policy.pdf",
+        "title": "Cottage Hospital Patient Financial Assistance Policy",
+        "state": "NH",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-301301"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The Cottage Hospital financial assistance hub publishes the full Cottage Care policy and a separate plain-language summary."
+  },
+  {
+    "domain": "fcmh.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.fcmh.com/finances",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-281311"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The official finance page links financial aid guidelines as a DOCX and an application. Searches located no FAP PDF or full HTML policy."
+  },
+  {
+    "domain": "freseniuskidneycare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-400087"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The input website belongs to a dialysis provider. Searched the actual Hospital Pavia Arecibo website and Metro Pavia in Spanish and English. No official policy surfaced."
+  },
+  {
+    "domain": "gordonhospital.com",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-110023"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Gordon Hospital now operates as AdventHealth Gordon. The parent financial assistance page links CW F 50.1."
+  },
+  {
+    "domain": "hanoverhospitalks.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.hanoverhospitalks.org/general-4",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-171365"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Hanover Hospital’s forms and price transparency pages did not surface a full financial assistance, charity care or uninsured discount policy."
+  },
+  {
+    "domain": "hhsc.org",
+    "rebrandedDomain": "mauihealth.org",
+    "billingHubUrl": "https://www.mauihealth.org/patients-and-visitors/billing-information/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://res.cloudinary.com/dpmykpsih/image/upload/maui-health-site-309/media/6ad403d8f6d349eb9ccdb8827406d71c/mhs-financial-assistance-policy_february_2025.pdf",
+        "title": "Maui Health Financial Assistance Policy",
+        "state": "HI",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "system_cdn",
+    "hospitalIds": [
+      "cms-121308"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "Maui Health identifies Kula Hospital on its billing hub and links its February 2025 full policy on Cloudinary. East Hawaii’s policy has different coverage."
+  },
+  {
+    "domain": "jeffersoncountyhospital.net",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-371311"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The Oklahoma state facility directory confirms the Waurika facility. Searches for a policy from the hospital or the state located no official policy."
+  },
+  {
+    "domain": "kapiolani.org",
+    "rebrandedDomain": "hawaiipacifichealth.org",
+    "billingHubUrl": "https://www.hawaiipacifichealth.org/patient-resources/financial-assistance-program/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.hawaiipacifichealth.org/media/iaubywyt/hph_patient_financial_assistance_policy.pdf",
+        "title": "Hawaiʻi Pacific Health Patient Financial Assistance (Charity) Program",
+        "state": "HI",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.hawaiipacifichealth.org/patient-resources/understanding-bills/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-120026"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The Hawaiʻi Pacific Health financial assistance hub links the English full Patient Financial Assistance (Charity) Program policy and a separate plain-language summary. Its Understanding Bills page separately describes payment terms for uninsured patients."
+  },
+  {
+    "domain": "lakeside-wh.com",
+    "rebrandedDomain": "integrishealth.org",
+    "billingHubUrl": "https://integrishealth.org/patient-information/billing-and-payment/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "title": "INTEGRIS Health Financial Assistance Policy",
+        "state": "OK",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-370199"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Lakeside Women’s Hospital is listed by name in the current INTEGRIS financial assistance policy."
+  },
+  {
+    "domain": "manchestermemorial.org",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-180043"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "AdventHealth Manchester is covered by the company-wide financial assistance policy published on the parent site."
+  },
+  {
+    "domain": "mdh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mdh.org/patients-visitors/financial-services/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://www.mdh.org/patients-visitors/financial-services/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.mdh.org/patients-visitors/financial-services/payment-options/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-140089"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "McDonough District Hospital describes financial assistance on its official site and uninsured payment terms on its Payment Options page. The indexed NS-91 PDF is the application."
+  },
+  {
+    "domain": "mgmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mgmc.org/patients-visitors/billing-financial/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://www.mgmc.org/patients-visitors/billing-financial/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-160030"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "The hospital financial assistance page describes its eligibility and sliding-scale discounts. Searches located an application but no full policy PDF."
+  },
+  {
+    "domain": "morrishospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.morrishospital.org/patients-visitors/billing-insurance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.morrishospital.org/wp-content/uploads/2026/03/Financial-Assistance-Policy.pdf",
+        "title": "Morris Hospital Financial Assistance Policy",
+        "state": "IL",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-140101"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Morris Hospital publishes a full Financial Assistance Policy for its Illinois facilities. The policy addresses uninsured patient discount requirements."
+  },
+  {
+    "domain": "msh.state.ms.us",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-250134"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Searched Mississippi State Hospital and Mississippi Department of Mental Health government sources for Whitfield’s policy. No official FAP or separate charity or uninsured discount policy surfaced."
+  },
+  {
+    "domain": "myomc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.myomc.org/financial-assistance-policy-full",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": "https://www.myomc.org/financial-assistance-policy-full",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-521318"
+    ],
+    "hospitalOverrides": [],
+    "result": "html_only",
+    "notes": "Osceola Medical Center publishes its financial assistance policy page for the hospital formerly named Ladd Memorial. The page describes income eligibility and service coverage. The full policy page references a November 2026 PDF, but the direct link could not be resolved."
+  },
+  {
+    "domain": "nhcs.org",
+    "rebrandedDomain": "unchealth.org",
+    "billingHubUrl": "https://www.unchealth.org/records-insurance/financial-assistance-programs",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealth.org/pdfs/legal-documents/pdf-system-patient-financial-assistance-and-hospital-medical-debt-mitigation-policy.pdf",
+        "title": "UNC Health Patient Financial Assistance and Hospital Medical Debt Mitigation Policy",
+        "state": "NC",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-340147"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "UNC Health Nash is covered by the current UNC Health financial assistance and medical debt mitigation policy."
+  },
+  {
+    "domain": "odessaregionalmedicalcenter.com",
+    "rebrandedDomain": "odessaregionalmedicalcenter.org",
+    "billingHubUrl": "https://odessaregionalmedicalcenter.org/billing-insurance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-450661"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Odessa’s current billing and insurance page provides payment contacts. The current and legacy hospital sites did not surface the full policy."
+  },
+  {
+    "domain": "ozarksmedicalcenter.com",
+    "rebrandedDomain": "ozarkshealthcare.com",
+    "billingHubUrl": "https://www.ozarkshealthcare.com/patient-financial-services/payment-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.ozarkshealthcare.com/app/files/public/acb5f617-96b0-4091-82ad-30397055ddd3/3-25-26%202026%20Financial%20Assistance%20Program.pdf",
+        "title": "Ozarks Healthcare Financial Assistance Program Policy",
+        "state": "MO",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-260078"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The West Plains hospital billing hub links a 2026 Financial Assistance Program policy for hospital care."
+  },
+  {
+    "domain": "parkridgehealth.org",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/locations/hospitals/hendersonville/legal/financial-assistance?listFilters=query%3Dfinancial%2Bassistance%26cat%3Dglobal",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-w-nc-changes-policy-2026-07142026.pdf",
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy with North Carolina Changes",
+        "state": "NC",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-340023"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "AdventHealth Hendersonville uses the North Carolina version of CW F 50.1."
+  },
+  {
+    "domain": "phoenix.selectspecialtyhospitals.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.commonspirit.org/patient-resources/dignity-health-arizona-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.commonspirit.org/content/dam/shared/en/pdfs/finance/assistance/g-003-financial-assistance-policy-en.pdf",
+        "title": "CommonSpirit Health Financial Assistance Policy G-003",
+        "state": "AZ",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-030024"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "The input URL belongs to a co-located Select Specialty LTACH. The input CMS ID and hospital name identify Dignity Health St. Joseph’s Hospital and Medical Center. CommonSpirit’s Arizona hub links its full policy and names the Phoenix facility."
+  },
+  {
+    "domain": "presbypr.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-400001"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "English and Spanish searches on the Ashford Hospital site found admissions information and patient guides but no official financial assistance, charity care or uninsured discount policy."
+  },
+  {
+    "domain": "rlshospital.org",
+    "rebrandedDomain": "srmedicalcenter.org",
+    "billingHubUrl": "https://srmedicalcenter.org/patients/",
+    "fapPdfUrls": [
+      {
+        "url": "https://srmedicalcenter.org/wp-content/uploads/2026/08/SRMC_Financial-Assistance-Policy.pdf",
+        "title": "Schneider Regional Medical Center Financial Assistance Policy",
+        "state": "VI",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": false,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-480001"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Schneider Regional Medical Center’s patients page links the full charity care and financial assistance policy for Roy Lester Schneider Hospital and offers a separate plain-language summary."
+  },
+  {
+    "domain": "satantahospital.org",
+    "rebrandedDomain": "satantahospital.net",
+    "billingHubUrl": "https://www.satantahospital.net/financial-services",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-171324"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The current district hospital financial services page links its application and patient financial handbook. No full FAP was established."
+  },
+  {
+    "domain": "shawneemission.org",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy",
+        "state": null,
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-170104"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The former Shawnee Mission hospital is covered by the company-wide AdventHealth CW F 50.1 policy."
+  },
+  {
+    "domain": "staffordcountyhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-171323"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Stafford County Hospital searches located an application and pricing portal, but no official full FAP or separate policy."
+  },
+  {
+    "domain": "straubhealth.org",
+    "rebrandedDomain": "hawaiipacifichealth.org",
+    "billingHubUrl": "https://www.hawaiipacifichealth.org/patient-resources/financial-assistance-program/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.hawaiipacifichealth.org/media/iaubywyt/hph_patient_financial_assistance_policy.pdf",
+        "title": "Hawaiʻi Pacific Health Patient Financial Assistance (Charity) Program",
+        "state": "HI",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.hawaiipacifichealth.org/patient-resources/understanding-bills/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-120022"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "The Hawaiʻi Pacific Health financial assistance hub links the English full Patient Financial Assistance (Charity) Program policy and a separate plain-language summary. Its Understanding Bills page separately describes payment terms for uninsured patients."
+  },
+  {
+    "domain": "thibodaux.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.thibodaux.com/patients-visitors/patient-financial-services/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-190004"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Patient Financial Services publishes financial hardship information and an application. No full policy text or separate uninsured discount policy surfaced."
+  },
+  {
+    "domain": "unchealthcare.org",
+    "rebrandedDomain": "unchealth.org",
+    "billingHubUrl": "https://www.unchealth.org/records-insurance/financial-assistance-programs",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealth.org/pdfs/legal-documents/pdf-system-patient-financial-assistance-and-hospital-medical-debt-mitigation-policy.pdf",
+        "title": "UNC Health Patient Financial Assistance and Hospital Medical Debt Mitigation Policy",
+        "state": "NC",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "hospitalIds": [
+      "cms-340061"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "UNC Health publishes its current medical debt mitigation and financial assistance policy for participating hospitals including UNC Hospitals."
+  },
+  {
+    "domain": "utmedicalcenter.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.utmedical.org/patients-visitors/insurance-billing",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.utmedicalcenter.org/sites/default/files/media/documents/Discounts%20and%20Financial%20Assistance%20Program%20Policy%20Dec%202025.pdf",
+        "title": "University Health System Discounts and Financial Assistance Program Policy",
+        "state": "TN",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 200,
+          "isPdf": true,
+          "ok": true
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-440015"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_downloadable",
+    "notes": "The December 2025 University Health System policy covers uninsured discounts and financial assistance for UT Medical Center in Knoxville."
+  },
+  {
+    "domain": "washingtoncountyhospital.com",
+    "rebrandedDomain": "washcohospital.com",
+    "billingHubUrl": "https://www.washcohospital.com/patient-forms",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": false,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-171351"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "The relocated hospital site links a Financial Assistance Application cover letter and application from Patient Forms. No full policy surfaced."
+  },
+  {
+    "domain": "westparkhospital.org",
+    "rebrandedDomain": "codyregionalhealth.org",
+    "billingHubUrl": "https://www.codyregionalhealth.org/patients-visitors/financial-services/payment-options-financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.codyregionalhealth.org/patients-visitors/financial-services/payment-options-financial-assistance/",
+    "lastUpdated": null,
+    "coversCharityCare": false,
+    "coversUninsuredDiscount": true,
+    "sourceType": "none",
+    "hospitalIds": [
+      "cms-531312"
+    ],
+    "hospitalOverrides": [],
+    "result": "not_found",
+    "notes": "Cody Regional Health publishes financial assistance and prompt-pay information on the rebranded site. No full assistance policy PDF or HTML text surfaced."
+  },
+  {
+    "domain": "ynhh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.ynhhs.org/patient-care/billing-insurance/FAP-guidelines",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.ynhh.org/-/media/Files/YNHHS/financial-assistance-policy/2025/2296/English_YNHHS_Financial_Assistance_Program_Policy_-_Clean_approved_2-28-25_003.ashx",
+        "title": "Yale New Haven Health Financial Assistance Program Policy",
+        "state": "CT",
+        "isPls": false,
+        "downloadCheck": {
+          "httpStatus": 403,
+          "isPdf": false,
+          "ok": false
+        }
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "charityCareDownloadCheck": null,
+    "uninsuredDiscountPdfUrl": null,
+    "uninsuredDiscountDownloadCheck": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-02-28",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "hospitalIds": [
+      "cms-070022"
+    ],
+    "hospitalOverrides": [],
+    "result": "pdf_blocked",
+    "notes": "Yale New Haven Hospital publishes the full 2025 system policy including its coverage of Yale New Haven Hospital and its charity care and uninsured assistance provisions."
+  }
+]

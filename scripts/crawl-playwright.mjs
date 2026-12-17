@@ -8,7 +8,8 @@ import { isFederalMilitaryOrIhs } from '../assets/directory-logic.js';
 import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import {
   atomicWriteShard,
-  checkCombinedInFap,
+  fapEntryCombinedFlags,
+  keepBetterPolicies,
   classifyPolicyCandidate,
   isAssistancePage,
   detectWafBlock,
@@ -541,7 +542,7 @@ async function discoverWithPlaywright(record, { context, rootDir, timeoutMs }) {
     const fapOut = await resolveKind('fap', 'fap', prev?.fap);
     const fapUrl = fapOut.entry.sourceUrl;
     const combinedText = `${fapOut.policyText} ${billingHubText}`;
-    const combinedFlags = fapOut.entry.status !== 'not_found' ? checkCombinedInFap(combinedText) : { charity: false, discount: false };
+    const combinedFlags = fapEntryCombinedFlags(fapOut.entry, combinedText, rootDir);
 
     let charityOut =
       prev?.charityCare && prev.charityCare.status !== 'not_found'
@@ -664,6 +665,8 @@ async function main() {
 
   const browser = await playwright.chromium.launch({
     headless: true,
+    // FAP_CHROME: use an installed Chromium/Chrome instead of Playwright's bundled headless shell.
+    ...(process.env.FAP_CHROME ? { executablePath: process.env.FAP_CHROME } : {}),
     args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'],
   });
   const startedAt = Date.now();
@@ -679,8 +682,9 @@ async function main() {
     }
   };
 
-  const applyResult = (t, policies, outcome) => {
+  const applyResult = (t, discovered, outcome) => {
     const rec = t.record;
+    const policies = keepBetterPolicies(rec.policies, discovered);
     const prevFap = rec.policies?.fap?.status ?? 'not_found';
     const prevCharity = rec.policies?.charityCare?.status ?? 'not_found';
     const prevDiscount = rec.policies?.uninsuredDiscount?.status ?? 'not_found';

@@ -2,7 +2,7 @@
   "name": "fapfinder",
   "version": "0.1.0",
   "private": true,
-  "description": "U.S. Hospital Financial Assistance Policy Audit — national hospital directory (GitHub Pages).",
+  "description": "U.S. Hospital Financial Assistance Policy Audit — directory of Medicare-certified U.S. hospitals (GitHub Pages).",
   "type": "module",
   "engines": {
     "node": ">=24"

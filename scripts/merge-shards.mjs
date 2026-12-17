@@ -8,7 +8,30 @@ import { compareCanonical, computeStats, normalizeText } from '../assets/directo
 import { formatErrors, validateRecords } from './validate-data.mjs';
 
 export const SHARDS = ['east', 'central', 'west'];
-export const SOURCES = ['CMS Hospital General Information', 'HIFLD Open Hospitals', 'Wikidata'];
+export const SOURCES = ['CMS Hospital General Information', 'HIFLD Open Hospitals', 'Wikidata', 'CareCarta'];
+
+const MINOR_WORDS = new Set(['of', 'and', 'at', 'for', 'in', 'on']);
+
+/**
+ * Normalize display text from mixed sources: collapse runs of whitespace and,
+ * for names, lowercase Title-case connective words after the first word
+ * ("Hospital Of The Valley" -> "Hospital of the Valley"). "The" is lowercased
+ * only right after another connective, so place names like "The Woodlands"
+ * keep their capital; all-caps tokens ("IN" for Indiana) are never touched.
+ */
+export function tidyText(value, { minorWords = false } = {}) {
+  const words = String(value).trim().split(/\s+/);
+  if (!minorWords) return words.join(' ');
+  for (let i = 1; i < words.length; i++) {
+    const w = words[i];
+    if (!/^[A-Z][a-z]+$/.test(w)) continue;
+    const lower = w.toLowerCase();
+    if (MINOR_WORDS.has(lower) || (lower === 'the' && MINOR_WORDS.has(words[i - 1]))) words[i] = lower;
+  }
+  return words.join(' ');
+}
+
+const tidyRecord = (r) => ({ ...r, name: tidyText(r.name, { minorWords: true }), city: tidyText(r.city) });
 
 /** Higher score wins a dedupe collision: CMS-backed first, then data completeness. */
 export function recordScore(r) {
@@ -161,7 +184,7 @@ export function mergeShards({ inputDir = 'data/shards', outDir = 'data', log = c
     throw err;
   }
 
-  const { records, idCollisions, keyCollisions } = dedupe(all);
+  const { records, idCollisions, keyCollisions } = dedupe(all.map(tidyRecord));
   records.sort(compareCanonical);
   const final = validateRecords(records);
   if (!final.ok) {

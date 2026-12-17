@@ -1,0 +1,682 @@
+[
+  {
+    "domain": "midmichigan.org",
+    "ids": [
+      "cms-230030",
+      "cms-230036",
+      "cms-230180",
+      "cms-231325",
+      "cms-230222"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "abrazohealth.com",
+    "ids": [
+      "cms-030094",
+      "cms-030110",
+      "cms-030030",
+      "cms-030083"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.abrazohealth.com/",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "keepingyouwell.com",
+    "ids": [
+      "cms-140304",
+      "cms-140292",
+      "cms-140122",
+      "cms-140065"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.uchicagomedicineadventhealth.org/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.uchicagomedicineadventhealth.org/financial-assistance",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "bronsonhealth.com",
+    "ids": [
+      "cms-230017",
+      "cms-231332",
+      "cms-230085"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "thehospitalsofprovidence.com",
+    "ids": [
+      "cms-670047",
+      "cms-450002",
+      "cms-670120"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.thehospitalsofprovidence.com/patients/financial-assistance-program",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "capecodhealth.org",
+    "ids": [
+      "cms-220135",
+      "cms-220012"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.capecodhealth.org/app/files/public/c6b6f858-73ef-445c-bfb0-86ff23f2f68d/financial-assistance-policy-english-may25.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "dc3da7a4ca7ab30a5baadf8d92c2b5d464d1731c2b07fa93170caa08b2027153",
+        "ids": [
+          "cms-220135",
+          "cms-220012"
+        ],
+        "domain": "capecodhealth.org",
+        "billingHubUrl": "https://www.capecodhealth.org/patients-visitors/paying-for-care/financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-220135",
+      "cms-220012"
+    ]
+  },
+  {
+    "domain": "integrisok.com",
+    "ids": [
+      "cms-370236",
+      "cms-370028"
+    ],
+    "attempts": [
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2021/sys-rcm-116-billing-and-collections-policy.pdf?revision=259fac2c-c499-4a84-a4c5-a3ad60a78993",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/english/sys-lgl-111-emtala-requirements-and-flow-chart.pdf?revision=27a5dc01-83b1-445a-b91b-8f73577f2db5",
+        "via": "page",
+        "outcome": "http 403"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "phghouston.com",
+    "ids": [
+      "cms-250017",
+      "cms-250785"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "smrmc.com",
+    "ids": [
+      "cms-250097",
+      "cms-251305"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.smrmc.com/",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "alwaysnhs.org",
+    "ids": [
+      "cms-370089"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "averamckennan.org",
+    "ids": [
+      "cms-430016"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.avera.org/app/files/public/4735/avera-financial-assistance-policy.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "db61ff74cd6247dd4525157d5e25bef9a3dc2c9276a35cb66d5c7458303a5c40",
+        "ids": [
+          "cms-430016"
+        ],
+        "domain": "averamckennan.org",
+        "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-430016"
+    ]
+  },
+  {
+    "domain": "averastbenedict.org",
+    "ids": [
+      "cms-431330"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.avera.org/app/files/public/4735/avera-financial-assistance-policy.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "db61ff74cd6247dd4525157d5e25bef9a3dc2c9276a35cb66d5c7458303a5c40",
+        "ids": [
+          "cms-431330"
+        ],
+        "domain": "averastbenedict.org",
+        "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-431330"
+    ]
+  },
+  {
+    "domain": "blountmemorial.org",
+    "ids": [
+      "cms-440011"
+    ],
+    "attempts": [
+      {
+        "url": "https://prismahealth.org/pdfs/financial-arrangements-and-assistance-policy-english-26-27",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "ea40821120a453d18239ba4f6cc003bad81a37036d71136873b7ea3a0ddc651d",
+        "ids": [
+          "cms-440011"
+        ],
+        "domain": "blountmemorial.org",
+        "billingHubUrl": "https://prismahealth.org/pdfs/financial-assistance-policy-plain-language-summary-english"
+      }
+    ],
+    "resolved": [
+      "cms-440011"
+    ]
+  },
+  {
+    "domain": "childresshospital.com",
+    "ids": [
+      "cms-450369"
+    ],
+    "attempts": [
+      {
+        "url": "https://pricetransparency.clearforkdigital.com/machine-readable-files?facilityId=11",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "communityhospitalokc.com",
+    "ids": [
+      "cms-370203"
+    ],
+    "attempts": [
+      {
+        "url": "https://communityhospitalokc.com/application/files/7315/9656/0624/Financial-Assistance-7-16-2020-1.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://communityhospitalokc.com/",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "dunessurgicalhospital.com",
+    "ids": [
+      "cms-430089"
+    ],
+    "attempts": [
+      {
+        "url": "https://edge.sitecorecloud.io/unitedsurgi1178-uspi-prod-c5b4/media/Project/Uspi/Sites/Dunes-Surgical-Hospital/DSH-Financial-Assistance-Policy-revised-June-2016.pdf",
+        "via": "page",
+        "outcome": "gate rejected"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "floridahospitalmemorial.org",
+    "ids": [
+      "cms-100068"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.6-nc-mdmp-2026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/financial-assistance-plain-language-summary-2026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "http://www.floridahospitalmemorial.org/",
+        "via": "page",
+        "outcome": "error: page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.floridahospitalmemorial.org/"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "gordonhospital.com",
+    "ids": [
+      "cms-110023"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/legal/financial-assistance",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "hardinmedicalcenter.org",
+    "ids": [
+      "cms-440109"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "jeffersoncountyhospital.net",
+    "ids": [
+      "cms-371311"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "k-d-h.com",
+    "ids": [
+      "cms-171331"
+    ],
+    "attempts": [
+      {
+        "url": "http://www.k-d-h.com/",
+        "via": "page",
+        "outcome": "error: page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.k-d-h.com/\nCall log:\n\u001b[2m  -"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "ljmh.org",
+    "ids": [
+      "cms-430779"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.avera.org/app/files/public/063bdb1f-0b60-40a9-9ec8-aaa841702977/LJMH%20Financial%20Assistance%20Policy.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "d2ab63b9a1e02b9a163c3edf3a9bf2b1d2985c3e8601fcae25dd2222cf91759f",
+        "ids": [
+          "cms-430779"
+        ],
+        "domain": "ljmh.org",
+        "billingHubUrl": "https://locations.avera.org/landmann-jungman-memorial-hospital-avera"
+      }
+    ],
+    "resolved": [
+      "cms-430779"
+    ]
+  },
+  {
+    "domain": "manchestermemorial.org",
+    "ids": [
+      "cms-180043"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/legal/financial-assistance",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "mercycare.org",
+    "ids": [
+      "cms-160079"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.mercycare.org/app/files/public/7469/Financial-Assistance-Policy.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "e909317526c2b7c9c15b8c785b756f63a11a2d67e8505cb65606d1069b944843",
+        "ids": [
+          "cms-160079"
+        ],
+        "domain": "mercycare.org",
+        "billingHubUrl": "https://www.mercycare.org/patients/billing-insurance/financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-160079"
+    ]
+  },
+  {
+    "domain": "mrcohosp.com",
+    "ids": [
+      "cms-171379"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "murraymedical.org",
+    "ids": [
+      "cms-110050"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.uchicagomedicineadventhealth.org/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/legal/financial-assistance",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "odessaregionalmedicalcenter.com",
+    "ids": [
+      "cms-450661"
+    ],
+    "attempts": [
+      {
+        "url": "http://www.odessaregionalmedicalcenter.com/",
+        "via": "page",
+        "outcome": "error: page.goto: net::ERR_BLOCKED_BY_CLIENT at http://www.odessaregionalmedicalcenter."
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "ozarksmedicalcenter.com",
+    "ids": [
+      "cms-260078"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.ozarkshealthcare.com/app/files/public/acb5f617-96b0-4091-82ad-30397055ddd3/3-25-26%202026%20Financial%20Assistance%20Program.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "a1fb2f645dfd784379630f91713d3e0924707222fa86cf8ea6af32d1744d4343",
+        "ids": [
+          "cms-260078"
+        ],
+        "domain": "ozarksmedicalcenter.com",
+        "billingHubUrl": "https://www.ozarkshealthcare.com/patient-financial-services/payment-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-260078"
+    ]
+  },
+  {
+    "domain": "phcavera.org",
+    "ids": [
+      "cms-431306"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.avera.org/app/files/public/f10af35d-8c2d-477e-9f1a-31bc7c509c8d/platte-financial-assistance-billing-practices-2025.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "b4e1830f6e1fab987ab6bba5d39699559c0686f147598c601643548d0caa8e6b",
+        "ids": [
+          "cms-431306"
+        ],
+        "domain": "phcavera.org",
+        "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-431306"
+    ]
+  },
+  {
+    "domain": "ricelandhealthcare.com",
+    "ids": [
+      "cms-451328"
+    ],
+    "attempts": [
+      {
+        "url": "https://pricetransparency.clearforkdigital.com/?facilityId=80",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "rrmc.org",
+    "ids": [
+      "cms-470005"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.rrmc.org/app/files/public/a6612885-670c-42ef-9121-e236eb16dde2/Patient%20and%20Visitors/FAP%20Summary_2026.pdf",
+        "via": "page",
+        "outcome": "collected",
+        "sha256": "fcff1649513b5bc2f3a4b814e298b3777bb8f288c7d6f6afcb6f287aec45e8c5",
+        "ids": [
+          "cms-470005"
+        ],
+        "domain": "rrmc.org",
+        "billingHubUrl": "https://www.rrmc.org/patient-visitors/billing-insurance/financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-470005"
+    ]
+  },
+  {
+    "domain": "scbh.org",
+    "ids": [
+      "cms-241365"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.centracare.com/app/files/public/0093f50d-7846-41f1-88fa-b01def0825ed/Financial-Assistance-Policy-English.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "ef4473c3b81977c9dade652b5861f1cf4975caa9b624cc874ce05e949f6bcba9",
+        "ids": [
+          "cms-241365"
+        ],
+        "domain": "scbh.org",
+        "billingHubUrl": "https://www.centracare.com/patient-visitor-resources/financial-assistance/"
+      }
+    ],
+    "resolved": [
+      "cms-241365"
+    ]
+  },
+  {
+    "domain": "sthph.com",
+    "ids": [
+      "cms-191300"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "tetonmedicalcenter.net",
+    "ids": [
+      "cms-271307"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.benefis.org/app/files/public/c5eddc6a-7a13-42cc-8497-cd3705919150/HR/Financial%20Assistance%20Policy/FinancialAssistancePolicy2026Update.pdf",
+        "via": "research",
+        "outcome": "collected",
+        "sha256": "bb926de4f2e79b0533d6c36b8cc334d2d230ebb7746a5da251b29de65f96ffdc",
+        "ids": [
+          "cms-271307"
+        ],
+        "domain": "tetonmedicalcenter.net",
+        "billingHubUrl": "https://www.benefis.org/patients-visitors/billing-financial-assistance/financial/"
+      }
+    ],
+    "resolved": [
+      "cms-271307"
+    ]
+  },
+  {
+    "domain": "umhtx.org",
+    "ids": [
+      "cms-451387"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.umhtx.org/",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "wallacethomson.com",
+    "ids": [
+      "cms-420108"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "washingtoncountyhospital.com",
+    "ids": [
+      "cms-171351"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.washcohospital.com/patient-forms",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "westsuburbanmc.com",
+    "ids": [
+      "cms-140049"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.westsuburbanmc.com/wp-content/uploads/sites/15/2022/02/west-suburban-financial-assistance-info-for-website-2-2021.pdf",
+        "via": "page",
+        "outcome": "gate rejected"
+      },
+      {
+        "url": "https://www.westsuburbanmc.com/Home.aspx",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "ynhh.org",
+    "ids": [
+      "cms-070022"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.lmhospital.org/-/media/Files/YNHHS/financial-assistance-policy/2025/2296/English_YNHHS_Financial_Assistance_Program_Policy_-_Clean_approved_2-28-25_003.ashx",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.ynhhs.org/-/media/Files/YNHHS/financial-assistance-policy/2023/2296/YNHHS_Financial_Assistance_Program_Policy_Current_updated_2023-ENG.ashx",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.ynhhs.org/patient-care/billing-insurance/FAP-guidelines",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  }
+]

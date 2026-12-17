@@ -1,0 +1,189 @@
+[
+  {
+    "domain": "adventhealth.com",
+    "ids": [
+      "cms-100211",
+      "cms-100137",
+      "cms-100045",
+      "cms-100099",
+      "cms-100014",
+      "cms-100062",
+      "cms-100072",
+      "cms-100007",
+      "cms-100118",
+      "cms-100363",
+      "cms-100077",
+      "cms-100364",
+      "cms-100109",
+      "cms-100069",
+      "cms-100173",
+      "cms-100055",
+      "cms-100057",
+      "cms-101300",
+      "cms-100319",
+      "cms-100046",
+      "cms-341322",
+      "cms-170014",
+      "cms-170208",
+      "cms-060125",
+      "cms-060113",
+      "cms-450152"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.uchicagomedicineadventhealth.org/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.6-nc-mdmp-2026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/financial-assistance-plain-language-summary-2026.pdf",
+        "via": "page",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.adventhealth.com/hospital/adventhealth-dade-city",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "centracare.com",
+    "ids": [
+      "cms-241326",
+      "cms-241330",
+      "cms-241362",
+      "cms-241349",
+      "cms-241351",
+      "cms-240036",
+      "cms-241368",
+      "cms-240088"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.centracare.com/app/files/public/0093f50d-7846-41f1-88fa-b01def0825ed/Financial-Assistance-Policy-English.pdf",
+        "via": "research",
+        "outcome": "ingested",
+        "updated": 8,
+        "localPath": "policies/sha256/ef4473c3b81977c9dade652b5861f1cf4975caa9b624cc874ce05e949f6bcba9.pdf"
+      }
+    ],
+    "resolved": [
+      "cms-241326",
+      "cms-241330",
+      "cms-241362",
+      "cms-241349",
+      "cms-241351",
+      "cms-240036",
+      "cms-241368",
+      "cms-240088"
+    ]
+  },
+  {
+    "domain": "phhealthcare.org",
+    "ids": [
+      "cms-391312",
+      "cms-390184",
+      "cms-390086",
+      "cms-390056",
+      "cms-390147",
+      "cms-391315",
+      "cms-391307"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.phhealthcare.org/download/?dl=1&id=7091",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.phhealthcare.org/",
+        "via": "page",
+        "outcome": "challenge (skipped domain)"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "promedica.org",
+    "ids": [
+      "cms-361328",
+      "cms-361318",
+      "cms-360156",
+      "cms-360259",
+      "cms-360068",
+      "cms-230005",
+      "cms-230099"
+    ],
+    "attempts": [
+      {
+        "url": "https://www.promedica.org/_media/documents/patient-resources2/uninsured_discount_policy.pdf",
+        "via": "research",
+        "outcome": "http 403"
+      },
+      {
+        "url": "https://www.promedica.org/pay-my-bill/financial-assistance",
+        "via": "page",
+        "outcome": "error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.promedica.org/pay-my-bill/f"
+      }
+    ],
+    "resolved": []
+  },
+  {
+    "domain": "forresthealth.org",
+    "ids": [
+      "cms-250085",
+      "cms-250117",
+      "cms-251333",
+      "cms-251326",
+      "cms-250783",
+      "cms-251324"
+    ],
+    "attempts": [],
+    "resolved": []
+  },
+  {
+    "domain": "multicare.org",
+    "ids": [
+      "cms-500015",
+      "cms-500154",
+      "cms-500079",
+      "cms-500044",
+      "cms-500119",
+      "cms-500129"
+    ],
+    "attempts": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf?uid=63f28fa0b61fc",
+        "via": "research",
+        "outcome": "ingested",
+        "updated": 6,
+        "localPath": "policies/sha256/c90a6c95c86d2cac8a9fb54da9e4113f0243a93e637ac30057f036c2bb47be7a.pdf"
+      }
+    ],
+    "resolved": [
+      "cms-500015",
+      "cms-500154",
+      "cms-500079",
+      "cms-500044",
+      "cms-500119",
+      "cms-500129"
+    ]
+  }
+]
