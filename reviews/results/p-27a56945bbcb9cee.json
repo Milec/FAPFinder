@@ -1,0 +1,64 @@
+{
+  "file_name": "p-27a56945bbcb9cee.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "discount approximating average commercial contracted rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income: out-of-pocket >10% of family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "CHRISTUS Health system Financial Assistance Policy (228660.3), effective 07/01/2026 (revised 1/27/2026). 100% charity at or below 300% FPL; partial discount to AGB at 301–400% FPL; Hardship Discount for out-of-pocket above 10% of income; applies to uninsured and balance after insurance. The policy also includes an automatic Uninsured Discount for uninsured patients who do not qualify, but says it is 'not need-based' and not subject to 501(r); counted as in the FAP because it is included in this policy (judgement call). Opt-out flag: patients must use in-network care and obtain authorizations. Presumptive list includes Medicaid non-covered/LOS-exceeded services. Physician services are not covered (non-employed physicians; clinics excluded)."
+}

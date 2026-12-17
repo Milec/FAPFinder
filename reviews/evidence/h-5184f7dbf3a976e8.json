@@ -1,0 +1,29 @@
+{
+  "docId": "h-5184f7dbf3a976e8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:24.997Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance is available based upon family income and size."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "This includes the uninsured, underinsured or those who lack the financial resources to resolve bills for service."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

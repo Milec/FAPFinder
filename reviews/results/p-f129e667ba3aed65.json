@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f129e667ba3aed65.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-06-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG (CA): billed no more than Medicare expected payment"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG (CA addendum)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income (CA)"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "≤10% of monthly household income (CA)"
+    }
+  },
+  "summary": "Tenet corporate policy COMP-RCC 4.53 'Financial Assistance for Uninsured Patients', effective 6/17/22. Charity care gives 100% discount below 200% FPL for uninsured patients; those who do not qualify are considered for partial discounts under the Compact or Cash Pay Rates (rates not stated here), which the policy counts as Financial Assistance. The base policy is uninsured-only (insured red flag); the California addendum extends to insured patients with high medical costs (>10% of income, up to 400% FPL) and caps billing at Medicare expected payment. Presumptive charity includes exhausted Medicaid days/benefits. Asset language is generic. Combined vs FAP is a judgement call."
+}

@@ -1,0 +1,81 @@
+{
+  "docId": "p-e61e960da6367d8b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:21.720Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy establishes the framework pursuant to which Texas Health identifies patients that may qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 11/03/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured medically indigent patients with a balance of $40,000 or more and with a vendor estimated FPL > 250% may be automatically granted a 75% discount."
+      ],
+      "page": 13
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financially Indigent Annual income ≤ 250% FPL",
+        "Discount: 100% of balance due"
+      ],
+      "page": 16
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "These Medically Indigent patients are eligible for a 95% discount as set forth in Attachment",
+        "These Tier 2 Medically indigent patients are eligible for a discount on the outstanding balance of 80%."
+      ],
+      "page": 13
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ],
+      "page": 10
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "unpaid Texas Health bills (after payment by all third parties) exceeds 5% (or more) of their Annual Income"
+      ],
+      "page": 13
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Medical Indigent patient is one whose annual income is 251% or greater than the FPIL and whose outstanding Current Patient Balance Due after payments by all third parties, exceeds 100% of the patient's total reported Annual Income"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who have health coverage under the Healthy Texas Women Medicaid Plan",
+        "Texas Health routinely screens uninsured patients using independent third -party sources for financial assistance eligibility."
+      ],
+      "page": 12
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ],
+      "page": 10
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "assets shall include cash, stocks, bonds and other financial assets that can be liquidated within 7 days"
+      ],
+      "page": 14
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all hospital departments, THPG clinics, and urgent care."
+      ],
+      "page": 1
+    }
+  }
+}

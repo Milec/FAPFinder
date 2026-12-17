@@ -1,0 +1,71 @@
+{
+  "docId": "p-6c15b401cb8ea80d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:34.601Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Intermountain Health is committed to providing financial assistance to persons who have health care needs and are uninsured, underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and Underinsured Patients with annualized family household incomes not in excess of 250% of the Federal Poverty Guidelines will be eligible for fully Discounted Care."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "whose annualized family incomes are in excess of 250% but less than or equal to 500% of the Federal Poverty Guidelines",
+        "Discounts are outlined in the Financial Assistance Patient Responsibility Matrix - Attachment B"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients meeting other eligibility criteria and whose annualized family incomes are in excess of 250% but less than or equal to 500% of the Federal Poverty Guidelines"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient, or patient's Guarantor, has annual family income in excess of 500% of the Federal Poverty Guidelines",
+        "shall have their Intermountain Health charges limited to 25% of their annual family income"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances that may include",
+        "the predictive model provides a systematic method to grant presumptive eligibility to financially needy patients"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance shall be considered for those individuals who are uninsured, underinsured, and unable to pay for their care"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all Intermountain Health hospital facilities, clinics, and employed physicians"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Financial assistance shall be provided, without discrimination, to patients from outside the Intermountain Health services areas, who otherwise qualify for the program, and who present with an urgent, emergent, or life-threatening condition."
+      ],
+      "page": 1
+    }
+  }
+}

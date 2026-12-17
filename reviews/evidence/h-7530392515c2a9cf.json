@@ -1,0 +1,24 @@
+{
+  "docId": "h-7530392515c2a9cf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:01:51.414Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We can help determine if you qualify for financial assistance and talk through all your payment options."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
