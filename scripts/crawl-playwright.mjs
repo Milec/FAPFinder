@@ -665,6 +665,8 @@ async function main() {
 
   const browser = await playwright.chromium.launch({
     headless: true,
+    // FAP_CHROME: use an installed Chromium/Chrome instead of Playwright's bundled headless shell.
+    ...(process.env.FAP_CHROME ? { executablePath: process.env.FAP_CHROME } : {}),
     args: ['--no-sandbox', '--disable-dev-shm-usage', '--disable-gpu'],
   });
   const startedAt = Date.now();
