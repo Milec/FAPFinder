@@ -33,7 +33,9 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/backfill-combined.mjs` | Re-reads every stored FAP and marks charity care / uninsured discount `combined_in_fap` where the full document covers them |
 | `scripts/audit-blobs.mjs`, `scripts/pdf-text.mjs` | The PDF content gate (is this really a FAP?) and the dependency-free PDF text reader behind it |
 | `scripts/generate-waf-queue.mjs` | Writes [`docs/waf-manual-queue.md`](docs/waf-manual-queue.md), the remaining WAF-blocked hospitals grouped by resolution path |
+| `scripts/regulations/build-kb.mjs` | Downloads the regulation sources into `regulations/raw/` and converts them to Markdown (`--offline` re-converts only) |
 | **Docs** | |
+| [`regulations/`](regulations/README.md) | Offline Worksheet S-10 / FAP regulatory knowledge base (PRM 15-2 §4012, CMS/MAC S-10 audit FAQs, 42 CFR 413.89, 26 CFR 1.501(r)-4), a one-page scoring rubric and `manifest.json` |
 | [`docs/access-resolution-guide.md`](docs/access-resolution-guide.md) | What the project will and won't do about WAF-blocked sites, and the sanctioned ways to resolve them |
 | `docs/research/` | Web-search research batches and the headed-browser run logs ([summary](docs/research/headed/README.md)) |
 | `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
