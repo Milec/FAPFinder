@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-12-17T16:33:17.302Z",
+  "generator": "scripts/regulations/build-kb.mjs",
+  "files": [
+    {
+      "key": "prm",
+      "raw_file": "raw/r26p240i.pdf",
+      "source_url": "https://www.cms.gov/files/document/r26p240i.pdf",
+      "downloaded_at": "2026-12-17T16:30:07.799Z",
+      "sha256": "7cb633429b48df0928ebfe8801a7d661c6bcff9bda06e3d8c791947002d7b83b",
+      "bytes": 4728936,
+      "http_last_modified": "Tue, 30 Jun 2026 17:02:15 GMT",
+      "effective_date_or_transmittal": "PRM 15-2 Chapter 40, Transmittal 26, dated June 30, 2026; new/revised material effective: Cost reporting periods ending on or after June 30, 2026"
+    },
+    {
+      "key": "faqs",
+      "raw_file": "raw/cms-S-10-FAQs.pdf",
+      "source_url": "https://www.cms.gov/Medicare/Compliance-and-Audits/Part-A-Cost-Report-Audit-and-Reimbursement/Downloads/S-10-FAQs.pdf",
+      "downloaded_at": "2026-12-17T16:30:09.385Z",
+      "sha256": "18be387015a15d2f96256381946873137b5ede850c27fc5e1f33564639a3809b",
+      "bytes": 146266,
+      "http_last_modified": null,
+      "effective_date_or_transmittal": "Undated CMS FAQ; text describes the FY 2017 cost report S-10 audits (2018–2019)"
+    },
+    {
+      "key": "ucc",
+      "raw_file": "raw/cms-worksheet-s-10-ucc-qandas.pdf",
+      "source_url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/acuteinpatientpps/downloads/worksheet-s-10-ucc-qandas.pdf",
+      "downloaded_at": "2026-12-17T16:30:09.621Z",
+      "sha256": "fbd0127a92aaeec8cc7cc2fef346fb5e6e3e6fc504284d44525306b009ee9d35",
+      "bytes": 68399,
+      "http_last_modified": "Sun, 15 Sep 2019 13:03:53 GMT",
+      "effective_date_or_transmittal": "Q&As following the FY 2018 IPPS Final Rule; PDF created 2017-12-22"
+    },
+    {
+      "key": "noridian",
+      "raw_file": "raw/noridian-jea-worksheet-s-10-audits.html",
+      "source_url": "https://med.noridianmedicare.com/web/jea/audit-reimbursement/worksheet-s-10-audits",
+      "downloaded_at": "2026-12-17T16:30:09.854Z",
+      "sha256": "ffca95594f43a9422235b6a4f9b365ee9d6dc678cd74c32d38aab4af969d1885",
+      "bytes": 160359,
+      "http_last_modified": null,
+      "effective_date_or_transmittal": "Page last updated Jul 07, 2025"
+    },
+    {
+      "key": "wps",
+      "raw_file": "raw/wps-worksheet-s-10-charity-care-audits.html",
+      "source_url": "https://www.wpsgha.com/guides-resources/view/worksheet-s-10-charity-care-audits",
+      "downloaded_at": "2026-12-17T16:30:32.804Z",
+      "sha256": "8cc78dfd47cf24f3567769e2f6fea6c96078e51b80b993de6400d017d778b511",
+      "bytes": 32010,
+      "http_last_modified": null,
+      "effective_date_or_transmittal": "Published Feb 7, 2023, last updated Oct 21, 2026",
+      "note": "Rendered with headless Chromium (JavaScript app); raw file is the rendered <main> element"
+    },
+    {
+      "key": "cfr42",
+      "raw_file": "raw/ecfr-42-cfr-413.89.xml",
+      "source_url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-413/subpart-F/section-413.89",
+      "downloaded_at": "2026-12-17T16:30:33.266Z",
+      "sha256": "aa9da59570dc88607a23a0680a9a06defd4ac5e26fea09f31054a19dad55b0f5",
+      "bytes": 19829,
+      "http_last_modified": null,
+      "effective_date_or_transmittal": "eCFR current as of 2026-12-15; section last amended 2020-10-01",
+      "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-15/title-42.xml?part=413&section=413.89"
+    },
+    {
+      "key": "cfr26",
+      "raw_file": "raw/ecfr-26-cfr-1.501r-4.xml",
+      "source_url": "https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.501(r)-4",
+      "downloaded_at": "2026-12-17T16:30:33.413Z",
+      "sha256": "59b76dfbfc63a785c2732605cc837ba46d7f1723d97971be6a8e950b0ecc51cd",
+      "bytes": 29736,
+      "http_last_modified": null,
+      "effective_date_or_transmittal": "eCFR current as of 2026-12-15; section last amended 2016-07-12",
+      "api_url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-15/title-26.xml?part=1&section=1.501(r)-4"
+    }
+  ],
+  "derived": [
+    {
+      "file": "cms_prm_15-2_ch40_sec4012.md",
+      "from": [
+        "prm"
+      ]
+    },
+    {
+      "file": "cms_s10_audit_faqs.md",
+      "from": [
+        "faqs",
+        "ucc",
+        "noridian",
+        "wps"
+      ]
+    },
+    {
+      "file": "42_cfr_413_89_medicare_bad_debt.md",
+      "from": [
+        "cfr42"
+      ]
+    },
+    {
+      "file": "irc_501r4_fap_rules.md",
+      "from": [
+        "cfr26"
+      ]
+    },
+    {
+      "file": "s10_rubric.md",
+      "from": [
+        "prm",
+        "faqs",
+        "ucc",
+        "noridian",
+        "wps",
+        "cfr42",
+        "cfr26"
+      ],
+      "note": "hand-written synthesis"
+    }
+  ]
+}

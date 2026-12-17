@@ -26,6 +26,8 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/ingest-collected.mjs` | Serially ingests PDFs saved by parallel `crawl-waf-headed.mjs --collect-dir` runs |
 | `scripts/refresh-policies.mjs` | Re-checks already-located policies at their stored URL (no discovery): one conditional GET per unique URL, new versions gate-checked and the old one archived; `--browser --only <report>` retries just the WAF-blocked URLs in the headed browser |
 | `scripts/backfill-combined.mjs` | Re-reads every stored FAP and marks charity care / uninsured discount `combined_in_fap` where the full document covers them (upgrades `not_found` only) |
+| `regulations/` | Offline S-10 / FAP regulatory knowledge base (PRM 15-2 §4012, CMS/MAC S-10 audit FAQs, 42 CFR 413.89, 26 CFR 1.501(r)-4), scoring rubric and `manifest.json`; see [regulations/README.md](regulations/README.md) |
+| `scripts/regulations/build-kb.mjs` | Downloads the regulation sources into `regulations/raw/` and converts them to Markdown (`--offline` re-converts only) |
 | `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
 | `tests/` | `node:test` suite and tiny fixture shards |
 
