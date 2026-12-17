@@ -1,7 +1,8 @@
 {
   "docId": "p-e838702bf633a756",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:41.829Z",
+  "reviewed_at": "2026-12-17T21:12:10.076Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -15,11 +16,26 @@
     ]
   },
   "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
     "insured_charity_care": {
       "quotes": [
         "Financial Assistance is offered to insured patients to the extent allowed under the patient's insurance carrier contract."
       ],
       "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
     },
     "presumptive_eligibility": {
       "quotes": [
@@ -29,8 +45,8 @@
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "Medicaid patients who receive non-covered medically necessary services will be considered for Presumptive Financial Assistance.",
-        "such as charges for days beyond a length of stay limit or in circumstances where the patient's benefits have been exhausted"
+        "such as charges for days beyond a length of stay limit",
+        "Medicaid patients who receive non-covered medically necessary services will be considered for Presumptive Financial Assistance."
       ],
       "page": 13
     },
@@ -43,6 +59,21 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All charges for EMCare provided by a physician or advanced practice clinician who is employed by a CommonSpirit Hospital Organization"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

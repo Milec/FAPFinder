@@ -1,43 +1,43 @@
 {
   "file_name": "p-51370475301f62de.md",
-  "policy_type": "FAP",
-  "effective_or_approval_date": "2025-07-01",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-07-10",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "75% off Self-Pay Rate (Medically Indigent)"
+      "percentage": "Self-Pay Rate 125% of AGB"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG (Colorado 250% FPG)"
+      "percentage": "250% FPG (Colorado); <200% FPG elsewhere"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "200–400% FPG: 75%–50% off AGB"
+      "percentage": "201–300% FPG: 75%; 301–400% FPG: 50% off AGB"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
       "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-      "yes_no": "Yes",
-      "percentage": "50% of household income"
+      "yes_no": "No",
+      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">400% FPG: medically indigent (costs >50% of income), 75% off"
+      "percentage": "any income, medical expenses >50% of income: 75% off"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "discounts in III.C.i applied automatically"
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "Yes",
-      "percentage": "100%"
+      "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Banner Health Financial Assistance Policy for Hospital Patients (No. 770 v6), effective 07/01/2025. Uninsured and underinsured patients up to 400% FPL: 100% off below 200% FPL (Colorado: 250%), 75% off 200–300%, 50% off 300–400%, capped at AGB. Medically Indigent Households (costs >50% of income) get 75% off even above 400% FPL (a flat 75% off the Self-Pay Rate for uninsured; counted as the uninsured discount). Medicaid enrollees get 100% off even if not FAP-eligible. Presumptive eligibility via third-party vendor. Hospital Providers covered per Appendix A. Asset language is generic (liquid-assets equity test for patients with no income)."
+  "summary": "Banner Health hospital FAP (policy 770 v6), effective 07/01/2025, last revised 07/10/2025 (used the later). Uninsured and underinsured: 100% off at <200% FPL (Colorado ≤250%), 75% off 200–300%, 50% off 300–400%; Colorado 100% to 250% under HB 24-1399. Uninsured are otherwise charged a Self-Pay Rate of 125% of AGB (typed Combined). Medically Indigent Household (expenses >50% of income, any income) gets 75% off. Out-of-network patients are charged the Self-Pay Rate and Medicaid share-of-cost is excluded. Next-review date has passed."
 }

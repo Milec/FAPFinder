@@ -1,51 +1,47 @@
 {
   "docId": "p-51370475301f62de",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:58.946Z",
+  "reviewed_at": "2026-12-17T21:12:26.311Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "This policy and the Financial Assistance Program (\"FA Program\") outlined herein are intended to establish a non-discriminatory and consistent methodology"
+      "Uninsured Patients are initially charged the Self- Pay Rate for Covered Services.",
+      "Self-Pay Rate - 125% of the applicable AGB for a Covered Service."
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Effective: 07/01/2025"
+      "Effective: 07/01/2025 Last Review/Revision Date: 07/10/2025"
     ]
   },
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "BH will provide Uninsured Patients who qualify as a member of a Medically Indigent Household with a 75% discount off the Self-Pay Rate for Covered Services."
+        "Uninsured Patients are initially charged the Self- Pay Rate for Covered Services."
       ],
-      "page": 5
+      "page": 3
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "< 200% of FPL 100% discount off AGB",
-        "</= 250% of FPL 100% discount"
+        "</= 250% of FPL 100% discount 100% discount off BAI"
       ],
-      "page": 4
+      "page": 5
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "200% - 300% FPL 75% discount off AGB",
-        "> 300% - 400% FPL 50% discount off AGB"
+        "200% - 300% FPL 75% discount off AGB 75% discount off BAI > 300% - 400% FPL 50% discount off AGB 50% discount off BAI"
       ],
       "page": 4
     },
     "insured_charity_care": {
       "quotes": [
-        "Uninsured Patients and Underinsured Patients will qualify for financial assistance based on household income if: (1) their household income is 400% of the FPL or less",
-        "100% discount off BAI"
+        "Uninsured Patients or Underinsured Patients and who meet the household income guidelines as outlined in this Policy"
       ],
       "page": 4
     },
     "insured_high_medical_cost_hurdle": {
-      "quotes": [
-        "a household with medical expenses incurred during the previous 12 months, where the portion for which the household is responsible exceeds 50% of the household's total income for that year"
-      ],
-      "page": 3
+      "quotes": []
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
@@ -55,7 +51,7 @@
     },
     "presumptive_eligibility": {
       "quotes": [
-        "BH will, either directly or via a third -party vendor, determine whether the patient/guarantor is presumptively eligible for financial assistance based on household income."
+        "the patient/guarantor is not required to fill out an application and the discounts in Section III.C.i will be automatically applied"
       ],
       "page": 7
     },
@@ -67,21 +63,29 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Financial assistance for Covered Services will be provided for patients who are: (1) Uninsured Patients or Underinsured Patients"
+        "BAI does not include a Medicaid patient's share of cost for Covered Services",
+        "Out of Network patients and patients whose claims have been denied by their private insurance company will be initially charged the Self-Pay Rate"
       ],
-      "page": 4
+      "page": 2
     },
     "medicare_bad_debt_asset_carveout": {
-      "quotes": [
-        "Equity includes liquid assets (cash, stocks, bonds, and other assets that can be liquidated within 7 days)"
-      ],
-      "page": 6
+      "quotes": [],
+      "silent": true
     },
     "covers_physician_services": {
       "quotes": [
         "Appendix A specifies which Hospital Providers, by department or group, are covered under this Policy and which are not."
       ],
       "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

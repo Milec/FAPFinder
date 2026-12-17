@@ -12,20 +12,20 @@
       "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "Yes",
-      "percentage": "200–500% FPG: lesser of balance or 10% of gross charges"
+      "yes_no": "No",
+      "percentage": null
     },
     "insured_charity_care": {
       "yes_no": "Yes",
       "percentage": "500% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-      "yes_no": "Yes",
-      "percentage": "bills ≥5% of yearly household income"
+      "yes_no": "No",
+      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "200–500% FPG, bills ≥5% of income"
+      "percentage": "200–500% FPG, bills ≥5% of income: lesser of balance or 10% of gross charges"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Baylor Scott & White Health Financial Assistance Policy for non-hospital facilities (BSWH.FIN.RC.BA.73.P), effective 01/01/2025. Free care at or at/below 200% FPG; 'Medically Indigent' patients at 200–500% FPG whose bills after third-party payment are at least 5% of income owe the lesser of the balance or 10% of gross charges. Balances after insurance are covered; means-tested program participation counts as indigent and credit-report screening is allowed. Non-emergency care is limited to a service area; non-U.S. residency is not addressed (treated as No). Physician coverage is inferred from the physician groups in Attachment A (a judgement call)."
+  "summary": "BSWH Financial Assistance policy for non-hospital facilities (ASCs, clinics, physician groups), effective 01/01/2025 (Attachment B updated 02/01/2026; used the policy's own date). Free care at or below 200% FPG ('Financially Indigent'); 'Medically Indigent' at 200–500% FPG pay the lesser of balance or 10% of gross charges, only if bills are at least 5% of income. Applies after third-party payments. Typed catastrophic rather than sliding scale because every tier above 200% is gated by the bill-to-income trigger. Physician coverage inferred from Attachment A physician groups."
 }

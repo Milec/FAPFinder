@@ -1,11 +1,11 @@
 {
   "file_name": "p-a7ba93901b9c2743.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2026-05-05",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "MI: 115% of Medicare Fee Schedule"
+      "percentage": "115% of Medicare Fee Schedule (Michigan uninsured)"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "226–375% FPG: sliding scale, capped at AGB"
+      "percentage": "226–375% FPG: sliding scale (table not readable)"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -37,11 +37,11 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
-      "percentage": "assets <400% of outstanding balance"
+      "percentage": "assets < 400% of outstanding balance"
     },
     "covers_physician_services": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Sanford Financial Assistance – Enterprise policy, reviewed/revised 05/05/2026. Full assistance at or below 225% FPL; sliding scale 226–375% FPL (Appendix I schedule is an image and not in the text); partial assistance capped at AGB; insured and uninsured eligible. Asset test uses the 'convertible to cash and not necessary for daily living' wording for all applicants (counted as the 413.89 standard). Michigan uninsured get a state-mandated 115% of Medicare fee schedule discount; Minnesota Discount Program separate. Presumptive via predictive model and Medicaid coverage. Insurer-requirement failures may be excluded (judgement call for the opt-out flag). Cash-priced services excluded; open regardless of immigration status."
+  "summary": "Sanford enterprise FAP, reviewed/revised 05/05/2026. Full aid at 225% FPL or less; sliding scale 226–375% FPL (schedule table not readable in extract), capped at AGB; available to uninsured and insured. Michigan uninsured residents may get a balance cut to 115% of Medicare with no income test, so typed Combined (ambiguous: state-mandated). Uses the 'convertible to cash and unnecessary for daily living' asset test. Balances from not following insurer requirements may be excluded. Discretionary exceptional circumstances only; no catastrophic trigger."
 }
