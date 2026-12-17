@@ -1,0 +1,31 @@
+{
+  "docId": "p-85f53b3d551e5e12",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:10.726Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Wellstar Health system Financial Assistance Program Applying for Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Patients: Both Insured and Uninsured"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients: Both Insured and Uninsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

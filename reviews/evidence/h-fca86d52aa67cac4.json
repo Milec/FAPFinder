@@ -1,0 +1,35 @@
+{
+  "docId": "h-fca86d52aa67cac4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:10.726Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "St. Luke’s provides financial assistance for qualifying patients who need help paying for some or all emergency or medically necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "This program was developed to assist low-income, uninsured, or underinsured patients, and those with catastrophic medical bills."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have charges billed to their insurance, if the patient has insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency or medically necessary care they received in a St. Luke’s facility or by a St. Luke’s provider"
+      ]
+    }
+  }
+}
