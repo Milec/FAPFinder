@@ -1,0 +1,32 @@
+{
+  "docId": "h-aaeda274da5f4e67",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:25.016Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The CommonSpirit Health Mountain Region Financial Assistance Program is in accordance with the requirements set forth in the Patient Protection and Affordable Care Act (PPACA)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Internal Revenue Code Section 501(r), effective July 1, 2016."
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The minimum monthly payment is $25 per month.",
+        "$1500 - $4999 No more than 24 months"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "docId": "p-60d21eb4232514e6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:12.111Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NYS Uniform Hospital Financial Assistance Application You may be eligible for hospital financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income Level Payment Below 200% FPL Waive all charges"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: Sliding scale up to 10% of the amount that would have been paid for the service(s) by Medicaid.",
+        "Uninsured patients: Sliding scale up to 20% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "underinsured individuals (out-of-pocket medical costs accumulated in the past twelve months that amount to more than ten percent of such individual's gross annual income)",
+        "Underinsured patients: Up to a maximum of 10% of the amount that would have been paid pursuant to such patient's insurance cost sharing."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "underinsured individuals (out-of-pocket medical costs accumulated in the past twelve months that amount to more than ten percent of such individual's gross annual income)"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "underinsured individuals (out-of-pocket medical costs accumulated in the past twelve months that amount to more than ten percent of such individual's gross annual income)"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments cannot exceed 5% of your gross monthly income and the rate of interest charged to the patient on the unpaid balance, if any, shall not exceed 2%."
+      ],
+      "page": 4
+    }
+  }
+}

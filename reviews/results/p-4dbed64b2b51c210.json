@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4dbed64b2b51c210.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-08-27",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG (presumptive)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "benefit ≥79% of liability; FPG table not in text"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mercy Hospital and Health Services Financial Assistance Program Policy (version effective 8/27/24; approved 02/06/2026). Qualifying patients pay no more than 21% of liability (benefit at least 79%, AGB-based); the FPG income table (Exhibit A) is blank in the text, so the sliding-scale call rests on 'FPG determine the level of assistance'. Presumptive 100% charity at or below 200% FPL via third-party tool. Covers insured patients' liability after payers but excludes non-emergent out-of-network and failed pre-authorization (opt-out red flag). Select professional services included per Exhibit C. Uninsured discount and package pricing cannot be combined with FA. International patients are handled by a separate policy."
+}

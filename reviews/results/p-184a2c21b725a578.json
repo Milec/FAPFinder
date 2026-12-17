@@ -1,0 +1,64 @@
+{
+  "file_name": "p-184a2c21b725a578.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤300% FPG: discount by income and family size (chart not in document)"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "payments ≤20% of annual family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "BJC HealthCare one-page plain-language summary of its Financial Assistance Policy (document code '3259250-02-03-2026'; no clear effective date, so null). Uninsured patients get an automatic 40% discount; assistance up to 300% FPG (family income over $100,000 excluded) with a chart not reproduced here, so sliding scale is inferred from 'based on Federal Poverty Level' and family size. Catastrophic events cap payment at 20% of annual income; Medicaid enrollees in the last six months qualify for Medicaid non-covered services. Insured access is not addressed beyond excluding amounts paid by third parties (treated as No). Residents of KS, MO, IL only (plus NHSC sites)."
+}

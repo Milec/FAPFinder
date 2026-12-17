@@ -1,0 +1,64 @@
+{
+  "file_name": "p-22586219afceb70d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-04-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "225–450% FPG: sliding scale on AGB charges"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "specialty pharmacy: >300% FPG if OOP >25% of monthly income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% assistance below 225% FPG (unless assets exceed $25,000) and a sliding scale on AGB charges from 225% to 450% FPG; FAP-eligible includes uninsured, underinsured and insured patients. Uninsured discounts are said to be included in financial assistance adjustments but the percentage is in a separate policy (counted as Yes, no number). Presumptive eligibility incl. Medicaid non-covered charges and exhausted benefits. Catastrophic call is based only on the 'Medically Indigent' trigger (25% of monthly income) for specialty pharmacy drugs up to 300% FPG-or-indigent. Asset test is generic ($25k), not 413.89."
+}

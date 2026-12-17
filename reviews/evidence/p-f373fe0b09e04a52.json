@@ -1,0 +1,71 @@
+{
+  "docId": "p-f373fe0b09e04a52",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:43.806Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (Non-Hospital Facilities)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "These Financially Indigent patients are eligible for a 100% discount on outstanding patient account balances"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "These Medically Indigent patients will owe the lesser of the patient's account balance or 10% of the patient's gross charges."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "whose medical or hospital bills from all BSWH related providers, after payment by all third parties, are equal to or greater than 5% of their Yearly Household Income"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "are equal to or greater than 5% of their Yearly Household Income and whose Yearly Household Income is greater than 200% but less than or equal to 500% of the FPG"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "\"Medically Indigent\" means a patient whose medical or hospital bills from all BSWH related providers, after payment by all third parties, are equal to or greater than 5% of their Yearly Household Income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "BSWH may review credit reports and other publicly available information to determine, consistent with applicable legal requirements, estimated household size and income amounts",
+        "Proof of Participation in any of the above programs indicates that the patient has been deemed Financially Indigent"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "after payment by all third parties, are equal to or greater than 5% of their Yearly Household Income"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Hillcrest Family Health Center Hillcrest Physician Services"
+      ],
+      "page": 6
+    }
+  }
+}

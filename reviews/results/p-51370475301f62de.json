@@ -1,0 +1,64 @@
+{
+  "file_name": "p-51370475301f62de.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "75% off Self-Pay Rate (Medically Indigent)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG (Colorado 250% FPG)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: 75%–50% off AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "50% of household income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG: medically indigent (costs >50% of income), 75% off"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Banner Health Financial Assistance Policy for Hospital Patients (No. 770 v6), effective 07/01/2025. Uninsured and underinsured patients up to 400% FPL: 100% off below 200% FPL (Colorado: 250%), 75% off 200–300%, 50% off 300–400%, capped at AGB. Medically Indigent Households (costs >50% of income) get 75% off even above 400% FPL (a flat 75% off the Self-Pay Rate for uninsured; counted as the uninsured discount). Medicaid enrollees get 100% off even if not FAP-eligible. Presumptive eligibility via third-party vendor. Hospital Providers covered per Appendix A. Asset language is generic (liquid-assets equity test for patients with no income)."
+}

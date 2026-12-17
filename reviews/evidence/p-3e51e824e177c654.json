@@ -1,0 +1,26 @@
+{
+  "docId": "p-3e51e824e177c654",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:01:51.380Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "System Self-Pay Minimum Discount Effective October 1, 2026 FY27"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "System Self-Pay Minimum Discount Effective October 1, 2026 FY27"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

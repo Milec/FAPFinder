@@ -1,0 +1,74 @@
+{
+  "docId": "p-d9c3320a76e07f54",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:28.134Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy describes Adventist Health's Financial Assistance (Charity Care and Discounted Care) policy for its California hospitals."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Committee Approval: Finance Council approved on 9/25/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "300% or less of the Federal Poverty Level Zero (Full Charity)"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301% - 400% of the Federal Poverty Level 75% of the AGB, less insurance/third party payment (if any) (Discount)"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts and other liabilities for hospital services."
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Adventist Health will apply a presumptive Charity Care determination of 100% assistance in the following situations",
+        "The patient was granted Financial Assistance within the last 180 days."
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services and related services provided to Medicaid-eligible beneficiaries are considered a form of Charity Care.",
+        "charges related to days exceeding length- of-stay limits"
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance"
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If the patient is seeking a reduction of the Medicare cost sharing, Adventist Health may require documentation of the patient's monetary assets to the extent required for Adventist Health to be reimbursed under the Medicare program for Medicare bad debt."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Discounted Care and Charity Care pursuant to this Policy also covers services rendered by practitioners listed as a \"Covered Provider\" in the documentation from Appendix"
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the hospital shall create a payment plan where monthly payments will not be more than 10 percent of a patient's Household Income for a month"
+      ],
+      "page": 7
+    }
+  }
+}

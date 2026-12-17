@@ -1,0 +1,67 @@
+{
+  "docId": "p-de8f2a9a21a48074",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:55.229Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Policy on Financial Assistance for Sutter Hospitals (Charity Care)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The effective date of this Policy on Financial Assistance for Sutter Hospitals (Charity Care) is January 1, 2025."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient is an Uninsured Patient with a family income (as defined below) at or below 400% of the most recent FPL. Full write-off of all charges for Hospital Services."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient is an Insured Patient with a family income (as defined below) at or below 400% of the most recent FPL; and"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Out-of-Pocket Medical expenses for themselves or their family (incurred at the hospital or paid to other providers in the past twelve (12) months) that exceed 10% of the patient's family income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "a hospital may presumptively determine that a patient is eligible for charity care or discounted payment based on information other than that provided by the patient or based on a prior eligibility determination"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medi-Cal/Medicaid patients are eligible for charity care write-offs related to denied charges and non -covered services.",
+        "If the patient is eligible for Financial Assistance, the hospital shall write off all charges for services that the hospital provided after the patient exceeded the benefit cap."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient is an Insured Patient with a family income (as defined below) at or below 400% of the most recent FPL; and"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Hospitals shall not consider patients' monetary assets when determining eligibility for Financial Assistance."
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the hospital will create a reasonable payment plan, where monthly payments are not more than 10% of the patient's monthl y income, excluding deductions for essential living expenses."
+      ],
+      "page": 12
+    }
+  }
+}

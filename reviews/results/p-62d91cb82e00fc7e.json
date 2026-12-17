@@ -1,0 +1,64 @@
+{
+  "file_name": "p-62d91cb82e00fc7e.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "discount equal to highest-paying payor"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 90%/80%/75% assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG: total medical debt ≥ household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ascension St. Vincent (Peyton Manning Children's) Financial Assistance Policy dated 10/01/2026 (only date given; 52 pages, mostly provider lists). 100% charity at or below 250% FPL, sliding 90%/80%/75% assistance from 251–400% FPL, and a means test above 400% FPL when total medical debt reaches household income. Applies to patient responsibility after insurer payment; may be reduced or denied if the insurer deems the hospital out-of-network (red flag). Also lists an uninsured discount (highest-paying payor rate) and prompt-pay discount for non-eligible patients, labelled 'not need-based' and outside 501(r), included in the policy (counted as in-FAP, Combined; judgement call). Asset test is generic. Limited to Community residents."
+}
