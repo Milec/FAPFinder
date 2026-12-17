@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c6623441d6342973.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-01-27",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 80%, not above AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "first $100,000 of assets disregarded, 50% above"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly income minus living costs, no interest"
+    }
+  },
+  "summary": "Providence Washington FAP; implementation date 1/27/2025 used (a review date of 12/1/2025 also appears). 100% write-off at or below 300% FPL; 80% discount at 301-400% FPL, capped at AGB; open to uninsured and insured patients. One-time catastrophic write-off when expenses exceed 20% of income at up to 400% FPL (inside the 400% ceiling, so No). Medicaid denied days and non-covered services written off. Asset information collected for Medicare patients without Medicaid per CMS (counted as Medicare asset path). Payment plan capped at 10% of income. Same structure as the Providence California policy."
+}

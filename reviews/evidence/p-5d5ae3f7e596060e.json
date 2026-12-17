@@ -1,0 +1,65 @@
+{
+  "docId": "p-5d5ae3f7e596060e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:04:58.485Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy, GOV-2"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 05/2023 Last Approved 01/2025 Effective 01/2025 Last Revised 01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% Discounted Care to uninsured, underinsured, or insured individuals whose household income is less than or equal to 250% of the current Federal Poverty Guidelines;"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted Care to uninsured, underinsured, or insured individuals with a household income between 251% and 400% of the current Federal Poverty Guidelines. UH will not charge any FAP-eligible individual more than the Amounts Generally Billed (AGB)"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines as described in Addendum 1, Exhibit A"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who do not qualify under Exhibit A above may still qualify for financial assistance if they can demonstrate that their medical expenses exceed an established percentage of their family income outlined below.",
+        "Max Liability as a % Household Income 10% 15%"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "An individual who is found to be presumptively eligible for financial assistance, shall receive a 100% discount."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines as described in Addendum 1, Exhibit A"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A list of providers at the UH Facilities who offer financial assistance under this Policy are listed in Addendum"
+      ],
+      "page": 4
+    }
+  }
+}
