@@ -1,0 +1,34 @@
+{
+  "docId": "h-0f5db47a2df0c572",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:06:49.802Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Our Financial Assistance Policy provides information on how to apply, eligible services, eligibility criteria and the approval process."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Houston Methodist is committed to providing financial assistance to patients who are uninsured or underinsured and who are ineligible for a government program"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "we offer an interest-free payment plan option providing patients with up to 18 months to pay off their balance"
+      ]
+    }
+  }
+}

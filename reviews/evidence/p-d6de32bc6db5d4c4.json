@@ -1,0 +1,55 @@
+{
+  "docId": "p-d6de32bc6db5d4c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:26.066Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "System-wide Policy: Allina Partners Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Policy Updated: October 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "When a complete application is received and a patient or their guarantor's gross income is determined to be at or below 275% of the Federal Poverty Guidelines, they will be deemed eligible for Allina Partners Care.",
+        "If approved for Allina Partners Care, Allina Health will write off the remaining balance for non-elective, medically necessary charges."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the patient has primary insurance, the patient needs to have insurance coverage that is eligible for Allina Health facilities to receive ongoing financial assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Allina Health may utilize third-party presumptive eligibility software to approve or deny patients for Allina Partners Care without the patient completing a full application."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Allina Health will require individuals to comply with the requirements established under the Affordable Care Act to maintain insurance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Allina Health will take into consideration other factors such as asset information provided by the patient that might contribute to the decision to deny or approve Allina Partners Care."
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Allina Health will provide a list of providers at each hospital that are covered under this financial assistance policy."
+      ],
+      "page": 2
+    }
+  }
+}

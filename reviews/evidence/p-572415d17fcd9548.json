@@ -1,0 +1,67 @@
+{
+  "docId": "p-572415d17fcd9548",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:05:12.676Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy",
+      "Patients without insurance, or insured patients receiving services not covered by insurance, are awarded an uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 7/25/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients without insurance, or insured patients receiving services not covered by insurance, are awarded an uninsured discount."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal Poverty Percentages Financial Assistance Allowance From To 0 300% 100% 301 350% 85% 351 400% 70%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal Poverty Percentages Financial Assistance Allowance From To 0 300% 100% 301 350% 85% 351 400% 70%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is secondary to all available sources of payment including, but not limited to: i. Insurance"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive Financial Assistance will also be provided at the 100% charity care level in the following situations"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is secondary to all available sources of payment including, but not limited to: i. Insurance"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "adjust the account balance to zero through either bad debt (Medicare) or presumptive charity (all other coverages or lack thereof)"
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A list of non-PeaceHealth physicians or other healthcare providers who have agreed to comply with the Financial Assistance Policy and Procedure can be found by visiting peacehealth.org"
+      ],
+      "page": 7
+    }
+  }
+}

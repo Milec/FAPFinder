@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d6e631e0f58bb0d4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "bills >25% of income; income ≤4x FPL for family of four"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "$50,000 liquid assets"
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "40% (+10% if paid within 30 days)"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "BayCare Health System Financial Assistance Policy BC ADM 06, issued 1/1/2026. Two programs: AHCA charity (income under 200% FPG or hospital bills over 25% of income, capped at 4x FPL for a family of four) and BayCare hardship charity up to 250% FPG, both a 100% discount; no partial sliding scale. Uninsured patients who do not qualify get a 40% discount (plus 10% prompt-pay) that the policy says is not financial assistance. Red flag: patients who choose not to use available coverage or go out of network are excluded. Medicare recipients face a $50,000 liquid-asset test. Non-FL residents who are foreign citizens are excluded for planned services only."
+}

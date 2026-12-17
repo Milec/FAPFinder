@@ -1,0 +1,54 @@
+{
+  "docId": "h-92487d7c4d9327db",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:07:03.348Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "### NMHS Financial Assistance Policy Overview:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If an uninsured patient is unable or unwilling to provide the necessary documentation to complete the NMHS FAP evaluation, a minimum self-pay discount will be applied."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discounts range from 5% to 100% on a sliding scale based on the patient’s family size and income."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts range from 5% to 100% on a sliding scale based on the patient’s family size and income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The NMHS FAP also contains a provision for insured patients with an out of pocket liability of a set amount in a single encounter."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "The NMHS FAP also contains a provision for insured patients with an out of pocket liability of a set amount in a single encounter."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Some clinicians do not participate in NMHS FAP. Please check the website for a list of participating providers."
+      ]
+    }
+  }
+}

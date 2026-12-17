@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2a8c62f922e49264.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-02-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "insured: episode expenses >20% of family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Trinity Health system-wide Financial Assistance Policy (Finance Policy No. 1), effective 2/20/2024, mirrored by each Ministry (hospital). Uninsured patients at or below 200% FPL get 100% off; 200-400% FPL are reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients whose episode costs exceed 20% of income also qualify. Presumptive eligibility via a predictive model. Other non-need-based discounts are outside the FAP. Ministries may exclude services insured patients could get covered at another provider (borderline red flag)."
+}

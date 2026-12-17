@@ -1,0 +1,75 @@
+{
+  "docId": "p-ef4473c3b81977c9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:06:15.281Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy establishes the policy governing the provision of financial assistance to patients of each of the CentraCare entities",
+      "ADDITIONAL DISCOUNT FOR PATIENTS WITH ANNUAL HOUSEHOLD INCOME BELOW $125,000"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Annual household income must be under $125,000 but above the income guidelines for the financial assistance program.",
+        "The patient is uninsured or the service is determined to be non-covered by insurance"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal poverty guidelines with family income limit for eligibility for free care a. 175% of hospital entities b. 100% for clinic entities"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal poverty guidelines with family income limit eligibility for discounted care a. 250% in hospital entities b. 200% in clinic entities"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the patient has insurance or Medicare coverage, he/she is not required to apply for Medical Assistance."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "CentraCare may refer to or rely on external sources and/or other program enrollment resources to determine eligibility when: a. Patient is homeless"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Must follow the rules of their insurance policy which includes responding to all requests within the time frames allowed"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If a family has total liquid assets (those convertible to cash) in banking accounts, second homes/land, recreational vehicles, and retirement totaling more than $500,000 they are not eligible for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "CentraCare - Clinic CentraCare - Clinic Southwest",
+        "Federal poverty guidelines with family income limit for eligibility for free care a. 175% of hospital entities b. 100% for clinic entities"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Elective or cosmetic procedures, cash pay services, or retail pharmacy services are excluded from additional discounting."
+      ],
+      "page": 3
+    }
+  }
+}

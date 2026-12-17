@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2aede17aa8d8b543.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2019-09-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% of MDH income limits"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–300% of MDH limits: sliding scale"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% of MDH limits"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "medical debt >25% of family annual income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "free care"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "University of Maryland Medical System Financial Assistance Policy RCS-01. Effective 9/18/2019 (revised 7/1/2025; the earlier effective date is used per the codebook). Free care up to 200% of Maryland Department of Health income limits, sliding-scale reduced-cost care at 200-300% of those limits (Attachment A not in the text), and financial hardship aid when medical debt exceeds 25% of income. Serves uninsured and underinsured. Presumptive free care incl. Medicaid non-covered ER services. Red flag: patients may be deemed ineligible when insurance denies access to UMMS due to plan restrictions. Physician network charges are covered."
+}

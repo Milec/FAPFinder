@@ -1,0 +1,76 @@
+{
+  "docId": "p-06c7150135126155",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:02:26.311Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy (\"Policy\") establishes the policy to be followed by each Hospital Facility"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 3/26/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients with a Household Income at or below 300% of the then-current Federal Poverty Guidelines and with less than $50,000 in Available Assets are eligible for a full, 100% write-off"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured Patients and Self-Pay Patients with a Household Income above 300%, but at or below 400%, of the then-current Federal Poverty Guidelines and with less than $50,000 in Available Assets qualify for a discount of 80% off Covered Entity Gross Charges"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients with a Household Income at or below 300% of the then-current Federal Poverty Guidelines and with less than $50,000 in Available Assets are eligible for a full, 100% write-off of any remaining patient responsibility balance after insurance has paid"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Financial Assistance is available on Covered Services for patients who do not qualify for free or reduced care based on the above criteria",
+        "the Covered Entity will adjust the patient responsibility balance to 25% of the applicant's Household Income"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A presumptive determination may be made by a Covered Entity utilizing third-party credit inquiries and publicly available data sources",
+        "is deemed eligible for or has Medicaid coverage, homeless, deceased with no estate"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured Patients with a Household Income at or below 300% of the then-current Federal Poverty Guidelines and with less than $50,000 in Available Assets are eligible for a full, 100% write-off of any remaining patient responsibility balance after insurance has paid"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Specifically excluded from Available Assets is the equity in an applicant's principal place of residence, primary source of transportation, IRS recognized retirement savings accounts, business assets, and 3.99 acres of land."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Medical Group - A Sentara-operated group of physicians, physician assistants, nurse practitioners and other medical care providers",
+        "A Covered Entity does not have the authority to offer Financial Assistance with respect to charges from providers not employed by Sentara Health."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "retail services or packaged price services in which a discount has already been applied, cash only priced services",
+        "a discount equal to 50% of Hospital Gross Charges will apply. For additional information refer to the separate Uninsured and Self-Pay Discount Policy."
+      ],
+      "page": 4
+    }
+  }
+}
