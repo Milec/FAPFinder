@@ -112,3 +112,18 @@ describe('charity care / uninsured discount inside the FAP', () => {
     assert.equal(b.policies.uninsuredDiscount.status, 'not_found');
   });
 });
+
+test('refresh: a changed FAP that now covers free care upgrades charityCare not_found -> combined_in_fap', () => {
+  const r = rec('cms-3');
+  r.policies.charityCare = { ...none(), status: 'not_found' };
+  const shards = { west: [r] };
+  const job = planRefresh(shards).get('https://sys.org/fap.pdf');
+  const obj = (n, body) => n + ' 0 obj\n' + body + '\nendobj\n';
+  const content = 'BT /F1 12 Tf 72 720 Td (Patients at or below 200% FPG receive free care.) Tj ET';
+  const buf = Buffer.from('%PDF-1.7\n' + obj(1, '<< /Type /Catalog /Pages 2 0 R >>') + obj(2, '<< /Type /Pages /Kids [3 0 R] /Count 1 >>') +
+    obj(3, '<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>') +
+    obj(4, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>') +
+    '5 0 obj\n<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream\nendobj\ntrailer\n<< /Root 1 0 R >>\n%%EOF\n', 'latin1');
+  applyVerdict({ job, verdict: { outcome: 'changed', httpStatus: 200, etag: null, sha256: sha256Buffer(buf) }, res: { buf, url: 'https://sys.org/fap.pdf' }, shardRecords: shards, rootDir: mkdtempSync(join(tmpdir(), 'fap-refresh-')), nowIso: '2026-12-17T00:00:00.000Z' });
+  assert.equal(shards.west[0].policies.charityCare.status, 'combined_in_fap');
+});

@@ -24,7 +24,9 @@ import { fileURLToPath } from 'node:url';
 import { auditPdfBuffer, passesStrictFapGate } from './audit-blobs.mjs';
 import {
   atomicWriteShard,
+  combinedFlagsForPdf,
   detectWafBlock,
+  emptyEntry,
   extractPdfTextSample,
   extractPolicyDate,
   normalizeUrl,
@@ -129,6 +131,10 @@ async function fetchPdf(url, { etag, timeoutMs }) {
       await r.body?.cancel().catch(() => {});
       return { ...base, ok: false };
     }
+    if (Number(r.headers.get('content-length')) > MAX_PDF_BYTES) {
+      await r.body?.cancel().catch(() => {});
+      return { ...base, ok: false, error: 'too_large' };
+    }
     const ab = await r.arrayBuffer();
     if (ab.byteLength > MAX_PDF_BYTES) return { ...base, ok: false, error: 'too_large' };
     const buf = Buffer.from(ab);
@@ -159,6 +165,7 @@ async function fetchPdfInBrowser(context, url, { etag, timeoutMs }) {
 export function applyVerdict({ job, verdict, res, shardRecords, rootDir, nowIso }) {
   const touched = [];
   let saved = null;
+  let flags = null;
   for (const { shard, idx, kind } of job.refs) {
     const rec = shardRecords[shard][idx];
     const prev = rec.policies[kind];
@@ -178,6 +185,14 @@ export function applyVerdict({ job, verdict, res, shardRecords, rootDir, nowIso 
       next = { ...prev, httpStatus: verdict.httpStatus ?? prev.httpStatus, consecutiveFailures: (prev.consecutiveFailures || 0) + 1 };
     }
     const candidate = { ...rec, policies: { ...rec.policies, [kind]: next, ...(verdict.outcome === 'unchanged' || verdict.outcome === 'changed' ? { checkedAt: nowIso } : {}) } };
+    if (verdict.outcome === 'changed' && kind === 'fap') {
+      // A new FAP version may now cover charity care / uninsured discounts (upgrade not_found only).
+      flags ??= combinedFlagsForPdf(res.buf);
+      for (const [k, on] of [['charityCare', flags.charity], ['uninsuredDiscount', flags.discount]]) {
+        const cur = candidate.policies[k];
+        if (on && cur?.status === 'not_found') candidate.policies[k] = emptyEntry({ status: 'combined_in_fap', archive: cur.archive || [] });
+      }
+    }
     const before = new Set(validateRecord(rec));
     if (validateRecord(candidate).some((e) => !before.has(e))) continue; // never introduce a schema error
     shardRecords[shard][idx] = candidate;
