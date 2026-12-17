@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "discretionary; or >20% of income at 301-400% FPG"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": "10% of monthly income, net of living costs"
     }
   },
-  "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026. 100% write-off at or below 300% FPL; 70% discount at 301–400% FPL (never above AGB); one-time 100% catastrophic write-off at 301–400% FPL if 12-month bills exceed 20% of income. Open to insured and uninsured patients, including coinsurance, deductibles and out-of-network. Presumptive screening uses Experian and programs like SNAP/WIC. Hard calls: 'Patients without insurance will receive a discount' has no amount, so type is FAP not Combined; Providence's discretionary catastrophic assistance has no stated income ceiling above 400%."
+  "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026. 100% write-off at or below 300% FPL; 70% discount at 301–400% FPL (never above AGB); one-time 100% catastrophic write-off at 301–400% FPL if 12-month bills exceed 20% of income. Open to insured and uninsured patients, including coinsurance, deductibles and out-of-network. Presumptive screening uses Experian and programs like SNAP/WIC. Hard calls: 'Patients without insurance will receive a discount' has no amount, so type is FAP not Combined; catastrophic assistance is discretionary with no stated income ceiling, so called Yes."
 }

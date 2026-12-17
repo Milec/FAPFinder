@@ -1,7 +1,7 @@
 {
   "docId": "p-731cb96f01a2a259",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:27.967Z",
+  "reviewed_at": "2026-12-17T21:04:06.408Z",
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -37,6 +37,12 @@
         "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
       ],
       "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Providence will grant financial assistance in the event of a qualifying catastrophic medical expense at Providence's discretion to grant additional assistance based on the patient's"
+      ],
+      "page": 4
     },
     "presumptive_eligibility": {
       "quotes": [

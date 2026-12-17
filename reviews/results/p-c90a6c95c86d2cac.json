@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "case-by-case, no income ceiling stated"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "MultiCare Health System (Washington) Financial Assistance policy for hospital-based services, effective 05/2026. 100% assistance at or below 300% FPL, sliding scale from 300.5% to 400% FPL (rates in Appendix A, not in the text). Covers balances after third-party coverage, including deductibles and coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances apply. Hard calls: catastrophic discount has no stated income above 400% FPL, so No; physician list names both accepting and non-accepting providers, so No; international patients only considered case by case for non-medically necessary care."
+  "summary": "MultiCare Health System (Washington) Financial Assistance policy for hospital-based services, effective 05/2026. 100% assistance at or below 300% FPL, sliding scale from 300.5% to 400% FPL (rates in Appendix A, not in the text). Covers balances after third-party coverage, including deductibles and coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances apply. Hard calls: catastrophic discount has no stated income ceiling, so Yes; physician list names both accepting and non-accepting providers, so No; international patients only considered case by case for non-medically necessary care."
 }
