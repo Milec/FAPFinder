@@ -1287,6 +1287,12 @@ export async function discoverForHospital(record, { rootDir, timeoutMs, systemMa
 
   // Check WAF block or parked/expired domain immediately before probing subpaths
   const homeWaf = detectWafBlock(homeRes);
+  // A re-crawl (--ids) of a hospital whose policy was already located (often by the headed browser
+  // or research) must not throw that policy away just because the homepage now challenges us.
+  // Stored policies are re-checked at their sourceUrl by scripts/refresh-policies.mjs instead.
+  if (homeWaf && prev?.fap && prev.fap.status !== 'not_found') {
+    return { policies: { ...prev, checkedAt: nowIso }, resolutionMethod: 'waf_blocked' };
+  }
   if (homeWaf) {
     const prevFails = typeof prev?.fap?.consecutiveFailures === 'number' ? prev.fap.consecutiveFailures : 0;
     return {

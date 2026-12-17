@@ -23,6 +23,8 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/pdf-text.mjs` | Dependency-free PDF text reader used by the policy content gate (page order, per-font ToUnicode/encodings, object streams, width-based word spacing) |
 | `scripts/ingest-research-batch.mjs` | Ingests PDFs located by web-search research batches (`docs/research/output-batch-N.json`), scoped by hospital id; idempotent |
 | `scripts/crawl-waf-headed.mjs` | Slow, visible-browser (persistent profile) retry of WAF-blocked hospitals; never solves challenges, optionally pauses for a person (`--wait-for-human`). Needs a display + Playwright |
+| `scripts/ingest-collected.mjs` | Serially ingests PDFs saved by parallel `crawl-waf-headed.mjs --collect-dir` runs |
+| `scripts/refresh-policies.mjs` | Re-checks already-located policies at their stored URL (no discovery): one conditional GET per unique URL, new versions gate-checked and the old one archived; `--browser --only <report>` retries just the WAF-blocked URLs in the headed browser |
 | `docs/github-pages-workflow.yml` | GitHub Pages deploy workflow (see [Deploy](#deploy)) |
 | `tests/` | `node:test` suite and tiny fixture shards |
 
@@ -45,6 +47,18 @@ If a record breaks the schema, both scripts exit with a non-zero code and list e
 When records are combined, the CMS-backed record wins. Blank fields (website, zip, IDs) are filled in from the other record, and `source` is updated to match.
 
 Before de-duplicating, the merge collapses repeated whitespace in names and cities and lowercases connective words inside names (`Hospital Of The Valley` → `Hospital of the Valley`), so casing is consistent across shards.
+
+## Refreshing policies
+
+Once a policy is located, updates don't need discovery again: each record stores the PDF's `sourceUrl`, `sha256` and `etag`.
+
+```sh
+node scripts/refresh-policies.mjs --report tmp/refresh.json                 # plain HTTP, conditional GETs
+node scripts/refresh-policies.mjs --browser --only tmp/refresh.json   # WAF-blocked URLs, headed browser (display needed)
+npm run merge && npm run validate
+```
+
+Hospitals that share a system PDF share one request (about 1,160 unique URLs for 2,680 stored policies). An unchanged file comes back as `304` or the same hash. A changed FAP has to pass the content gate before it replaces the stored copy, and the previous version moves to `archive`. A failed or blocked request only increments `consecutiveFailures` and never discards a policy. Likewise, re-crawling a record with `crawl-policies.mjs --ids` keeps a found policy when the homepage is now WAF-blocked.
 
 ## Local preview
 
