@@ -1,7 +1,7 @@
 {
   "file_name": "p-7855d7be27d17a2e.md",
   "policy_type": "Combined",
-  "effective_or_approval_date": "2024-01-02",
+  "effective_or_approval_date": "2001-02-01",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "St. Luke's University Health Network FAP and Billing/Collection Policy (#111), covering NJ (Warren) and PA campuses. PA: 100% at or below 300% FPL, then AGB (17%) or a PA discount; NJ: free at or below 200% FPL, 20–80% of charges owed up to 300%, then 115% of Medicare or AGB. Most generous (PA free care) reported. Separate policy covers insured balances. Hard calls: red flag Yes because PA eligibility is limited to the uninsured and insured balances go to a separate policy (although 'underinsured' is mentioned); date taken as latest revision (origination 2001, reviewed 1/21/2026)."
+  "summary": "St. Luke's University Health Network FAP and Billing/Collection Policy (#111), covering NJ (Warren) and PA campuses. PA: 100% at or below 300% FPL, then AGB (17%) or a PA discount; NJ: free at or below 200% FPL, 20–80% of charges owed up to 300%, then 115% of Medicare or AGB. Most generous (PA free care) reported. Separate policy covers insured balances. Hard calls: red flag Yes because PA eligibility is limited to the uninsured and insured balances go to a separate policy (although 'underinsured' is mentioned); date is the origination (adoption) date; no effective date, last revised 1/2/2024."
 }

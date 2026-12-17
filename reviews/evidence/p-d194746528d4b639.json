@@ -1,0 +1,67 @@
+{
+  "docId": "p-d194746528d4b639",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:03:46.391Z",
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Rochester Regional Health offers a Financial Assistance Program",
+      "Financial Assistance is available for uninsured and underinsured patients who reside in New York State"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date of Origin: 2016 Policy # Last Reviewed: 7/14/2026 Last Revised: 7/14/2026 Effective: 2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Rochester Regional Health as taken a further discounting stance and offering a full 100% discount for all patients at 400% Federal Poverty Level and lower that do not have insurance."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance discounts are also available to eligible patients to decrease the cost of coinsurance, co-payments and deductibles"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "those patients who may be deemed medically indigent due to a catastrophic illness or injury"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the hospital may consider the patient to be Presumptively Eligible for Financial Assistance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available for uninsured and underinsured patients who reside in New York State"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "assets are not considered in determining eligibility"
+      ],
+      "page": 9
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This program covers health system and hospital based and employed physician services that are determined to be medically necessary by a physician"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment payments will be capped at 5% of gross monthly income of the patientOs defined household in accordance with NYS Public Health Law 2807-k."
+      ],
+      "page": 4
+    }
+  }
+}
