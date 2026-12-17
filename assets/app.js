@@ -17,6 +17,12 @@ import {
   systemOptions,
   INDEPENDENT_SYSTEM,
   toCSV,
+  CSV_COLUMNS,
+  REVIEW_COLUMNS,
+  REVIEW_CSV_COLUMNS,
+  REVIEW_SORT_PREFIX,
+  attachReviews,
+  reviewValue,
 } from './directory-logic.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -40,6 +46,10 @@ const els = {
   updated: $('#updated'),
   kpiScope: $('#kpi-scope'),
   heads: [...document.querySelectorAll('th[data-sort]')],
+  table: $('#table'),
+  headRow: $('#table thead tr'),
+  reviewToggleWrap: $('#review-toggle-wrap'),
+  reviewToggle: $('#show-review'),
   modal: $('#pdf-modal'),
   modalTitle: $('#pdf-modal-title'),
   modalSubtitle: $('#pdf-modal-subtitle'),
@@ -59,7 +69,9 @@ const state = {
   sort: { key: 'name', dir: 'asc' },
   page: 1,
   pageSize: 50,
+  hasReviews: false,
 };
+const REVIEW_PREF_KEY = 'fapfinder.showReview';
 
 let lastModalTrigger = null;
 let activeModalState = null;
@@ -190,7 +202,7 @@ const badge = (kind, value) =>
   el('span', { class: `badge ${kind}-${value}` }, LABELS[kind === 'own' ? 'ownership' : 'funding'][value] ?? value);
 
 function messageRow(text, cls = 'placeholder') {
-  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: '9' }, text)));
+  els.rows.replaceChildren(el('tr', { class: cls }, el('td', { colspan: String(els.headRow?.children.length || 9) }, text)));
 }
 
 function renderPolicyDate(entry) {
@@ -336,7 +348,58 @@ function renderRow(r) {
         : el('span', { class: 'muted' }, 'Independent')),
     el('td', { 'data-label': 'Website', class: 'col-site' }, site),
     el('td', { 'data-label': 'Policies', class: 'col-policies' }, renderPoliciesCell(r)),
+    ...(state.hasReviews ? REVIEW_COLUMNS.map((c) => renderReviewCell(r, c)) : []),
   );
+}
+
+/* ---------- policy review columns ---------- */
+
+function renderReviewCell(r, col) {
+  const v = reviewValue(r, col.key);
+  let content;
+  if (v.state === 'none') content = el('span', { class: 'muted', title: r.review ? '' : 'Not reviewed yet' }, '—');
+  else if (v.state === 'text') content = el('span', { class: 'rv-text' }, v.text);
+  else if (v.state === 'yes') {
+    content = el('span', {},
+      el('span', { class: `rv ${col.redFlag ? 'rv-flag' : 'rv-yes'}` }, 'Yes'),
+      v.detail ? el('span', { class: 'rv-detail' }, v.detail) : null);
+  } else content = el('span', { class: 'rv rv-no' }, 'No');
+  return el('td', { 'data-label': col.short, class: `col-review${col.redFlag ? ' col-review-flag' : ''}` }, content);
+}
+
+function bindSortHeader(th) {
+  th.querySelector('button').addEventListener('click', () => {
+    const key = th.dataset.sort;
+    state.sort = { key, dir: state.sort.key === key && state.sort.dir === 'asc' ? 'desc' : 'asc' };
+    update();
+  });
+}
+
+/** Add the review column headers, filter options and the show/hide switch once review data is loaded. */
+function setupReviewColumns(count) {
+  state.hasReviews = true;
+  for (const c of REVIEW_COLUMNS) {
+    const th = el('th', { scope: 'col', class: `col-review${c.redFlag ? ' col-review-flag' : ''}`, 'data-sort': `${REVIEW_SORT_PREFIX}${c.key}`, title: c.label },
+      el('button', { type: 'button' }, c.short));
+    els.headRow.append(th);
+    els.heads.push(th);
+    bindSortHeader(th);
+  }
+  els.policy.append(
+    el('option', { value: 'reviewed' }, `Policy reviewed (${fmt.format(count)})`),
+    el('option', { value: 'review_red_flag' }, 'Review red flag'),
+  );
+  if (els.reviewToggleWrap) {
+    els.reviewToggleWrap.hidden = false;
+    const on = state.sort.key.startsWith(REVIEW_SORT_PREFIX) || localStorage.getItem(REVIEW_PREF_KEY) === '1';
+    els.reviewToggle.checked = on;
+    els.table.classList.toggle('show-review', on);
+    els.reviewToggle.addEventListener('change', () => {
+      const show = els.reviewToggle.checked;
+      els.table.classList.toggle('show-review', show);
+      try { localStorage.setItem(REVIEW_PREF_KEY, show ? '1' : '0'); } catch { /* private mode */ }
+    });
+  }
 }
 
 function formatCoverageKPI(count, checked) {
@@ -528,16 +591,10 @@ els.pager.addEventListener('click', (e) => {
   document.getElementById('directory').scrollIntoView({ block: 'start' });
 });
 
-for (const th of els.heads) {
-  th.querySelector('button').addEventListener('click', () => {
-    const key = th.dataset.sort;
-    state.sort = { key, dir: state.sort.key === key && state.sort.dir === 'asc' ? 'desc' : 'asc' };
-    update();
-  });
-}
+for (const th of els.heads) bindSortHeader(th);
 
 els.exportBtn.addEventListener('click', () => {
-  const blob = new Blob(['﻿', toCSV(state.filtered)], { type: 'text/csv;charset=utf-8' });
+  const blob = new Blob(['﻿', toCSV(state.filtered, state.hasReviews ? [...CSV_COLUMNS, ...REVIEW_CSV_COLUMNS] : CSV_COLUMNS)], { type: 'text/csv;charset=utf-8' });
   const url = URL.createObjectURL(blob);
   const a = el('a', { href: url, download: `fapfinder-hospitals-${new Date().toISOString().slice(0, 10)}.csv` });
   document.body.append(a);
@@ -569,9 +626,15 @@ async function init() {
   state.filters = parseQueryParams(location.search);
   els.q.value = state.filters.q;
   try {
-    const [records, meta] = await Promise.all([fetchJSON('./data/hospitals.json'), fetchJSON('./data/meta.json', true)]);
+    const [records, meta, reviews] = await Promise.all([
+      fetchJSON('./data/hospitals.json'),
+      fetchJSON('./data/meta.json', true),
+      fetchJSON('./data/hospital-reviews.json', true),
+    ]);
     if (!Array.isArray(records)) throw new Error('hospitals.json is not a list');
     state.records = records;
+    const reviewed = reviews ? attachReviews(records, reviews) : 0;
+    if (reviewed) setupReviewColumns(reviewed);
     state.index = buildSearchIndex(records);
     const stats = computeStats(records);
     populateStateSelect();

@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://milec.github.io/FAPFinder/reviews/review.schema.json",
+  "title": "FAPFinder policy review",
+  "description": "One review per document (reviews/results/<docId>.json). Field meanings: reviews/CRITERIA.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["file_name", "policy_type", "effective_or_approval_date", "criteria", "summary"],
+  "properties": {
+    "file_name": { "type": "string", "pattern": "^[ph]-[0-9a-f]{16}\\.md$" },
+    "policy_type": { "enum": ["FAP", "Uninsured Discount", "Combined", "Other"] },
+    "effective_or_approval_date": { "type": ["string", "null"], "minLength": 4 },
+    "criteria": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "uninsured_discount_in_fap", "uninsured_100pct_charity_care", "uninsured_sliding_scale", "insured_charity_care",
+        "insured_high_medical_cost_hurdle", "catastrophic_tier_above_fpg", "presumptive_eligibility",
+        "explicit_medicaid_noncovered_los", "insured_opt_out_red_flag", "medicare_bad_debt_asset_carveout",
+        "covers_physician_services", "excludes_cash_pay_special_pricing", "includes_international_patients",
+        "default_payment_plan_cap"
+      ],
+      "patternProperties": { ".*": { "$ref": "#/$defs/answer" } }
+    },
+    "summary": { "type": "string", "minLength": 20, "maxLength": 900 }
+  },
+  "$defs": {
+    "answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["yes_no", "percentage"],
+      "properties": {
+        "yes_no": { "enum": ["Yes", "No"] },
+        "percentage": { "type": ["string", "null"], "minLength": 1 }
+      }
+    }
+  }
+}

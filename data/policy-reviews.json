@@ -1,0 +1,171 @@
+{
+ "generated_at": "2026-12-17T17:13:36.558Z",
+ "criteria": [
+  "uninsured_discount_in_fap",
+  "uninsured_100pct_charity_care",
+  "uninsured_sliding_scale",
+  "insured_charity_care",
+  "insured_high_medical_cost_hurdle",
+  "catastrophic_tier_above_fpg",
+  "presumptive_eligibility",
+  "explicit_medicaid_noncovered_los",
+  "insured_opt_out_red_flag",
+  "medicare_bad_debt_asset_carveout",
+  "covers_physician_services",
+  "excludes_cash_pay_special_pricing",
+  "includes_international_patients",
+  "default_payment_plan_cap"
+ ],
+ "documents": [
+  {
+   "docId": "p-174bfaef7b79efbc",
+   "kind": "pdf",
+   "source_url": "https://www.commonspirit.org/content/dam/shared/en/pdfs/finance/assistance/g-003-financial-assistance-policy-en.pdf",
+   "local_path": "policies/sha256/174bfaef7b79efbc711bdebbd9fd4c32f36f18dbeacc32c91392fd6c9b21a139.pdf",
+   "hospital_ids": [
+    "cms-030024",
+    "cms-030119",
+    "cms-040007",
+    "cms-040026",
+    "cms-040137",
+    "cms-041324",
+    "cms-050017",
+    "cms-050036",
+    "cms-050058",
+    "cms-050082",
+    "cms-050084",
+    "cms-050127",
+    "cms-050129",
+    "cms-050150",
+    "cms-050191",
+    "cms-050280",
+    "cms-050295",
+    "cms-050414",
+    "cms-050444",
+    "cms-050516",
+    "cms-050590",
+    "cms-060003",
+    "cms-060012",
+    "cms-060013",
+    "cms-060015",
+    "cms-060031",
+    "cms-060044",
+    "cms-060103",
+    "cms-060104",
+    "cms-060114",
+    "cms-060118",
+    "cms-060124",
+    "cms-060133",
+    "cms-061344",
+    "cms-160028",
+    "cms-161304",
+    "cms-161309",
+    "cms-170023",
+    "cms-170175",
+    "cms-171388",
+    "cms-180010",
+    "cms-180011",
+    "cms-180025",
+    "cms-180064",
+    "cms-180143",
+    "cms-181329",
+    "cms-241301",
+    "cms-241377",
+    "cms-280009",
+    "cms-280020",
+    "cms-280023",
+    "cms-280060",
+    "cms-280081",
+    "cms-280105",
+    "cms-280128",
+    "cms-280130",
+    "cms-281323",
+    "cms-281342",
+    "cms-281346",
+    "cms-290012",
+    "cms-290045",
+    "cms-290053",
+    "cms-350002",
+    "cms-351303",
+    "cms-351304",
+    "cms-351336",
+    "cms-450072",
+    "cms-460003",
+    "cms-460041",
+    "cms-460051",
+    "cms-500011",
+    "cms-500021",
+    "cms-500039",
+    "cms-500108",
+    "cms-500141",
+    "cms-500151",
+    "cms-501335",
+    "cms-670783"
+   ],
+   "reviewer": "claude/claude-opus-5-5 (pilot)",
+   "reviewed_at": "2026-12-17T18:00:00Z",
+   "file_name": "p-174bfaef7b79efbc.md",
+   "policy_type": "Combined",
+   "effective_or_approval_date": "2026-07-01",
+   "criteria": {
+    "uninsured_discount_in_fap": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+     "yes_no": "Yes",
+     "percentage": "201–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "presumptive_eligibility": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "covers_physician_services": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "includes_international_patients": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "default_payment_plan_cap": {
+     "yes_no": "No",
+     "percentage": null
+    }
+   },
+   "summary": "CommonSpirit system-wide FAP (G-003), effective July 1, 2026. Free care at or below 200% FPG and reduction to AGB at 201–400% FPG, for uninsured and underinsured patients alike. It also has a facility-set Uninsured Patient Discount and a non-means-tested self-pay discount. Covers days beyond a length-of-stay limit and Medicaid non-covered services (via presumptive eligibility). Requires proof of assets 'convertible to cash and unnecessary for the patient's daily living' (the 42 CFR 413.89 standard) from all applicants, and excludes Medicare bad debt from charity care. Non-U.S. residents are eligible only for urgent/emergent care or with CFO approval. No payment-plan cap is stated."
+  }
+ ]
+}
