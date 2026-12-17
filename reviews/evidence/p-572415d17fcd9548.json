@@ -1,17 +1,17 @@
 {
   "docId": "p-572415d17fcd9548",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:12.676Z",
+  "reviewed_at": "2026-12-17T21:12:33.341Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance Policy",
-      "Patients without insurance, or insured patients receiving services not covered by insurance, are awarded an uninsured discount."
+      "Additional Assistance Provided a. Uninsured Discount i. Patients without insurance, or insured patients receiving services not covered by insurance, are awarded an uninsured discount."
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Effective 7/25/2024"
+      "Last Approved 7/25/2024 Effective 7/25/2024"
     ]
   },
   "criteria": {
@@ -59,7 +59,7 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "A list of non-PeaceHealth physicians or other healthcare providers who have agreed to comply with the Financial Assistance Policy and Procedure can be found by visiting peacehealth.org"
+        "A list of non-PeaceHealth physicians or other healthcare providers who have agreed to comply with the Financial Assistance Policy and Procedure can be found"
       ],
       "page": 7
     }

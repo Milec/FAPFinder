@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "NOT A FAP: a patient billing and payment disclosure web page for UT Health East Texas that briefly mentions a charity care program (free or discounted, no thresholds) and a separate discount for uninsured patients who do not qualify for charity care. No FPG levels, no insured access terms and no date are given. The uninsured discount is described as separate from charity care, so it is not counted as part of the FAP. Professional fees are expressly excluded from the discount."
+  "summary": "UT Health East Texas billing and payment web page (Other). Describes charity care ('no charge or at discounted amount') and an uninsured discount off the hospital bill for patients not eligible for charity care, with no thresholds, percentages or tiers stated. Not stated to be part of the FAP, so scored No. Insured patients are told only to check their plan for deductibles and copays; no insured assistance is described. Professional bills are excluded from the discount. No date."
 }

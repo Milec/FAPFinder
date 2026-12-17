@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "balance > unstated % of annual income"
     },
     "presumptive_eligibility": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "NOT A FAP: a short Alliance Health Durant web page describing its Financial Assistance Program (Charity Care Discount by FPG multiples, an Uninsured Discount and a Catastrophic Care Discount) and linking to the application. No thresholds, percentages or date are given, so only the existence of each element is recorded. Serves uninsured and underinsured patients."
+  "summary": "Alliance Health Durant FAP web page (Other) that states some eligibility terms. A Charity Care Discount is based on multiples of FPG (no thresholds or percentages given). Uninsured patients not eligible for it receive an 'Uninsured Discount' from billed charges under the FAP, and a Catastrophic Care Discount applies when the account exceeds a certain (unstated) percentage of gross annual income. Underinsured patients are covered. No date."
 }

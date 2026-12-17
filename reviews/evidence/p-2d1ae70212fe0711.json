@@ -1,11 +1,13 @@
 {
   "docId": "p-2d1ae70212fe0711",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:58.345Z",
+  "reviewed_at": "2026-12-17T21:12:10.105Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Henry Ford Genesys Hospital and Henry Ford Genesys Medical Group Covered Providers FINANCIAL ASSISTANCE POLICY July 2024"
+      "these other types of assistance are listed here, although they are not need-based and are not intended to be subject to 501(r)",
+      "Uninsured Patients who are not eligible for financial assistance will be provided a discount"
     ]
   },
   "effective_or_approval_date": {
@@ -16,37 +18,39 @@
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% charity care on that portion of the charges for services for which the Patient is responsible following payment by an insurer, if any"
+        "Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% charity care"
       ],
       "page": 2
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Patients between 251% FPL and 275% FPL will receive 95% assistance Patients between 276% FPL and 300% FPL will receive 85% assistance"
+        "Patients between 251% FPL and 275% FPL will receive 95% assistance",
+        "Patients between 376% FPL and 400% FPL will receive 67% assistance"
       ],
       "page": 3
     },
     "insured_charity_care": {
       "quotes": [
-        "will receive a sliding scale discount on that portion of the charges for services provided for which the Patient is responsible following payment by an insurer, if any"
+        "will be eligible for 100% charity care on that portion of the charges for services for which the Patient is responsible following payment by an insurer, if any"
       ],
-      "page": 3
+      "page": 2
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "a Patient with income greater than 400% of the FPL may be eligible for financial assistance under a \"Means Test\" for some discount of Patient's charges for services from the Organization based on a Patient's total medical debt."
+        "a Patient with income greater than 400% of the FPL may be eligible for financial assistance under a \"Means Test\"",
+        "that is equal to or greater than such Patient's household's gross income"
       ],
       "page": 3
     },
     "presumptive_eligibility": {
       "quotes": [
-        "may include the use of presumptive scoring for a Patient with a sufficient unpaid balance within the first 240 days after the Patient's first discharge bill to determine eligibility for 100% charity care notwithstanding Patient's failure to complete a financial assistance application"
+        "may include the use of presumptive scoring for a Patient with a sufficient unpaid balance within the first 240 days after the Patient's first discharge bill to determine eligibility for 100% charity care"
       ],
       "page": 4
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "For a Patient that participates in certain insurance plans that deem the Organization to be \"out-of-network,\" the Organization may reduce or deny the financial assistance that would otherwise be available to Patient"
+        "For a Patient that participates in certain insurance plans that deem the Organization to be \"out-of-network,\" the Organization may reduce or deny the financial assistance"
       ],
       "page": 4
     },
@@ -64,7 +68,6 @@
     },
     "excludes_cash_pay_special_pricing": {
       "quotes": [
-        "they are not need-based and are not intended to be subject to 501(r)",
         "Uninsured and insured Patients who are not eligible for financial assistance may receive a prompt pay discount."
       ],
       "page": 5

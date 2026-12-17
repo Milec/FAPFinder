@@ -1,6 +1,6 @@
 {
   "file_name": "p-2a8c62f922e49264.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2024-02-20",
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "insured: episode expenses >20% of family income"
+      "percentage": "any income, expenses >20% of Family Income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -36,7 +36,7 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
@@ -44,11 +44,11 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "includes_international_patients": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Trinity Health system-wide Financial Assistance Policy (Finance Policy No. 1), effective 2/20/2024, mirrored by each Ministry (hospital). Uninsured patients at or below 200% FPL get 100% off; 200-400% FPL are reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients whose episode costs exceed 20% of income also qualify. Presumptive eligibility via a predictive model. Other non-need-based discounts are outside the FAP. Ministries may exclude services insured patients could get covered at another provider (borderline red flag)."
+  "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded."
 }

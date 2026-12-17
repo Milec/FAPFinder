@@ -1,11 +1,12 @@
 {
   "docId": "h-bd9c80e712be435e",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:04.429Z",
+  "reviewed_at": "2026-12-17T21:11:19.434Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "For more information, please refer to the [Financial Assistance Policy]"
+      "Through our Financial Assistance program, including Charity Care, we offer financial help to our patients"
     ]
   },
   "effective_or_approval_date": {
@@ -14,7 +15,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "If not a 100% discount, you may receive either an Amount Generally Billed (AGB) discount or uninsured discount, whichever discount is higher."
+        "you may receive either an Amount Generally Billed (AGB) discount or uninsured discount, whichever discount is higher"
       ]
     },
     "uninsured_100pct_charity_care": {
@@ -34,11 +35,6 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
         "If a household has assets totaling more than $100,000, they are not eligible for Financial Assistance."
-      ]
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "Fairview Health System Covered Provider List"
       ]
     }
   }

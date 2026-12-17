@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–400% FPG: AGB or uninsured discount"
+      "percentage": "201–400% FPG: discount / reduced to AGB"
     },
     "insured_charity_care": {
       "yes_no": "No",
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "NOT A FAP: an M Health Fairview Financial Assistance web page (summary and how-to-apply) that links to the full policy; no document date. Full charity care at or below 200% FPG; 201-400% FPG gets the higher of an AGB or uninsured discount (no percentages). Assets over $100,000 disqualify, with case-by-case exceptions for catastrophic balances. Applicants must first apply for Medical Assistance. Insured access is not addressed, so insured criteria are No. Covered and non-covered provider lists are linked. The uninsured discount is shown both as an FA outcome and as a separate program."
+  "summary": "M Health Fairview financial assistance web page (Other) stating eligibility terms. Free care at or below 200% FPL; 201–400% FPL may receive a discount if uninsured or reduced to AGB. Uninsured US-address patients also get an uninsured discount, and the larger of AGB/uninsured discount applies. Assets over $100,000 disqualify (generic, no Medicare link), with case-by-case catastrophic exceptions (no defined trigger). Insured access not stated explicitly. Covered/non-covered provider lists are linked only. No date."
 }

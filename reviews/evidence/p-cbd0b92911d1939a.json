@@ -1,11 +1,12 @@
 {
   "docId": "p-cbd0b92911d1939a",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:13.819Z",
+  "reviewed_at": "2026-12-17T21:11:04.410Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Policy: Uninsured and Self-Pay Discount Policy"
+      "This Uninsured and Self-Pay Discount Policy (\"Policy\") establishes the policy to be followed"
     ]
   },
   "effective_or_approval_date": {
@@ -15,20 +16,12 @@
   },
   "criteria": {
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "Uninsured Patients and Self-Pay Patients, regardless of Household Income, are eligible for a 50% Uninsured and Self-Pay Discount on Gross Charges for all Covered Entity Covered Services."
-      ],
-      "page": 3
+      "quotes": [],
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "Medical Group - A Sentara-operated group of physicians, physician assistants, nurse practitioners and other medical care providers"
-      ],
-      "page": 2
     }
   }
 }

@@ -9,14 +9,14 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "175% FPG (hospitals); 100% FPG (clinics)"
+      "percentage": "175% FPG (hospitals)"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "hospitals up to 250% FPG; clinics up to 200% FPG: discounted care (grid not in text)"
+      "percentage": "up to 250% FPG (hospitals): discounted"
     },
     "insured_charity_care": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "CentraCare Financial Assistance Policy, shown as effective 06/2026 (last revised 06/2025). Free care to 175% FPG at hospital entities (100% at clinics) and discounted care to 250% FPG (200% at clinics); the grid with percentages is not in the text. An additional discount (no percentage stated) applies to uninsured or non-covered hospital services for households under $125,000 but above FA limits, so Combined is a borderline call. Presumptive via program eligibility. Assets over $500,000 disqualify. Insured access is only implied (insurance rules, non-covered services)."
+  "summary": "CentraCare Financial Assistance Policy (PolicyStat), effective 06/2026. Free care up to 175% FPG at hospitals (100% at clinics) and discounted care up to 250% FPG (200% clinics); discount percentages are in an external grid. An 'Additional Discount' for uninsured/non-covered patients with income under $125,000 who are above FAP limits makes it Combined; its amount is not stated. Insured access not explicit. Liquid assets over $500,000 disqualify (generic). Presumptive eligibility via program enrollment. Cash-pay services are excluded from additional discounting."
 }

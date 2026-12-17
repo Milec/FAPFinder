@@ -9,11 +9,11 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "100% (threshold not stated)"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "5%–100%"
+      "percentage": "5%–100% sliding scale by FPG"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -21,7 +21,7 @@
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-pocket liability of a set amount in a single encounter"
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "No",
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "NOT A FAP: a North Mississippi Health Services web page summarizing its Financial Assistance Policy and linking to the charity guidelines, application, uninsured discount policy and other documents. Says discounts run 5% to 100% on a sliding scale by FPG and family size, a minimum self-pay discount applies when documents are missing, and insured patients with high out-of-pocket liability in one encounter may qualify. No thresholds or date; whether the 100% tier is a free-care threshold is inferred from the scale range."
+  "summary": "NMHS financial assistance web page (Other) summarizing the FAP. Sliding scale 5%–100% by family size and FPG for uninsured and underinsured patients; a minimum self-pay discount (facility-specific, unstated) applies if documentation is not provided. Insured patients qualify only under the 'Medically Underinsured' provision, an out-of-pocket liability of an unstated set amount in a single encounter. Participating-provider list is referenced only. No date."
 }
