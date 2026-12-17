@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "301–400% FPG: 70% discount (max AGB)"
+      "percentage": "301–400% FPG: 70% (≤AGB)"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": "discretionary; or >20% of income at 301-400% FPG"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "10% of monthly income, net of living costs"
+      "percentage": "10% of monthly income, interest-free"
     }
   },
-  "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026. 100% write-off at or below 300% FPL; 70% discount at 301–400% FPL (never above AGB); one-time 100% catastrophic write-off at 301–400% FPL if 12-month bills exceed 20% of income. Open to insured and uninsured patients, including coinsurance, deductibles and out-of-network. Presumptive screening uses Experian and programs like SNAP/WIC. Hard calls: 'Patients without insurance will receive a discount' has no amount, so type is FAP not Combined; catastrophic assistance is discretionary with no stated income ceiling, so called Yes."
+  "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026, for insured and uninsured patients (income at or below 400% FPL). Free care at or below 300% FPL; 70% discount (capped at AGB) at 301–400% FPL; one-time catastrophic write-off inside the 301–400% band when medical bills exceed 20% of income. Presumptive screening via Experian with 100/75/50/25% write-offs. Medicare patients (not dual Medicaid) have assets collected per CMS. Uninsured \"will receive a discount\" with no rate stated (scored Yes loosely). Payment plans capped at 10% of monthly income."
 }

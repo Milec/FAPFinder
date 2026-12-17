@@ -1,7 +1,7 @@
 {
   "file_name": "p-d194746528d4b639.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "2016",
+  "effective_or_approval_date": "2026-07-14",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": "case-by-case, catastrophic illness or injury"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "5% of gross monthly income"
+      "percentage": "5% of gross monthly income, no interest"
     }
   },
-  "summary": "Rochester Regional Health (Rochester General) Financial Assistance Program for NYS residents. Uninsured patients get a 100% discount at or below 400% FPG; insured/underinsured get 100% to 200% FPG, 90% to 300%, then 80% to 400% off patient liability. Assets are not considered. Covers employed physicians; payment plans capped at 5% of gross monthly income; presumptive eligibility via analytics. Hard calls: effective date given as 2016 (last revised 7/14/2026); policy text implies uninsured partial discounts at 201–400% FPG but the table shows 100%, so no uninsured sliding scale; non-NYS residents are only case-by-case (not clearly international)."
+  "summary": "Rochester Regional Health (NY) Financial Assistance Program for Rochester General Hospital and employed physicians, last revised 7/14/2026. Uninsured NY residents at or below 400% FPG get a 100% discount; insured patients get 100% off patient liability to 200% FPG, then 90% (201–250%), 80–90% to 400%. Presumptive eligibility is allowed. Payment plans capped at 5% of gross monthly income. Non-NYS residents and \"catastrophic\" cases are discretionary only, so no catastrophic tier and no international rule (residency rule noted). Employed physicians covered, non-employed excluded."
 }

@@ -1,7 +1,8 @@
 {
   "docId": "h-ecf85df086da85df",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:10.726Z",
+  "reviewed_at": "2026-12-17T21:10:43.932Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -14,7 +15,7 @@
   "criteria": {
     "insured_opt_out_red_flag": {
       "quotes": [
-        "uninsured Minnesota and Wisconsin residents will be eligible for the uninsured discount"
+        "Patients are responsible for any charges if they are Self-Pay (uninsured or opting out of using insurance coverage)"
       ]
     },
     "medicare_bad_debt_asset_carveout": {

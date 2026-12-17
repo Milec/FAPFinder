@@ -4,8 +4,8 @@
   "effective_or_approval_date": "2025-07-01",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "discount of highest-paying payor"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "251–400% FPG: 86%–79% assistance"
+      "percentage": "251–400% FPG: 86%–79%"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">400% FPG, medical debt >= household gross income"
+      "percentage": ">400% FPG, medical debt ≥ household gross income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Ascension Saint Thomas (Tennessee) Financial Assistance Policy dated July 1, 2025, limited to residents of 13 Middle Tennessee counties. Free care at or below 250% FPL; sliding scale 251–400% FPL (86%/81%/79% assistance); means test above 400% when total medical debt is at least household income. Applies after insurer payment, with an asset test. Uninsured patients not eligible for FA get a payor-based discount, listed as 'other assistance' not subject to 501(r); counted as in-policy but borderline. Red flag Yes: assistance may be reduced or denied for out-of-network plans or refusal to assign insurance proceeds."
+  "summary": "Ascension Saint Thomas (TN) FAP effective July 1, 2025, limited to residents of 13 Middle Tennessee counties. Free care at or below 250% FPL; sliding scale 86%/81%/79% for 251–400% FPL, all capped at AGB; above 400% FPL a \"Means Test\" applies if total medical debt equals or exceeds household income. Applies after insurer payment. Uninsured discount and prompt-pay discount for non-FAP patients are \"not need-based\" and outside 501(r), so not scored as FAP (Combined). Red flag: aid may be reduced or denied for out-of-network plans. Generic asset test only."
 }

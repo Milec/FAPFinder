@@ -25,14 +25,14 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "up to 75% if expenses >=30% of income"
+      "percentage": "any income, expenses ≥30% of income: up to 75%"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
       "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Munson Healthcare (Michigan) systemwide Financial Assistance policy, effective 2/12/2026. Uninsured/underinsured patients get 100% off gross charges up to 249% FPL and 75% at 250–400% FPL; catastrophic events can earn up to 75% when expenses reach 30% of income (no income ceiling stated). Presumptive list (Addendum B) includes non-payable Medicaid charges. Addendum A lists which physician practices follow the policy. Patients must apply for Medicaid when likely eligible (standard, not opt-out). No payment plan cap."
+  "summary": "Munson Healthcare (MI) systemwide Financial Assistance Policy, effective 2/12/2026, with an Addendum A physician-practice list showing which groups follow the FAP. Uninsured and underinsured patients get 100% off gross charges up to 249% FPL and 75% at 250–400% FPL. Catastrophic events qualify for up to 75% off when 240-day plus anticipated 90-day expenses reach 30% of income, with no income ceiling stated. Presumptive eligibility is allowed. No uninsured discount outside the income tiers; no payment-plan terms."
 }
