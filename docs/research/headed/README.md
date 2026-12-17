@@ -15,5 +15,5 @@ content-addressed copies live in `policies/sha256/`.
 | no gate-passing policy found | 72 |
 | **total** | **167** |
 
-Result: 85 hospitals moved from `waf_manual` to `playwright`; WAF queue
+Result: 73 hospitals moved from `waf_manual` to `playwright`; WAF queue
 289 → 216 hospitals (see `docs/waf-manual-queue.md`).
