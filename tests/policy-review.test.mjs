@@ -131,3 +131,23 @@ test('site: compact rows expand, filter, sort and export as review columns', () 
   assert.match(csv[0], /review\.uninsured_100pct_charity_care/);
   assert.match(csv[1], /Yes \(200% FPG\)/);
 });
+
+test('codebook v2: opt-out Yes needs a type; older-version reviews are stale but still publishable', () => {
+  const md = '# x\n-->\nThe patient has any third-party insurance coverage and is excluded from this policy.';
+  const r = review({}, { insured_opt_out_red_flag: null });
+  const ev = { codebook_version: 2, criteria: { insured_opt_out_red_flag: { quotes: ['has any third-party insurance coverage'] }, medicare_bad_debt_asset_carveout: { silent: true } } };
+  assert.match(checkEvidence(r, ev, md).join('\n'), /needs percentage = one of/);
+  r.criteria.insured_opt_out_red_flag.percentage = 'excludes all insured';
+  assert.deepEqual(checkEvidence(r, ev, md), []);
+  assert.deepEqual(checkEvidence(review({}, { insured_opt_out_red_flag: null }), { ...ev, codebook_version: 1 }, md), []);
+
+  const root = mkdtempSync(join(tmpdir(), 'fapx-rev-'));
+  for (const d of ['results', 'evidence', 'markdown']) mkdirSync(join(root, d));
+  writeFileSync(join(root, 'CRITERIA.md'), '**Codebook version: 2**\n');
+  writeFileSync(join(root, 'markdown', 'p-aaaaaaaaaaaaaaaa.md'), md);
+  writeFileSync(join(root, 'results', 'p-aaaaaaaaaaaaaaaa.json'), JSON.stringify(review()));
+  writeFileSync(join(root, 'evidence', 'p-aaaaaaaaaaaaaaaa.json'), JSON.stringify({ codebook_version: 1, criteria: { insured_opt_out_red_flag: { silent: true }, medicare_bad_debt_asset_carveout: { silent: true } } }));
+  assert.equal(validateDoc('p-aaaaaaaaaaaaaaaa', { root }).status, 'stale');
+  writeFileSync(join(root, 'evidence', 'p-aaaaaaaaaaaaaaaa.json'), JSON.stringify({ codebook_version: 2, criteria: { insured_opt_out_red_flag: { silent: true }, medicare_bad_debt_asset_carveout: { silent: true } } }));
+  assert.equal(validateDoc('p-aaaaaaaaaaaaaaaa', { root }).status, 'valid');
+});

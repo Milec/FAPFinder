@@ -28,6 +28,18 @@ export const CRITERIA = [
 ];
 export const RED_FLAGS = ['insured_opt_out_red_flag', 'medicare_bad_debt_asset_carveout'];
 const POLICY_TYPES = ['FAP', 'Uninsured Discount', 'Combined', 'Other'];
+/** Allowed `percentage` labels for a Yes on insured_opt_out_red_flag (CRITERIA.md v2). */
+export const OPT_OUT_TYPES = ['excludes all insured', 'excludes insured cost-sharing', 'out-of-network / plan rules only'];
+
+/** Current codebook version, read from the "Codebook version: N" line of reviews/CRITERIA.md. */
+export function codebookVersion(root = REV) {
+  try {
+    const m = readFileSync(join(root, 'CRITERIA.md'), 'utf8').match(/Codebook version:\s*(\d+)/);
+    return m ? Number(m[1]) : 1;
+  } catch {
+    return 1;
+  }
+}
 
 /** Normalise text for quote matching: unify quotes/dashes/ligatures, drop markdown emphasis, collapse whitespace, lowercase. */
 export function normForMatch(s) {
@@ -96,10 +108,14 @@ export function checkEvidence(review, evidence, markdown) {
     }
     if (ans === 'Yes' && e.silent === true) errs.push(`${k}: cannot be both Yes and silent`);
   }
+  const opt = review.criteria?.insured_opt_out_red_flag;
+  if (opt?.yes_no === 'Yes' && Number(evidence.codebook_version || 1) >= 2 && !OPT_OUT_TYPES.includes(opt.percentage)) {
+    errs.push(`insured_opt_out_red_flag: a Yes needs percentage = one of ${OPT_OUT_TYPES.map((t) => `"${t}"`).join(', ')}`);
+  }
   return errs;
 }
 
-export function validateDoc(docId, { root = REV } = {}) {
+export function validateDoc(docId, { root = REV, version = codebookVersion(root) } = {}) {
   const resPath = join(root, 'results', `${docId}.json`);
   const evPath = join(root, 'evidence', `${docId}.json`);
   const mdPath = join(root, 'markdown', `${docId}.md`);
@@ -111,7 +127,10 @@ export function validateDoc(docId, { root = REV } = {}) {
   const errors = checkReviewShape(review, { fileName: `${docId}.md` });
   if (!existsSync(mdPath)) errors.push('markdown missing');
   else errors.push(...checkEvidence(review, evidence, readFileSync(mdPath, 'utf8')));
-  return { docId, status: errors.length ? 'invalid' : 'valid', errors, review, evidence };
+  // A review that is otherwise valid but was written under an older codebook is "stale":
+  // it is still published, and make-batches requeues it for a re-check.
+  const stale = !errors.length && Number(evidence?.codebook_version || 1) < version;
+  return { docId, status: errors.length ? 'invalid' : stale ? 'stale' : 'valid', errors, review, evidence };
 }
 
 const ROLE_ORDER = [['fap', 'p'], ['charityCare', 'c'], ['uninsuredDiscount', 'd']];
@@ -175,10 +194,10 @@ function main() {
     console.log(`✗ ${r.docId}`);
     for (const e of r.errors.slice(0, 12)) console.log(`    ${e}`);
   }
-  console.log(`reviews: ${count('valid')} valid, ${count('invalid')} invalid, ${count('missing')} missing (of ${ids.length})`);
+  console.log(`reviews: ${count('valid')} valid, ${count('stale')} stale, ${count('invalid')} invalid, ${count('missing')} missing (of ${ids.length})`);
 
   if (write) {
-    const valid = results.filter((r) => r.status === 'valid');
+    const valid = results.filter((r) => r.status === 'valid' || r.status === 'stale');
     const out = {
       generated_at: new Date().toISOString(),
       criteria: CRITERIA,
