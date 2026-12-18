@@ -1,0 +1,74 @@
+{
+  "docId": "p-34b63647da99d949",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:42.088Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "UMass Memorial Health Hospitals offers extensive financial assistance to patients based on family income level and other criteria described below.",
+      "it is the policy of UMass Memorial Health Hospitals to provide discounted care to qualified patients in accordance with IRS Section 501 (r)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance and Credit & Collection Policy Effective Date: 7/11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the amount being charged to patients who are deemed eligible to benefit under the UMass Memorial Health Care Financial Assistance Program is 27% of gross charges"
+      ],
+      "page": 14
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If any member of the PBFG has an income that is below 150% of the FPL there is no deductible for any member of the PBFG."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between 150.01 % and 300% of the FPL may be eligible for Health Safety Net-Partial with an annual family deductible"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who qualify for the UMass Memorial Health Care Financial Assistance Program and who have insurance coverage will have their financial obligations (such as copayments and deductibles) after payments by insurance capped at no more than 27% of total gross charges."
+      ],
+      "page": 14
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident at any countable income level may apply for Medical Hardship"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Health Safety Net Presumptive Eligibility - at times a patient may qualify for Health Safety Net and be unable to complete a full application on the date of service."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "MassHealth, Connector Care, and private insurance co-pays."
+      ],
+      "page": 10
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare co-insurance, co-payments and deductibles that are deemed to be bad debt will be handled in accordance with the self-pay billing and collection process as specified above subject to applicable law."
+      ],
+      "page": 17
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Individuals with a balance of $1,000 or less will be offered at least a one-year payment plan interest free with a minimum monthly payment of no more than $25."
+      ],
+      "page": 17
+    }
+  }
+}
