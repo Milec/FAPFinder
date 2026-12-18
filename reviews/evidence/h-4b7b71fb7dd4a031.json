@@ -1,0 +1,25 @@
+{
+  "docId": "h-4b7b71fb7dd4a031",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.870Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The New Jersey Hospital Care Payment Assistance Program (Charity Care Assistance) is free or reduced charge care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

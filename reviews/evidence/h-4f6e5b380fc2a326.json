@@ -1,0 +1,42 @@
+{
+  "docId": "h-4f6e5b380fc2a326",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.871Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program and Collection Policy",
+      "To provide financial assistance for emergency and medically necessary healthcare services received as an inpatient or outpatient from the Hospital"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient's Household income (as defined below) must be less than 200% of the poverty level to receive 100% financial assistance."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "are indigent, medically indigent, uninsured or underinsured"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be used to give a 100 percent discount to patients who are eligible because of one of the following examples"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has limited insurance coverage that does not provide coverage for the medically necessary care rendered"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

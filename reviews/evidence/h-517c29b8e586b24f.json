@@ -1,0 +1,25 @@
+{
+  "docId": "h-517c29b8e586b24f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.871Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Need help paying your bill? You may be eligible for financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
