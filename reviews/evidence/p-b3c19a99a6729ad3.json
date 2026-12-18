@@ -1,0 +1,61 @@
+{
+  "docId": "p-b3c19a99a6729ad3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:09.400Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Poverty Level 100% 95% 90% 85% 80% 1 $15,960 $0 - $31,920 $31,921 - $39,900"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPL x 200% FPL x 250% FPL x 300% FPL x 350% FPL x 400%"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For Underinsured patients, the net amount billed represents any patient responsibility in the form of patient responsibility balances."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured: Patients who have some form of health insurance but that have out of pocket medical costs accumulated in the past twelve months that amount to more than ten percent (10%) of their gross annual income."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless patients are automatically eligible for financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who opt out of available insurance coverage may impact their eligibility for Financial Assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In no event will the monthly installment exceed 5% of the eligible patient's gross monthly income."
+      ],
+      "page": 5
+    }
+  }
+}

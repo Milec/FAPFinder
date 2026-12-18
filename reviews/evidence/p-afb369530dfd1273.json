@@ -1,0 +1,71 @@
+{
+  "docId": "p-afb369530dfd1273",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:09.383Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Individuals not meeting the criteria listed above, but who have no third party coverage (governmental or commercial) will be eligible for discounted care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 10/10/2022, 09/10/2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A discount of 30% will be applied to all hospital charges billed by DHS."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance will be provided to those patients where the adjusted gross household income from the patient's federal tax return is at or below 300% of the federal poverty guidelines"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients with insurance coverage will not be personally responsible to pay more than AGB after all payments by the health insurer have been applied."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients not otherwise eligible, but who are financially needy as a result of long-term catastrophic illness, may be considered for a Charity Care Adjustment."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If the screening indicates probable financial assistance eligibility based on set criteria, the patient account will be presumed to be Fin ancial Assistance eligible"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Welfare non-covered inpatient days"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance will also be considered for out of state residents who arrive in our emergency room via ambulance or air ambulance and for out of pocket expenses when the patient carries third party insurance through commercial or government sources."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "All international patients applying for Financial Assistance will be required to provide written documentation of legal entry into the US and evidence that the patient meets self-pay criteria."
+      ],
+      "page": 7
+    }
+  }
+}

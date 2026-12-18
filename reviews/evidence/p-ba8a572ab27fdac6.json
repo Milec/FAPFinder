@@ -1,0 +1,60 @@
+{
+  "docId": "p-ba8a572ab27fdac6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:04.402Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE EFFECTIVE: 01/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 400% of the FPL are eligible to receive free care"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Services eligible under this Policy will be made available to the patient on a sliding fee scale, in accordance with financial need, as determined in reference to Federal Poverty Levels (FPL)"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Coinsurance, deductible, and copayment amounts related to insured patients."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The following individuals are presumed to be eligible for 100% financial assistance related to their patient responsibility (including non-covered charges), with no application required."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for patients that have exceeded the length of stay for Medicaid or other indigent care programs",
+        "Medicaid eligible patients who have exhausted benefits or are receiving non-covered services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charges for patients with coverage from an entity that does not have a contractual relationship with Powers Health"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any coinsurance, deductible and copay amount claimed as a Medicare bad debt is to be excluded from the reporting of charity care."
+      ],
+      "page": 3
+    }
+  }
+}

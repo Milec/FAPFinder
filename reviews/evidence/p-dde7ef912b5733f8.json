@@ -1,0 +1,63 @@
+{
+  "docId": "p-dde7ef912b5733f8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:25.520Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients with annual household income of less than or equal to 200% of the Federal Poverty Income Guidelines, a 100% Financial Assistance Adjustment would be applied to the balance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a sliding scale discount will be applied to the balance in percentage increments depending upon income and household size."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Discounts must apply consistently to uninsured and insured individuals."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The amount of these balances that exceeds 15% of the projected current year annual household income will be eligible for an Adjusted Gross Income Adjustment."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "For North Carolina residents, presumptive eligibility will be approved at 100% if one of the following non-income-based criteria is met"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All non-ED services provided to patients with OON (Out of network) insurance plans are excluded from this policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Covered services include emergency and medically necessary services received at Duke for both hospital and professional services."
+      ],
+      "page": 4
+    }
+  }
+}
