@@ -1,0 +1,81 @@
+{
+  "docId": "p-34639576e4fc9c81",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:45.200Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Freeman Health System financial assistance policy covers the following entities"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "October 30, 2025, Freeman Health System CEO Date"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay discount given to uninsured patients that meet guidelines for financial assistance under: (Financial Assistance, Presumptive eligibility based predictive model or Presumptive eligibility based on life circumstances) will be applied to charges approved for patients under financial assistance."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full cost of care for eligible services provided at Freeman Health System are waived and covered for the patient, or guarantor, if the following guidelines are met:"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Discounted Care: The cost of care for eligible services provided at Freeman Health System are discounted for the patient, or guarantor"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is typically granted to eligible insured and uninsured patients with incomes not exceeding 350% of the Federal Poverty Level."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "with household income greater than 350% of the federal poverty level when Freeman Health System medical bills exceed 33% of household income."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include:"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients eligible for Medicaid or other indigent care programs where service is non-covered.",
+        "Patients eligible for Medicaid or other indigent care programs where charges have exceeded the approved length of stay."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance may not be offered to insured patients for any amount due after insurance if the patient fails to get the required referrals or insurance approvals.",
+        "Financial assistance may be offered to insured patients without network insurance if there are out of network benefits, providing that the insurance contract allows it."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "qualified patients and dependents may be asked to share bank statements, accessible investments, savings accounts and other assets that can easily be turned into cash that can be used for medical debt."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The services of Freeman Health System physicians provided in the Freeman"
+      ],
+      "page": 2
+    }
+  }
+}

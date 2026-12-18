@@ -1,0 +1,80 @@
+{
+  "docId": "p-2605a4a0a358f5f6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:19.913Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount Patient is uninsured but is not at or below 400% of the Federal Poverty Level (FPL) 50% discount off professional charges for facility-based providers 70% discount off total hospital charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 03/2025 Last Revised 03/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discount Patient is uninsured but is not at or below 400% of the Federal Poverty Level (FPL) 50% discount off professional charges for facility-based providers 70% discount off total hospital charges"
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient and patient family income at or below 400% of the most current Federal Poverty Level (FPL)"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "High Medical Cost patients with third party coverage whose family incomes are at or below 400% of the FPL with high medical costs are eligible for a charity care discount."
+      ],
+      "page": 8
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Out of pocket medical expenses in prior12 months (whether incurred at UCI Health or any other health care provider) exceeds 10% of family income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility for Financial Assistance may be determined based on individual life circumstances that may include:"
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This includes charges for non-covered services, denied days or denied stays."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "High Medical Cost patients with third party coverage whose family incomes are at or below 400% of the FPL with high medical costs are eligible for a charity care discount."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare patients who have Medi-Cal coverage of their co-insurance and/or d eductibles, for which Medi-Cal does not make payment and Medicare does not ulti mately provide bad debt reimbursement are also included."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial Assistance under this policy applies to all medically necessary health care services provided at UCI Health hospitals and professional services provided by UCI Health providers"
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments that are not more than 10 percent of a patient's family income for a month",
+        "Extended payment plans are interest-free. Standard payment plan length will be twelve (12) months."
+      ],
+      "page": 8
+    }
+  }
+}
