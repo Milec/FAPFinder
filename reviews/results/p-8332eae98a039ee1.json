@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "250% FPG"
+      "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -17,19 +17,19 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "balance >25% of Annual Family Income"
+      "percentage": "balance >25% of income (catastrophic)"
     },
     "insured_high_medical_cost_hurdle": {
-      "yes_no": "Yes",
-      "percentage": "balance >25% of Annual Family Income"
+      "yes_no": "No",
+      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "no income ceiling; balance >25% of income"
+      "percentage": "any income, balance >25% of Annual Family Income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": "up to 400% FPG"
+      "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "No",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Cleveland Clinic (CCHS) FAP, 'Rev. 1/1/26' used as date. Uninsured residents get free care up to 250% FPG and care reduced to AGB at 251-400% FPG; 'uninsured' includes insured patients whose benefits are exhausted or exclude the service. Other insured patients only qualify via catastrophic balance (over 25% of income, no income ceiling), maternity, or case-by-case circumstances. Red flag: out-of-network insured patients are ineligible and income-based aid is for uninsured. Presumptive eligibility via third-party databases up to 400% FPG. Regional-hospital private physicians are not covered, employed physicians are."
+  "summary": "Cleveland Clinic (CCHS) FAP, Rev. 1/1/26. Income-based aid is for Uninsured Patients (defined to include exhausted or excluded benefits) who are legal residents: free care to 250% FPG, then reduced to AGB at 251-400% FPG. Insured patients get only certain aid: a catastrophic balance path (>25% of income, any income), maternity, and case-by-case circumstances; in-network required. Presumptive via third-party data and homeless/deceased. Hurdle scored No because exhausted/excluded-benefit insured patients have a no-hurdle path (borderline). Most physician services are covered."
 }

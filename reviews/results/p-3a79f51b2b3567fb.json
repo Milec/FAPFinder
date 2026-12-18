@@ -9,15 +9,15 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–300% FPG: discounted care"
+      "percentage": "201–300% FPG: discounted care (patient pays 20%–80%)"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": "≤300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "max 12 months"
+      "percentage": "≤12 months unless approved"
     }
   },
-  "summary": "RWJBarnabas Health combined FAP and Billing/Collection policy, effective 1/1/2026 (14 NJ hospitals). Charity care is the NJ Charity Care program: free at or below 200% FPL, discounted to 300% FPL, for uninsured and underinsured NJ residents. Separately all uninsured patients pay no more than the lesser of 110% of Medicare or AGB. Medicaid non-covered services and days over length-of-stay limits are charity care. Red flag: insured patients are not eligible for self-pay rates and those electing not to use insurance are billed their plan rate. Payment arrangements max 12 months."
+  "summary": "RWJBarnabas Health (NJ) combined FAP and billing/collection policy, effective 01/01/2026. Relies on NJ Charity Care: free at or below 200% FPL, sliding 201-300% (patient pays 20%-80%), for uninsured and underinsured; all uninsured are limited to the lesser of 110% of Medicare or AGB; PARO presumptive 100%. Medicaid non-covered services and days beyond LOS limit are charity. Insured patients who elect not to use insurance are denied self-pay rates (opt-out). Payment arrangements normally capped at 12 months. State catastrophic fund is a third-party program, not scored."
 }

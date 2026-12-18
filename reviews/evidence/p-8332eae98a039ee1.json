@@ -1,7 +1,8 @@
 {
   "docId": "p-8332eae98a039ee1",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:08.660Z",
+  "reviewed_at": "2026-12-18T02:02:01.808Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -28,32 +29,25 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "An Uninsured or Insured patient who does not otherwise qualify for financial assistance under this Policy but is unable to pay for the cost of Medically Necessary Care may seek assistance in the following circumstances:",
-        "Catastrophic Balance Financial Assistance: Patients who have excessive medical expenses have resulted in a balance due to CCHS on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
-      ],
-      "page": 3
-    },
-    "insured_high_medical_cost_hurdle": {
-      "quotes": [
-        "Catastrophic Balance Financial Assistance: Patients who have excessive medical expenses have resulted in a balance due to CCHS on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
+        "Patients who have excessive medical expenses have resulted in a balance due to CCHS on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
       ],
       "page": 3
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Catastrophic Balance Financial Assistance: Patients who have excessive medical expenses have resulted in a balance due to CCHS on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
+        "An Uninsured or Insured patient who does not otherwise qualify for financial assistance under this Policy but is unable to pay for the cost of Medically Necessary Care may seek assistance in the following circumstances"
       ],
       "page": 3
     },
     "presumptive_eligibility": {
       "quotes": [
-        "those Uninsured Patients that CCHS determines through third party verification databases to have Annual Family Income at or under 400% of the FPG will be deemed eligible for financial assistance without further information or documentation."
+        "will be deemed eligible for financial assistance without further information or documentation"
       ],
       "page": 4
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Insured patients are only eligible for certain assistance under this Policy, and only if the following requirements are met: (a) Cleveland Clinic must be in-network.",
+        "Insured patients are only eligible for certain assistance under this Policy",
         "Patients are not eligible for financial assistance if the applicable health insurance lists Cleveland Clinic as out-of-network"
       ],
       "page": 2
@@ -64,7 +58,7 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "Most services provided by physicians at Cleveland Clinic facilities are covered by the CCHS FAP, as described below."
+        "Most services provided by physicians at Cleveland Clinic facilities are covered by the CCHS FAP"
       ],
       "page": 7
     }
