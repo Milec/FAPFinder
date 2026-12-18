@@ -1,0 +1,65 @@
+{
+  "docId": "p-b1f0b0f082358178",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:10.729Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients, without any third-party liability coverage, automatically qualify for the standard uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Reviewed: September 22, 2026 Revised: September 22, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients, without any third-party liability coverage, automatically qualify for the standard uninsured discount."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive free care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 200% and up to 350% of the FPL are eligible to receive services at a discount rate."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If a patient is uninsured or underinsured, with an income above 200% and less than 350% of the current Federal Poverty Level and lacks assets to pay for the amount owed, the patient may qualify"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may also be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "if a denial or edit for a non- covered Medicaid/HIP charge is received, that charge will be adjusted to charity"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that have insurance coverage through Faith Based Ministry programs or Amish/Mennonite are not granted financial assistance through this policy."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

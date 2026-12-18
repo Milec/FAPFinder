@@ -1,0 +1,64 @@
+{
+  "file_name": "p-96fa2a2a7863996b.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2021-02-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–350% FPG: reduced to highest government payer rates"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "351–500% FPG, costs >10% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Palomar Health Financial Assistance Operational Procedure, Rev. 6 approved 2/8/2021 (California AB774). Charity care (100%) at or below 250% FPG; 251-350% FPG reduced to highest government payer rates; above 351% patients get the standard self-pay discount (separate procedure, so typed Combined), and 351-500% FPG with costs over 10% of income can reach the government-payer rate. Insured patients are eligible for non-covered balances. Services of any physician are expressly excluded. Interest-free plans are offered without a stated cap."
+}

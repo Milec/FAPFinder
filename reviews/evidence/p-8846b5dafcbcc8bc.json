@@ -1,0 +1,59 @@
+{
+  "docId": "p-8846b5dafcbcc8bc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:56.979Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy is intended to comply with Section 501(r) of the Internal Revenue Code"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Issued: 01/2017"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "When total household income is less than 100% of the federal poverty guideline, a 100% discount from gross charges applies."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "When total household income is between 100% and 200% of the federal poverty guideline, a partial discount applies."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those patients who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined in certain situations based on the approval of FH's management"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those patients who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Care provided by FH and its employed physicians and practitioners is covered by this policy."
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-c7ea709081388884",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:06.413Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients, including, but not limited to, all uninsured patients with a household income equal to or below $125,000, who receive medically necessary treatment will be eligible for an uninsured discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Review/Revision Date: 1/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will be eligible for an uninsured discount equivalent to Ridgeview's highest revenue private payer contracted rate."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income at or below 200% of the FPG may receive a 100% discount."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals with annual household incomes between 200% and 225% FPG will be eligible for 75% discount."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Ridgeview is committed to providing financial assistance to uninsured and underinsured individuals"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Factors that may support a presumptive eligibility determination may include but not limited to homelessness"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Ridgeview is committed to providing financial assistance to uninsured and underinsured individuals"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "In addition to care delivered by Ridgeview, emergency and medically necessary care delivered by the providers listed below is also covered under this financial assistance policy."
+      ],
+      "page": 4
+    }
+  }
+}

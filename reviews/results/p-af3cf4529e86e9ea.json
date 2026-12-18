@@ -1,0 +1,64 @@
+{
+  "file_name": "p-af3cf4529e86e9ea.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-22",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "<300% FPG (Exhibit A table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Stormont Vail Health FAP, revised 1/22/26. Eligibility needs annual income below 300% FPG and non-retirement liquid assets under $10,000, plus 3 months of Kansas residency. The discount table (Exhibit A) is not in the text; the policy says it provides free and discounted care by income, assets and insurance coverage, so free and sliding tiers are scored Yes with no percentages. Insured access is inferred from discounts depending on 'any health insurance coverage' and from assistance being secondary to insurance. Presumptive eligibility uses propensity-to-pay software. Employed providers are covered."
+}

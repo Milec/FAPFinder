@@ -1,0 +1,53 @@
+{
+  "docId": "p-9ab15ba4855794a5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:43.329Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance is available to all Iowa Specialty Hospital patients after all other payment sources are reviewed and determined to have been exhausted."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 02/23/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "% Financial Assistance discount 150% or below 100% 151% - 200% 75% 201% - 249% 50% 250% and up 0"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "% Financial Assistance discount 150% or below 100% 151% - 200% 75% 201% - 249% 50% 250% and up 0"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "It may also include patients with third party coverage who qualify for financial assistance as long as it is not precluded by the third-party contract terms."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It may also include patients with third party coverage who qualify for financial assistance as long as it is not precluded by the third-party contract terms."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all providers providing services in the emergency room."
+      ],
+      "page": 1
+    }
+  }
+}
