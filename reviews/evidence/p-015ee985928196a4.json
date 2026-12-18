@@ -1,0 +1,66 @@
+{
+  "docId": "p-015ee985928196a4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:08:16.898Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients with Incomes Exceeding 500% of Federal Poverty Guidelines: Patients who are uninsured and have family incomes that exceed 500% do not qualify for Financial Assistance under this policy. MLH does, however, offer such patients a discount off of gross charges for such care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "These patients will be eligible to receive Financial Assistance in the form of an 86% discount off gross charges for an uninsured patient"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured for the relevant, medically necessary service, who are ineligible for governmental or other insurance coverage, and who have family incomes not in excess of 300% of the Federal Poverty Level will be eligible to receive \"free care\"."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Financial Assistance is provided to patients who have family incomes in excess of 300%, but not exceeding 500%, of the Federal Poverty Level."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "or an 86% discount off of the remaining balance after insurance for an insured patient"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient meeting the criteria for presumptive financial assistance will have all charges waived."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient has non-participating insurance plan with MLH.",
+        "Patient does not want their service submitted to their insurance plan."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Policy shall cover emergency and medically necessary health care services provided by MLH including employed Main Line HealthCare providers."
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-e51e5b2715e0bdae.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "01/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–350% FPG: sliding fee scale"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mercyhealth (IL/WI) Hospital Financial Assistance GA.200, effective 01/2025. Traditional charity care: 100% reduction at or below 250% FPG, sliding scale 251-350% FPG (scale table not in this document), for liability over $300. Illinois HUPDA discount for uninsured up to 600% FPG, plus a general uninsured discount for others (Combined). Insured cost-sharing covered only if permitted by law and payer contracts. Presumptive charity includes Medicaid non-covered services. Provider coverage defers to an external list (No). Residency in WI/IL required, discretionary exceptions."
+}

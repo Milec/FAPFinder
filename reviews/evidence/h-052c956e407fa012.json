@@ -1,0 +1,34 @@
+{
+  "docId": "h-052c956e407fa012",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:42.889Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "uninsured self-pay patients receive an initial 60% discount of total charges at the time of their final bill",
+        "providing self-pay discounts to patients with the ability to pay but with no insurance coverage"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance may also be available in certain situations."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

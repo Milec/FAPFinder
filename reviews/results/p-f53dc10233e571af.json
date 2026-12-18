@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f53dc10233e571af.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2020-09-22",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "35%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–62%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >150% of income: 75%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "35%"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "3 months; CarePayment up to 36 months at 0%"
+    }
+  },
+  "summary": "Community Hospital of Bremen (Beacon Health) FAP, revised 09/22/2020 (AGB updated 3/12/2020). Uninsured get a 35% gross-charge discount, stated to be 'exclusive to any other discounts or acceptance to the FAP' (scored in-FAP and also as non-combinable cash/self-pay pricing; ambiguous). FAP: 100% to 200% FPG, 75% to 300%, 62% to 350%, for uninsured and underinsured. Catastrophic: bills over 150% of income get 75%. Insured balances can qualify, but services denied for non-compliance with insurance rules are excluded. Physicians not covered. Payment plans: 3 months; CarePayment 36 months at 0%."
+}

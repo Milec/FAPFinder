@@ -1,0 +1,64 @@
+{
+  "file_name": "p-066728510be00f27.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-02-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, expenses >20% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Trinity Health mirror FAP (Mercy Fitzgerald), effective Feb 20, 2024. Uninsured: 100% at or below 200% FPL, discount to AGB at 201-400% FPL. Insured at or below 400% FPL get help with copays/deductibles only if insurer contracts allow (scored as red flag, plan rules). Medically indigent insured with expenses over 20% of income qualify regardless of income. Presumptive via predictive model. 'Other Discounts' are not need-based and outside the FAP, but none are described (typed FAP). Service-area residents; outside only for emergencies; independent physicians excluded."
+}

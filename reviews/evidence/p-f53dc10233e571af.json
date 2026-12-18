@@ -1,0 +1,86 @@
+{
+  "docId": "p-f53dc10233e571af",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:23.195Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients that are uninsured (self-pay) will receive a 35% discount off their gross charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "08/10/2020 09/22/2020 Julie Phillips"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients that are uninsured (self-pay) will receive a 35% discount off their gross charges."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percentage of Federal Poverty Level (FPL) Reduction Percentage 0%to 200% 100%"
+      ],
+      "page": 11
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%to 300% 75% 301% to 350% 62%*"
+      ],
+      "page": 11
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with balances after insurance (e.g. deductibles, co-pays, and co-insurance amounts) may be eligible for FAP if the eligibility requirements are met."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "To be eligible for catastrophic assistance the amount owed by the patient must exceed one hundred fifty (150) percent of the patient's annual gross income and the patient must be unable to pay the remaining bill."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient in any of the following circumstances will be automatically deemed eligible for financial or economic assistance (presumptively eligible)."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is enrolled in a limited benefit Medicaid program (i.e. Emergency Only, Family Planning, etc.) and the current service is not covered by their Medicaid plan."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services denied by your insurance due to non-compliance with your insurance coverage requirements;"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare patients are eligible for FAP if the eligibility requirements are met."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This discount applies to all hospital services, and is exclusive to any other discounts or acceptance to the FAP."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "A payment plan directly with the hospital is not to exceed three months.",
+        "An extended payment plan which allows the patient an extended period not to exceed 36 months at 0% interest"
+      ],
+      "page": 9
+    }
+  }
+}
