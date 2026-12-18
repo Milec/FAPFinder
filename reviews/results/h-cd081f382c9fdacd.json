@@ -1,0 +1,64 @@
+{
+  "file_name": "h-cd081f382c9fdacd.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": "August 2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "100–250% FPG: 75%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Cimarron Memorial plain-language summary web page (Other, scored from stated terms). FPG schedule: 100% free at or below 100%; 75% to 150%; 50% to 200%; 25% to 250%; none above. Applies to the patient-responsibility portion of the bill. Uninsured patients get a 50% self-pay discount only if paid in full within 30 days; not stated to be part of the FAP, scored No. Independent clinicians may not be covered. Payment plans: no terms."
+}

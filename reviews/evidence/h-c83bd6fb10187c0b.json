@@ -1,0 +1,34 @@
+{
+  "docId": "h-c83bd6fb10187c0b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "This program is available to provide financial assistance with the patient responsibility portion of a claim after insurance has made payment or where no insurance benefits exist."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This program is available to provide financial assistance with the patient responsibility portion of a claim after insurance has made payment or where no insurance benefits exist."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment arrangements should not exceed 25 months in duration."
+      ]
+    }
+  }
+}
