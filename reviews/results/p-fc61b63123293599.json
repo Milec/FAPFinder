@@ -1,0 +1,64 @@
+{
+  "file_name": "p-fc61b63123293599.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "January 2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB (up to 66%)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–325% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "4 months; longer via vendor financing"
+    }
+  },
+  "summary": "Archbold Medical Center (GA) uninsured-patient financial assistance policy 102.45, revised January 2024; it states it is the official 501(r) FAP. It covers only uninsured patients at 200–325% FPG who live in listed Georgia counties, charged no more than AGB (discounts up to 62–66%, FY2019 figures); at or below 200% FPG a separate Indigent Care program is referenced but not described. Insured patients are excluded, including those who go out of network. Asset limit $50,000; payment plans over four months go to vendor financing. Presumptive charity is only defined, not described, so No."
+}

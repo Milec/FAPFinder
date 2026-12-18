@@ -1,0 +1,59 @@
+{
+  "docId": "p-e91a6e76da39347c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:50.723Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients whose Family Income is at or below 200% of the Federal Poverty Level (FPL) will be eligible for a 100% discount on the charges for services received."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: February 20, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is at or below 200% of the Federal Poverty Level (FPL) will be eligible for a 100% discount on the charges for services received."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is above 200% of the FPL and does not exceed 400% of the FPL (or the higher % required by state law, if applicable) will be eligible for a discount on the charges for services received. A Patient eligible for this level of Financial Assistance will not be charged more than the calculated Amounts Generally Billed (AGB)."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A medically indigent patient is an insured patient who applies for Financial Assistance, and due to catastrophic circumstances",
+        "The amount in excess of 20% of Family Income (or the lower % required by state law, if applicable) will qualify the insured patient's co-pays, co-insurances, and deductibles for Financial Assistance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Trinity Health will utilize a predictive model to qualify patients for Financial Assistance presumptively."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "provided that contractual arrangements with the patient's insurer do not prohibit providing such assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The other types of assistance are not need-based and are not part of the Financial Assistance Policy and provided at the discretion of the Ministry."
+      ]
+    }
+  }
+}

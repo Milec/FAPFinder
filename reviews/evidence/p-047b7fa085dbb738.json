@@ -1,0 +1,76 @@
+{
+  "docId": "p-047b7fa085dbb738",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:44.460Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charges on all uninsured patients will be adjusted to approximate cost plus a slight markup.",
+      "Eligible uninsured or underinsured patient/responsible party may receive further charity care reductions based on financial need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Updated to NYS Guidelines 12/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Garnet Health Centers provides a discount to all uninsured patients for all services resulting in a reduction in charges down to an approximate cost, plus a slight markup."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients at or under 200% of the Federal Poverty Guidelines will receive a 100% discount on patient liability."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients at 201-300% of the Federal Poverty Level shall pay no more than the amount identified after application of a proportional sliding fee schedule"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "for underinsured patients, up to a maximum of 10% of the amount that would have been paid pursuant to such patient's insurance cost sharing."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "\"Underinsured\" is defined as patients whose paid medical expenses have exceeded 10% of their income in the last 12 months."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "For patients with established eligibility at or below 200% of the FPG, by credit scoring, said accounts will be deemed eligible for 100% write off of account balances, with no other requirements."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured and underinsured patients at or under 200% of the Federal Poverty Guidelines will receive a 100% discount on patient liability."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "A Patient's Assets (such as residence, car, etc.) may not be considered."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "as well as physician charges for providers who are hospital employees"
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Immigration status is not considered when determining eligibility.",
+        "as well as patients that work, reside or visit the primary service areas"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The monthly payment of the installment plan is capped at 5% of the eligible patients' gross monthly income."
+      ]
+    }
+  }
+}

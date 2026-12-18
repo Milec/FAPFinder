@@ -1,0 +1,30 @@
+{
+  "docId": "h-79f9b8d24db04730",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:53.101Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Owe more than $10,000",
+        "With this discount, you won't owe more than 25% of your family income and assets."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Don't have insurance or other ways of paying"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

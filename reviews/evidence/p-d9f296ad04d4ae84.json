@@ -1,0 +1,59 @@
+{
+  "docId": "p-d9f296ad04d4ae84",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:21.963Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For those uninsured patients who do not qualify for any of the financial assistance discounts described in this policy, RSFH extends an automatic (self -pay) discount to their hospital bills"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Latest Review / Revision Date: 04/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals with an income level at 200% FPG or below receive free care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals with an income level from 201% to 400% FPG receive 74% discounted care."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic financial assistance is defined as a patient that has medical or hospital bills after payment by all third parties that exceed 25% of the patient's total Reported Income and the patient is unable to pay the remaining bill."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter; and"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "assets that are categorized as convertible to cash and unnecessary for the patient's essential daily living expenses"
+      ]
+    }
+  }
+}

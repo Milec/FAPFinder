@@ -1,0 +1,44 @@
+{
+  "docId": "p-fc61b63123293599",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:08.439Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy constitutes the official financial assistance policy of all hospital facilities operated by John"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: January 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "offer a discount from billed charges for those who are able to pay a portion, but not all, of the costs of their care"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "an Uninsured Patient whose resources fall between 200% and 325% of the Federal Poverty Guideline will be charged no more than AGB of Usual and Customary Charges for Covered Services."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy is not available to persons who have any contractual claim or right for reimbursement or indemnificati on from an insurer or other third party liability payor.",
+        "apply solely to Uninsured Patients whose household income falls between 200% and 325% of the Federal Poverty Guideline"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "If a payment plan exceeding four (4) months is needed, the balance may be sent to an appropriately contracted vendor with an option for patient financing."
+      ]
+    }
+  }
+}
