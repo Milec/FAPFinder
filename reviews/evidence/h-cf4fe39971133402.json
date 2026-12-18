@@ -1,0 +1,28 @@
+{
+  "docId": "h-cf4fe39971133402",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:04:50.877Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "provides discounts up to 100 percent of hospital/physician charges to patients who meet financial eligibility guidelines"
+      ]
+    }
+  }
+}

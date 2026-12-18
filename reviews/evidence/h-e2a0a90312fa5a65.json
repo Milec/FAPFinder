@@ -1,0 +1,34 @@
+{
+  "docId": "h-e2a0a90312fa5a65",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:02.245Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The discount ranges from 65 to 90 percent."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The level of discount is based on the Federal Poverty Income Level, Dallas County residency status and type of visit (emergency or non-emergency care)."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Self-Pay Charity Discount Program is for self-pay patients who do not qualify for another funding source."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

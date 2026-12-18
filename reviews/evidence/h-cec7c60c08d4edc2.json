@@ -1,0 +1,34 @@
+{
+  "docId": "h-cec7c60c08d4edc2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:04:50.877Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To qualify, a patient’s family income must be not more than 150% of the Federal Poverty Level. Patients who qualify for this program will be given a 100% discount on the charged amount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are self-pay or who have self-pay portions of bills will be offered assistance with an application for the DSH and Charity Program."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are self-pay or who have self-pay portions of bills will be offered assistance with an application for the DSH and Charity Program."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
