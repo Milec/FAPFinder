@@ -1,0 +1,64 @@
+{
+  "docId": "h-9cb63f838366f676",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:52.867Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SPRINGFIELD HOSPITAL FINANCIAL ASSISTANCE POLICYPurpose:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "(revised 8/12/2025)"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "either free of charge (i.e.: 100% discount) or at partially discounted rates"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals who receive a partial discount are liable for balances not discounted"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Deductibles and coinsurances due from Medicare beneficiaries can be eligible for a discount under the FAP assuming the patient submits an application and qualifies."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient with medical bills exceeding 20 percent of the household income and household income at or below 600 percent of the federal poverty level, may qualify for catastrophic financial assistance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A Medicaid beneficiary may not be required to complete a FAP application in order for coinsurances to qualify."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient’s refusal to purchase private health insurance shall not be grounds for denial of financial assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Deductibles and coinsurances due from Medicare beneficiaries can be eligible for a discount under the FAP assuming the patient submits an application and qualifies."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Springfield Hospital physicians and other providers participate in the Springfield Hospital Financial Assistance Policy."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments plans will not exceed five percent of the patient’s gross monthly household income."
+      ]
+    }
+  }
+}

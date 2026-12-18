@@ -1,0 +1,33 @@
+{
+  "docId": "h-96553986168d6037",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:11.449Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Available assistance programs include Charity Care, Catastrophic Loss Claims, and the Uninsured Patient Discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Uninsured Patient Discount Program provides a discount for uninsured patients who demonstrate a financial need and may not otherwise qualify for Charity Care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "financial assistance programs are designed for uninsured patients",
+        "for patients with third-party insurance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

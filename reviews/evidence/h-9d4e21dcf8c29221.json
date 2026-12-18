@@ -1,0 +1,26 @@
+{
+  "docId": "h-9d4e21dcf8c29221",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:52.867Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To view our complete financial assistance policy, [click here]"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

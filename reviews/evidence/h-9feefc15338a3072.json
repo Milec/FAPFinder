@@ -1,0 +1,42 @@
+{
+  "docId": "h-9feefc15338a3072",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:52.867Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance at Three Rivers Hospital and Clinic"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Three Rivers Hospital offers a discount for patients who may not have health insurance coverage."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "TRH provides 100% financial assistance/charity care for appropriate Hospital-based services and medically necessary care to eligible patients that fall within 300% of the federal poverty level"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any patient may apply to receive financial assistance/charity care."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "you can enroll in a 12- to 36-month HELP Payment Plan through Help Financial. Regardless of the term you choose, your HELP Payment Plan will carry a 0.0% APR."
+      ]
+    }
+  }
+}
