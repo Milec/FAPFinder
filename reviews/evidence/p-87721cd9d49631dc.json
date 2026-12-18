@@ -1,0 +1,84 @@
+{
+  "docId": "p-87721cd9d49631dc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:59.344Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The discount for all uninsured patients is 15% for hospital and professional services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "05/26/26 by Mosaic Health System Board of Trustees"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The discount for all uninsured patients is 15% for hospital and professional services."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percent of Federal Poverty Guidelines 0% -200% 201% - 250% 251% - 300% Financial Assistance Discount 100% 55% 25%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Percent of Federal Poverty Guidelines 0% -200% 201% - 250% 251% - 300% Financial Assistance Discount 100% 55% 25%"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients only if the insurance contract does not allow it."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "whose household income exceeds 300% of the federal poverty guideline but who experience a catastrophic event or illness and whose medical expenses that have depleted individual or family income and resources to the point that medical expenses exceed 25% of annual income"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Mosaic Life Care may receive scoring from a third party who independently evaluates the propensity to pay and probability of charity."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligibility for full coverage out of state Medicaid can be considered as proof of meeting 300% of the federal poverty guidelines for those services considered medically necessary however not covered by Medicaid in Missouri."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who electively come to Mosaic Health system with either an out -of-network or non -contracted payer",
+        "Copayments or amounts that are due after insurance when the patient fails to get the needed referrals and/or prior authorizations"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Mosaic Providers by Group that are subject to the Financial Assistance Policy"
+      ],
+      "page": 15
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients who are not United States Citizens or Permanent Resident Aliens, except for those with emergency healthcare needs ."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

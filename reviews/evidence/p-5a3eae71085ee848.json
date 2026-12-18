@@ -1,0 +1,72 @@
+{
+  "docId": "p-5a3eae71085ee848",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:07.927Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Hospital provides Charity Care and self-pay discounts adhering to the requirements of federal and state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 09/04/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A self-pay patient qualifies for the Discount Payment Program if: (i) the patient's Family Income does not exceed 600% of the current Federal Poverty Level;"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "(3) the patient's Family income does not exceed 350% of the Federal Poverty Level. The patient balances for those patients who qualify for Charity Care shall be reduced to zero dollars ($0)"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial Assistance/Partial Coverage (Discounted Rates): May be available to those with income below 600% of the FPL."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "qualifies for the Discount Payment Program if: (i) the patient has a Family Income at or below 600% of the current Federal Poverty Level;"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the patient has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital's Presumptive Eligibility Policy will deem a patient presumptively eligible for hospital financial assistance if they demonstrate one or more of the presumptive eligibility criteria as required by law."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and",
+        "Medicaid or other indigent care program denials;"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance, as determined and documented by the Hospital, does not qualify for Charity Care"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

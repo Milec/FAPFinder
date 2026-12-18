@@ -1,0 +1,65 @@
+{
+  "docId": "p-602a28303b4f3925",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:50.273Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who are not eligible for financial assistance still qualify for an uninsured discount that is calculated for each facility"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVAL DATE: 12/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who are not eligible for financial assistance still qualify for an uninsured discount that is calculated for each facility"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "OLHS shall provide a 100% Financial Assistance discount for eligible services to patients whose Family Income is at 200% of the FPL Guidelines or less."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance applies to patient liability only, including but not limited to, deductibles, co-payments, and co-insurances."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients may also be presumed to be eligible for Financial Assistance for charges on Technical and Professional Services based on evidence provided via use of a third party screening tool"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medically Necessary charges not covered by Medicaid or indigent care programs may be presumed eligible for Financial Assistance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance coverage considered out of network at OLHS, identified through the application process, will be determined ineligible for Financial Assistance."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial Assistance is available for all Professional Services and Technical Services, except for the following:"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "docId": "p-9e28b4c3eccff5f3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:33.105Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program Summary University Medical Center, Inc."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your yearly family income is less than or equal to 300% of the current Federal Poverty Guidelines, you may not have to pay your bill."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "but are uninsured, underinsured, ineligible for government health programs or otherwise without adequate financial resources to pay for health care services"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

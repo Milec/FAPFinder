@@ -1,0 +1,65 @@
+{
+  "docId": "p-7a5900fa182379a1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:33.155Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy describes Adventist Health's Financial Assistance (Charity Care and Discounted Care,) policy for its Oregon-based hospitals and affiliated clinics."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Official Date: 11/14/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "300% or less of the Federal Poverty Level Zero (Full Charity)"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301% to 400% of the Federal Poverty Level 75% of the AGB, less insurance/third party payment (if any) (Discount)"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This program is designed to provide free or discounted care to those who have no means, or limited means, to pay for their medical services (uninsured or underinsured)."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients found to be presumptively eligible for Financial Assistance will not be required to complete the Financial Assistance Application and undergo review."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services and related services provided to Medicaid-eligible beneficiaries are considered a form of Charity Care."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient or guarantor is responsible for meeting the conditions of coverage of their insurance or health plan if they have third-party insurance or health plan. Failure to do so, may result in a denial of Financial Assistance."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Discounted Care and Charity Care pursuant to this Policy also covers services rendered by practitioners listed as a \"Covered Provider\" in the documentation from Appendix B."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
