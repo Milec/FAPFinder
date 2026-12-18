@@ -1,0 +1,58 @@
+{
+  "docId": "p-d4b179abd5883d8e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:08.862Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (Hospital Facilities) Department/Service Line: Revenue Cycle Management"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "These Financially Indigent patients are eligible for a 100% discount on patient account balances"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "These Medically Indigent patients will owe the lesser of the patient's account balance or 10% of the patient's gross charges not to exceed the calculated AGB amount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "will be discounted after payment by all third parties"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "whose medical or hospital bills from all BSWH related providers, after payment by all third parties, are equal to or greater than 5% of their Yearly Household Income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The use of credit reports and other publicly available information that provide information on a patient's or a patient's guarantor's estimated household size and income amounts for the basis of determining financial assistance eligibility when a patient does not provide an Assistance Application"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "will be discounted after payment by all third parties"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers Covered by BSWH Financial Assistance Policy that are Providing Emergency or Other Medically Necessary Care in a BSWH Hospital Facility Century Integrated Partners Inc."
+      ]
+    }
+  }
+}

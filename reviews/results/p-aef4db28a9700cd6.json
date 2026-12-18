@@ -1,0 +1,64 @@
+{
+  "file_name": "p-aef4db28a9700cd6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-05-21",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "300–500% FPG: 50%–35% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG (to 500%), obligation >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "up to 100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of monthly adjusted gross income"
+    }
+  },
+  "summary": "LifeBridge Health (Maryland) FAP, effective and board-approved 05/21/2026. 100% discount at or below 300% FPG (assets test), then a Financial Hardship discount of 50%–35% for family income 300–500% FPG; hardship requires obligation above 25% of income (typed as catastrophic though bounded at 500%; ambiguous). Insured access via Underinsured. Presumptive eligibility via programs, homelessness, predictive modeling. Payment plans capped at 5% of monthly income. Professional services excluded; provider list only referenced."
+}

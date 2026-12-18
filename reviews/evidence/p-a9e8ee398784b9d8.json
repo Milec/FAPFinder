@@ -1,0 +1,63 @@
+{
+  "docId": "p-a9e8ee398784b9d8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:08.262Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will receive a 60% discount automatically on any uninsured account balances prior to the first statement of production."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 8/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will receive a 60% discount automatically on any uninsured account balances prior to the first statement of production."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care Up to 250% 100% $0"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted care 251% to 300% 80% Capped no greater than 25% HGI 301% to 400% 70%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient is uninsured or under-insured"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the adjusted gross income of the guarantor exceeds 400% of FPL the guarantor may still be eligible for Catastrophic Financial Assistance. The guarantor's responsibility will total no more than 25% of household gross income (HGI)."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial assistance (100%) presumptive eligibility: i. Individual is homeless"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient is uninsured or under-insured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "for professional and facility/hospital charges for Eligible Health Care Services the guarantor received"
+      ]
+    }
+  }
+}
