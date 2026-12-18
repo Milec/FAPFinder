@@ -1,0 +1,43 @@
+{
+  "docId": "p-d73fee9532fcd921",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:08.862Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Norton Healthcare provides free care to eligible patients under this FAP."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE 3549.7 FINANCIAL ASSISTANCE POLICY 12/03/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Norton Healthcare provides emergency or other medically necessary care free of charge to any patients who meet the eligibility criteria for financial assistance under this FAP."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "there remains an unpaid balance after their healthcare insurance plan has either paid or rejected their claim"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to FAP-eligible patients eligible for Medicaid or other indigent care programs (including charges for days exceeding a length of stay limit) can be included in Norton Healthcare's total charity care calculation."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "In the event that, under the Do Not Bill Insurance Policy, a patient elects not to have Norton Healthcare bill his or her insurance company for charges within the scope of this FAP, such charges shall not be eligible for financial assistance under this FAP."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
