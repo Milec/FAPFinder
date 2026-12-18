@@ -1,7 +1,7 @@
 {
   "docId": "p-205c70818bcc69bd",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T07:08:38.146Z",
+  "reviewed_at": "2026-12-18T12:01:41.125Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -27,7 +27,7 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Patient has a family income between 401% and 450% of the most recent FPL."
+        "Who have a family income between 401-450% of the FPL; and"
       ]
     },
     "insured_charity_care": {

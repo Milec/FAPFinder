@@ -1,7 +1,7 @@
 {
   "docId": "p-1a0bbf369cc4bf3a",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T07:08:38.144Z",
+  "reviewed_at": "2026-12-18T12:01:41.124Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -37,7 +37,7 @@
     },
     "presumptive_eligibility": {
       "quotes": [
-        "presumptive eligibility may be determined on the basis of individual life circumstances"
+        "may be determined on the basis of individual life circumstances that may include"
       ]
     },
     "explicit_medicaid_noncovered_los": {
