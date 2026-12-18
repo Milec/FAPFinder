@@ -1,0 +1,64 @@
+{
+  "file_name": "p-08f875cb43f71770.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-05-31",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–300% FPG: sliding scale (rates not stated)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Good Samaritan Hospital (IN) Financial Assistance Policy, approved 5/31/24. Uninsured/self-pay get a 40% allowance on hospital bills; free care at or below 200% FPL, sliding scale to 300% FPL (rates not stated). Uninsured, underinsured and cost-sharing covered, but co-pays are excluded when an insurer contract does not allow assistance (scored as plan-rules red flag). Cash pay services excluded. Case-by-case catastrophic/medical-indigence discounts are discretionary with no trigger. Covers Good Samaritan Physician Network."
+}
