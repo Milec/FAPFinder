@@ -1,0 +1,66 @@
+{
+  "docId": "p-0a756335ac5e6d7b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:23.915Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy is written to ensure an equitable and comprehensive system of distributing financial assistance to the financially burdened"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: October 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% Income as a Percentage of Federal Poverty Level 100%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-300% Income as a Percentage of Federal Poverty Level 75%",
+        "301-400% Income as a Percentage of Federal Poverty Level Greater of 50% or AGB**"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the patient has insurance, all insurance benefits, including co-op community programs, should be exhausted and only the patient liability is eligible to receive discounts or adjustments."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If a patient's medical expenses exceed 20% of gross family income, the hospital will waive the excess billing."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Examples include, but are not limited to: Medicaid, Supplemental Nutrition Assistance Program (SNAP), Temporary Assistance for Needy Families (TANF), Women, Infants and Children (WIC)"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Circumstances where a patient has declined enrollment in an insurance program requiring premiums will not be a basis for denying financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This financial assistance policy applies to the following locations including all employed providers within these locations"
+      ],
+      "page": 6
+    }
+  }
+}

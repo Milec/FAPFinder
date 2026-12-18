@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0a82d12fdc33fb1b.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-06-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "≤500% FPG, bills >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Chesapeake Regional Medical Center FAP 400.11, revised 6/30/2022. All uninsured patients automatically get 40% off (Combined), replaced by charity if greater. Free and partial tiers are tied to Schedule A (FPG and liquid assets up to $10,000), but that table is not readable in the extracted text, so tiers are Yes with null percentages. Medically indigent tier: underinsured, bills >25% of income, up to 500% FPL. Exclusions for voluntary self-pay and insured cost-sharing apply to that tier. Medicaid non-covered/LOS days are presumptively written off."
+}

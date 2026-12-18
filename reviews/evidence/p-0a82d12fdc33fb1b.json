@@ -1,0 +1,84 @@
+{
+  "docId": "p-0a82d12fdc33fb1b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:36.608Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients automatically receive a 40% discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 6/30/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients automatically receive a 40% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the only Financial Assistance that can be granted is either a partial or a 100% write-off of the account balance dependent upon household income, FPL levels, and Liquid Assets"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between 201- 400% of the FPL granting them a discount per Schedule A"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "CRMC will provide Financial Assistance for Eligible Services to or for Uninsured Patients, Underinsured Patients, patients who are ineligible for public or government assistance"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "is financially obligated to CRMC Hospital Facility for an amount in excess of twenty-five percent (25%) of such patient's yearly gross income and is at or below 500% of the FPL"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "qualification for Financial Assistance is established without completing the formal assistance application"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length-of-stay limit",
+        "CRMC may apply presumptive eligibility approval for 100% discount to patients who qualify for Medicaid who are rendered any services deemed non-covered by Medicaid as a third-party payor."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who opt to be voluntary self-pay, insurance co-pays, deductibles, and co-insurance amounts."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Emergency and other Medically Necessary Services provided within the CRMC Hospital Facility may be provided by the Hospital Facility itself, its employed physicians or independent providers."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Cosmetic and other elective packaged plan procedures are exempt from this policy and may fall under separate discounted pricing"
+      ],
+      "page": 3
+    }
+  }
+}

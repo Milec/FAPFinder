@@ -1,0 +1,40 @@
+{
+  "docId": "p-0e6806b74880aaa7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:41.164Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To determine the criteria and process by which Madison County Memorial Hospital (MCMH) will determine the patient's eligibility for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE: 1/1/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free Care is granted to eligible patients with a household income up to 100% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Charity Care is the term that describes the medical care services provided to low income patient's whose income is more than 125% of the federal poverty level.",
+        "Current average allowed is 45%, leaving the percentage discounted before patients at 55%"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

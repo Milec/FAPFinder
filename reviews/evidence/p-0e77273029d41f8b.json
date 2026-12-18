@@ -1,0 +1,60 @@
+{
+  "docId": "p-0e77273029d41f8b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:41.165Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the following criteria for the provision of charity care are established, consistent with the requirements of the Washington Administrative Code, Chapter 246-453 and RCW 70.170."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED AND REVISED: 01/11/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligible persons with income below 100% of the poverty income guidelines will have their balance written off with no obligation to pay."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101 - 133% 75% of account balance 134 - 166% 50% of account balance 167 - 200% 25% of account balance",
+        "Uninsured persons with income between 201 - 300% of the poverty guidelines will be eligible for a reduction of charges to reduce their balance due to an amount equal to 130% of the estimated cost to charge ratio"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured persons will be eligible for financial assistance when their income does not exceed 200% of poverty level and their balances will be reduced as listed in A and B above."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In the event that hospital personnel can clearly establish that an indigent person qualifies for financial assistance, the account can be granted Financial Assistance without an application"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances after insurance payments are eligible for consideration of coverage under the Financial Assistance program."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "appropriate and necessary professional services received at Columbia Basin Family Medicine"
+      ],
+      "page": 4
+    }
+  }
+}

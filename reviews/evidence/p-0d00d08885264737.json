@@ -1,0 +1,73 @@
+{
+  "docId": "p-0d00d08885264737",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:02.958Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Crouse Health offers help through our Financial Assistance Program for patients who are low income, uninsured or underinsured",
+      "Patients who do not qualify for financial assistance under this policy, or who choose not to apply for a financial assistance/charity care discount, are eligible for a 15% self-pay discount off Crouse Health charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "This Version's Effective Date: 07/30/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Standard Self-Pay Discount Patients who do not qualify for financial assistance under this policy, or who choose not to apply for a financial assistance/charity care discount, are eligible for a 15% self-pay discount off Crouse Health charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient whose household income is less than 200% of the most recent federal poverty guidelines qualify for a full charity care discount. All charges are waived."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: Sliding scale up to 10% of the amount that would have been paid for the service(s) by Medicaid.",
+        "Uninsured patients: Sliding scale up to 20% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Discounts are also available to eligible patients to cover, partially or in full, the cost of coinsurance, co-payments and deductibles for emergency and other medically necessary services."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured: Patients whose paid medical expenses have exceeded 10% of their income in the last 12 months."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care discounts are available for uninsured patients and underinsured patients (meaning those patients with inadequate insurance coverage)"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following is a list of employed or affiliated physician groups who participate in our Financial Assistance Program:"
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment payments will be capped at 5% of gross monthly income of the patient."
+      ],
+      "page": 4
+    }
+  }
+}
