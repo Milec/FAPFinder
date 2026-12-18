@@ -1,0 +1,33 @@
+{
+  "docId": "p-cb9bfb4a398120fb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:55.562Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Interim Presumptive Eligibility Policy will serve as an addendum to Lehigh Valley Health Network's (LVHN) Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 05/21/2026 Owner Robin Brown-Stovall Effective 05/21/2026"
+    ]
+  },
+  "criteria": {
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may also be presumed presumptively eligible for Financial Assistance if they are: (1) homeless or receiving care from a homeless clinic"
+      ],
+      "page": 19
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "docId": "p-deb956db88d46aba",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:04.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A. To identify and assist those patients who are uninsured and who are financially eligible to receive discounts for specified medical expenses through the State of IL Hospital Uninsured Patient Discount Act"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date 04/15/2025"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "IL Hospital Uninsured Patient Discount Program is only for uninsured patients as defined within the Act."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

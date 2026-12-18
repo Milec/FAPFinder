@@ -1,0 +1,73 @@
+{
+  "docId": "p-0d81b3f3ee402a4b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:07.056Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: FINANCIAL ASSISTANCE POLICY (FAP) Policy #: 1001"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Issue Date: Revision Dates: 04/01/2026 N/A"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured individuals or family/households who meet three hundred percent ( 300%) or below of FPG will qualify for financial assistance"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Individuals or family/households with insurance/third party coverage who meet two hundred twenty five percent (225% ) or below of FPG will qualify for financial assistance for their self- pay after insurance financial responsibility"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients/Guarantors deemed medically indigent or who meet catastrophic guidelines of balances exceeding fifteen percent (15%) of their family/household income, but no greater than five hundred percent (500% ) FPG, will be considered for free care."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured or underins ured and meet one or more of the following are presumed to be eligible for financial assistance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients with Alabama Medicaid health coverage will be considered eligible for free care if Alabama Medicaid denies payment for emergency and/or non- covered medically necessary services."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals or family/households with insurance/third party coverage who meet two hundred twenty five percent (225% ) or below of FPG will qualify for financial assistance"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Disclosure of assets that are convertible to cash and unnecessary for daily living."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Baptist Health employed physicians must follow Baptist Health's FAP."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Special package-priced programs such as cosmetics, bariatric, etc."
+      ],
+      "page": 6
+    }
+  }
+}

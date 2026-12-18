@@ -1,0 +1,64 @@
+{
+  "file_name": "p-deb956db88d46aba.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2025-04-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Carle Health Illinois standalone Hospital Uninsured Patient Discount Program, approved 4/15/2025 (effective originally 2012), implementing the Illinois Hospital Uninsured Patient Discount Act. Illinois residents only; income up to 600% FPL (Carle Foundation) or 300% (Hoopeston). Discount is a single cost-to-charge formula, with out-of-pocket capped at 20% of income per 12 months. Run under the state Act, not stated to be part of the FAP, so uninsured_discount_in_fap is No. Uninsured-only by design."
+}
