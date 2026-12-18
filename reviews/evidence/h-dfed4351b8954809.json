@@ -1,0 +1,29 @@
+{
+  "docId": "h-dfed4351b8954809",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:02.245Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Financial Assistance program provides assistance to uninsured patients for medically necessary health care services."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "It applies only to facility charges and employed physician charges."
+      ]
+    }
+  }
+}
