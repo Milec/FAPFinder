@@ -1,0 +1,47 @@
+{
+  "docId": "h-6cf13c9549b278ac",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide financial assistance for health care expenses to patients who cannot afford to pay and who are not covered by health insurance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "In any of the following situations, a patient is deemed to be eligible for a 100 percent reduction from charges or 100% discount"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The discount will be rounded to the closest percentage for both formula calculations."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical Expense/Family Gross Income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Is homeless and the hospital, through its own due diligence, doesn’t find any evidence to the contrary."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "patients who cannot afford to pay and who are not covered by health insurance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Assets are reviewed as part of the application. If there are sufficient assets to pay the account, then payment will be expected."
+      ]
+    }
+  }
+}

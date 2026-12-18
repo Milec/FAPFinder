@@ -1,0 +1,36 @@
+{
+  "docId": "h-7d887dd111f3f6d0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Notice of Financial Assistance Program in accordance with AB1020 legislation"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "you may qualify for a discount from our regular charges or charity care if you do not have insurance, or lack adequate insurance"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "if you do not have insurance, or lack adequate insurance"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "if you do not have insurance, or lack adequate insurance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

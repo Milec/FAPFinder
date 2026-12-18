@@ -1,0 +1,25 @@
+{
+  "docId": "h-6a3fd84eb0a3fdd3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.178Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For information, questions and assistance with billing and financial matters pertaining to your care in our hospital or throughout our HaysMed health system."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
