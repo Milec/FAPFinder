@@ -1,0 +1,75 @@
+{
+  "docId": "p-536a807588f63ece",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:58Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy Effective Date: January 1, 2025",
+      "Self-Pay patients will automatically be billed at a discounted amount for facility related charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 09/01/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients will automatically be billed at a discounted amount for facility related charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care will be made available to patients whose family income is at or below 400% of FPL."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose income ranges between 401% to 600% of FPL qualify for a Discount Payment.",
+        "Uninsured 100% 95% 90% 85% 85%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured means patients who have health insurance but need assistance to meet their share of costs due to high premiums or Out-of-Pocket Costs."
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Organization may determine that the patient is eligible for financial assistance for the current services based on information it"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured means patients who have health insurance but need assistance to meet their share of costs due to high premiums or Out-of-Pocket Costs."
+      ],
+      "page": 13
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Such costs include Medicare copays or Medi-Cal cost sharing."
+      ],
+      "page": 12
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Policy only applies to services provided by the Organization and by: faculty physicians in their capacity as faculty, CSMCF and Huntington Health physicians"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments are not more than 10% of the patient's monthly family income, excluding deductions for Essential Living Expenses"
+      ],
+      "page": 7
+    }
+  }
+}
