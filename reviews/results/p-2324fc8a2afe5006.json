@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2324fc8a2afe5006.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "Nov 2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "135% of cost"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–600% FPG: 50%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "20% of family gross income per year (HUPDA)"
+    }
+  },
+  "summary": "Cook County Health FAP (FIN.008.01), last revised Nov 2022. Carelink (county residents): uninsured 100% discount to 250% FPG, 50% to 350%, 25% to 600%; underinsured (in-network private plans) get the same tiers on deductibles and coinsurance but co-pays are excluded. HUPDA discount for uninsured Illinois residents up to 600% FPG (max 135% of cost, 20% of income annual cap). Presumptive eligibility list includes Medicaid non-covered services. Illinois residency required; non-Illinois residents excluded."
+}

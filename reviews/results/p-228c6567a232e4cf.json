@@ -1,0 +1,64 @@
+{
+  "file_name": "p-228c6567a232e4cf.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2023-12-28",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "226–375% FPG: sliding scale, capped at AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Orange City Area Health System FAP, effective approval 12/28/2023 (revised 6/21/2023). Full assistance at or below 225% FPG; partial assistance on a sliding scale at 226–375% FPG, with the sliding-scale table missing from the text (table not readable); balance capped at AGB (current AGB discount 25%). Insured patients and uninsured discounts are not addressed. Attachment A lists covered physicians and providers; Attachment B lists non-covered ones. Applicants must exhaust other resources first."
+}

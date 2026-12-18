@@ -1,0 +1,56 @@
+{
+  "docId": "p-22c58b9cf27caf84",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:54.935Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Exhibit B Touchette Regional Hospital (TRH) is committed to enhancing the health and well-being of the residents in the community."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose household income is at or below 200% of the Federal Poverty Level are generally eligible for free emergency and medically necessary care."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose household income is between 201% and 300% of the Federal Poverty Level are generally eligible for a 70% discount",
+        "Patients whose household income is between 451% and 600% of the Federal Poverty Level are generally eligible for a 38% discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "provides free or discounted emergency and other medically necessary care to patients who are either uninsured or underinsured"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Deceased with no estate",
+        "Supplemental Nutrition Assistance Program (SNAP)"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "provides free or discounted emergency and other medically necessary care to patients who are either uninsured or underinsured"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "If listed as Yes, their services fall under this Financial Assistance Policy."
+      ],
+      "page": 5
+    }
+  }
+}

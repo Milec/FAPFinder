@@ -1,0 +1,65 @@
+{
+  "docId": "p-25532ca6f93012bf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:48.116Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients receive a 40% Self-Pay discount on their account balance at the time of billing."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 02/01/2022; 09/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients receive a 40% Self-Pay discount on their account balance at the time of billing."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "adjusted off as \"Charity\" and the patient will not be billed or collected from for such balances"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient is uninsured (or an insured patient that has specifically requested screening)"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients with verified Medicaid out of state balances in which it is not feasible for AVRMC to complete an application with the out of state Medicaid intermediary will be considered indigent"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients with verified Medicaid out of state balances in which it is not feasible for AVRMC to complete an application with the out of state Medicaid intermediary will be considered indigent and all balances adjusted off as \"Charity.\""
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient is uninsured (or an insured patient that has specifically requested screening)"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The patient received a service at AVRMC or an AVRMC physician clinic."
+      ],
+      "page": 1
+    }
+  }
+}
