@@ -1,0 +1,64 @@
+{
+  "file_name": "p-026658eaf35c0b6b.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "6/25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 95%–80%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "$5,000 out-of-pocket: 25%"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "$5,000 out-of-pocket per encounter"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Baptist Memorial Health Care Hospital FAP (last revision shown as '6/25'; original effective 9/03). All uninsured patients automatically get the Uninsured Discount (reduction to AGB) and may apply for a need-based discount: 100% below 200% FPG, 95%-80% for 201-400% FPG (Combined). Insured patients are excluded unless out-of-pocket exceeds $5,000 per encounter, then 25% off the excess (red flag: cost-sharing excluded). Out-of-state Medicaid balances for non-credentialed facilities are charity (scored as Medicaid non-covered; borderline). Professional services fall under a separate Pro-FAP."
+}
