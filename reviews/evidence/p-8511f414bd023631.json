@@ -1,19 +1,23 @@
 {
   "docId": "p-8511f414bd023631",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:07.983Z",
+  "reviewed_at": "2026-12-17T21:10:54.416Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Advocate Health Financial Assistance Policy"
+      "Atrium Health, Aurora Health Care, Advocate Health Care and affiliates (collectively Advocate Health) are committed to caring for the health and well-being of all patients regardless of their ability to pay."
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Effective: 01/01/2025"
+      "Financial Assistance Policy Revised: 12/10/2026"
     ]
   },
   "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "Uninsured patients meeting all the above criteria with a household income between 0% and 300% of the Federal Poverty Guidelines (FPG) are eligible for 100% financial assistance."
@@ -32,6 +36,12 @@
       ],
       "page": 6
     },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
     "presumptive_eligibility": {
       "quotes": [
         "Patients who qualify under certain federal and state assistance programs or other income-based and non-income-based criteria may be considered presumptively eligible for a 100% financial assistance adjustment and no application is necessary."
@@ -46,7 +56,7 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Insured patients who are in-network 1 based on the patient's third-party insurer benefit plan at an Advocate Health facility or by an Advocate Health provider (or participating provider) with the exception of services received in an Advocate Health emergency department."
+        "Insured patients who are in-network 1 based on the patient's third-party insurer benefit plan at an Advocate Health facility"
       ],
       "page": 6
     },
@@ -56,10 +66,18 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "A Wisconsin Aurora Health Care employed medical professional.",
         "An Illinois Advocate Health employed medical professional or an Illinois Participating Provider."
       ],
       "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

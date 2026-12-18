@@ -5,7 +5,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "AGB (average payor yield, Attachment C)"
+      "percentage": "AGB-type facility discount (Attachment C)"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -17,15 +17,15 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "200% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": ">200% FPG: catastrophic illness or medical indigence (discretionary)"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -48,7 +48,7 @@
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "includes_international_patients": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Ochsner Health Financial Assistance policy OHS.REV.042, effective 1/1/2025. 100% discount at or below 200% FPL; above that, discretionary discounts for catastrophic illness or medical indigence. Uninsured patients who do not qualify still get an AGB-based uninsured discount. Covers deductibles/copays of insured patients but excludes insured patients found out-of-network (opt-out red flag). Presumptive eligibility via third-party screening, including charges not covered by Medicaid. Professional services covered except listed providers. U.S. residents only. Asset consideration is generic, not 413.89, so No."
+  "summary": "Ochsner Health financial assistance policy OHS.REV.042, effective 1/1/2025. 100% discount at or below 200% FPL; above that only discretionary catastrophic or medical-indigence exceptions with no defined trigger (scored No). Applies to patient liability including deductibles and copays. Uninsured patients ineligible for aid still get a facility uninsured discount based on average payor yield (Attachment C, so Combined). Out-of-network insured patients are ineligible. Limited to U.S. residents, so international patients are excluded."
 }

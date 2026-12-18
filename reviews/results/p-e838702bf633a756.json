@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "CommonSpirit Finance G-004 Billing and Collections Policy, effective July 1, 2026. It is a collections/ECA policy, not the FAP (which is G-003). It states no income thresholds or discounts. It does say financial assistance is offered to insured patients as allowed by their carrier contract, that presumptive eligibility exists, and that Medicaid non-covered services and days beyond length-of-stay limits are covered. Payment plans are required but carry no cap."
+  "summary": "CommonSpirit Billing and Collections Policy (Finance G-004), effective July 1, 2026; it governs collections and refers to FAP G-003 for eligibility, so typed Other. It states no FPG thresholds or discounts. Scored only what it states: financial assistance is offered to insured patients (to the extent allowed by the carrier contract, not treated as an opt-out), presumptive eligibility exists, non-covered care (days beyond a length-of-stay limit) and Medicaid non-covered services are covered, and employed physicians' EMCare is included. Payment plans mentioned without a cap."
 }

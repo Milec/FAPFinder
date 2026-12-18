@@ -9,19 +9,19 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "<200% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "≤400% FPG (CA): billed no more than Medicare expected payment"
+      "percentage": "≤400% FPG (CA): billed no more than expected Medicare payment"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG (CA addendum)"
+      "percentage": "400% FPG (CA high medical costs)"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "Yes",
-      "percentage": "10% of family income (CA)"
+      "percentage": "out-of-pocket > 10% of family income (CA)"
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "No",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": "≤10% of monthly household income (CA)"
     }
   },
-  "summary": "Tenet corporate policy COMP-RCC 4.53 'Financial Assistance for Uninsured Patients', effective 6/17/22. Charity care gives 100% discount below 200% FPL for uninsured patients; those who do not qualify are considered for partial discounts under the Compact or Cash Pay Rates (rates not stated here), which the policy counts as Financial Assistance. The base policy is uninsured-only (insured red flag); the California addendum extends to insured patients with high medical costs (>10% of income, up to 400% FPL) and caps billing at Medicare expected payment. Presumptive charity includes exhausted Medicaid days/benefits. Asset language is generic. Combined vs FAP is a judgement call."
+  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (COMP-RCC 4.53), effective 6/17/22. 100% charity for uninsured below 200% FPL; patients not qualifying get partial discounts under the Compact or Cash Pay Rates, which the policy counts as Financial Assistance (so Combined). The California addendum adds patients at or below 400% FPL billed no more than Medicare-level payment, and High Medical Costs patients (insured or not) with out-of-pocket over 10% of income. Outside California only uninsured patients qualify, scored as an insured exclusion (ambiguous for an uninsured-focused policy). Presumptive charity includes Medicaid exhausted days."
 }

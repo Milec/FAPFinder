@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "≤10% of monthly household income"
+      "percentage": "≤10% of monthly Household Income"
     }
   },
-  "summary": "Adventist Health Financial Assistance Policy for California hospitals (Doc 14736 rev 2); latest approval is Finance Council 9/25/2025 (revision dates 11/14/2024, 04/24/2025 also listed; AH System Board approval marked not yet approved). Free care at or below 300% FPL; 301–400% FPL pays 75% of AGB; no assistance above 400%. Insured patients' coinsurance, copays and deductibles are covered. Medicaid non-covered/LOS-exceeding days treated as charity; presumptive eligibility via Medicaid, homelessness, credit screening. Medicare cost-sharing reduction may require assets documentation for Medicare bad debt. Payment plan capped at 10% of household income."
+  "summary": "Adventist Health California hospitals FAP, Revision 2 with no official revision date; the latest approval date, Finance Council 9/25/2025, is used. Free care at or below 300% FPL; 75% of AGB at 301–400% FPL; no aid above 400%. Covers insured patient liability, but Medi-Cal share of cost is excluded. Medicaid non-covered days and denials are charity care and Medicaid enrollment gives presumptive 100% aid. Assets are not considered except Medicare bad-debt documentation for Medicare cost sharing. Payment plans capped at 10% of monthly household income."
 }

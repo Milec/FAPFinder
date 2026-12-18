@@ -1,7 +1,7 @@
 {
   "file_name": "p-8511f414bd023631.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "2025-01-01",
+  "effective_or_approval_date": "2026-12-10",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "301–400% FPG: 75% off gross charges (Atrium); IL 301–600% per HUPDA"
+      "percentage": "301–400% FPG: 75% off gross charges (Atrium); IL 301–600% FPG per HUPDA"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -33,11 +33,11 @@
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "Yes",
-      "percentage": "100%"
+      "percentage": null
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Advocate Health (Atrium, Aurora, Advocate) Financial Assistance Policy; header shows 'Effective: 01/01/2025' and 'Revised: 12/10/2026' (effective date used). 100% assistance at 0–300% FPG for uninsured and insured patients; Atrium 301–400% FPG gets 75% off gross charges; Illinois 301–600% FPG gets HUPDA discounts. Insured access requires in-network status except in the ED (NC exception), a red flag. Presumptive eligibility incl. Medicaid-eligible-but-not-on-date-of-service/non-covered (IL). Residents of listed states only; non-covered providers listed online. Asset test absent."
+  "summary": "Advocate Health enterprise FAP (Atrium, Aurora, Advocate Care) revised 12/10/2026. Uninsured: 100% aid at 0–300% FPG; Atrium 301–400% FPG get 75% off gross charges; Illinois 301–600% FPG per HUPDA (rate not stated). Insured patients: 100% of the self-pay balance at 0–300% FPG, but only if in-network (ED excepted), which counts as a plan-rule red flag. Presumptive eligibility incl. Medicaid non-covered service (IL). NC residents are governed by an appendix/other policy. Generic payment-plan reference only; no asset or Medicare language."
 }

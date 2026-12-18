@@ -1,6 +1,6 @@
 {
   "file_name": "p-22586219afceb70d.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2025-04-29",
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "specialty pharmacy: >300% FPG if OOP >25% of monthly income"
+      "percentage": "specialty pharmacy only: out-of-pocket >25% of monthly gross income: 100%"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -33,7 +33,7 @@
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "Yes",
-      "percentage": "100%"
+      "percentage": null
     },
     "insured_opt_out_red_flag": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% assistance below 225% FPG (unless assets exceed $25,000) and a sliding scale on AGB charges from 225% to 450% FPG; FAP-eligible includes uninsured, underinsured and insured patients. Uninsured discounts are said to be included in financial assistance adjustments but the percentage is in a separate policy (counted as Yes, no number). Presumptive eligibility incl. Medicaid non-covered charges and exhausted benefits. Catastrophic call is based only on the 'Medically Indigent' trigger (25% of monthly income) for specialty pharmacy drugs up to 300% FPG-or-indigent. Asset test is generic ($25k), not 413.89."
+  "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% aid below 225% FPG if assets are under $25,000; sliding scale on AGB charges at 225–450% FPG (scale not given). Covers uninsured, underinsured and insured patients. An Uninsured Discount is listed as part of financial assistance adjustments but not quantified (typed Combined, ambiguous). Medicaid-eligible patients get 100% without paperwork. Specialty-pharmacy aid has a separate 25%-of-income medically indigent path."
 }

@@ -1,7 +1,8 @@
 {
   "docId": "p-4ca30b9123ce2fd9",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:36.737Z",
+  "reviewed_at": "2026-12-18T02:02:59.056Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -14,24 +15,28 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "do not have third party coverage (governmental or commercial) will be eligible for discounted Medically Necessary care",
-        "will not exceed amounts generally billed to patients with commercial and Medicare coverage"
+        "will be eligible for discounted Medically Necessary care. The individual's financial responsibility, after discounts, will not exceed amounts generally billed to patients with commercial and Medicare coverage."
       ],
       "page": 3
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "Full financial assistance will be provided to those",
-        "at or below 200% of the federal poverty guidelines as published annually by the Community Services Administration"
+        "at or below 200% of the federal poverty guidelines"
       ],
-      "page": 2
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
     },
     "insured_charity_care": {
       "quotes": [
-        "any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form",
-        "This discount may be extended to insured patients whose out of pocket expenses exceed the AGB discount."
+        "Private-pay patients and any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form"
       ],
       "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
@@ -45,17 +50,24 @@
       ],
       "page": 5
     },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form"
+        "Private-pay patients and any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form"
       ],
       "page": 4
     },
     "medicare_bad_debt_asset_carveout": {
-      "quotes": [
-        "and where there are not substantial assets"
-      ],
-      "page": 2
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
     },
     "includes_international_patients": {
       "quotes": [
@@ -63,6 +75,9 @@
         "Applicant is a legal resident of the United States and proof of permanent residency (green card) or student visa is provided as part of the application."
       ],
       "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

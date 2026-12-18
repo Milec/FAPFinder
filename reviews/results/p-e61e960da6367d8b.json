@@ -4,28 +4,28 @@
   "effective_or_approval_date": "2026-11-03",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "75% (uninsured medically indigent, balance ≥$40,000)"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
       "percentage": "250% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "Yes",
-      "percentage": "251–500% FPG: 95%; >500% FPG: 80% (balance-qualified)"
+      "yes_no": "No",
+      "percentage": null
     },
     "insured_charity_care": {
       "yes_no": "Yes",
       "percentage": "250% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-      "yes_no": "Yes",
-      "percentage": "5% of annual income (251–500% FPG); 20% (>500% FPG)"
+      "yes_no": "No",
+      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">250% FPG, balance >100% of income: 98%"
+      "percentage": ">250% FPG: bills ≥5% of income (95% off), >100% of income (98% off)"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Texas Health Resources Financial Assistance Policy, effective 11/03/2026. 100% discount at or below 250% FPL for uninsured/underinsured; 251–500% FPL with balance at least 5% of income gets 95%; above 500% FPL with balance at least 20% of income gets 80%; catastrophic tier (balance >100% of income) 98%. Uninsured medically indigent patients with balances of $40,000+ and income above 250% FPL may get an automatic 75% discount. Presumptive via Medicaid coverage, community programs and third-party screening. Physician services are covered only for THPG clinics; independent physicians are not covered. Asset language is generic."
+  "summary": "Texas Health Resources financial assistance policy, effective 11/03/2026. 100% discount at or below 250% FPL (asset-tested). Above 250% FPL every tier is gated by bills versus income: Tier 1 (251–500% FPL, bills ≥5% of income) 95%; Tier 2 (>500%, ≥20%) 80%; Catastrophic (>250% FPL, bills >100% of income) 98%. Typed as catastrophic, not sliding scale. Uninsured balances of $40,000+ may get presumptive discounts. Covers uninsured and underinsured after third-party payments; physician group clinics covered, outside physicians not."
 }
