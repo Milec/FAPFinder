@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6a0883beee0dadd0.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "05/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "discount of at least highest-paying payor"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: 85%–75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, medical debt >= household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "USA Health Patient Financial Assistance Policy, effective 04/2025 and last revised 05/2025. 100% adjustment up to 200% FPL, 85% at 200-300%, 75% at 300-400%, for uninsured and under-insured patients. Means-test catastrophic aid above 400% FPL when medical debt is at least household income. Uninsured patients above FAP limits get at least the highest-paying payor discount. Presumptive scoring at 100% FPL. Out-of-network insurance may reduce or deny assistance. Generic asset test, no Medicare link."
+}

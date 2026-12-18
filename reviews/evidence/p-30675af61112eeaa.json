@@ -1,0 +1,81 @@
+{
+  "docId": "p-30675af61112eeaa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "provided a 62% uninsured/self -pay discount for hospital and PET charges",
+      "Eligible patients may qualify for a discount of an amount up to 100% off gross charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 02/02/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "provided a 62% uninsured/self -pay discount for hospital and PET charges and a 30% discount for physician charges prior to billing initiation"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligible patients may qualify for a discount of an amount up to 100% off gross charges (or free care) for eligible services.",
+        "% of Poverty Guidelines 300% Discount 100% Discount"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount amounts off remaining gross charges will be determined based upon a patient's adjusted gross income compared to the percentages of the current Federal Poverty Income Guidelines as per the chart below"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "open accounts are identified as \"pending charity\" if the patient is uninsured, or their insurance does not pay 100% of contracted charges"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients who are denied traditional financial assistance based on income guidelines exceeding 300% of the Federal Poverty Guidelines may be eligible for catastrophic financial assistance",
+        "medical debt -to-income ratio of greater than or equal to 20%"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Non-income driven presumptive eligibility may be granted to patients based on their eligibility for or enrollment in other means-tested public assistance programs"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any remaining balance due will be for given, excluding copays for insured patients.",
+        "compliance with network contracts between our organization and the patient's insurance company"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "WakeMed Physician Practices: Cancer Care - Hematology & Medical Oncology"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "International uninsured patients who are not covered by health insurance or another third-party source, which is or may be responsible, are provided a 20% uninsured/self -pay"
+      ],
+      "page": 1
+    }
+  }
+}

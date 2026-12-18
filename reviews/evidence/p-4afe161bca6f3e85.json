@@ -1,0 +1,85 @@
+{
+  "docId": "p-4afe161bca6f3e85",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount: Patients with no third-party coverage will be provided an uninsured discount, for eligible services provided by Bellin Health under this policy",
+      "Together with our Billing & Collection policy and Bellin's Mission and Vision we have outlined the process"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance bellinhealth Revised 6/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients with no third-party coverage will be provided an uninsured discount, for eligible services provided by Bellin Health under this policy"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 200% FPL are eligible to receive a 100% discount"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Above 200% FPL but equal to or less than 225% FPL are eligible to receive a80%discount",
+        "Above 275% FPL but equal to or less than 400% FPL are eligible to receive a 20% discount"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient: An individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses for medical services provided by Bellin Health."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "financial assistance provided to eligible patients with annualized family incomes in excess of 400% of the Federal Poverty Level, and assets of less than the equivalent of 600% of the Federal Poverty Level, and financial obligations resulting from medical services provided by Bellin Health in excess of 25% of the family income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "will be eligible for assistance for any cost -sharing obligations associated with the program or uncovered services"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Deductibles and coinsurance associated with medically necessary services provided to patients out-of-network as defined by their insurers."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services of providers employed by Bellin Health are covered under this policy."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This discount is removed if insurance coverage is subsequently identified and cannot be combined with other discounts except for the Prompt Pay Discount."
+      ],
+      "page": 3
+    }
+  }
+}

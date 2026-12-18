@@ -1,0 +1,31 @@
+{
+  "docId": "p-628f66a62261d3c8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hospital Collection Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "presumptive_eligibility": {
+      "quotes": [
+        "The PARO model is software that allows Baptist Health to determine if patients qualify for financial assistance even if the patient does not respond to offers for financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

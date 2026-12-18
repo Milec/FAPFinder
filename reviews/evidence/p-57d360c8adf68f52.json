@@ -1,0 +1,42 @@
+{
+  "docId": "p-57d360c8adf68f52",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Self-Pay Collection Policy",
+      "For patients who have no insurance coverage, patient balances will be discounted by 60% off of charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 5-24-2011"
+    ]
+  },
+  "criteria": {
+    "presumptive_eligibility": {
+      "quotes": [
+        "All accounts will be screened for presumptive charity care (as per the Charity Care Policy) prior to being sent to collections."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "There will be no discounting for any after insurance balances (i.e. copayments, deductibles, coinsurance) as mandated by Pennsylvania State Insurance Law."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients unable to pay their balance due in full may make payment arrangements for up to 12 months, however, the minimum monthly payment will be $25 or 1/12 th of the balance, whichever is higher."
+      ],
+      "page": 3
+    }
+  }
+}
