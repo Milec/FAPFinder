@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T21:09:44.920Z",
+ "generated_at": "2026-12-18T02:05:23.260Z",
  "criteria": [
   "uninsured_discount_in_fap",
   "uninsured_100pct_charity_care",
@@ -33,7 +33,7 @@
     "cms-670342"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:49.802Z",
+   "reviewed_at": "2026-12-17T21:12:33.339Z",
    "file_name": "h-0f5db47a2df0c572.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -95,7 +95,7 @@
      "percentage": "interest-free, up to 18 months"
     }
    },
-   "summary": "NOT A FAP: a Houston Methodist landing page that links to the Financial Assistance Policy, plain language summary, application, collections and extended payment plan policies in many languages. No thresholds or date. It states assistance is for uninsured or underinsured patients and describes an interest-free payment plan of up to 18 months."
+   "summary": "Houston Methodist web page linking to the full FAP, plain language summary, application, collections and payment plan documents in several languages. It states no thresholds or discounts, only that assistance is for uninsured or underinsured patients, and that an interest-free payment plan of up to 18 months is offered. Scored only the stated terms: underinsured access and the payment-plan limit. No date."
   },
   {
    "docId": "h-219101c21c87d9e3",
@@ -118,7 +118,7 @@
     "cms-521310"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:17.864Z",
+   "reviewed_at": "2026-12-17T21:11:55.063Z",
    "file_name": "h-219101c21c87d9e3.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -180,7 +180,7 @@
      "percentage": null
     }
    },
-   "summary": "HSHS web page that introduces its Financial Assistance Program and links to the policy, application, AGB percentage, billing policy, plain language summaries and provider list (none included here). The only substantive statement is that the program serves uninsured and underinsured people who cannot afford their member liability, so insured_charity_care is Yes; no thresholds or discounts appear. Other: page that only links to the policy. No date."
+   "summary": "HSHS financial assistance landing page that links to the policy, application, plain language summary and AGB; it states no thresholds or discounts. The only eligibility statement is that the program is for persons with no insurance or who are underinsured and cannot afford member liability, scored as insured_charity_care. Typed Other; no date on page."
   },
   {
    "docId": "h-2d979453c9d6d4b8",
@@ -198,7 +198,7 @@
     "cms-371326"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:07:03.329Z",
+   "reviewed_at": "2026-12-17T21:10:47.534Z",
    "file_name": "h-2d979453c9d6d4b8.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -225,7 +225,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "balance > unstated % of annual income"
     },
     "presumptive_eligibility": {
      "yes_no": "No",
@@ -260,7 +260,7 @@
      "percentage": null
     }
    },
-   "summary": "NOT A FAP: a short Alliance Health Durant web page describing its Financial Assistance Program (Charity Care Discount by FPG multiples, an Uninsured Discount and a Catastrophic Care Discount) and linking to the application. No thresholds, percentages or date are given, so only the existence of each element is recorded. Serves uninsured and underinsured patients."
+   "summary": "Alliance Health Durant FAP web page (Other) that states some eligibility terms. A Charity Care Discount is based on multiples of FPG (no thresholds or percentages given). Uninsured patients not eligible for it receive an 'Uninsured Discount' from billed charges under the FAP, and a Catastrophic Care Discount applies when the account exceeds a certain (unstated) percentage of gross annual income. Underinsured patients are covered. No date."
   },
   {
    "docId": "h-5184f7dbf3a976e8",
@@ -286,7 +286,7 @@
     "cms-231337"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:24.997Z",
+   "reviewed_at": "2026-12-18T02:04:26.903Z",
    "file_name": "h-5184f7dbf3a976e8.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -348,7 +348,7 @@
      "percentage": null
     }
    },
-   "summary": "OSF HealthCare financial assistance web page that links to the FAP, plain-language summary, provider list and application, but does not contain the policy terms. It says aid is based on family income and size and covers the uninsured and underinsured, and that state-law uninsured discounts (Illinois, Michigan) go up to 100%. Those discounts are described as 'in addition to' OSF's own assistance, so they are not counted as FAP discounts. No thresholds or dates are given."
+   "summary": "OSF HealthCare financial assistance web page with links to the FAP, application and summaries; no thresholds, discounts or dates are stated. It says state-law uninsured discounts (Illinois Uninsured Discount Act, Healthy Michigan) go up to 100% by income, and that OSF separately offers financial assistance to the uninsured, underinsured and others lacking resources. Typed Other; only insured access is scoreable. Uninsured discount treated as separate from the FAP since it is described as required by law."
   },
   {
    "docId": "h-5576a25c6c64ba56",
@@ -372,7 +372,7 @@
     "cms-520089"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:03.933Z",
+   "reviewed_at": "2026-12-17T21:11:39.545Z",
    "file_name": "h-5576a25c6c64ba56.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -434,7 +434,7 @@
      "percentage": null
     }
    },
-   "summary": "UnityPoint Health web page that describes how to request financial assistance and links to the plain language summary, policy, application and collections policy (not included here), plus an income guideline table and counselor phone numbers. It states no eligibility ladder, discounts or insured rules itself, so every criterion is No (silent). Other: landing page that only links to the policy. No date of its own."
+   "summary": "UnityPoint Health financial assistance landing page (Iowa/Illinois and Wisconsin/Meriter). It describes how to apply and links to the policy, plain language summary, application and collections policy, and shows a table of 100%-400% FPG income figures, but states no eligibility thresholds, discounts or who qualifies. Typed Other (page that links to the policy); every criterion No. No date on the page."
   },
   {
    "docId": "h-5a24b77448c77850",
@@ -451,7 +451,7 @@
     "cms-321306"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:12.198Z",
+   "reviewed_at": "2026-12-17T21:11:03.629Z",
    "file_name": "h-5a24b77448c77850.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -466,7 +466,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "rural clinics: income-based sliding scale"
+     "percentage": null
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -513,7 +513,7 @@
      "percentage": null
     }
    },
-   "summary": "Presbyterian Healthcare Services 'Covering Your Care & Financial Assistance' web page; it links to the FAP and application rather than stating the policy, so type is Other. It offers uninsured patients a 30% discount on all services, but does not say this is part of the FAP, so No. Financial assistance for uninsured/underinsured patients is FPG-based, with no thresholds given; some rural clinics use an income-based sliding fee scale. No date."
+   "summary": "Presbyterian Healthcare Services (NM) \"Covering Your Care & Financial Assistance\" web page, which links to the actual FAP, application and billing policies. States a 30% discount for uninsured patients on all services, but not as part of the FAP, so scored No. FAP uses FPG for \"free or reduced cost\" care with no thresholds given. Sliding scale exists in certain rural clinics (uninsured/underinsured, based on income and dependents). Indigent patients are not pursued for collections. Approval lasts to Dec 31 of the year."
   },
   {
    "docId": "h-7530392515c2a9cf",
@@ -541,7 +541,7 @@
     "cms-231339"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:01:51.414Z",
+   "reviewed_at": "2026-12-18T02:03:28.394Z",
    "file_name": "h-7530392515c2a9cf.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -603,7 +603,7 @@
      "percentage": null
     }
    },
-   "summary": "Corewell Health web landing page for financial assistance. It only offers counseling by phone and links to payment plans, price estimates and an application. It states no eligibility thresholds, discounts or policy terms, and has no policy date. Interest-free payment plans are mentioned without any cap."
+   "summary": "Corewell Health financial assistance landing page. It only offers counselor contact, mentions interest-free payment plans and links to an application and payment-plan pages; no eligibility thresholds, discounts or dates are stated. Typed Other (landing page); every criterion is No."
   },
   {
    "docId": "h-84d174a19a6c3a4e",
@@ -620,7 +620,7 @@
     "cms-060132"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:10.665Z",
+   "reviewed_at": "2026-12-18T02:02:24.835Z",
    "file_name": "h-84d174a19a6c3a4e.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -682,7 +682,7 @@
      "percentage": null
     }
    },
-   "summary": "UCHealth self-pay price list for uninsured patients (CPT-level prices by hospital and service). It is a price list, not a policy, so type is Other. It says posted prices already reflect the hospital's uninsured discount and do not include additional financial assistance discounts, which it treats as separate (counted as separate cash-pay pricing). No FAP thresholds, dates, or eligibility terms are given. Physicians bill separately."
+   "summary": "NOT A POLICY: UCHealth self-pay price list web page (CPT-level prices by hospital for outpatient, emergency and inpatient services). It says posted prices already reflect the hospital's uninsured discount and do not reflect additional financial assistance discounts, so the discount is treated as separate from financial assistance. No eligibility thresholds, dates or FAP terms. Scored cash-pay separation Yes (borderline)."
   },
   {
    "docId": "h-92487d7c4d9327db",
@@ -700,7 +700,7 @@
     "cms-251308"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:07:03.348Z",
+   "reviewed_at": "2026-12-17T21:10:47.534Z",
    "file_name": "h-92487d7c4d9327db.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -711,11 +711,11 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "100% (threshold not stated)"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "5%–100%"
+     "percentage": "5%–100% sliding scale by FPG"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -723,7 +723,7 @@
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-pocket liability of a set amount in a single encounter"
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "No",
@@ -746,7 +746,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -762,7 +762,7 @@
      "percentage": null
     }
    },
-   "summary": "NOT A FAP: a North Mississippi Health Services web page summarizing its Financial Assistance Policy and linking to the charity guidelines, application, uninsured discount policy and other documents. Says discounts run 5% to 100% on a sliding scale by FPG and family size, a minimum self-pay discount applies when documents are missing, and insured patients with high out-of-pocket liability in one encounter may qualify. No thresholds or date; whether the 100% tier is a free-care threshold is inferred from the scale range."
+   "summary": "NMHS financial assistance web page (Other) summarizing the FAP. Sliding scale 5%–100% by family size and FPG for uninsured and underinsured patients; a minimum self-pay discount (facility-specific, unstated) applies if documentation is not provided. Insured patients qualify only under the 'Medically Underinsured' provision, an out-of-pocket liability of an unstated set amount in a single encounter. Participating-provider list is referenced only. No date."
   },
   {
    "docId": "h-9f5fe9096a527b90",
@@ -779,9 +779,9 @@
     "cms-521329"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:10.726Z",
+   "reviewed_at": "2026-12-17T21:10:43.933Z",
    "file_name": "h-9f5fe9096a527b90.md",
-   "policy_type": "Uninsured Discount",
+   "policy_type": "Other",
    "effective_or_approval_date": null,
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -818,7 +818,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -841,7 +841,7 @@
      "percentage": null
     }
    },
-   "summary": "Essentia Health Uninsured Patient Discount web page. A discount is applied automatically to gross charges for uninsured patients regardless of state; rates 'vary by location' with no number. It is described as separate from the Financial Assistance Program, so not counted as in the FAP. Excludes insured patients who choose not to bill insurance (red flag). Minnesota sites may offer an additional discount up to $125,000 income. Intro mentions assistance for uninsured or underinsured patients with income and asset criteria."
+   "summary": "Essentia Health web page on its Uninsured Discount Program: automatic discount off gross charges for uninsured patients (rates \"vary by location\", none given), plus an extra discount for MN patients with income up to $125,000. It is described as \"in addition to\" the Financial Assistance Program, so not scored as part of the FAP. Opt-out red flag: does not apply to insured patients who choose not to bill their insurer. Intro mentions assistance for uninsured or underinsured patients. Judged Other (web page)."
   },
   {
    "docId": "h-aaeda274da5f4e67",
@@ -867,18 +867,18 @@
     "cms-460051"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:25.016Z",
+   "reviewed_at": "2026-12-18T02:04:26.903Z",
    "file_name": "h-aaeda274da5f4e67.md",
    "policy_type": "Other",
    "effective_or_approval_date": "2016-07-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "60% off hospital charges"
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "250% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "No",
@@ -926,10 +926,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "$25/month minimum; max 12–36 months by balance"
+     "percentage": "$25/month minimum; 12–36 months by balance"
     }
    },
-   "summary": "CommonSpirit Mountain Region (Colorado) billing and financial services web page, not the FAP itself. It says charity care is for incomes under 250% FPL (no free-care or sliding terms are given) and describes an uninsured discount of 60% off hospital charges and 50% off physician charges for patients who do not qualify for charity; that discount is not tied to the FAP, so uninsured_discount_in_fap is No. The only date is the program's 501(r) effective date of July 1, 2016, used as the date. Payment plans have stated maximum terms and a $25 minimum."
+   "summary": "CommonSpirit Mountain Region (Colorado) billing and financial services web page. Charity care for incomes under 250% FPL (Colorado SB 14-50). Uninsured patients not qualifying for assistance get 60% off billed hospital charges and 50% off physician charges. Payment plans have maximum durations by balance and a $25 minimum monthly payment. The only date is the program's July 1, 2016 effective date; no insured, Medicaid or other terms are stated. Page type is Other; whether the uninsured discount belongs to the FAP is ambiguous."
   },
   {
    "docId": "h-bd9c80e712be435e",
@@ -948,7 +948,7 @@
     "cms-240213"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:04.429Z",
+   "reviewed_at": "2026-12-17T21:11:19.434Z",
    "file_name": "h-bd9c80e712be435e.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -963,7 +963,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: AGB or uninsured discount"
+     "percentage": "201–400% FPG: discount / reduced to AGB"
     },
     "insured_charity_care": {
      "yes_no": "No",
@@ -994,7 +994,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -1010,7 +1010,7 @@
      "percentage": null
     }
    },
-   "summary": "NOT A FAP: an M Health Fairview Financial Assistance web page (summary and how-to-apply) that links to the full policy; no document date. Full charity care at or below 200% FPG; 201-400% FPG gets the higher of an AGB or uninsured discount (no percentages). Assets over $100,000 disqualify, with case-by-case exceptions for catastrophic balances. Applicants must first apply for Medical Assistance. Insured access is not addressed, so insured criteria are No. Covered and non-covered provider lists are linked. The uninsured discount is shown both as an FA outcome and as a separate program."
+   "summary": "M Health Fairview financial assistance web page (Other) stating eligibility terms. Free care at or below 200% FPL; 201–400% FPL may receive a discount if uninsured or reduced to AGB. Uninsured US-address patients also get an uninsured discount, and the larger of AGB/uninsured discount applies. Assets over $100,000 disqualify (generic, no Medicare link), with case-by-case catastrophic exceptions (no defined trigger). Insured access not stated explicitly. Covered/non-covered provider lists are linked only. No date."
   },
   {
    "docId": "h-d4386e830a78bf90",
@@ -1030,7 +1030,7 @@
     "cms-670331"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:07.676Z",
+   "reviewed_at": "2026-12-17T21:10:47.532Z",
    "file_name": "h-d4386e830a78bf90.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -1092,7 +1092,7 @@
      "percentage": null
     }
    },
-   "summary": "NOT A FAP: a patient billing and payment disclosure web page for UT Health East Texas that briefly mentions a charity care program (free or discounted, no thresholds) and a separate discount for uninsured patients who do not qualify for charity care. No FPG levels, no insured access terms and no date are given. The uninsured discount is described as separate from charity care, so it is not counted as part of the FAP. Professional fees are expressly excluded from the discount."
+   "summary": "UT Health East Texas billing and payment web page (Other). Describes charity care ('no charge or at discounted amount') and an uninsured discount off the hospital bill for patients not eligible for charity care, with no thresholds, percentages or tiers stated. Not stated to be part of the FAP, so scored No. Insured patients are told only to check their plan for deductibles and copays; no insured assistance is described. Professional bills are excluded from the discount. No date."
   },
   {
    "docId": "h-ecf85df086da85df",
@@ -1110,9 +1110,9 @@
     "cms-240213"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:10.726Z",
+   "reviewed_at": "2026-12-17T21:10:43.932Z",
    "file_name": "h-ecf85df086da85df.md",
-   "policy_type": "Uninsured Discount",
+   "policy_type": "Other",
    "effective_or_approval_date": null,
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -1172,7 +1172,7 @@
      "percentage": null
     }
    },
-   "summary": "M Health Fairview Out-of-Pocket/Self-Pay web page. It describes an uninsured discount for Minnesota and Wisconsin residents that is 'in addition to' the FAP, based on the Attorney General Collection Standards agreement, and 'not a charity care program'. No FAP thresholds, no discount percentage and no date appear. Treated as not part of the FAP and as separate from charity care. Residency limits to MN/WI, so international patients are No."
+   "summary": "M Health Fairview \"Out-of-Pocket / Self-Pay\" web page (bill payment info), not a policy. It says uninsured MN and WI residents get an uninsured discount based on the Attorney General Collection Standards agreement that \"is not a charity care program\", so not scored as part of the FAP; no percentages given. Self-pay is defined as uninsured or opting out of insurance, but no assistance is denied to such patients here. Judged Other; scored cash-pay separation Yes as the discount is expressly outside charity care (borderline)."
   },
   {
    "docId": "h-fca86d52aa67cac4",
@@ -1189,9 +1189,9 @@
     "cms-131323"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:10.726Z",
+   "reviewed_at": "2026-12-17T21:10:43.933Z",
    "file_name": "h-fca86d52aa67cac4.md",
-   "policy_type": "FAP",
+   "policy_type": "Other",
    "effective_or_approval_date": null,
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -1203,8 +1203,8 @@
      "percentage": null
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "≤400% FPG: reduced to AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -1251,7 +1251,7 @@
      "percentage": null
     }
    },
-   "summary": "St. Luke's web page summarizing its financial assistance program. Eligibility: family income at or below 400% FPL, resident of ID/OR/NV/UT/WA, application required. Eligible patients are charged no more than AGB (no uninsured discount as such). Open to uninsured and underinsured patients. Requires charges be billed to insurance when the patient has insurance; treated as a standard requirement, not an opt-out, but borderline. 'Catastrophic medical bills' is named but income is still capped at 400% FPL. No free-care tier stated."
+   "summary": "St. Luke's financial assistance web page (page text is truncated). Eligibility: resident of ID, OR, NV, UT or WA, family income at or below 400% FPG; eligible patients are charged no more than AGB. Open to low-income, uninsured or underinsured patients, with charges billed to insurance first. \"Catastrophic\" bills are mentioned but income must still be at or below 400% FPG, so no catastrophic tier. Scoring AGB-for-all-eligible as a single sliding tier is borderline. Judged Other (web page)."
   },
   {
    "docId": "p-01b22180f249f06f",
@@ -1274,7 +1274,7 @@
     "cms-050855"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:17.882Z",
+   "reviewed_at": "2026-12-17T21:11:55.063Z",
    "file_name": "p-01b22180f249f06f.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -1336,7 +1336,7 @@
      "percentage": null
     }
    },
-   "summary": "UNREADABLE: all 35 pages of this Kaiser Permanente Southern California medical financial assistance PDF have no extractable text, so no criterion can be judged. Every criterion is No/null."
+   "summary": "UNREADABLE: all 35 pages are image-only with no extractable text (source URL suggests a Kaiser Permanente Southern California Medical Financial Assistance policy and addendum, but nothing can be judged from the Markdown). Every criterion is No/null."
   },
   {
    "docId": "p-06c7150135126155",
@@ -1356,9 +1356,9 @@
     "cms-490119"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:26.311Z",
+   "reviewed_at": "2026-12-18T02:04:04.059Z",
    "file_name": "p-06c7150135126155.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2026-03-26",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -1367,11 +1367,11 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "300% FPG (assets <$50,000)"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "300–400% FPG: 80%"
+     "percentage": "300–400% FPG: 80% discount"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -1383,7 +1383,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "bills >100% of household income: balance reduced to 25% of income"
+     "percentage": "any income, balance >100% of income → 25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -1394,8 +1394,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -1407,7 +1407,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": "50%"
+     "percentage": "50% discount outside the FAP"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -1418,7 +1418,7 @@
      "percentage": null
     }
    },
-   "summary": "Sentara Health Financial Assistance Policy #2247, revised 3/26/2026, for Virginia hospitals, urgent care and medical groups. Uninsured, self-pay and insured patients at or below 300% FPG with under $50,000 in available assets get 100% write-off; uninsured and self-pay patients at 300-400% FPG get 80% off. Above 400% FPG a 50% uninsured discount applies under a separate Uninsured and Self-Pay Discount Policy (treated as outside the FAP, so Combined was not used). Catastrophic tier reduces the balance to 25% of household income when it exceeds 100% of income. Self-pay insureds who choose not to bill insurance remain eligible."
+   "summary": "Sentara Financial Assistance Policy, revised 3/26/2026. Free care to 300% FPG (assets under $50,000) for uninsured, self-pay and insured patients (balance after insurance); 80% off at 300–400% FPG for uninsured/self-pay. Above 400% FPG uninsured patients get a 50% discount stated to be outside the FAP (Combined; uninsured_discount_in_fap No). Catastrophic: balance above 100% of income reduced to 25% of income. Presumptive via credit data, Medicaid, SNAP etc. Assistance denied for non-compliance with payer requirements. Sentara medical groups covered."
   },
   {
    "docId": "p-0d5e55de234c36d4",
@@ -1439,7 +1439,7 @@
     "cms-231340"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:24.741Z",
+   "reviewed_at": "2026-12-18T02:02:53.652Z",
    "file_name": "p-0d5e55de234c36d4.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-03-16",
@@ -1450,7 +1450,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "No",
@@ -1458,7 +1458,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -1466,7 +1466,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "balance >30% of annual Household Income, reduced to 30%"
+     "percentage": "any income, balance >30% of household income (appeal)"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -1478,7 +1478,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -1501,7 +1501,7 @@
      "percentage": null
     }
    },
-   "summary": "McLaren Health Care FAP, effective 3/16/2026. 100% discount up to 400% FPG (family size table), for uninsured and insured patients, subject to a $100,000 non-excluded asset limit (generic, not Medicare). Denied applicants with balances over 30% of income can appeal to have the balance reduced to 30% of income (counted as catastrophic). Red flag (borderline): non-emergency care must be sought within insurance networks. Presumptive eligibility via third-party data/Medicaid programs. Residency in the U.S. required (international No). NHSC clinic sliding scale gives free care at 250% FPG."
+   "summary": "McLaren Health Care FAP effective 3/16/2026. 100% discount for family income up to 400% FPG (with a $100,000 non-excluded asset ceiling), no partial tier; separate NHSC clinic sliding-fee program is also 100% at or below 250% FPG. Open to insured and uninsured but non-emergency care must be in-network. Denied patients with balances over 30% of household income may appeal to reduce to 30% (scored as catastrophic). Presumptive via third-party data/Medicaid. Permanent U.S. residence required; owned professional entities covered, independent providers not."
   },
   {
    "docId": "p-0eba05cc71a1e480",
@@ -1529,7 +1529,7 @@
     "cms-050777"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:01:51.398Z",
+   "reviewed_at": "2026-12-18T02:03:36.316Z",
    "file_name": "p-0eba05cc71a1e480.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -1591,7 +1591,7 @@
      "percentage": null
     }
    },
-   "summary": "UNREADABLE: all 35 pages of this Kaiser Permanente Northern California MFA policy PDF have no extractable text (image-only), so no criterion could be judged. Needs OCR before review."
+   "summary": "UNREADABLE: all 35 pages of this Kaiser Permanente Northern California financial assistance policy PDF have no extractable text (image-only); the workflow has no OCR, so no criterion can be scored."
   },
   {
    "docId": "p-15317395914ee0a5",
@@ -1615,7 +1615,7 @@
     "cms-361324"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:17.848Z",
+   "reviewed_at": "2026-12-17T21:11:55.062Z",
    "file_name": "p-15317395914ee0a5.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2016-07-01",
@@ -1626,7 +1626,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -1641,8 +1641,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "case-by-case hardship"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "No",
@@ -1677,7 +1677,7 @@
      "percentage": null
     }
    },
-   "summary": "OhioHealth one-page FAP, effective 7/1/2016 (reviewed 10/18/22). Charity Program: 100% discount at or below 200% FPG, 80% up to 300%, 65% up to 400%, applied to the patient's payment responsibility. Hardship Program covers catastrophic cases case by case. Both are programs of last resort. Insured access is not explicit ('payment responsibility', 'other payment resources'), so insured_charity_care is No. Scope includes employed physician practices."
+   "summary": "OhioHealth one-page FAP, effective 7/1/2016 (a 10/18/22 'date reviewed' is not used). Charity Program: 100% discount at or below 200% FPG, 80% to 300%, 65% to 400%. Hardship Program is case-by-case for 'catastrophic, unusual, or extraordinary' hardship with no defined trigger, so catastrophic = No. Insured patients are not mentioned (discount is off 'payment responsibility'; treated as No). Scope covers employed physician practices."
   },
   {
    "docId": "p-16dec25889e8b729",
@@ -1698,10 +1698,10 @@
     "cms-361327"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:35.689Z",
+   "reviewed_at": "2026-12-18T02:03:03.625Z",
    "file_name": "p-16dec25889e8b729.md",
    "policy_type": "Combined",
-   "effective_or_approval_date": "November 2026",
+   "effective_or_approval_date": "11-26",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
@@ -1709,7 +1709,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "275% FPG"
+     "percentage": "≤275% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "No",
@@ -1717,7 +1717,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "275% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -1725,7 +1725,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">275% FPG, balance >25% of household income: 100%"
+     "percentage": ">275% FPG, balance >25% of annual household income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -1737,7 +1737,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -1760,7 +1760,7 @@
      "percentage": null
     }
    },
-   "summary": "Parkview Health FAP (Indiana/Ohio). Free care at or below 275% FPG; catastrophic 100% write-off above 275% FPG when balance exceeds 25% of income; a 50% Medically Uninsured Discount for all uninsured patients inside the same policy (Combined). The document has no explicit date; the form stamp '(11-26)' is read as November 2026 (uncertain). Only the patient portion after insurance is eligible and denials from out-of-network use are excluded (red flag). Visitors from other states or countries are not eligible. Ohio HCAP program included."
+   "summary": "Parkview Health FAP, dated only by form code (11-26). Free care at or below 275% FPG; no partial income tier. A 50% Medically Uninsured Discount applies to all uninsured/self-pay patients (Combined). Catastrophic: income above 275% FPG with balance over 25% of income gets 100% write-off. Insured patients are eligible only for their patient portion, and denials for out-of-network use are ineligible. Presumptive paths (Medicaid, homeless, deceased, income 165%). Visitors from outside the service area/country excluded; Parkview Physicians Group covered."
   },
   {
    "docId": "p-174bfaef7b79efbc",
@@ -1940,10 +1940,10 @@
     "cms-261337"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:02.809Z",
+   "reviewed_at": "2026-12-18T02:03:28.393Z",
    "file_name": "p-184a2c21b725a578.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "Combined",
+   "effective_or_approval_date": "3259250-02-03-2026",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
@@ -1955,11 +1955,11 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "≤300% FPG: discount by income and family size (chart not in document)"
+     "percentage": "≤300% FPG: chart not in document"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -1967,7 +1967,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "payments ≤20% of annual family income"
+     "percentage": "any income, catastrophic event: payments ≤20% of annual family income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2002,7 +2002,7 @@
      "percentage": null
     }
    },
-   "summary": "BJC HealthCare one-page plain-language summary of its Financial Assistance Policy (document code '3259250-02-03-2026'; no clear effective date, so null). Uninsured patients get an automatic 40% discount; assistance up to 300% FPG (family income over $100,000 excluded) with a chart not reproduced here, so sliding scale is inferred from 'based on Federal Poverty Level' and family size. Catastrophic events cap payment at 20% of annual income; Medicaid enrollees in the last six months qualify for Medicaid non-covered services. Insured access is not addressed beyond excluding amounts paid by third parties (treated as No). Residents of KS, MO, IL only (plus NHSC sites)."
+   "summary": "BJC HealthCare one-page financial assistance policy. Uninsured patients automatically get 40% off billed charges and are also considered for aid. Aid applies up to 300% FPL (and under $100,000 family income); the income and discount chart is not in the document, so the sliding scale is scored Yes with no numbers. Catastrophic events cap payments at 20% of annual family income. Medicaid enrollees qualify for non-covered services; residency limited to KS, MO, IL. The only date is the code '3259250-02-03-2026', which may be a document number plus 02-03-2026. Insured access is implied (only the third-party-paid portion is excluded)."
   },
   {
    "docId": "p-22586219afceb70d",
@@ -2028,9 +2028,9 @@
     "cms-491309"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:13.192Z",
+   "reviewed_at": "2026-12-18T02:04:42.851Z",
    "file_name": "p-22586219afceb70d.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2025-04-29",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -2055,7 +2055,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "specialty pharmacy: >300% FPG if OOP >25% of monthly income"
+     "percentage": "specialty pharmacy only: out-of-pocket >25% of monthly gross income: 100%"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2063,7 +2063,7 @@
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "insured_opt_out_red_flag": {
      "yes_no": "No",
@@ -2090,7 +2090,7 @@
      "percentage": null
     }
    },
-   "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% assistance below 225% FPG (unless assets exceed $25,000) and a sliding scale on AGB charges from 225% to 450% FPG; FAP-eligible includes uninsured, underinsured and insured patients. Uninsured discounts are said to be included in financial assistance adjustments but the percentage is in a separate policy (counted as Yes, no number). Presumptive eligibility incl. Medicaid non-covered charges and exhausted benefits. Catastrophic call is based only on the 'Medically Indigent' trigger (25% of monthly income) for specialty pharmacy drugs up to 300% FPG-or-indigent. Asset test is generic ($25k), not 413.89."
+   "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% aid below 225% FPG if assets are under $25,000; sliding scale on AGB charges at 225–450% FPG (scale not given). Covers uninsured, underinsured and insured patients. An Uninsured Discount is listed as part of financial assistance adjustments but not quantified (typed Combined, ambiguous). Medicaid-eligible patients get 100% without paperwork. Specialty-pharmacy aid has a separate 25%-of-income medically indigent path."
   },
   {
    "docId": "p-23f46ddd974aabc6",
@@ -2121,14 +2121,14 @@
     "cms-251335"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:46.580Z",
+   "reviewed_at": "2026-12-18T02:02:45.617Z",
    "file_name": "p-23f46ddd974aabc6.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2025-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "AGB (average payor yield, Attachment C)"
+     "percentage": "AGB-type facility discount (Attachment C)"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -2140,15 +2140,15 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "200% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": ">200% FPG: catastrophic illness or medical indigence (discretionary)"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2160,7 +2160,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -2171,7 +2171,7 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "includes_international_patients": {
@@ -2183,7 +2183,7 @@
      "percentage": null
     }
    },
-   "summary": "Ochsner Health Financial Assistance policy OHS.REV.042, effective 1/1/2025. 100% discount at or below 200% FPL; above that, discretionary discounts for catastrophic illness or medical indigence. Uninsured patients who do not qualify still get an AGB-based uninsured discount. Covers deductibles/copays of insured patients but excludes insured patients found out-of-network (opt-out red flag). Presumptive eligibility via third-party screening, including charges not covered by Medicaid. Professional services covered except listed providers. U.S. residents only. Asset consideration is generic, not 413.89, so No."
+   "summary": "Ochsner Health financial assistance policy OHS.REV.042, effective 1/1/2025. 100% discount at or below 200% FPL; above that only discretionary catastrophic or medical-indigence exceptions with no defined trigger (scored No). Applies to patient liability including deductibles and copays. Uninsured patients ineligible for aid still get a facility uninsured discount based on average payor yield (Attachment C, so Combined). Out-of-network insured patients are ineligible. Limited to U.S. residents, so international patients are excluded."
   },
   {
    "docId": "p-24158772ece395d2",
@@ -2204,26 +2204,26 @@
     "cms-151328"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:52.182Z",
+   "reviewed_at": "2026-12-18T02:03:19.119Z",
    "file_name": "p-24158772ece395d2.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "reduction to AGB"
+     "percentage": "AGB"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "≤200–300% FPG (by household): reduced to AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "75%–100% reduction for non-covered services; hardship cap 5% of income"
+     "percentage": "200–300% FPG (by household)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -2231,7 +2231,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "no income ceiling; balance >5% of income, reduced to 5%"
+     "percentage": "any income, balance >5% of household income reduced to 5%"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2266,7 +2266,7 @@
      "percentage": null
     }
    },
-   "summary": "IU Health FAP, effective 1/1/2026. All uninsured hospital patients get an automatic reduction to AGB regardless of income (Combined; the AGB-only rule makes this borderline). Financial-hardship eligibility uses FPL thresholds of 200%/250%/300% by household makeup but the policy never states the discount amount, so free-care and sliding criteria are No. Personal hardship caps balances at 5% of income for uninsured/underinsured (no income ceiling). Insured non-covered services get 75% or 100% reductions. Presumptive via Medicaid and scoring. Humanitarian international aid by committee."
+   "summary": "Indiana University Health FAP effective 01/01/2026. All uninsured hospital patients get an automatic AGB discount (Combined). Financial-hardship assistance for Indiana residents at 200/250/300% FPL (by household makeup) is limited to AGB; the amount of free care is never stated, so 100% charity = No (ambiguous). Personal hardship: uninsured/underinsured balances over 5% of income reduced to 5%, any income. Insured non-covered services get 75%/100% reduction. Presumptive via Medicaid and scoring. Only IUHMG-employed physicians covered. Discounts outside the policy are not Schedule H assistance."
   },
   {
    "docId": "p-27a56945bbcb9cee",
@@ -2300,14 +2300,14 @@
     "cms-451381"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:55.921Z",
+   "reviewed_at": "2026-12-18T02:01:56.889Z",
    "file_name": "p-27a56945bbcb9cee.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-07-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "discount approximating average commercial contracted rate"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -2327,7 +2327,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "any income: out-of-pocket >10% of family income"
+     "percentage": "any income, out-of-pocket >10% of income: up to 100% off the excess"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2335,11 +2335,11 @@
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -2350,7 +2350,7 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "includes_international_patients": {
@@ -2362,7 +2362,7 @@
      "percentage": null
     }
    },
-   "summary": "CHRISTUS Health system Financial Assistance Policy (228660.3), effective 07/01/2026 (revised 1/27/2026). 100% charity at or below 300% FPL; partial discount to AGB at 301–400% FPL; Hardship Discount for out-of-pocket above 10% of income; applies to uninsured and balance after insurance. The policy also includes an automatic Uninsured Discount for uninsured patients who do not qualify, but says it is 'not need-based' and not subject to 501(r); counted as in the FAP because it is included in this policy (judgement call). Opt-out flag: patients must use in-network care and obtain authorizations. Presumptive list includes Medicaid non-covered/LOS-exceeded services. Physician services are not covered (non-employed physicians; clinics excluded)."
+   "summary": "CHRISTUS system FAP, effective 07/01/2026 (revised 1/27/2026). Free care at or below 300% FPL; partial discount to AGB at 301–400% FPL; hardship discount for any income when out-of-pocket exceeds 10% of income. Applies to uninsured balances and balance after insurance. Section O gives all uninsured an automatic discount to roughly commercial rates but labels it not need-based and outside 501(r), so typed Combined with uninsured_discount_in_fap No. Presumptive list includes Medicaid non-covered services. Insured must stay in-network. Physician coverage unclear: Attachment B says CHRISTUS employees are covered but hospitals do not employ physicians."
   },
   {
    "docId": "p-2a8c62f922e49264",
@@ -2381,9 +2381,9 @@
     "cms-231320"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:18.927Z",
+   "reviewed_at": "2026-12-17T21:11:46.358Z",
    "file_name": "p-2a8c62f922e49264.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2024-02-20",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -2408,7 +2408,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "insured: episode expenses >20% of family income"
+     "percentage": "any income, expenses >20% of Family Income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2419,7 +2419,7 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
@@ -2427,11 +2427,11 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "includes_international_patients": {
@@ -2443,7 +2443,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health system-wide Financial Assistance Policy (Finance Policy No. 1), effective 2/20/2024, mirrored by each Ministry (hospital). Uninsured patients at or below 200% FPL get 100% off; 200-400% FPL are reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients whose episode costs exceed 20% of income also qualify. Presumptive eligibility via a predictive model. Other non-need-based discounts are outside the FAP. Ministries may exclude services insured patients could get covered at another provider (borderline red flag)."
+   "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded."
   },
   {
    "docId": "p-2aede17aa8d8b543",
@@ -2462,10 +2462,10 @@
     "cms-210063"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:35.229Z",
+   "reviewed_at": "2026-12-18T02:02:58.252Z",
    "file_name": "p-2aede17aa8d8b543.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "2019-09-18",
+   "effective_or_approval_date": "2025-07-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -2481,7 +2481,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% of MDH limits"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -2489,7 +2489,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "medical debt >25% of family annual income"
+     "percentage": "any income, medical debt >25% of annual income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2501,7 +2501,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -2524,7 +2524,7 @@
      "percentage": null
     }
    },
-   "summary": "University of Maryland Medical System Financial Assistance Policy RCS-01. Effective 9/18/2019 (revised 7/1/2025; the earlier effective date is used per the codebook). Free care up to 200% of Maryland Department of Health income limits, sliding-scale reduced-cost care at 200-300% of those limits (Attachment A not in the text), and financial hardship aid when medical debt exceeds 25% of income. Serves uninsured and underinsured. Presumptive free care incl. Medicaid non-covered ER services. Red flag: patients may be deemed ineligible when insurance denies access to UMMS due to plan restrictions. Physician network charges are covered."
+   "summary": "University of Maryland Medical System FAP (RCS-01), revised 07/01/25 (original 09/18/19). Free care to 200% and sliding discounts for 200–300% of Maryland Department of Health income limits (Attachment A not in text), for uninsured and underinsured patients. Financial hardship assistance when 12-month medical debt exceeds 25% of income, with no income ceiling. Broad presumptive list including Medicaid beyond-coverage ER services. Patients may be ineligible if insurance denies access due to plan limits. UM Physician Network charges covered. Income limits are MDH-based, not stated in FPG."
   },
   {
    "docId": "p-2d1ae70212fe0711",
@@ -2543,9 +2543,9 @@
     "cms-230302"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:58.345Z",
+   "reviewed_at": "2026-12-17T21:12:10.105Z",
    "file_name": "p-2d1ae70212fe0711.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "July 2024",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -2570,7 +2570,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">400% FPG: medical debt ≥ household gross income"
+     "percentage": ">400% FPG, medical debt ≥ household gross income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -2582,7 +2582,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -2594,7 +2594,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "prompt pay discount (outside FAP)"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -2605,7 +2605,7 @@
      "percentage": null
     }
    },
-   "summary": "Henry Ford Genesys Financial Assistance Policy, July 2024. 100% charity at or below 250% FPL, sliding scale 95% down to 67% at 251-400% FPL, and a means test above 400% FPL when total medical debt is at least household gross income. Applies to the balance after insurance, so insured patients qualify; flat copays of $10-$50 apply. Red flag: assistance may be reduced or denied for patients in plans that deem the hospital out-of-network. Uninsured and prompt-pay discounts are listed as outside the FAP (not need-based). Assets over 250% of FPL may disqualify. Covers employed physicians."
+   "summary": "Henry Ford Genesys FAP, July 2024. Free care at or below 250% FPL; sliding scale 95%–67% for 251–400% FPL; above 400% FPL a 'Means Test' when total medical debt reaches household gross income. Applies after insurer payment. Presumptive scoring. Uninsured discount (highest-payor based) and prompt-pay discount are stated as not need-based and outside 501(r), so Combined with uninsured_discount_in_fap No. Assistance may be reduced for out-of-network plans. Employed physician services covered. Asset test generic."
   },
   {
    "docId": "p-3589cd79c3616c57",
@@ -2629,9 +2629,9 @@
     "cms-051321"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:52.607Z",
+   "reviewed_at": "2026-12-17T21:12:12.427Z",
    "file_name": "p-3589cd79c3616c57.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2026-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -2640,15 +2640,15 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "301–400% FPG: 87% (NorCal), 85% (SoCal), not above AGB"
+     "percentage": "301–400% FPG: 87% discount (SoCal 85%), capped at AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -2672,10 +2672,10 @@
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
-     "percentage": "first $100,000 of assets disregarded, 50% above"
+     "percentage": "first $100,000 of assets disregarded"
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -2688,10 +2688,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "10% of monthly income minus living costs, no interest"
+     "percentage": "≤10% of monthly income less living costs, no interest"
     }
    },
-   "summary": "Providence California FAP (implementation date 1/1/2026). 100% write-off at or below 300% FPG; 85% (SoCal) or 87% (NorCal) discount at 301-400% FPG, capped at AGB; most generous (NorCal) reported. Open to uninsured and insured patients. Catastrophic path (expenses over 20% of income, income up to 400% FPG) is within the 400% ceiling, so catastrophic_tier is No (borderline). Medicaid non-covered/denied days are written off. Asset info is collected for Medicare patients per CMS and Medicare bad-debt deductibles are excluded from FA reporting. Payment plan capped at 10% of income. A Providence bad debt policy is appended."
+   "summary": "Providence California FAP (Charity Care/Discount Payment), dated 12/1/2025 with implementation date 1/1/2026 (used as effective date). Free care at or below 300% FPL; 301-400% FPL discounted payment (85% SoCal, 87% NorCal; most generous reported) capped at AGB. Covers uninsured and insured cost-sharing. Catastrophic path applies only at or below 400% FPL so scored No. Medi-Cal non-covered services/denied days are charity; presumptive eligibility via screening tool. Typed Combined because 'Patients without insurance will receive a discount' is stated generally; borderline vs FAP. Physician list is referenced only."
   },
   {
    "docId": "p-3a79f51b2b3567fb",
@@ -2713,7 +2713,7 @@
     "cms-310110"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:30.001Z",
+   "reviewed_at": "2026-12-18T02:02:01.809Z",
    "file_name": "p-3a79f51b2b3567fb.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-01-01",
@@ -2724,15 +2724,15 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–300% FPG: discounted care"
+     "percentage": "201–300% FPG: discounted care (patient pays 20%–80%)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "≤300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -2752,7 +2752,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -2772,10 +2772,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "max 12 months"
+     "percentage": "≤12 months unless approved"
     }
    },
-   "summary": "RWJBarnabas Health combined FAP and Billing/Collection policy, effective 1/1/2026 (14 NJ hospitals). Charity care is the NJ Charity Care program: free at or below 200% FPL, discounted to 300% FPL, for uninsured and underinsured NJ residents. Separately all uninsured patients pay no more than the lesser of 110% of Medicare or AGB. Medicaid non-covered services and days over length-of-stay limits are charity care. Red flag: insured patients are not eligible for self-pay rates and those electing not to use insurance are billed their plan rate. Payment arrangements max 12 months."
+   "summary": "RWJBarnabas Health (NJ) combined FAP and billing/collection policy, effective 01/01/2026. Relies on NJ Charity Care: free at or below 200% FPL, sliding 201-300% (patient pays 20%-80%), for uninsured and underinsured; all uninsured are limited to the lesser of 110% of Medicare or AGB; PARO presumptive 100%. Medicaid non-covered services and days beyond LOS limit are charity. Insured patients who elect not to use insurance are denied self-pay rates (opt-out). Payment arrangements normally capped at 12 months. State catastrophic fund is a third-party program, not scored."
   },
   {
    "docId": "p-3e51e824e177c654",
@@ -2802,7 +2802,7 @@
     "cms-440131"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:01:51.380Z",
+   "reviewed_at": "2026-12-18T02:03:36.317Z",
    "file_name": "p-3e51e824e177c654.md",
    "policy_type": "Uninsured Discount",
    "effective_or_approval_date": "2026-10-01",
@@ -2864,7 +2864,7 @@
      "percentage": null
     }
    },
-   "summary": "One-page Baptist (BMHCC) table of FY27 'Self-Pay Minimum Discount' percentages per entity (53%–82%), effective October 1, 2026. It is a standalone self-pay discount list with no eligibility ladder, insured access, or FAP text. It cites 'IRS 501r Charity Requirements' but does not say the discount is part of or adopted under the FAP, so uninsured_discount_in_fap is treated as No."
+   "summary": "One-page Baptist Memphis system table of FY27 self-pay minimum discounts by entity (53%–82%), effective October 1, 2026. It is labelled an IRS 501r charity requirement, but never says the discount is part of or adopted under the FAP, so uninsured_discount_in_fap is No. No FPG thresholds, insured access or other terms; red-flag topics are not addressed."
   },
   {
    "docId": "p-4c4610b27fa58cd3",
@@ -2884,14 +2884,14 @@
     "cms-300018"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:07:09.990Z",
+   "reviewed_at": "2026-12-18T02:03:24.056Z",
    "file_name": "p-4c4610b27fa58cd3.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "25% (40% Wentworth-Douglass)"
+     "percentage": "25% (Wentworth-Douglass 40%)"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -2899,7 +2899,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "150.1–300% FPG: 85%–70%"
+     "percentage": "150–300% FPG: 85%–70% (acute hospitals)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -2911,11 +2911,11 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">300% FPG: bills >30% of income (>40% above 600% FPG)"
+     "percentage": ">300% FPG: medical expenses >30% (>40% above 600% FPG) of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "100% (HSN Full); 70% (HSN Partial) for Physician Orgs"
+     "percentage": "100% (full HSN) / 70% (partial HSN)"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "No",
@@ -2923,30 +2923,30 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
-     "percentage": "<201% FPG"
+     "percentage": "family <201% FPG, declaration of inability to pay incl. assets"
     },
     "covers_physician_services": {
      "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "includes_international_patients": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "non-residents: emergency treatment"
     },
     "default_payment_plan_cap": {
      "yes_no": "No",
      "percentage": null
     }
    },
-   "summary": "Mass General Brigham FY2026 Financial Assistance and Uninsured Patient Discount Policy, effective 1/1/2026. Acute hospitals: 100% at 0-150% FPG, 85% at 150.1-250%, 70% at 251-300%; above 300% FPG only if medical bills exceed 30% (40% above 600% FPG) of income. All uninsured patients also get a flat 25% discount (40% at Wentworth-Douglass) regardless of income. Presumptive via Health Safety Net. Red flag: patients who knowingly go out of network are typically not eligible. Medicare bad debt path for <201% FPG with asset declaration. Non-residents of MA/NH only for emergencies."
+   "summary": "Mass General Brigham combined Financial Assistance and Uninsured Patient Discount Policy, FY2026, effective 01/01/2026. FA: 100% to 150% FPG, 85%–70% for 150–300% FPG (acute hospitals), and medical-expense tiers above 300% FPG (30%) and 600% FPG (40% of income). Uninsured discount 25% (WDH 40%) for all uninsured regardless of income. Presumptive via HSN. Insured patients who knowingly go out of network are typically excluded. Medicare bad debt written off for patients under 201% FPG. Non-residents eligible for emergency treatment."
   },
   {
    "docId": "p-4ca30b9123ce2fd9",
@@ -2977,14 +2977,14 @@
     "cms-511322"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:36.737Z",
+   "reviewed_at": "2026-12-18T02:02:59.056Z",
    "file_name": "p-4ca30b9123ce2fd9.md",
    "policy_type": "FAP",
    "effective_or_approval_date": null,
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "AGB (Attachment IV)"
+     "percentage": "AGB discount (Attachment IV)"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -3004,7 +3004,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "catastrophic illness: liable for care up to 2x annual AGI"
+     "percentage": "any income, long-term illness, liability up to 2x annual AGI"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -3039,7 +3039,7 @@
      "percentage": null
     }
    },
-   "summary": "West Virginia University Health System / WVUH Financial Assistance Policy. Free care at or below 200% FPG (and no substantial assets); uninsured applicants who have not completed the process get an AGB-limited discount (details in Attachment IV, not in this text); AGB discount may extend to insured patients with high out-of-pocket costs. Insured patients with a liability after third-party coverage may apply. Catastrophic illness path above the threshold; electronic screening can waive application. International patients eligible only with green card or student visa. The header revision/effective dates are blank, so date is null. Asset language is generic (not 413.89), so No."
+   "summary": "West Virginia University Health System FAP. The header shows Effective/Revised/Reviewed fields with no dates, so the date is null (the file name's 10202022 does not count). Free care at or below 200% FPG with no substantial assets. Uninsured applicants meeting criteria but not completing the process get an AGB discount (Attachment IV). Long-term catastrophic illness (liability up to 2x income) may be considered above 200% FPG. International patients are considered only with a green card or student visa. Insured patients with liability after third-party coverage may apply. Whether the AGB discount makes it Combined is ambiguous; typed FAP."
   },
   {
    "docId": "p-4cbbb9fee901f756",
@@ -3058,7 +3058,7 @@
     "cms-521350"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:58.365Z",
+   "reviewed_at": "2026-12-18T02:03:08.463Z",
    "file_name": "p-4cbbb9fee901f756.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "08/2025",
@@ -3085,7 +3085,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">300% FPG: patient responsibility >25% of income"
+     "percentage": ">300% FPG, patient responsibility >25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -3097,7 +3097,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3120,7 +3120,7 @@
      "percentage": null
     }
    },
-   "summary": "Aspirus system-wide Financial Assistance Policy, shown as 'Status Pending, Effective Upon Approval, Last Revised 08/2025' (no firm effective date, so the last-revised date is used). One sliding scale: 100% at 0-200% FPG, 75% at 200-300% FPG, catastrophic discount above 300% FPG when patient responsibility exceeds 25% of income. Red flag: out-of-network plans and limited benefit plans are excluded from Aspirus Financial Aid. Asset limits are generic (cash over $4,000; net assets under 800% FPG). Participating non-Aspirus provider groups are listed in Addendum 5."
+   "summary": "Aspirus system-wide FAP (PolicyStat, status Pending), last revised 08/2025. Free care at 0–200% FPG, 75% at 200–300%; over 300% only the catastrophic/medical-indigent exception when patient responsibility exceeds 25% of income. Uninsured and underinsured eligible, but insured patients in out-of-network or limited-benefit plans are excluded. Presumptive approvals at 100%. Asset tests apply (generic). Participating non-Aspirus physician groups are listed. Marked 'Pending' approval, so currency is uncertain."
   },
   {
    "docId": "p-4ce1b99ba70d6afc",
@@ -3146,7 +3146,7 @@
     "cms-110229"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:01:50.537Z",
+   "reviewed_at": "2026-12-17T21:10:25.657Z",
    "file_name": "p-4ce1b99ba70d6afc.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-05-07",
@@ -3164,8 +3164,8 @@
      "percentage": null
     },
     "insured_charity_care": {
-     "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "yes_no": "No",
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -3177,7 +3177,7 @@
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "No",
@@ -3185,7 +3185,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3208,7 +3208,7 @@
      "percentage": null
     }
    },
-   "summary": "Piedmont Healthcare system FAP, effective 5/7/2025. Uninsured Georgia residents (plus listed AL/SC counties) at or below 300% FPG get a 100% discount; no sliding scale. Assistance is defined for uninsured persons only, though presumptive eligibility is said to apply 'regardless of insurance status' (ambiguous; counted as insured access, with red flag also Yes). Applicants must cooperate with Medicaid/SSI. Covers employed physicians. Immigrant status is not considered but Georgia residency is required (No)."
+   "summary": "Piedmont Healthcare system FAP (Version effective 5/7/2025). Free care (100% discount) for uninsured Georgia residents (plus listed Alabama/South Carolina counties) at or below 300% FPG; no sliding scale. Financial assistance is defined as care for uninsured persons, so insured patients are excluded. Presumptive eligibility via third-party screening tool. Covers employed physicians. Immigrant status is not considered, but non-U.S. residents are not expressly addressed (treated as No)."
   },
   {
    "docId": "p-4dbed64b2b51c210",
@@ -3250,10 +3250,10 @@
     "cms-371317"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:23.623Z",
+   "reviewed_at": "2026-12-17T21:11:22.878Z",
    "file_name": "p-4dbed64b2b51c210.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "2024-08-27",
+   "effective_or_approval_date": "2026-02-06",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -3265,7 +3265,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "benefit ≥79% of liability; FPG table not in text"
+     "percentage": null
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -3289,7 +3289,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3312,7 +3312,7 @@
      "percentage": null
     }
    },
-   "summary": "Mercy Hospital and Health Services Financial Assistance Program Policy (version effective 8/27/24; approved 02/06/2026). Qualifying patients pay no more than 21% of liability (benefit at least 79%, AGB-based); the FPG income table (Exhibit A) is blank in the text, so the sliding-scale call rests on 'FPG determine the level of assistance'. Presumptive 100% charity at or below 200% FPL via third-party tool. Covers insured patients' liability after payers but excludes non-emergent out-of-network and failed pre-authorization (opt-out red flag). Select professional services included per Exhibit C. Uninsured discount and package pricing cannot be combined with FA. International patients are handled by a separate policy."
+   "summary": "Mercy hospital and health services FAP; version effective 8/27/24, approved 02/06/2026 (used the later date). Aid is set by FPG, but Exhibit A (the FPG table) is blank in the extract, so the sliding scale is marked Yes with table not readable. Eligible patients pay no more than 21% of liability (at least 79% discount). Third-party-tool presumptive 100% at or below 200% FPL. Insured aid applies to patient liability after payers, but out-of-network and pre-authorization failures are excluded. International patients are governed by a separate policy."
   },
   {
    "docId": "p-51370475301f62de",
@@ -3351,46 +3351,46 @@
     "cms-531307"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:58.946Z",
+   "reviewed_at": "2026-12-17T21:12:26.311Z",
    "file_name": "p-51370475301f62de.md",
-   "policy_type": "FAP",
-   "effective_or_approval_date": "2025-07-01",
+   "policy_type": "Combined",
+   "effective_or_approval_date": "2025-07-10",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "75% off Self-Pay Rate (Medically Indigent)"
+     "percentage": "Self-Pay Rate 125% of AGB"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG (Colorado 250% FPG)"
+     "percentage": "250% FPG (Colorado); <200% FPG elsewhere"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "200–400% FPG: 75%–50% off AGB"
+     "percentage": "201–300% FPG: 75%; 301–400% FPG: 50% off AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
      "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-     "yes_no": "Yes",
-     "percentage": "50% of household income"
+     "yes_no": "No",
+     "percentage": null
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">400% FPG: medically indigent (costs >50% of income), 75% off"
+     "percentage": "any income, medical expenses >50% of income: 75% off"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "discounts in III.C.i applied automatically"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3413,7 +3413,7 @@
      "percentage": null
     }
    },
-   "summary": "Banner Health Financial Assistance Policy for Hospital Patients (No. 770 v6), effective 07/01/2025. Uninsured and underinsured patients up to 400% FPL: 100% off below 200% FPL (Colorado: 250%), 75% off 200–300%, 50% off 300–400%, capped at AGB. Medically Indigent Households (costs >50% of income) get 75% off even above 400% FPL (a flat 75% off the Self-Pay Rate for uninsured; counted as the uninsured discount). Medicaid enrollees get 100% off even if not FAP-eligible. Presumptive eligibility via third-party vendor. Hospital Providers covered per Appendix A. Asset language is generic (liquid-assets equity test for patients with no income)."
+   "summary": "Banner Health hospital FAP (policy 770 v6), effective 07/01/2025, last revised 07/10/2025 (used the later). Uninsured and underinsured: 100% off at <200% FPL (Colorado ≤250%), 75% off 200–300%, 50% off 300–400%; Colorado 100% to 250% under HB 24-1399. Uninsured are otherwise charged a Self-Pay Rate of 125% of AGB (typed Combined). Medically Indigent Household (expenses >50% of income, any income) gets 75% off. Out-of-network patients are charged the Self-Pay Rate and Medicaid share-of-cost is excluded. Next-review date has passed."
   },
   {
    "docId": "p-530a375798e664dd",
@@ -3431,7 +3431,7 @@
     "cms-141340"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:29.718Z",
+   "reviewed_at": "2026-12-18T02:01:55.149Z",
    "file_name": "p-530a375798e664dd.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-02-06",
@@ -3446,7 +3446,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "251–600% FPG: Cost-of-Care Discount (at least AGB)"
+     "percentage": "251–600% FPG: Cost-of-Care Discount (≤AGB)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -3457,12 +3457,12 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "250–600% FPG: payments capped at 20% (uninsured) / 25% (insured) of income"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": "100% (Free Care)"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
@@ -3470,7 +3470,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3481,11 +3481,11 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "default_payment_plan_cap": {
@@ -3493,7 +3493,7 @@
      "percentage": null
     }
    },
-   "summary": "Northwestern Memorial HealthCare (Illinois) Financial Assistance policy FIN 03.0012, effective 02/06/2025, with appendices. Illinois residents only (non-residents get emergency care only). Uninsured: free at or below 250% FPL, Cost-of-Care discount (at least AGB) up to 600% FPL, payments capped at 20% of income. Insured: 100% off coinsurance/deductibles at or below 250% FPL, discount up to 600%, 25% cap. Red flag Yes: out-of-network care and co-payments are excluded. Hard calls: package-priced services excluded (counted as separate pricing); non-residents of Illinois treated as including international for emergencies only."
+   "summary": "Northwestern Memorial HealthCare (IL) Financial Assistance policy, effective 02/06/2025, with separate insured and uninsured appendices, covering Illinois residents. Free care at or below 250% FPL for insured and uninsured; 251–600% FPL gets a cost-of-care discount (never above AGB) for uninsured and an AGB-or-better discount for insured. Payment caps of 20%/25% of income apply inside the 250–600% band, so no separate catastrophic tier. Red flag: insured copays, out-of-network costs and (above 250% FPL) coinsurance/deductibles are excluded. Non-residents get aid only for emergency services; no explicit non-U.S. rule."
   },
   {
    "docId": "p-56b9864e71e5c02e",
@@ -3515,10 +3515,10 @@
     "cms-341311"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:46.317Z",
+   "reviewed_at": "2026-12-18T02:02:17.180Z",
    "file_name": "p-56b9864e71e5c02e.md",
    "policy_type": "Combined",
-   "effective_or_approval_date": "January 2026",
+   "effective_or_approval_date": "2026-01-05",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
@@ -3526,7 +3526,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -3534,7 +3534,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG (after third-party payment; copays excluded)"
+     "percentage": "≤300% FPG (after third-party payment, excluding copays)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -3542,11 +3542,11 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">300% FPG, medical debt >20% of household income"
+     "percentage": ">300% FPG or non-NC resident, medical debt >20% of household income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "up to 300% FPL (100%-50%)"
+     "percentage": "100% at ≤200% FPG"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "No",
@@ -3554,7 +3554,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -3574,10 +3574,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "36 months, payments ≤5% of monthly household income (200–300% FPL)"
+     "percentage": "36 months, ≤5% of monthly household income (200–300% FPG)"
     }
    },
-   "summary": "UNC Health system policy, effective 01/2026. Combines a 40% uninsured discount (regardless of income or residency, no application) with financial assistance for NC residents: 100% at or below 200% FPG, 75% at 201-250%, 50% at 251-300%. Catastrophic aid for those over 300% FPG or non-NC residents when medical debt exceeds 20% of income. Insured patients may get assistance on balances after insurance, but copays are excluded and non-emergent out-of-network care is denied (both red flag and insured access are Yes). International (visa) patients are excluded. 36-month/5%-of-income plan for 200-300% FPG."
+   "summary": "UNC Health system financial assistance and medical debt mitigation policy, effective 01/2026 (latest approval signature 1/5/2026). 40% uninsured discount regardless of income; NC residents at or below 300% FPG: 100% to 200%, 75% 201-250%, 50% 251-300%; presumptive eligibility (non-income and income-based). Catastrophic assistance for income above 300% FPG or non-NC residents when medical debt exceeds 20% of income. Assistance applies after third-party payment but not to insurance copays; OON non-emergent excluded. International (visa) patients expressly excluded. 36-month/5% plan for 200-300% FPG."
   },
   {
    "docId": "p-572415d17fcd9548",
@@ -3596,7 +3596,7 @@
     "cms-501340"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:12.676Z",
+   "reviewed_at": "2026-12-17T21:12:33.341Z",
    "file_name": "p-572415d17fcd9548.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2024-07-25",
@@ -3658,7 +3658,7 @@
      "percentage": null
     }
    },
-   "summary": "PeaceHealth systemwide Financial Assistance Policy, effective 7/25/2024 (filed with the Oregon Health Authority). 100% at 0-300% FPG, 85% at 301-350%, 70% at 351-400%; assets are not considered. Section 7 also awards an uninsured discount to uninsured patients and insured patients with non-covered services, referencing a separate Uninsured Discount Policy (no percentage), so Combined is borderline. FA is described as secondary to insurance (insured access implied). Medicare accounts are zeroed through bad debt instead of charity. Residents of WA, OR and AK only."
+   "summary": "PeaceHealth systemwide FAP, effective 7/25/2024. Free care at 0–300% FPG, 85% at 301–350%, 70% at 351–400%; assets are not considered. Section 7 grants an uninsured discount (amount in a separate policy) to uninsured patients and insured patients with non-covered services, so Combined. FA is secondary to insurance, so insured balances qualify. Predictive-model and categorical presumptive eligibility. Presumptive Medicare balances go to bad debt. Non-PeaceHealth providers that agreed to comply are listed. Residency limited to WA, OR, AK."
   },
   {
    "docId": "p-5aac965353b24a12",
@@ -3677,14 +3677,14 @@
     "cms-330331"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:07:10.009Z",
+   "reviewed_at": "2026-12-18T02:02:48.086Z",
    "file_name": "p-5aac965353b24a12.md",
-   "policy_type": "FAP",
-   "effective_or_approval_date": "02/2004",
+   "policy_type": "Combined",
+   "effective_or_approval_date": "09/2025",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "reduction to top commercial payer rate"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -3692,15 +3692,15 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: patient pays 5%–20% of AGB; 401–500%: AGB"
+     "percentage": "201–400% FPG: 5%–20% of AGB owed; 401–500%: AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "500% FPG"
+     "percentage": "400% FPG (5%–20% of cost sharing)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": "10% of annual gross income"
+     "percentage": "out-of-pocket > 10% of annual gross income (prior 12 months)"
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "No",
@@ -3731,7 +3731,7 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "default_payment_plan_cap": {
@@ -3739,7 +3739,7 @@
      "percentage": null
     }
    },
-   "summary": "Northwell Health Financial Assistance Policy #300.20 (system approval 2/6/2025; the policy's own 'Effective Date' field says 02/2004, used literally). Free care at or below 200% FPG; uninsured patients pay 5%-20% of AGB at 201-400% FPG and AGB at 401-500%; underinsured patients' cost sharing is scaled the same way. Underinsured means out-of-pocket costs over 10% of gross income. All uninsured patients automatically get a reduction to the highest-volume commercial payer rate regardless of means. Presumptive via soft credit inquiries. Non-NY residents case by case with senior approval. Employed physicians covered."
+   "summary": "Northwell Health FAP (Policy 300.20), approved 2/6/2025 with a later 'Mod 09/2025' (file named revised 9.29.25). All uninsured patients automatically get a reduction to the top commercial payer rate regardless of means (Combined). Free care at or below 200% FPG; 5%–20% of AGB owed at 201–400% FPG; 100% of AGB at 401–500%. Underinsured (out-of-pocket over 10% of income in prior 12 months) get the same scale on cost sharing. Employed physicians covered. Non-New York residents: case-by-case with senior approval (residency, not international)."
   },
   {
    "docId": "p-5d5ae3f7e596060e",
@@ -3761,10 +3761,10 @@
     "cms-361308"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:58.485Z",
+   "reviewed_at": "2026-12-18T02:02:28.480Z",
    "file_name": "p-5d5ae3f7e596060e.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "January 2025",
+   "effective_or_approval_date": "01/2025",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -3772,7 +3772,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "250% FPG"
+     "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -3780,7 +3780,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -3788,7 +3788,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">400% FPG: max liability 10% (401–600%), 15% (601%+) of household income"
+     "percentage": ">400% FPG: liability capped at 10% (401–600%) / 15% (≥601%) of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -3823,7 +3823,7 @@
      "percentage": null
     }
    },
-   "summary": "University Hospitals (Ohio) FAP GOV-2, effective 01/2025 (addenda labelled Q3 2026). 100% discount at or below 250% FPG and reduction to AGB at 251-400% FPG, for uninsured, underinsured and insured alike. Medical indigence caps liability at 10% of household income (401-600% FPL) or 15% (601%+), never above AGB. Presumptive 100% for homeless/deceased and credit-data screening. Ohio residents only. Pages 12-35 are lists of providers not covered. Interest-free plans are mentioned but without a cap (No)."
+   "summary": "University Hospitals (Ohio) FAP GOV-2, effective 01/2025 (addenda are marked Q3 2026; date kept as written). 100% discount at or below 250% FPG and AGB-limited discount at 251-400% FPG for insured, underinsured and uninsured Ohio residents. Medical indigence: above 400% FPG, liability capped at 10% (401-600%) or 15% (601%+) of income. Presumptive via homelessness, deceased, credit data. Providers in Addendum 4 (e.g. UH Medical Group) are covered; Addendum 5 lists non-covered providers. Interest-free plans mentioned without a cap."
   },
   {
    "docId": "p-60d21eb4232514e6",
@@ -3855,7 +3855,7 @@
     "cms-391318"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:12.111Z",
+   "reviewed_at": "2026-12-18T02:02:32.419Z",
    "file_name": "p-60d21eb4232514e6.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -3866,7 +3866,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "<200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -3878,7 +3878,7 @@
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": "10% of gross annual income"
+     "percentage": "out-of-pocket > 10% of gross annual income"
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "No",
@@ -3914,10 +3914,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "5% of gross monthly income; interest ≤2%"
+     "percentage": "≤5% of gross monthly income; interest ≤2%"
     }
    },
-   "summary": "NYS Uniform Hospital Financial Assistance Application (UPMC Chautauqua copy): an application form with a guidelines page. Free care below 200% FPL; sliding scale to 400% FPL (up to 10% / 20% of the Medicaid rate), for uninsured and underinsured alike. Underinsured means out-of-pocket costs above 10% of income, which is a hurdle for insured patients. Installments are capped at 5% of gross monthly income. No policy date in the document. Immigration status is not an eligibility criterion, but non-U.S. residents are not addressed, so No."
+   "summary": "NOT A FULL POLICY: New York State uniform financial assistance application with an eligibility and minimum-discount guide (UPMC Chautauqua); no policy date. Waives all charges below 200% FPL; 200–400% FPL pays up to 10% then 20% of the Medicaid rate (uninsured) or of cost sharing (underinsured). Insured access is via out-of-pocket costs over 10% of income or exhausted benefits (hurdle scored Yes, ambiguous). Immigration status is not a criterion, but non-U.S. residents are not addressed. Installment plans capped at 5% of gross monthly income."
   },
   {
    "docId": "p-61d36dc9a749f6b4",
@@ -3943,7 +3943,7 @@
     "cms-521327"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:04.570Z",
+   "reviewed_at": "2026-12-17T21:10:41.341Z",
    "file_name": "p-61d36dc9a749f6b4.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-06-10",
@@ -3954,23 +3954,23 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "0–200% FPG: 100%"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: 80%–20% discount"
+     "percentage": "201–400% FPG: 80%–20% of amount over $2,000"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": ">200% FPG, liability generally capped at 25% of gross family income"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -3982,14 +3982,14 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -4005,7 +4005,7 @@
      "percentage": null
     }
    },
-   "summary": "SSM Health system FAP (original effective 10/31/2012; most recent revision 6/10/2025 used as date). Sliding scale for uninsured and underinsured: 100% at 0-200% FPG, 80% to 20% (of amount over $2,000 above 300%) up to 400% FPG, plus a case-by-case medical indigence path (liability ~25% of family income). Presumptive eligibility via PARO score. Non-emergent out-of-network care is excluded (red flag). International patients excluded except emergencies. Asset test is generic, not 413.89 (No). 'Uninsured discount' is mentioned but never specified (No). Provider list claimed as covered (borderline)."
+   "summary": "SSM Health system FAP, latest revision 06/10/2025. Free care at 0-200% FPG; sliding scale 201-400% FPG (80% down to 20% of amount over $2,000); applies to uninsured and underinsured (insured balances after insurance). Presumptive eligibility via PARO score, homelessness, etc. Medicaid non-covered/denied services count as FA. Non-emergent out-of-network care excluded. Internationals excluded except emergent/no-other-provider cases. 'Medical indigence' is case-by-case (generally liability capped at 25% of income) so treated as no defined trigger; an 'uninsured discount' is mentioned but never defined."
   },
   {
    "docId": "p-62d91cb82e00fc7e",
@@ -4077,22 +4077,22 @@
     "cms-671304"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:37.185Z",
+   "reviewed_at": "2026-12-17T21:10:36.483Z",
    "file_name": "p-62d91cb82e00fc7e.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-10-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "discount equal to highest-paying payor"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "250% FPG"
+     "percentage": "250% FPL"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "251–400% FPG: 90%/80%/75% assistance"
+     "percentage": "251–400% FPG: 90%–75%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -4104,7 +4104,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">400% FPG: total medical debt ≥ household gross income"
+     "percentage": ">400% FPG, medical debt ≥ household gross income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4116,7 +4116,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -4139,7 +4139,7 @@
      "percentage": null
     }
    },
-   "summary": "Ascension St. Vincent (Peyton Manning Children's) Financial Assistance Policy dated 10/01/2026 (only date given; 52 pages, mostly provider lists). 100% charity at or below 250% FPL, sliding 90%/80%/75% assistance from 251–400% FPL, and a means test above 400% FPL when total medical debt reaches household income. Applies to patient responsibility after insurer payment; may be reduced or denied if the insurer deems the hospital out-of-network (red flag). Also lists an uninsured discount (highest-paying payor rate) and prompt-pay discount for non-eligible patients, labelled 'not need-based' and outside 501(r), included in the policy (counted as in-FAP, Combined; judgement call). Asset test is generic. Limited to Community residents."
+   "summary": "Ascension St. Vincent (Peyton Manning Children's) FAP effective 10/01/2026, plus a 46-page provider list. 100% charity care at or below 250% FPL; 90/80/75% sliding scale to 400% FPL; means test above 400% FPL when total medical debt equals or exceeds household income. Applies to balances after insurance. Uninsured highest-payor discount and prompt-pay discount are labelled not need-based and outside 501(r), so not counted in the FAP. Out-of-network plan patients may have aid reduced or denied. Generic asset test only; community residency required."
   },
   {
    "docId": "p-67ad9b8d0921ee8c",
@@ -4159,14 +4159,14 @@
     "cms-361310"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:59.906Z",
+   "reviewed_at": "2026-12-18T02:02:14.000Z",
    "file_name": "p-67ad9b8d0921ee8c.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-03-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "70% (Southern VA hospitals); 40% others"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -4174,7 +4174,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: 59%–91% (hospital-specific)"
+     "percentage": "201–400% FPG: 59%–91% by hospital"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -4186,7 +4186,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "bills >25% of reported income"
+     "percentage": "any income, bills >25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4210,7 +4210,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": "40%"
+     "percentage": "40%–70% self-pay (not means-tested)"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -4221,7 +4221,7 @@
      "percentage": null
     }
    },
-   "summary": "Bon Secours Mercy Health (BSMH) Healthcare Financial Assistance Policy 502 v7.0, effective 3/1/2026, for Mercy Health and Bon Secours hospitals (Medical Group and Urgent Care have separate policies). Free care at or below 200% FPG; discounted care at 201-400% FPG per a hospital chart (59%-91%); covers uninsured and underinsured, with deductibles on a sliding scale. A non-means-tested self-pay discount (40%, 70% at three Southern Virginia hospitals) is in the same document. Catastrophic tier for bills over 25% of income. Asset test uses the 'convertible to cash and unnecessary' wording."
+   "summary": "Bon Secours Mercy Health HFA Policy v7.0, effective 3/1/2026. Free care at or below 200% FPG; 201–400% FPG discounts of 59%–91% by hospital (most generous: Southside). Catastrophic assistance when bills after third parties exceed 25% of income. Deductibles/copays covered by sliding scale. An automatic uninsured self-pay discount (40%–70%) is expressly not means-tested and outside 501(r)/Schedule H, so Combined with uninsured_discount_in_fap No. Uses the 413.89 asset wording. Medicaid non-covered charges are presumptively eligible."
   },
   {
    "docId": "p-6aaa827888c49db6",
@@ -4247,10 +4247,10 @@
     "cms-521340"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:16.386Z",
+   "reviewed_at": "2026-12-17T21:10:51.071Z",
    "file_name": "p-6aaa827888c49db6.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "September 2024",
+   "effective_or_approval_date": "rev0924",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -4258,7 +4258,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -4266,15 +4266,15 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "case-by-case, extreme financial difficulty"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4286,7 +4286,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -4309,7 +4309,7 @@
      "percentage": null
     }
    },
-   "summary": "Mayo Clinic (Minnesota) FAP. 100% adjustment of self-pay balance at or below 200% FPG and 50% up to 400% FPG, on income and assets, for uninsured and underinsured patients. Date is only the form revision code 'rev0924', read as September 2024 (no explicit date). Red flag: insured patients are ineligible if Mayo is out-of-network, and assistance may be denied to those who decline coverage. Presumptive eligibility via Medicaid enrollment. Non-residents eligible only via discretionary humanitarian/special-circumstance exceptions. Asset test is generic (No)."
+   "summary": "Mayo Clinic Minnesota FAP, dated only by form code rev0924. 100% adjustment at or below 200% FPG (income and assets), 50% adjustment up to 400% FPG; for uninsured and under-insured, but insured patients must be in-network and patients who decline coverage may be denied (red flag). Presumptive eligibility via Medicaid enrollment or market data. 'Catastrophic circumstances' and humanitarian cases are discretionary with no defined trigger, so catastrophic = No; non-U.S. residents only via humanitarian/student exceptions. Assets considered generically, not Medicare-specific."
   },
   {
    "docId": "p-6c15b401cb8ea80d",
@@ -4349,7 +4349,7 @@
     "cms-461333"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:34.601Z",
+   "reviewed_at": "2026-12-17T21:11:59.259Z",
    "file_name": "p-6c15b401cb8ea80d.md",
    "policy_type": "FAP",
    "effective_or_approval_date": null,
@@ -4364,11 +4364,11 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "250–500% FPG: sliding scale (table not in text)"
+     "percentage": "250–500% FPG: sliding discount (table not readable)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "500% FPG"
+     "percentage": "250% FPG (full); 500% FPG (discounted)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -4376,7 +4376,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">500% FPG, bills >25% of income: charges limited to 25% of income"
+     "percentage": ">500% FPG, out-of-pocket >25% of income: charges limited to 25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4399,7 +4399,7 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "includes_international_patients": {
@@ -4411,7 +4411,7 @@
      "percentage": null
     }
    },
-   "summary": "Intermountain Health Financial Assistance Policy (version 1); the text has no effective, approval or revision date, so date is null. Free care at or below 250% FPG for uninsured and underinsured; discounted care 250–500% FPG (the sliding-scale table, Attachment B, is blank in the text); Medical Hardship above 500% FPG caps charges at 25% of income. Presumptive eligibility via life circumstances and predictive model. Uninsured patients who do not qualify are referred to a separate Patient Discount Policy (not counted as in the FAP). Out-of-area patients covered for urgent/emergent care. Covered providers listed separately."
+   "summary": "Intermountain Health 2026 FAP; the document carries no date of its own (only 'version 1'). Free care for uninsured and underinsured at or below 250% FPG; discounted care 250–500% FPG per an Attachment B matrix that is blank in the extract (table not readable). Medical hardship above 500% FPG caps charges at 25% of income. The uninsured self-pay discount sits in a separate Patient Discount Policy. Non-emergency aid requires service-area residency; emergency care is covered regardless of residency or immigration status."
   },
   {
    "docId": "p-6e38016b2eb07094",
@@ -4430,7 +4430,7 @@
     "cms-151324"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:47.122Z",
+   "reviewed_at": "2026-12-18T02:02:35.921Z",
    "file_name": "p-6e38016b2eb07094.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2017-01-18",
@@ -4457,7 +4457,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "bills >20% of annual income: 15%–50% adjustment"
+     "percentage": "any income, bills >20% of income: 15%–50%"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4489,10 +4489,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "10% of family income per year; $25/month minimum"
+     "percentage": "10% of family income/yr; $25/month minimum"
     }
    },
-   "summary": "Franciscan Alliance Charity Care and Uninsured Patient Discount Policy 301.01, last revised and approved 1/18/2017 (an older version; the PDF was retrieved in 2019). Uninsured patients automatically get a discount at the average allowed rate of private payers incl. Medicare. Charity: 100% at or below 200% FPG, then 80%/60%/40%/20% up to 400% FPG, for uninsured and underinsured. Medical financial hardship adjustment of 15%-50% when bills exceed 20% of income. Presumptive list incl. enrollment in programs at or below 200% FPG. Payment plans capped at 10% of family income per year, $25 minimum monthly."
+   "summary": "Franciscan Alliance Charity Care and Uninsured Patient Discount Policy 301.01, last revised 1/18/2017 (old). Automatic uninsured discount at average private-payer/Medicare allowed rates (a contractual discount, not charity). Charity care: 100% at ≤200% FPG, then 80%/60%/40%/20% through 400% FPG, for uninsured and underinsured. Medical financial hardship adjustment (15%–50%) when bills exceed 20% of income. Presumptive categories. Payment plans limited to 10% of income. Employed/network physicians covered. Treating the uninsured discount as FAP-part is a judgement call."
   },
   {
    "docId": "p-731cb96f01a2a259",
@@ -4510,7 +4510,7 @@
     "cms-381318"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:06.408Z",
+   "reviewed_at": "2026-12-17T21:11:19.314Z",
    "file_name": "p-731cb96f01a2a259.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-04-07",
@@ -4525,7 +4525,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "301–400% FPG: 70% discount (max AGB)"
+     "percentage": "301–400% FPG: 70% (≤AGB)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -4536,8 +4536,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "discretionary; or >20% of income at 301-400% FPG"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4556,7 +4556,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -4569,10 +4569,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "10% of monthly income, net of living costs"
+     "percentage": "10% of monthly income, interest-free"
     }
    },
-   "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026. 100% write-off at or below 300% FPL; 70% discount at 301–400% FPL (never above AGB); one-time 100% catastrophic write-off at 301–400% FPL if 12-month bills exceed 20% of income. Open to insured and uninsured patients, including coinsurance, deductibles and out-of-network. Presumptive screening uses Experian and programs like SNAP/WIC. Hard calls: 'Patients without insurance will receive a discount' has no amount, so type is FAP not Combined; catastrophic assistance is discretionary with no stated income ceiling, so called Yes."
+   "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026, for insured and uninsured patients (income at or below 400% FPL). Free care at or below 300% FPL; 70% discount (capped at AGB) at 301–400% FPL; one-time catastrophic write-off inside the 301–400% band when medical bills exceed 20% of income. Presumptive screening via Experian with 100/75/50/25% write-offs. Medicare patients (not dual Medicaid) have assets collected per CMS. Uninsured \"will receive a discount\" with no rate stated (scored Yes loosely). Payment plans capped at 10% of monthly income."
   },
   {
    "docId": "p-7855d7be27d17a2e",
@@ -4590,34 +4590,34 @@
     "cms-390335"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:46.372Z",
+   "reviewed_at": "2026-12-17T21:11:38.816Z",
    "file_name": "p-7855d7be27d17a2e.md",
    "policy_type": "Combined",
-   "effective_or_approval_date": "2001-02-01",
+   "effective_or_approval_date": "2024-01-02",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "115% of Medicare or AGB (NJ >300% FPG); AGB 17% PA"
+     "percentage": "NJ: 115% of Medicare or AGB; PA: AGB"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG (PA); 200% FPG (NJ)"
+     "percentage": "300% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "NJ 201–300% FPG: patient pays 20%–80% of charges"
+     "percentage": "NJ 201–300% FPG: pay 20%–80% of charges"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG (NJ)"
+     "percentage": "NJ: 300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": ">300% FPG, case-by-case"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -4629,7 +4629,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -4652,7 +4652,7 @@
      "percentage": null
     }
    },
-   "summary": "St. Luke's University Health Network FAP and Billing/Collection Policy (#111), covering NJ (Warren) and PA campuses. PA: 100% at or below 300% FPL, then AGB (17%) or a PA discount; NJ: free at or below 200% FPL, 20–80% of charges owed up to 300%, then 115% of Medicare or AGB. Most generous (PA free care) reported. Separate policy covers insured balances. Hard calls: red flag Yes because PA eligibility is limited to the uninsured and insured balances go to a separate policy (although 'underinsured' is mentioned); date is the origination (adoption) date; no effective date, last revised 1/2/2024."
+   "summary": "St. Luke's University Health Network (PA/NJ) FAP and billing policy; latest revision 1/2/2024 (review 1/21/2026). PA: uninsured at or below 300% FPL get 100% aid; above 300% pay lesser of AGB (17%) or PA discount. NJ (Warren): free at or below 200% FPL, sliding to 80% of charges paid at 300%, then NJ uninsured discount (115% of Medicare or AGB). PA eligibility is uninsured-only; insured balances fall under a separate policy \"not part of\" the FAP (red flag). NJ covers partially insured. Catastrophic aid above 300% is discretionary only; NJ has a $7,500/$15,000 asset test."
   },
   {
    "docId": "p-8332eae98a039ee1",
@@ -4675,7 +4675,7 @@
     "cms-361303"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:08.660Z",
+   "reviewed_at": "2026-12-18T02:02:01.808Z",
    "file_name": "p-8332eae98a039ee1.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-01-01",
@@ -4686,7 +4686,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "250% FPG"
+     "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -4694,19 +4694,19 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "balance >25% of Annual Family Income"
+     "percentage": "balance >25% of income (catastrophic)"
     },
     "insured_high_medical_cost_hurdle": {
-     "yes_no": "Yes",
-     "percentage": "balance >25% of Annual Family Income"
+     "yes_no": "No",
+     "percentage": null
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "no income ceiling; balance >25% of income"
+     "percentage": "any income, balance >25% of Annual Family Income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "up to 400% FPG"
+     "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "No",
@@ -4714,7 +4714,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -4737,7 +4737,7 @@
      "percentage": null
     }
    },
-   "summary": "Cleveland Clinic (CCHS) FAP, 'Rev. 1/1/26' used as date. Uninsured residents get free care up to 250% FPG and care reduced to AGB at 251-400% FPG; 'uninsured' includes insured patients whose benefits are exhausted or exclude the service. Other insured patients only qualify via catastrophic balance (over 25% of income, no income ceiling), maternity, or case-by-case circumstances. Red flag: out-of-network insured patients are ineligible and income-based aid is for uninsured. Presumptive eligibility via third-party databases up to 400% FPG. Regional-hospital private physicians are not covered, employed physicians are."
+   "summary": "Cleveland Clinic (CCHS) FAP, Rev. 1/1/26. Income-based aid is for Uninsured Patients (defined to include exhausted or excluded benefits) who are legal residents: free care to 250% FPG, then reduced to AGB at 251-400% FPG. Insured patients get only certain aid: a catastrophic balance path (>25% of income, any income), maternity, and case-by-case circumstances; in-network required. Presumptive via third-party data and homeless/deceased. Hurdle scored No because exhausted/excluded-benefit insured patients have a no-hurdle path (borderline). Most physician services are covered."
   },
   {
    "docId": "p-8511f414bd023631",
@@ -4786,10 +4786,10 @@
     "cms-520207"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:07.983Z",
+   "reviewed_at": "2026-12-17T21:10:54.416Z",
    "file_name": "p-8511f414bd023631.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "2025-01-01",
+   "effective_or_approval_date": "2026-12-10",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -4801,7 +4801,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "301–400% FPG: 75% off gross charges (Atrium); IL 301–600% per HUPDA"
+     "percentage": "301–400% FPG: 75% off gross charges (Atrium); IL 301–600% FPG per HUPDA"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -4821,11 +4821,11 @@
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -4848,7 +4848,7 @@
      "percentage": null
     }
    },
-   "summary": "Advocate Health (Atrium, Aurora, Advocate) Financial Assistance Policy; header shows 'Effective: 01/01/2025' and 'Revised: 12/10/2026' (effective date used). 100% assistance at 0–300% FPG for uninsured and insured patients; Atrium 301–400% FPG gets 75% off gross charges; Illinois 301–600% FPG gets HUPDA discounts. Insured access requires in-network status except in the ED (NC exception), a red flag. Presumptive eligibility incl. Medicaid-eligible-but-not-on-date-of-service/non-covered (IL). Residents of listed states only; non-covered providers listed online. Asset test absent."
+   "summary": "Advocate Health enterprise FAP (Atrium, Aurora, Advocate Care) revised 12/10/2026. Uninsured: 100% aid at 0–300% FPG; Atrium 301–400% FPG get 75% off gross charges; Illinois 301–600% FPG per HUPDA (rate not stated). Insured patients: 100% of the self-pay balance at 0–300% FPG, but only if in-network (ED excepted), which counts as a plan-rule red flag. Presumptive eligibility incl. Medicaid non-covered service (IL). NC residents are governed by an appendix/other policy. Generic payment-plan reference only; no asset or Medicare language."
   },
   {
    "docId": "p-85f53b3d551e5e12",
@@ -4866,7 +4866,7 @@
     "cms-111319"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:10.726Z",
+   "reviewed_at": "2026-12-17T21:10:43.933Z",
    "file_name": "p-85f53b3d551e5e12.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -4928,7 +4928,7 @@
      "percentage": null
     }
    },
-   "summary": "NOT A POLICY: a two-page Wellstar FAP FAQ flyer (with a QR code) on who can apply, what is covered and how to apply. It says both insured and uninsured patients can apply and that hospital/facility charges are covered but physician/office visits are not. No thresholds, discounts or dates are given, so all other criteria are No."
+   "summary": "Two-page Wellstar FAQ flyer (QR code) summarizing the Financial Assistance Program: open to insured and uninsured patients, covers hospital/facility charges, excludes physician/office visits, assessed on household income and family size. No thresholds, discounts or dates are stated, so only insured access is scored."
   },
   {
    "docId": "p-8a41c161af042fea",
@@ -4954,7 +4954,7 @@
     "cms-431338"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:26.443Z",
+   "reviewed_at": "2026-12-17T21:11:00.442Z",
    "file_name": "p-8a41c161af042fea.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-01-28",
@@ -4965,15 +4965,15 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "100% FPG"
+     "percentage": "≤100% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "101–200% FPG: 50%"
+     "percentage": "100–200% FPG: 50%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -5016,7 +5016,7 @@
      "percentage": null
     }
    },
-   "summary": "Osceola Regional Health Center FAP, effective 1/28/2026. Income up to 100% FPG gets 100% assistance; over 100% to under 200% FPG gets 50%; nothing above 200%. The discount applies to the patient's liability after insurance, so insured patients are covered. Presumptive 100% eligibility for homeless, WIC, food stamps and similar (despite a sentence saying third-party data is not used). Physician fees covered except a named list of excluded providers. Recreational vehicles may have to be sold first (generic asset test). Insured: no red flag."
+   "summary": "Osceola Regional Health Center (Iowa) FAP, effective 1/28/2026. 100% assistance at or below 100% FPG and 50% partial assistance between 100% and 200% FPG; above 200% FPG no assistance. Discount applies to balances after insurance, so insured patients qualify. Presumptive 100% eligibility for homelessness, WIC, food stamps, etc. Attachment B lists only providers NOT covered and says any unlisted provider is eligible (scored Yes, somewhat ambiguous). Non-U.S. residents not addressed."
   },
   {
    "docId": "p-9ce27002800cf17b",
@@ -5037,26 +5037,26 @@
     "cms-061326"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:17.796Z",
+   "reviewed_at": "2026-12-18T02:03:45.936Z",
    "file_name": "p-9ce27002800cf17b.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": null,
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "250% FPG"
+     "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "251–400% FPG: 96%–87% (most generous facility), not above AGB"
+     "percentage": "251–400% FPG: 96%–49% discount by facility"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -5064,7 +5064,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "no ceiling; balance >50% of income plus resources"
+     "percentage": "any income, balance >50% of Family Income and Financial Resources"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5091,7 +5091,7 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "default_payment_plan_cap": {
@@ -5099,7 +5099,7 @@
      "percentage": null
     }
    },
-   "summary": "UCHealth (Colorado) FAP. 100% discount at or below 250% FPG; at 251-400% FPG a facility-specific discount (Appendix A, up to 96%-87% at the most generous hospital) that never exceeds AGB; catastrophic assistance when a balance exceeds 50% of income plus resources, with no income ceiling. Uninsured and under-insured eligible. A self-pay discount is mentioned but lives in a separate policy (not counted). The text has no date of its own (file name shows 09_28_26 only), so date is null. Colorado residency required, with discretionary emergency exception."
+   "summary": "UCHealth (Colorado) FAP; the body has no policy date (only a file-name date and AGB 'as of 2/1/26', which are not used). 100% discount at or below 250% FPG; 251-400% FPG discounts of roughly 49%-96% by facility (Appendix A); catastrophic balance (>50% of income plus resources) at any income. Uninsured and underinsured eligible. Self-pay guarantors automatically get a discount that is reversed on FA approval, so typed Combined (borderline). Colorado residency required; non-residents' emergency exception is discretionary and international patients are not addressed (No)."
   },
   {
    "docId": "p-a7ba93901b9c2743",
@@ -5143,14 +5143,14 @@
     "cms-521328"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:11.324Z",
+   "reviewed_at": "2026-12-17T21:11:09.654Z",
    "file_name": "p-a7ba93901b9c2743.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2026-05-05",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "MI: 115% of Medicare Fee Schedule"
+     "percentage": "115% of Medicare Fee Schedule (Michigan uninsured)"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -5158,7 +5158,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "226–375% FPG: sliding scale, capped at AGB"
+     "percentage": "226–375% FPG: sliding scale (table not readable)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -5182,11 +5182,11 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
-     "percentage": "assets <400% of outstanding balance"
+     "percentage": "assets < 400% of outstanding balance"
     },
     "covers_physician_services": {
      "yes_no": "Yes",
@@ -5205,7 +5205,7 @@
      "percentage": null
     }
    },
-   "summary": "Sanford Financial Assistance – Enterprise policy, reviewed/revised 05/05/2026. Full assistance at or below 225% FPL; sliding scale 226–375% FPL (Appendix I schedule is an image and not in the text); partial assistance capped at AGB; insured and uninsured eligible. Asset test uses the 'convertible to cash and not necessary for daily living' wording for all applicants (counted as the 413.89 standard). Michigan uninsured get a state-mandated 115% of Medicare fee schedule discount; Minnesota Discount Program separate. Presumptive via predictive model and Medicaid coverage. Insurer-requirement failures may be excluded (judgement call for the opt-out flag). Cash-priced services excluded; open regardless of immigration status."
+   "summary": "Sanford enterprise FAP, reviewed/revised 05/05/2026. Full aid at 225% FPL or less; sliding scale 226–375% FPL (schedule table not readable in extract), capped at AGB; available to uninsured and insured. Michigan uninsured residents may get a balance cut to 115% of Medicare with no income test, so typed Combined (ambiguous: state-mandated). Uses the 'convertible to cash and unnecessary for daily living' asset test. Balances from not following insurer requirements may be excluded. Discretionary exceptional circumstances only; no catastrophic trigger."
   },
   {
    "docId": "p-a7bd955d80fbf071",
@@ -5223,7 +5223,7 @@
     "cms-231322"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:06.443Z",
+   "reviewed_at": "2026-12-17T21:11:50.720Z",
    "file_name": "p-a7bd955d80fbf071.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-02-12",
@@ -5250,14 +5250,14 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "up to 75% if expenses >=30% of income"
+     "percentage": "any income, expenses ≥30% of income: up to 75%"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
      "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -5285,7 +5285,7 @@
      "percentage": null
     }
    },
-   "summary": "Munson Healthcare (Michigan) systemwide Financial Assistance policy, effective 2/12/2026. Uninsured/underinsured patients get 100% off gross charges up to 249% FPL and 75% at 250–400% FPL; catastrophic events can earn up to 75% when expenses reach 30% of income (no income ceiling stated). Presumptive list (Addendum B) includes non-payable Medicaid charges. Addendum A lists which physician practices follow the policy. Patients must apply for Medicaid when likely eligible (standard, not opt-out). No payment plan cap."
+   "summary": "Munson Healthcare (MI) systemwide Financial Assistance Policy, effective 2/12/2026, with an Addendum A physician-practice list showing which groups follow the FAP. Uninsured and underinsured patients get 100% off gross charges up to 249% FPL and 75% at 250–400% FPL. Catastrophic events qualify for up to 75% off when 240-day plus anticipated 90-day expenses reach 30% of income, with no income ceiling stated. Presumptive eligibility is allowed. No uninsured discount outside the income tiers; no payment-plan terms."
   },
   {
    "docId": "p-a9e09e47e34836db",
@@ -5309,10 +5309,10 @@
     "cms-521329"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:33.451Z",
+   "reviewed_at": "2026-12-17T21:12:28.843Z",
    "file_name": "p-a9e09e47e34836db.md",
    "policy_type": "Combined",
-   "effective_or_approval_date": "2026-07-01",
+   "effective_or_approval_date": "2026-05-07",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
@@ -5320,7 +5320,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -5328,7 +5328,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -5336,7 +5336,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "balance >$5,000; pay no more than 20% of annual income"
+     "percentage": "any income, balance >$5,000, patient pays ≤20% of annual income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5348,7 +5348,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -5371,7 +5371,7 @@
      "percentage": null
     }
    },
-   "summary": "Essentia Health FAP with an embedded Uninsured Discount (UID) for all uninsured patients, plus Minnesota limit-on-charges for income under $125,000. Charity care from July 1, 2026: free at or below 200% FPG, 50% at 201-300% FPG, plus catastrophic care (balance over $5,000, pay at most 20% of income). The doc gives no single effective date; July 1, 2026 is used (last review 5/6/2026). Red flag: out-of-network insured patients get emergent services only. Non-U.S. nationals possible with approval. Liquid-asset test is generic (not Medicare)."
+   "summary": "Essentia Health FAP (last reviewed/amended 5/6/2026; latest board approval 5/7/2026; tiers effective July 1, 2026). Traditional charity care: free at or below 200% FPG, 50% at 201-300% FPG, plus a liquid-asset test. Separate Uninsured Discount for all uninsured regardless of income (no percentage stated; MN limit for income under $125,000). Catastrophic charity care: any income with balance over $5,000, patient pays at most 20% of annual income. Insured must be in-network for ongoing assistance (out-of-network emergent only). 'Foreign National' residents may be approved; scored Yes though they reside in the U.S. (ambiguous)."
   },
   {
    "docId": "p-b8bbfefcdefa0724",
@@ -5391,14 +5391,14 @@
     "cms-491308"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:06.105Z",
+   "reviewed_at": "2026-12-18T02:02:17.895Z",
    "file_name": "p-b8bbfefcdefa0724.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-03-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "70% (Southern VA hospitals); 40% others"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -5406,7 +5406,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: 59%–91% (hospital-specific)"
+     "percentage": "201–400% FPG: 59%–91% by hospital"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -5418,7 +5418,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "bills >25% of reported income"
+     "percentage": "any income, bills >25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5442,7 +5442,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": "40%"
+     "percentage": "40%–70% self-pay (not means-tested)"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -5453,7 +5453,7 @@
      "percentage": null
     }
    },
-   "summary": "Bon Secours Mercy Health (BSMH) Healthcare Financial Assistance Policy 502 v7.0, effective 3/1/2026, for Mercy Health and Bon Secours hospitals (Medical Group and Urgent Care have separate policies). Free care at or below 200% FPG; discounted care at 201-400% FPG per a hospital chart (59%-91%); covers uninsured and underinsured, with deductibles on a sliding scale. A non-means-tested self-pay discount (40%, 70% at three Southern Virginia hospitals) is in the same document. Catastrophic tier for bills over 25% of income. Asset test uses the 'convertible to cash and unnecessary' wording."
+   "summary": "Bon Secours Mercy Health HFA Policy v7.0, effective 3/1/2026. Free care at or below 200% FPG; 201–400% FPG discounts of 59%–91% by hospital (most generous: Southside). Catastrophic assistance when bills after third parties exceed 25% of income. Deductibles/copays covered by sliding scale. An automatic uninsured self-pay discount (40%–70%) is expressly not means-tested and outside 501(r)/Schedule H, so Combined with uninsured_discount_in_fap No. Uses the 413.89 asset wording. Medicaid non-covered charges are presumptively eligible."
   },
   {
    "docId": "p-b95c0699bae1032f",
@@ -5472,7 +5472,7 @@
     "cms-210062"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:59.480Z",
+   "reviewed_at": "2026-12-18T02:01:45.272Z",
    "file_name": "p-b95c0699bae1032f.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-10-01",
@@ -5499,7 +5499,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "201–500% FPG: medical debt >25% of family income"
+     "percentage": "up to 500% FPG, medical debt >25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5534,7 +5534,7 @@
      "percentage": null
     }
    },
-   "summary": "MedStar Health Corporate Financial Assistance Policy, effective 10/1/2025, for MedStar hospitals and hospital-based physician practices in MD, DC and northern VA. Free care at 0-200% FPL and sliding scale of 75%/60%/40%/20% (MD) at 201-400% FPL, for uninsured and underinsured patients (underinsured includes Medicare patients with large balances). Financial hardship tier to 500% FPL when medical debt exceeds 25% of income. Presumptive via means-tested programs and scoring. Residency required; immigration status is not a requirement. No red flag found."
+   "summary": "MedStar Health Corporate Financial Assistance Policy, effective 10/01/2025. Free care at 0–200% FPL and sliding scale 75%–20% for 201–400% FPL (HSCRC), for uninsured and underinsured patients. Financial Hardship extends reduced-cost care to 201–500% FPL when 12-month medical debt exceeds 25% of income. Extensive categorical and scoring-based presumptive eligibility. Hospital-based physician practices covered. Residency limited to MD, DC and northern VA, regardless of immigration status; assets over $100,000 considered (generic)."
   },
   {
    "docId": "p-c6623441d6342973",
@@ -5556,9 +5556,9 @@
     "cms-501326"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:10.106Z",
+   "reviewed_at": "2026-12-18T02:02:40.784Z",
    "file_name": "p-c6623441d6342973.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2025-01-27",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -5567,15 +5567,15 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "301–400% FPG: 80%, not above AGB"
+     "percentage": "301–400% FPG: 80% discount, capped at AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -5587,7 +5587,7 @@
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": "100% at ≤300% FPG"
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
@@ -5599,10 +5599,10 @@
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
-     "percentage": "first $100,000 of assets disregarded, 50% above"
+     "percentage": "first $100,000 of assets disregarded"
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -5615,10 +5615,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "10% of monthly income minus living costs, no interest"
+     "percentage": "≤10% of monthly income less living costs, no interest"
     }
    },
-   "summary": "Providence Washington FAP; implementation date 1/27/2025 used (a review date of 12/1/2025 also appears). 100% write-off at or below 300% FPL; 80% discount at 301-400% FPL, capped at AGB; open to uninsured and insured patients. One-time catastrophic write-off when expenses exceed 20% of income at up to 400% FPL (inside the 400% ceiling, so No). Medicaid denied days and non-covered services written off. Asset information collected for Medicare patients without Medicaid per CMS (counted as Medicare asset path). Payment plan capped at 10% of income. Same structure as the Providence California policy."
+   "summary": "Providence Washington FAP (Charity Care), implementation date 1/27/2025 (header also shows a 12/1/2025 review/revision date, text garbled; implementation date used, ambiguous). Free care at or below 300% FPL; 301-400% FPL an 80% discount capped at AGB; same for all three WA regions. Uninsured and insured cost-sharing eligible; 'Patients without insurance will receive a discount' typed Combined (borderline). Medicaid non-reimbursable/denied days are charity; presumptive tool at 300% FPL; asset info collected for Medicare patients per CMS. Catastrophic path limited to 400% FPL so No."
   },
   {
    "docId": "p-c6adbff80f33440e",
@@ -5636,9 +5636,9 @@
     "cms-180138"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:00.961Z",
+   "reviewed_at": "2026-12-18T02:02:17.508Z",
    "file_name": "p-c6adbff80f33440e.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2024-12-01",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -5651,7 +5651,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "301–400% FPG: 50% discount"
+     "percentage": "301–400% FPG: 50%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -5662,8 +5662,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "discretionary, outside FAP"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5675,7 +5675,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -5698,7 +5698,7 @@
      "percentage": null
     }
    },
-   "summary": "Baptist Health (Kentucky) Financial Assistance, Billing, and Collections policy #11165.31 (60 pages; pages 17–60 are provider-name lists). Free care at or below 300% FPG (income plus liquid assets), 50% at 301–400% FPG, always capped at AGB. The FAP is a payer of last resort and Medicaid application is required. Discretionary assistance outside the FAP for catastrophic illness. Red flag Yes because Medicaid beneficiaries' copays/deductibles/coinsurance are excluded. Hard calls: the uninsured AGB discount is open to all uninsured but is AGB-only, so FAP not Combined. Physician services billed separately are excluded."
+   "summary": "Baptist Health (KY) Financial Assistance, Billing and Collections policy; 60 pages, of which pages 17–60 are an Appendix B name list of non-covered providers. Last policy revision 12.1.2024 (Appendix B list updated through 12.1.2026, so the date is borderline). All uninsured patients automatically get an AGB discount. Full FAP assistance at or below 300% FPG (income plus liquid assets), 50% at 301–400% FPG. Medicaid beneficiaries' copays, deductibles and coinsurance are excluded (red flag). Catastrophic aid is discretionary only; generic liquid-asset test."
   },
   {
    "docId": "p-c90a6c95c86d2cac",
@@ -5716,10 +5716,10 @@
     "cms-500154"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:06.425Z",
+   "reviewed_at": "2026-12-17T21:12:00.838Z",
    "file_name": "p-c90a6c95c86d2cac.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "May 2026",
+   "effective_or_approval_date": "05/2026",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -5731,7 +5731,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "300.5–400% FPG: sliding scale"
+     "percentage": null
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -5742,8 +5742,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "case-by-case, no income ceiling stated"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5778,7 +5778,7 @@
      "percentage": null
     }
    },
-   "summary": "MultiCare Health System (Washington) Financial Assistance policy for hospital-based services, effective 05/2026. 100% assistance at or below 300% FPL, sliding scale from 300.5% to 400% FPL (rates in Appendix A, not in the text). Covers balances after third-party coverage, including deductibles and coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances apply. Hard calls: catastrophic discount has no stated income ceiling, so Yes; physician list names both accepting and non-accepting providers, so No; international patients only considered case by case for non-medically necessary care."
+   "summary": "MultiCare (WA) hospital-based Financial Assistance policy, effective 05/2026. 100% assistance at or below 300% FPL and a sliding scale at 300.5–400% FPL, after third-party sources are exhausted; the sliding-scale percentages sit in Appendix A, which is not in the extracted text (table not readable). Covers deductibles/coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances. \"Catastrophic\" is case-by-case with no defined trigger. International patients are considered case-by-case, but the text limits this to non-medically-necessary services. Physician list is only referenced by website."
   },
   {
    "docId": "p-cbd0b92911d1939a",
@@ -5798,7 +5798,7 @@
     "cms-490119"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:13.819Z",
+   "reviewed_at": "2026-12-17T21:11:04.410Z",
    "file_name": "p-cbd0b92911d1939a.md",
    "policy_type": "Uninsured Discount",
    "effective_or_approval_date": "2024-04-15",
@@ -5844,7 +5844,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -5860,7 +5860,7 @@
      "percentage": null
     }
    },
-   "summary": "Sentara Uninsured and Self-Pay Discount Policy #2917, effective 4/15/2024: a standalone policy giving uninsured and self-pay patients (including insured patients who choose not to bill insurance) an automatic 50% discount off gross charges regardless of income. It refers to the separate Financial Assistance Policy but does not say it is adopted under it, so uninsured_discount_in_fap is No. Covers Sentara medical groups. No FPG tiers, insured assistance or payment plan terms."
+   "summary": "Sentara Uninsured and Self-Pay Discount Policy (standalone): automatic 50% discount off gross charges for all uninsured and self-pay patients regardless of income, including those found over-income under the separate Financial Assistance Policy. Not stated to be part of the FAP, so uninsured_discount_in_fap is No (ambiguous). 'Self-Pay' includes insured patients who choose not to bill insurance; this is within the discount's own scope. Medical groups are covered entities of this discount policy, not stated as covered by the FAP. Revised April 15, 2024."
   },
   {
    "docId": "p-d194746528d4b639",
@@ -5878,10 +5878,10 @@
     "cms-331322"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:46.391Z",
+   "reviewed_at": "2026-12-17T21:12:09.778Z",
    "file_name": "p-d194746528d4b639.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "2016",
+   "effective_or_approval_date": "2026-07-14",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -5904,8 +5904,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "case-by-case, catastrophic illness or injury"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -5937,10 +5937,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "5% of gross monthly income"
+     "percentage": "5% of gross monthly income, no interest"
     }
    },
-   "summary": "Rochester Regional Health (Rochester General) Financial Assistance Program for NYS residents. Uninsured patients get a 100% discount at or below 400% FPG; insured/underinsured get 100% to 200% FPG, 90% to 300%, then 80% to 400% off patient liability. Assets are not considered. Covers employed physicians; payment plans capped at 5% of gross monthly income; presumptive eligibility via analytics. Hard calls: effective date given as 2016 (last revised 7/14/2026); policy text implies uninsured partial discounts at 201–400% FPG but the table shows 100%, so no uninsured sliding scale; non-NYS residents are only case-by-case (not clearly international)."
+   "summary": "Rochester Regional Health (NY) Financial Assistance Program for Rochester General Hospital and employed physicians, last revised 7/14/2026. Uninsured NY residents at or below 400% FPG get a 100% discount; insured patients get 100% off patient liability to 200% FPG, then 90% (201–250%), 80–90% to 400%. Presumptive eligibility is allowed. Payment plans capped at 5% of gross monthly income. Non-NYS residents and \"catastrophic\" cases are discretionary only, so no catastrophic tier and no international rule (residency rule noted). Employed physicians covered, non-employed excluded."
   },
   {
    "docId": "p-d2f247f051d151b4",
@@ -5961,7 +5961,7 @@
     "cms-181331"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:31.698Z",
+   "reviewed_at": "2026-12-18T02:03:45.936Z",
    "file_name": "p-d2f247f051d151b4.md",
    "policy_type": "Combined",
    "effective_or_approval_date": null,
@@ -6000,14 +6000,14 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6023,7 +6023,7 @@
      "percentage": "up to 30 months, no interest"
     }
    },
-   "summary": "ARH (Kentucky/Virginia) Patient Financial Assistance policy E-III-10A; the ADOPTED field is blank, so no date. Within the same policy uninsured patients automatically get a self-pay discount of up to 40%, and a Sliding Fee Scale gives 'free or discounted care', but the scale's thresholds are not in the text (free/sliding marked Yes with no number, ambiguous). Eligibility requires being uninsured; insured out-of-network patients are excluded (red flag). Presumptive 100% for WIC/SNAP/homeless, etc. Payment plans up to 30 months, interest-free."
+   "summary": "Appalachian Regional Healthcare (ARH) Patient Financial Assistance policy E-III-10A; the ADOPTED field is blank, so no date. Uninsured patients automatically get a Self-Pay Discount of up to 40%. Charity eligibility uses a Sliding Fee Scale that is linked but not in the text ('free or discounted care'), so free and sliding scored Yes with table not readable. Only uninsured patients qualify, and non-network HMO/PPO patients are denied. Presumptive 100% for WIC/SNAP/homeless etc. Interest-free plans up to 30 months for partial assistance."
   },
   {
    "docId": "p-d5786d0755e36306",
@@ -6041,7 +6041,7 @@
     "cms-390334"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:10.726Z",
+   "reviewed_at": "2026-12-17T21:10:43.933Z",
    "file_name": "p-d5786d0755e36306.md",
    "policy_type": "Other",
    "effective_or_approval_date": null,
@@ -6103,7 +6103,7 @@
      "percentage": null
     }
    },
-   "summary": "UNREADABLE: the 12-page PDF (an AHN Financial Assistance Policy, per the URL) has no extractable text on any page, so nothing could be reviewed. Every criterion is No."
+   "summary": "UNREADABLE: all 12 pages of this Allegheny Health Network financial assistance policy PDF have no extractable text (image-only), and the workflow has no OCR. Every criterion is No."
   },
   {
    "docId": "p-d6de32bc6db5d4c4",
@@ -6123,7 +6123,7 @@
     "cms-521349"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:26.066Z",
+   "reviewed_at": "2026-12-17T21:11:04.411Z",
    "file_name": "p-d6de32bc6db5d4c4.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "October 2023",
@@ -6185,7 +6185,7 @@
      "percentage": null
     }
    },
-   "summary": "Allina Health system-wide charity care policy (Allina Partners Care), updated October 2023. Patients at or below 275% FPG get the remaining balance written off; no sliding tier, no uninsured discount. Insured patients can qualify (applicants must keep insurance; faith-based cost-share counts as coverage). Third-party presumptive software may approve without an application. Assets may be considered generally (no 413.89 wording). The providers covered are listed in an addendum not included in the text, so physician coverage is a borderline Yes."
+   "summary": "Allina Partners Care system-wide charity care policy, updated October 2023. Gross income at or below 275% FPG receives a write-off of the remaining balance for medically necessary non-elective care; no sliding scale is stated and no uninsured discount. Insured patients may qualify (including Medicare via Senior Partners Care) if their coverage is eligible. Third-party presumptive-eligibility software may be used. Assets may be considered generically (not the 413.89 wording). A provider list (Addendum E1) is covered."
   },
   {
    "docId": "p-d6e631e0f58bb0d4",
@@ -6205,9 +6205,9 @@
     "cms-100362"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:42.470Z",
+   "reviewed_at": "2026-12-17T21:11:46.357Z",
    "file_name": "p-d6e631e0f58bb0d4.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2026-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -6232,7 +6232,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "bills >25% of income; income ≤4x FPL for family of four"
+     "percentage": "≤4x FPL (family of four), bills >25% of income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -6244,11 +6244,11 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
-     "percentage": "$50,000 liquid assets"
+     "percentage": "$50,000 liquid assets (Medicare)"
     },
     "covers_physician_services": {
      "yes_no": "No",
@@ -6256,7 +6256,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": "40% (+10% if paid within 30 days)"
+     "percentage": "40% + 10% prompt-pay (outside FAP)"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -6267,7 +6267,7 @@
      "percentage": null
     }
    },
-   "summary": "BayCare Health System Financial Assistance Policy BC ADM 06, issued 1/1/2026. Two programs: AHCA charity (income under 200% FPG or hospital bills over 25% of income, capped at 4x FPL for a family of four) and BayCare hardship charity up to 250% FPG, both a 100% discount; no partial sliding scale. Uninsured patients who do not qualify get a 40% discount (plus 10% prompt-pay) that the policy says is not financial assistance. Red flag: patients who choose not to use available coverage or go out of network are excluded. Medicare recipients face a $50,000 liquid-asset test. Non-FL residents who are foreign citizens are excluded for planned services only."
+   "summary": "BayCare Health System FAP, issued January 1, 2026. Free care up to 200% FPG (AHCA charity, or hospital expenses over 25% of income with income capped at 4x FPL for a family of four) and up to 250% FPG (Hardship charity); no partial tiers. Uninsured patients above FAP get a 40% discount (+10% prompt pay) expressly not financial assistance, so Combined but uninsured_discount_in_fap No. Excludes patients who choose not to use other coverage or go out of network. Medicare recipients face a $50,000 liquid-asset test. Provider list referenced only. Non-Florida residents excluded for planned services."
   },
   {
    "docId": "p-d9c3320a76e07f54",
@@ -6295,7 +6295,7 @@
     "cms-051325"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:28.134Z",
+   "reviewed_at": "2026-12-18T02:03:48.887Z",
    "file_name": "p-d9c3320a76e07f54.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-09-25",
@@ -6333,8 +6333,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
@@ -6354,10 +6354,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "≤10% of monthly household income"
+     "percentage": "≤10% of monthly Household Income"
     }
    },
-   "summary": "Adventist Health Financial Assistance Policy for California hospitals (Doc 14736 rev 2); latest approval is Finance Council 9/25/2025 (revision dates 11/14/2024, 04/24/2025 also listed; AH System Board approval marked not yet approved). Free care at or below 300% FPL; 301–400% FPL pays 75% of AGB; no assistance above 400%. Insured patients' coinsurance, copays and deductibles are covered. Medicaid non-covered/LOS-exceeding days treated as charity; presumptive eligibility via Medicaid, homelessness, credit screening. Medicare cost-sharing reduction may require assets documentation for Medicare bad debt. Payment plan capped at 10% of household income."
+   "summary": "Adventist Health California hospitals FAP, Revision 2 with no official revision date; the latest approval date, Finance Council 9/25/2025, is used. Free care at or below 300% FPL; 75% of AGB at 301–400% FPL; no aid above 400%. Covers insured patient liability, but Medi-Cal share of cost is excluded. Medicaid non-covered days and denials are charity care and Medicaid enrollment gives presumptive 100% aid. Assets are not considered except Medicare bad-debt documentation for Medicare cost sharing. Payment plans capped at 10% of monthly household income."
   },
   {
    "docId": "p-db61ff74cd6247dd",
@@ -6378,9 +6378,9 @@
     "cms-431340"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:01:59.665Z",
+   "reviewed_at": "2026-12-18T02:03:48.189Z",
    "file_name": "p-db61ff74cd6247dd.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2025-05-20",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -6393,15 +6393,15 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": ">250% FPG: up to 90%"
+     "percentage": "251–400% FPG: up to 90%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "250% FPG"
+     "percentage": "250% FPG (free); 400% FPG (sliding)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": "10% of household income"
+     "percentage": "out-of-pocket ≥10% of household income (prior 12 months)"
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "No",
@@ -6417,14 +6417,14 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "Yes",
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6440,7 +6440,7 @@
      "percentage": null
     }
    },
-   "summary": "Avera Health System Financial Assistance and Billing Practices Policy, effective 5/20/2025. Uninsured and under-insured patients up to 250% FPG get 100% charity care; above 250% FPG a sliding scale up to 90% applies, with discretionary non-charity discounts above 400% FPG. Under-insured means out-of-pocket costs of 10% or more of household income. Red flag: patients 'Uninsured by Choice' are denied charity. Asset test uses liquid assets 'unnecessary for the patient's essential daily living expenses' (counted as the 413.89-style test, borderline). Self-pay reduction is in a separate Avera Discount Policy."
+   "summary": "Avera Financial Assistance and Billing Practices Policy, effective 5/20/2025. Free care up to 250% FPG for uninsured and under-insured (under-insured = out-of-pocket at least 10% of household income); up to 90% sliding discount from 250% to 400% FPG. Above 400% FPG only discretionary discounts, not counted as charity (separate Avera Discount Policy), so typed Combined with uninsured_discount_in_fap No (judgement call). 'Uninsured by Choice' patients are denied. Presumptive scoring and Medicaid non-covered charges. Uses the 413.89-style liquid-asset wording."
   },
   {
    "docId": "p-de8f2a9a21a48074",
@@ -6473,7 +6473,7 @@
     "cms-051329"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:55.229Z",
+   "reviewed_at": "2026-12-18T02:02:18.809Z",
    "file_name": "p-de8f2a9a21a48074.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-01-01",
@@ -6496,11 +6496,11 @@
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": "10% of family income"
+     "percentage": "out-of-pocket medical expenses > 10% of family income"
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "any income, liability >30% of annual income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -6508,7 +6508,7 @@
     },
     "explicit_medicaid_noncovered_los": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "insured_opt_out_red_flag": {
      "yes_no": "No",
@@ -6519,7 +6519,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6532,10 +6532,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "≤10% of monthly income"
+     "percentage": "monthly payments ≤10% of monthly income"
     }
    },
-   "summary": "Sutter Health Policy on Financial Assistance for Sutter Hospitals (Charity Care), effective January 1, 2025 (California). Free care for uninsured patients at or below 400% FPL; insured patients at or below 400% FPL qualify only for High Medical Cost Charity Care if out-of-pocket costs exceed 10% of family income (a hurdle). Medi-Cal denied days and non-covered services are classified as charity; benefits-exhausted stays are written off. No asset test. Physician services are not covered except as set out in Attachment C (not visible in text). Payment plans capped at 10% of monthly income. The 46 pages include application forms and notices."
+   "summary": "Sutter Health hospital charity care policy, effective January 1, 2025 (46 pages, mostly forms, notices and hospital addresses). Uninsured patients at or below 400% FPL get full write-off. Insured patients at or below 400% FPL qualify only if out-of-pocket medical expenses exceed 10% of income. A worksheet (Attachment E) mentions catastrophic write-off when liability exceeds 30% of income, with no stated income ceiling; scored Yes, ambiguous. Assets are not considered. Physicians are excluded but listed nurses/therapists are covered. Payment plans capped at 10% of monthly income."
   },
   {
    "docId": "p-e04ebecfa3abed5c",
@@ -6555,7 +6555,7 @@
     "cms-521349"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:50.142Z",
+   "reviewed_at": "2026-12-17T21:11:19.433Z",
    "file_name": "p-e04ebecfa3abed5c.md",
    "policy_type": "Uninsured Discount",
    "effective_or_approval_date": "June 2023",
@@ -6601,7 +6601,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6617,7 +6617,7 @@
      "percentage": null
     }
    },
-   "summary": "Allina Health system-wide Uninsured Discount Program, updated June 2023: a standalone discount on billed charges (set yearly from the most favored insurer's average rate) for uninsured patients and insured patients receiving uninsured treatment with income at or below $125,000. It points patients at or below 275% FPG to the separate Partners Care FAP for free care, so the discount is not counted as part of the FAP. Covers hospital-based clinics and their employed physicians (Attachment 1). The discount percentage is not stated."
+   "summary": "Allina Health system-wide Uninsured Discount Program (standalone), updated June 2023. Uninsured patients and insured patients receiving uninsured treatment with income at or below $125,000 get a facility-class discount set annually (percentage not stated). Patients at or below 275% FPL are referred to the separate Partners Care policy for free care. Not stated to be part of the FAP, so scored No (ambiguous). Employed-physician clinics are listed as included in the discount, not in the FAP."
   },
   {
    "docId": "p-e61e960da6367d8b",
@@ -6648,34 +6648,34 @@
     "cms-670309"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:05:21.720Z",
+   "reviewed_at": "2026-12-18T02:03:11.553Z",
    "file_name": "p-e61e960da6367d8b.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-11-03",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "75% (uninsured medically indigent, balance ≥$40,000)"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
      "percentage": "250% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "Yes",
-     "percentage": "251–500% FPG: 95%; >500% FPG: 80% (balance-qualified)"
+     "yes_no": "No",
+     "percentage": null
     },
     "insured_charity_care": {
      "yes_no": "Yes",
      "percentage": "250% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-     "yes_no": "Yes",
-     "percentage": "5% of annual income (251–500% FPG); 20% (>500% FPG)"
+     "yes_no": "No",
+     "percentage": null
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">250% FPG, balance >100% of income: 98%"
+     "percentage": ">250% FPG: bills ≥5% of income (95% off), >100% of income (98% off)"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -6710,7 +6710,7 @@
      "percentage": null
     }
    },
-   "summary": "Texas Health Resources Financial Assistance Policy, effective 11/03/2026. 100% discount at or below 250% FPL for uninsured/underinsured; 251–500% FPL with balance at least 5% of income gets 95%; above 500% FPL with balance at least 20% of income gets 80%; catastrophic tier (balance >100% of income) 98%. Uninsured medically indigent patients with balances of $40,000+ and income above 250% FPL may get an automatic 75% discount. Presumptive via Medicaid coverage, community programs and third-party screening. Physician services are covered only for THPG clinics; independent physicians are not covered. Asset language is generic."
+   "summary": "Texas Health Resources financial assistance policy, effective 11/03/2026. 100% discount at or below 250% FPL (asset-tested). Above 250% FPL every tier is gated by bills versus income: Tier 1 (251–500% FPL, bills ≥5% of income) 95%; Tier 2 (>500%, ≥20%) 80%; Catastrophic (>250% FPL, bills >100% of income) 98%. Typed as catastrophic, not sliding scale. Uninsured balances of $40,000+ may get presumptive discounts. Covers uninsured and underinsured after third-party payments; physician group clinics covered, outside physicians not."
   },
   {
    "docId": "p-e838702bf633a756",
@@ -6750,7 +6750,7 @@
     "cms-670075"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:04:41.829Z",
+   "reviewed_at": "2026-12-17T21:12:10.076Z",
    "file_name": "p-e838702bf633a756.md",
    "policy_type": "Other",
    "effective_or_approval_date": "2026-07-01",
@@ -6796,7 +6796,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6812,7 +6812,7 @@
      "percentage": null
     }
    },
-   "summary": "CommonSpirit Finance G-004 Billing and Collections Policy, effective July 1, 2026. It is a collections/ECA policy, not the FAP (which is G-003). It states no income thresholds or discounts. It does say financial assistance is offered to insured patients as allowed by their carrier contract, that presumptive eligibility exists, and that Medicaid non-covered services and days beyond length-of-stay limits are covered. Payment plans are required but carry no cap."
+   "summary": "CommonSpirit Billing and Collections Policy (Finance G-004), effective July 1, 2026; it governs collections and refers to FAP G-003 for eligibility, so typed Other. It states no FPG thresholds or discounts. Scored only what it states: financial assistance is offered to insured patients (to the extent allowed by the carrier contract, not treated as an opt-out), presumptive eligibility exists, non-covered care (days beyond a length-of-stay limit) and Medicaid non-covered services are covered, and employed physicians' EMCare is included. Payment plans mentioned without a cap."
   },
   {
    "docId": "p-ebf261b8c5cf6cc3",
@@ -6838,10 +6838,10 @@
     "cms-420101"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:37.473Z",
+   "reviewed_at": "2026-12-17T21:11:12.265Z",
    "file_name": "p-ebf261b8c5cf6cc3.md",
    "policy_type": "FAP",
-   "effective_or_approval_date": "January 2026",
+   "effective_or_approval_date": "2026-07-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -6849,7 +6849,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "No",
@@ -6857,7 +6857,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG (NC residents only)"
+     "percentage": "≤300% FPG: 100%–50% discount (NC residents)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -6884,7 +6884,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6897,10 +6897,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "5% of monthly household income, 36 months, no interest"
+     "percentage": "36 months, ≤5% of monthly household income"
     }
    },
-   "summary": "Novant Health NC hospitals FAP. Header says 'Effective Date: Jan26+' (read as January 2026); revision list also shows 07/01/2026 additions. Uninsured at or below 300% FPG get a 100% adjustment; NC-resident insured patients get 100% below 200%, 75% at 200-250%, 50% at 250-300% FPG, with a 36-month, 5%-of-income interest-free plan at 200-300%. Eligibility is limited to NC residents plus three SC counties (international not included). A separate Uninsured Discount policy exists but is not part of this document. Provider coverage rests on a provider list; non-employed physicians excluded."
+   "summary": "Novant Health NC hospitals FAP. Uninsured patients at or below 300% FPG get a 100% adjustment; there is no uninsured sliding scale. NC-resident insured patients get 100% below 200% FPL, 75% at 200-250%, 50% at 250-300% (after copays), with a 36-month, 5%-of-income payment plan. Presumptive eligibility via Medicaid/WIC/SNAP, homelessness and third-party data. Date taken as the latest revision entry (07/01/2026, which adds two facilities); header just says 'Jan26+'. Non-employed physicians excluded; 'Uninsured Discount' is a separate related policy. Residency limits (NC / three SC counties) are not an international rule."
   },
   {
    "docId": "p-ef4473c3b81977c9",
@@ -6919,7 +6919,7 @@
     "cms-241368"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:15.281Z",
+   "reviewed_at": "2026-12-17T21:12:00.345Z",
    "file_name": "p-ef4473c3b81977c9.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "06/2026",
@@ -6930,14 +6930,14 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "175% FPG (hospitals); 100% FPG (clinics)"
+     "percentage": "175% FPG (hospitals)"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "hospitals up to 250% FPG; clinics up to 200% FPG: discounted care (grid not in text)"
+     "percentage": "up to 250% FPG (hospitals): discounted"
     },
     "insured_charity_care": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
@@ -6965,7 +6965,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -6981,7 +6981,7 @@
      "percentage": null
     }
    },
-   "summary": "CentraCare Financial Assistance Policy, shown as effective 06/2026 (last revised 06/2025). Free care to 175% FPG at hospital entities (100% at clinics) and discounted care to 250% FPG (200% at clinics); the grid with percentages is not in the text. An additional discount (no percentage stated) applies to uninsured or non-covered hospital services for households under $125,000 but above FA limits, so Combined is a borderline call. Presumptive via program eligibility. Assets over $500,000 disqualify. Insured access is only implied (insurance rules, non-covered services)."
+   "summary": "CentraCare Financial Assistance Policy (PolicyStat), effective 06/2026. Free care up to 175% FPG at hospitals (100% at clinics) and discounted care up to 250% FPG (200% clinics); discount percentages are in an external grid. An 'Additional Discount' for uninsured/non-covered patients with income under $125,000 who are above FAP limits makes it Combined; its amount is not stated. Insured access not explicit. Liquid assets over $500,000 disqualify (generic). Presumptive eligibility via program enrollment. Cash-pay services are excluded from additional discounting."
   },
   {
    "docId": "p-f05572dcb42f3bf9",
@@ -7000,7 +7000,7 @@
     "cms-251331"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:30.138Z",
+   "reviewed_at": "2026-12-17T21:10:47.533Z",
    "file_name": "p-f05572dcb42f3bf9.md",
    "policy_type": "Uninsured Discount",
    "effective_or_approval_date": "2024-10-01",
@@ -7050,8 +7050,8 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "Yes",
-     "percentage": "57%; 20% prompt pay"
+     "yes_no": "No",
+     "percentage": null
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -7062,7 +7062,7 @@
      "percentage": null
     }
    },
-   "summary": "North Mississippi Health Services Uninsured/Self Pay Policy & Procedure: a standalone policy giving uninsured and self-pay patients (incl. non-covered services for insured patients) a 57% discount off total charges, plus a 20% prompt-pay discount at point of service. It applies only to patients who do not qualify under the separate Charity Care Financial Assistance Policy, so uninsured_discount_in_fap is No. Underinsured patients may apply for financial assistance on balances after insurance. Professional fees excluded. Date used is the latest revision (origination 6/1/2018; reviewed 8/1/2025); no effective date is stated."
+   "summary": "North Mississippi Health Services standalone Uninsured/Self-Pay Discount procedure: flat 57% discount off total charges for uninsured/self-pay patients who do not qualify under the separate Charity Care FAP. Not stated to be part of the FAP, so scored No for uninsured_discount_in_fap (ambiguous). Underinsured patients may apply for financial assistance for balances after insurance pays. Revised 4/15/2022 and 10/01/2024 (reviewed 08/01/2025). Professional services excluded."
   },
   {
    "docId": "p-f129e667ba3aed65",
@@ -7090,7 +7090,7 @@
     "cms-670098"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:00.206Z",
+   "reviewed_at": "2026-12-18T02:04:07.242Z",
    "file_name": "p-f129e667ba3aed65.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2022-06-17",
@@ -7101,19 +7101,19 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "<200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "≤400% FPG (CA): billed no more than Medicare expected payment"
+     "percentage": "≤400% FPG (CA): billed no more than expected Medicare payment"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG (CA addendum)"
+     "percentage": "400% FPG (CA high medical costs)"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "Yes",
-     "percentage": "10% of family income (CA)"
+     "percentage": "out-of-pocket > 10% of family income (CA)"
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "No",
@@ -7129,7 +7129,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -7152,7 +7152,7 @@
      "percentage": "≤10% of monthly household income (CA)"
     }
    },
-   "summary": "Tenet corporate policy COMP-RCC 4.53 'Financial Assistance for Uninsured Patients', effective 6/17/22. Charity care gives 100% discount below 200% FPL for uninsured patients; those who do not qualify are considered for partial discounts under the Compact or Cash Pay Rates (rates not stated here), which the policy counts as Financial Assistance. The base policy is uninsured-only (insured red flag); the California addendum extends to insured patients with high medical costs (>10% of income, up to 400% FPL) and caps billing at Medicare expected payment. Presumptive charity includes exhausted Medicaid days/benefits. Asset language is generic. Combined vs FAP is a judgement call."
+   "summary": "Tenet 'Financial Assistance for Uninsured Patients' (COMP-RCC 4.53), effective 6/17/22. 100% charity for uninsured below 200% FPL; patients not qualifying get partial discounts under the Compact or Cash Pay Rates, which the policy counts as Financial Assistance (so Combined). The California addendum adds patients at or below 400% FPL billed no more than Medicare-level payment, and High Medical Costs patients (insured or not) with out-of-pocket over 10% of income. Outside California only uninsured patients qualify, scored as an insured exclusion (ambiguous for an uninsured-focused policy). Presumptive charity includes Medicaid exhausted days."
   },
   {
    "docId": "p-f373fe0b09e04a52",
@@ -7193,7 +7193,7 @@
     "cms-670347"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:43.806Z",
+   "reviewed_at": "2026-12-17T21:11:42.628Z",
    "file_name": "p-f373fe0b09e04a52.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2025-01-01",
@@ -7207,20 +7207,20 @@
      "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "Yes",
-     "percentage": "200–500% FPG: lesser of balance or 10% of gross charges"
+     "yes_no": "No",
+     "percentage": null
     },
     "insured_charity_care": {
      "yes_no": "Yes",
      "percentage": "500% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-     "yes_no": "Yes",
-     "percentage": "bills ≥5% of yearly household income"
+     "yes_no": "No",
+     "percentage": null
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "200–500% FPG, bills ≥5% of income"
+     "percentage": "200–500% FPG, bills ≥5% of income: lesser of balance or 10% of gross charges"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -7255,7 +7255,7 @@
      "percentage": null
     }
    },
-   "summary": "Baylor Scott & White Health Financial Assistance Policy for non-hospital facilities (BSWH.FIN.RC.BA.73.P), effective 01/01/2025. Free care at or at/below 200% FPG; 'Medically Indigent' patients at 200–500% FPG whose bills after third-party payment are at least 5% of income owe the lesser of the balance or 10% of gross charges. Balances after insurance are covered; means-tested program participation counts as indigent and credit-report screening is allowed. Non-emergency care is limited to a service area; non-U.S. residency is not addressed (treated as No). Physician coverage is inferred from the physician groups in Attachment A (a judgement call)."
+   "summary": "BSWH Financial Assistance policy for non-hospital facilities (ASCs, clinics, physician groups), effective 01/01/2025 (Attachment B updated 02/01/2026; used the policy's own date). Free care at or below 200% FPG ('Financially Indigent'); 'Medically Indigent' at 200–500% FPG pay the lesser of balance or 10% of gross charges, only if bills are at least 5% of income. Applies after third-party payments. Typed catastrophic rather than sliding scale because every tier above 200% is gated by the bill-to-income trigger. Physician coverage inferred from Attachment A physician groups."
   },
   {
    "docId": "p-f6a29f19e0315452",
@@ -7274,7 +7274,7 @@
     "cms-251331"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:06:43.733Z",
+   "reviewed_at": "2026-12-18T02:02:02.836Z",
    "file_name": "p-f6a29f19e0315452.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-05-01",
@@ -7289,7 +7289,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": ">200% FPG: discounted, up to AGB (discretionary)"
+     "percentage": ">200% FPG: discounted, capped at AGB (matrix not printed)"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -7300,8 +7300,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": ">200% FPG: case-by-case (catastrophic illness or medical indigence)"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -7313,7 +7313,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -7336,7 +7336,7 @@
      "percentage": null
     }
    },
-   "summary": "North Mississippi Health Services Charity Care Financial Assistance Policy and Application Guidelines; most recent revision 5/1/2026 (no separate effective date). Free care at or below 200% FPG; above 200% FPG discounts to no more than AGB on a case-by-case basis (catastrophic illness, medical indigence, high deductibles), which is a weak sliding scale. Red flag: the FAP does not cover patients with any third-party insurance, with a discretionary exception for the medically under-insured and a later section letting insured patients apply. Presumptive via scoring and programs. Service area residents only. Professional fees not covered."
+   "summary": "North Mississippi Health Services charity care FAP, last revised 05/01/2026. Free care at or below 200% FPG; above that, discounts are case-by-case (catastrophic illness, medical indigence) capped at AGB, with a 'sliding fee scale' referenced to an unprinted matrix. Ambiguous on insured access: excludes patients with any third-party coverage (discretionary exception for the medically under-insured) yet says insured patients may apply when the balance is unaffordable; both flagged Yes. Presumptive and score-based eligibility. Non-participating physicians excluded."
   },
   {
    "docId": "p-f809351fcda1c9bc",
@@ -7361,14 +7361,14 @@
     "cms-670098"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:03.915Z",
+   "reviewed_at": "2026-12-17T21:11:39.544Z",
    "file_name": "p-f809351fcda1c9bc.md",
    "policy_type": "Uninsured Discount",
    "effective_or_approval_date": "2016-10-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "Yes",
-     "percentage": "rate no higher than Managed Care Rate"
+     "percentage": "Managed Care Rate (emergent services only)"
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "No",
@@ -7399,7 +7399,7 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
@@ -7423,7 +7423,7 @@
      "percentage": "interest-free if agreed within 120 days; max 10%/yr after"
     }
    },
-   "summary": "Tenet COMP-RCC 4.56, standalone Compact with Uninsured Patients (effective 10-01-16). Uninsured patients, regardless of income, get a Compact Rate no higher than managed care rates, but only for emergent services; says it is part of policy 4.53 Financial Assistance for Uninsured Patients (counted as part of the FAP, borderline). Federal program beneficiaries are excluded and the rate cannot be combined with other policies. Professional fees not included. Interest-free payment plan if agreed within 120 days, else max 10% interest (counted as a plan cap)."
+   "summary": "Tenet policy COMP-RCC 4.56 implementing its Compact with Uninsured Patients, effective 10-01-16. Uninsured patients, regardless of income, get Compact Rates (no higher than the managed-care rate) but only for emergent services; Federal health care program beneficiaries are excluded. States it is part of policy 4.53 Financial Assistance for Uninsured Patients (scored Yes for in-FAP, somewhat ambiguous) yet also says it is not to be used with other policies. Professional fees are not included. No income tiers, charity care, or presumptive eligibility."
   },
   {
    "docId": "p-f9eb5e57891cf4c0",
@@ -7449,9 +7449,9 @@
     "cms-161378"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:02:48.908Z",
+   "reviewed_at": "2026-12-17T21:11:24.186Z",
    "file_name": "p-f9eb5e57891cf4c0.md",
-   "policy_type": "FAP",
+   "policy_type": "Combined",
    "effective_or_approval_date": "2024-04-24",
    "criteria": {
     "uninsured_discount_in_fap": {
@@ -7460,15 +7460,15 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "200% FPG"
+     "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: discount, not more than AGB"
+     "percentage": "201–400% FPG: reduced to AGB"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "400% FPG"
+     "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -7476,7 +7476,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": "insured bills >20% of Family Income"
+     "percentage": "any income, insured expenses >20% of Family Income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -7495,7 +7495,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -7511,7 +7511,7 @@
      "percentage": null
     }
    },
-   "summary": "MercyOne (Trinity Health mirror policy) FAP, effective April 24, 2024. Uninsured: 100% discount at or below 200% FPG, a discount capped at AGB for 201-400% FPG (no percentage given). Insured at or below 400% FPG get help with copays, deductibles and coinsurance; medically indigent insured patients qualify when episode expenses exceed 20% of family income. Presumptive eligibility by predictive model. 'Other Discounts' are stated to be outside the FAP (borderline Yes for the cash-pay criterion). Provider list says which providers are covered (borderline Yes)."
+   "summary": "MercyOne (Trinity Health mirror) FAP effective April 24, 2024. Uninsured: 100% at or below 200% FPL; above 200% up to 400% a discount limited to AGB. Insured: co-pay/deductible/coinsurance assistance at or below 400% FPL, plus medically-indigent insured patients whose episode expenses exceed 20% of family income. Presumptive via predictive model. Typed Combined only because Section VIII describes discretionary 'other discounts' that are 'not need-based' and 'not part of the FAP' (so uninsured_discount_in_fap = No); borderline. Independent physician services excluded; service-area residency only."
   },
   {
    "docId": "p-fd14684cc692480a",
@@ -7529,14 +7529,14 @@
     "cms-441303"
    ],
    "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:03:12.198Z",
+   "reviewed_at": "2026-12-17T21:11:03.629Z",
    "file_name": "p-fd14684cc692480a.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2025-07-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "discount of highest-paying payor"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -7544,7 +7544,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "251–400% FPG: 86%–79% assistance"
+     "percentage": "251–400% FPG: 86%–79%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -7556,7 +7556,7 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">400% FPG, medical debt >= household gross income"
+     "percentage": ">400% FPG, medical debt ≥ household gross income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -7568,7 +7568,7 @@
     },
     "insured_opt_out_red_flag": {
      "yes_no": "Yes",
-     "percentage": null
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -7591,7 +7591,7 @@
      "percentage": null
     }
    },
-   "summary": "Ascension Saint Thomas (Tennessee) Financial Assistance Policy dated July 1, 2025, limited to residents of 13 Middle Tennessee counties. Free care at or below 250% FPL; sliding scale 251–400% FPL (86%/81%/79% assistance); means test above 400% when total medical debt is at least household income. Applies after insurer payment, with an asset test. Uninsured patients not eligible for FA get a payor-based discount, listed as 'other assistance' not subject to 501(r); counted as in-policy but borderline. Red flag Yes: assistance may be reduced or denied for out-of-network plans or refusal to assign insurance proceeds."
+   "summary": "Ascension Saint Thomas (TN) FAP effective July 1, 2025, limited to residents of 13 Middle Tennessee counties. Free care at or below 250% FPL; sliding scale 86%/81%/79% for 251–400% FPL, all capped at AGB; above 400% FPL a \"Means Test\" applies if total medical debt equals or exceeds household income. Applies after insurer payment. Uninsured discount and prompt-pay discount for non-FAP patients are \"not need-based\" and outside 501(r), so not scored as FAP (Combined). Red flag: aid may be reduced or denied for out-of-network plans. Generic asset test only."
   }
  ]
 }
