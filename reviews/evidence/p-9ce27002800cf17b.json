@@ -1,17 +1,24 @@
 {
   "docId": "p-9ce27002800cf17b",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:06:17.796Z",
+  "reviewed_at": "2026-12-18T02:03:45.936Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "This policy serves to establish and ensure a fair and consistent method for Uninsured and Under-insured Patients to apply and be considered for Financial Assistance."
+      "Self-pay Guarantors automatically receive a discount on total billed charges at time of billing."
     ]
   },
   "effective_or_approval_date": {
     "quotes": []
   },
   "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay Guarantors automatically receive a discount on total billed charges at time of billing."
+      ],
+      "page": 7
+    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "Patients approved for Financial Assistance with an annual Family Income of 250% of FPL guidelines or less will receive a 100% discount on gross charges for care covered by this policy."
@@ -26,14 +33,13 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "The Patient is Uninsured or Under-insured; and",
-        "Guarantor's annual Family Income (\"Family Income\") is not more than four hundred percent (400%) of the current federal poverty level (FPL) guidelines."
+        "The Patient is Uninsured or Under-insured; and"
       ],
       "page": 2
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "The Patient's outstanding single account balance due after all insurance or third-party payments and/or discounts (including the application of Financial Assistance based on family income alone) is greater than 50% of the Patient's total annual Family Income and Financial Resources combined."
+        "The Patient's outstanding single account balance due after all insurance or third-party payments and/or discounts"
       ],
       "page": 2
     },
@@ -55,19 +61,13 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "UCHealth maintains a document separate from the FAP that lists the physicians working at each facility who are and who are not covered by UCHealth's FAP."
+        "UCHealth has elected to discount professional services at the highest/best AGB-calculated discount"
       ],
-      "page": 2
+      "page": 10
     },
     "excludes_cash_pay_special_pricing": {
       "quotes": [
         "Health care services related to a transplant procedure, self-pay package, single case agreement, grants & research"
-      ],
-      "page": 2
-    },
-    "includes_international_patients": {
-      "quotes": [
-        "For unscheduled emergency services, UCHealth may, at its sole discretion, make an exception to the residency requirement."
       ],
       "page": 2
     }

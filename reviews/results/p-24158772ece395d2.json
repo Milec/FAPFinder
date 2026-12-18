@@ -5,19 +5,19 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "reduction to AGB"
+      "percentage": "AGB"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "No",
       "percentage": null
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "≤200–300% FPG (by household): reduced to AGB"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "75%–100% reduction for non-covered services; hardship cap 5% of income"
+      "percentage": "200–300% FPG (by household)"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "no income ceiling; balance >5% of income, reduced to 5%"
+      "percentage": "any income, balance >5% of household income reduced to 5%"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "IU Health FAP, effective 1/1/2026. All uninsured hospital patients get an automatic reduction to AGB regardless of income (Combined; the AGB-only rule makes this borderline). Financial-hardship eligibility uses FPL thresholds of 200%/250%/300% by household makeup but the policy never states the discount amount, so free-care and sliding criteria are No. Personal hardship caps balances at 5% of income for uninsured/underinsured (no income ceiling). Insured non-covered services get 75% or 100% reductions. Presumptive via Medicaid and scoring. Humanitarian international aid by committee."
+  "summary": "Indiana University Health FAP effective 01/01/2026. All uninsured hospital patients get an automatic AGB discount (Combined). Financial-hardship assistance for Indiana residents at 200/250/300% FPL (by household makeup) is limited to AGB; the amount of free care is never stated, so 100% charity = No (ambiguous). Personal hardship: uninsured/underinsured balances over 5% of income reduced to 5%, any income. Insured non-covered services get 75%/100% reduction. Presumptive via Medicaid and scoring. Only IUHMG-employed physicians covered. Discounts outside the policy are not Schedule H assistance."
 }

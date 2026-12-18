@@ -1,6 +1,6 @@
 {
   "file_name": "p-c6623441d6342973.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2025-01-27",
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -9,15 +9,15 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "301–400% FPG: 80%, not above AGB"
+      "percentage": "301–400% FPG: 80% discount, capped at AGB"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -29,7 +29,7 @@
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": "100%"
+      "percentage": "100% at ≤300% FPG"
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "Yes",
@@ -41,10 +41,10 @@
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
-      "percentage": "first $100,000 of assets disregarded, 50% above"
+      "percentage": "first $100,000 of assets disregarded"
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "10% of monthly income minus living costs, no interest"
+      "percentage": "≤10% of monthly income less living costs, no interest"
     }
   },
-  "summary": "Providence Washington FAP; implementation date 1/27/2025 used (a review date of 12/1/2025 also appears). 100% write-off at or below 300% FPL; 80% discount at 301-400% FPL, capped at AGB; open to uninsured and insured patients. One-time catastrophic write-off when expenses exceed 20% of income at up to 400% FPL (inside the 400% ceiling, so No). Medicaid denied days and non-covered services written off. Asset information collected for Medicare patients without Medicaid per CMS (counted as Medicare asset path). Payment plan capped at 10% of income. Same structure as the Providence California policy."
+  "summary": "Providence Washington FAP (Charity Care), implementation date 1/27/2025 (header also shows a 12/1/2025 review/revision date, text garbled; implementation date used, ambiguous). Free care at or below 300% FPL; 301-400% FPL an 80% discount capped at AGB; same for all three WA regions. Uninsured and insured cost-sharing eligible; 'Patients without insurance will receive a discount' typed Combined (borderline). Medicaid non-reimbursable/denied days are charity; presumptive tool at 300% FPL; asset info collected for Medicare patients per CMS. Catastrophic path limited to 400% FPL so No."
 }

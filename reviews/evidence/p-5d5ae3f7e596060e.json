@@ -1,11 +1,12 @@
 {
   "docId": "p-5d5ae3f7e596060e",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:58.485Z",
+  "reviewed_at": "2026-12-18T02:02:28.480Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance Policy, GOV-2"
+      "UH provides charity care, referred to in this Policy as, financial assistance"
     ]
   },
   "effective_or_approval_date": {
@@ -16,26 +17,25 @@
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "100% Discounted Care to uninsured, underinsured, or insured individuals whose household income is less than or equal to 250% of the current Federal Poverty Guidelines;"
+        "100% Discounted Care to uninsured, underinsured, or insured individuals whose household income is less than or equal to 250% of the current Federal Poverty Guidelines"
       ],
       "page": 3
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Discounted Care to uninsured, underinsured, or insured individuals with a household income between 251% and 400% of the current Federal Poverty Guidelines. UH will not charge any FAP-eligible individual more than the Amounts Generally Billed (AGB)"
+        "Discounted Care to uninsured, underinsured, or insured individuals with a household income between 251% and 400% of the current Federal Poverty Guidelines."
       ],
       "page": 3
     },
     "insured_charity_care": {
       "quotes": [
-        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines as described in Addendum 1, Exhibit A"
+        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines"
       ],
       "page": 1
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Patients who do not qualify under Exhibit A above may still qualify for financial assistance if they can demonstrate that their medical expenses exceed an established percentage of their family income outlined below.",
-        "Max Liability as a % Household Income 10% 15%"
+        "Patients who do not qualify under Exhibit A above may still qualify for financial assistance if they can demonstrate that their medical expenses exceed an established percentage of their family income outlined below."
       ],
       "page": 7
     },
@@ -47,7 +47,7 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines as described in Addendum 1, Exhibit A"
+        "Insured or uninsured with a household income of 0%-400% of the Federal Poverty Guidelines"
       ],
       "page": 1
     },
@@ -57,9 +57,9 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "A list of providers at the UH Facilities who offer financial assistance under this Policy are listed in Addendum"
+        "University Hospitals Medical Group, Inc."
       ],
-      "page": 4
+      "page": 11
     }
   }
 }

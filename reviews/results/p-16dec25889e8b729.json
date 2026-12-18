@@ -1,7 +1,7 @@
 {
   "file_name": "p-16dec25889e8b729.md",
   "policy_type": "Combined",
-  "effective_or_approval_date": "November 2026",
+  "effective_or_approval_date": "11-26",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "275% FPG"
+      "percentage": "≤275% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "No",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "275% FPG"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">275% FPG, balance >25% of household income: 100%"
+      "percentage": ">275% FPG, balance >25% of annual household income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Parkview Health FAP (Indiana/Ohio). Free care at or below 275% FPG; catastrophic 100% write-off above 275% FPG when balance exceeds 25% of income; a 50% Medically Uninsured Discount for all uninsured patients inside the same policy (Combined). The document has no explicit date; the form stamp '(11-26)' is read as November 2026 (uncertain). Only the patient portion after insurance is eligible and denials from out-of-network use are excluded (red flag). Visitors from other states or countries are not eligible. Ohio HCAP program included."
+  "summary": "Parkview Health FAP, dated only by form code (11-26). Free care at or below 275% FPG; no partial income tier. A 50% Medically Uninsured Discount applies to all uninsured/self-pay patients (Combined). Catastrophic: income above 275% FPG with balance over 25% of income gets 100% write-off. Insured patients are eligible only for their patient portion, and denials for out-of-network use are ineligible. Presumptive paths (Medicaid, homeless, deceased, income 165%). Visitors from outside the service area/country excluded; Parkview Physicians Group covered."
 }

@@ -1,7 +1,7 @@
 {
   "file_name": "p-5d5ae3f7e596060e.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "January 2025",
+  "effective_or_approval_date": "01/2025",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "250% FPG"
+      "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">400% FPG: max liability 10% (401–600%), 15% (601%+) of household income"
+      "percentage": ">400% FPG: liability capped at 10% (401–600%) / 15% (≥601%) of income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "University Hospitals (Ohio) FAP GOV-2, effective 01/2025 (addenda labelled Q3 2026). 100% discount at or below 250% FPG and reduction to AGB at 251-400% FPG, for uninsured, underinsured and insured alike. Medical indigence caps liability at 10% of household income (401-600% FPL) or 15% (601%+), never above AGB. Presumptive 100% for homeless/deceased and credit-data screening. Ohio residents only. Pages 12-35 are lists of providers not covered. Interest-free plans are mentioned but without a cap (No)."
+  "summary": "University Hospitals (Ohio) FAP GOV-2, effective 01/2025 (addenda are marked Q3 2026; date kept as written). 100% discount at or below 250% FPG and AGB-limited discount at 251-400% FPG for insured, underinsured and uninsured Ohio residents. Medical indigence: above 400% FPG, liability capped at 10% (401-600%) or 15% (601%+) of income. Presumptive via homelessness, deceased, credit data. Providers in Addendum 4 (e.g. UH Medical Group) are covered; Addendum 5 lists non-covered providers. Interest-free plans mentioned without a cap."
 }

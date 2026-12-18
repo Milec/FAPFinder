@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": "≤400% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "No",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "balance >30% of annual Household Income, reduced to 30%"
+      "percentage": "any income, balance >30% of household income (appeal)"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "McLaren Health Care FAP, effective 3/16/2026. 100% discount up to 400% FPG (family size table), for uninsured and insured patients, subject to a $100,000 non-excluded asset limit (generic, not Medicare). Denied applicants with balances over 30% of income can appeal to have the balance reduced to 30% of income (counted as catastrophic). Red flag (borderline): non-emergency care must be sought within insurance networks. Presumptive eligibility via third-party data/Medicaid programs. Residency in the U.S. required (international No). NHSC clinic sliding scale gives free care at 250% FPG."
+  "summary": "McLaren Health Care FAP effective 3/16/2026. 100% discount for family income up to 400% FPG (with a $100,000 non-excluded asset ceiling), no partial tier; separate NHSC clinic sliding-fee program is also 100% at or below 250% FPG. Open to insured and uninsured but non-emergency care must be in-network. Denied patients with balances over 30% of household income may appeal to reduce to 30% (scored as catastrophic). Presumptive via third-party data/Medicaid. Permanent U.S. residence required; owned professional entities covered, independent providers not."
 }

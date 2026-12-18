@@ -1,11 +1,12 @@
 {
   "docId": "p-16dec25889e8b729",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:35.689Z",
+  "reviewed_at": "2026-12-18T02:03:03.625Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance Policy",
+      "Financial Assistance Policy Policy Statement",
       "A Medically Uninsured Discount (MUD) of 50% of charges is applied to all eligible services for Uninsured (self-pay) patients."
     ]
   },
@@ -23,7 +24,7 @@
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "Patients whose Gross Family Income does not exceed 275% of the Federal Poverty Guidelines (see \"References\" section) are eligible for free care (100 %) write-off of account balances"
+        "Patients whose Gross Family Income does not exceed 275% of the Federal Poverty Guidelines"
       ],
       "page": 2
     },
@@ -41,7 +42,7 @@
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Presumptive Charity: Parkview Health may approve financial assistance and provide free care (100%) with less than a fully completed Financial Assistance Application if:"
+        "Parkview Health may approve financial assistance and provide free care (100%) with less than a fully completed Financial Assistance Application"
       ],
       "page": 2
     },
