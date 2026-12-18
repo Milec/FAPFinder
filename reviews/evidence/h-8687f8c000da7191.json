@@ -1,0 +1,34 @@
+{
+  "docId": "h-8687f8c000da7191",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose income does not exceed 200% of FPG are eligible for 100% financial assistance coverage."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to patients who are uninsured, underinsured, ineligible for government assistance or are otherwise unable to pay for services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to patients who are uninsured, underinsured, ineligible for government assistance or are otherwise unable to pay for services"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

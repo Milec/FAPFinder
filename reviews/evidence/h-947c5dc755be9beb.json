@@ -1,0 +1,40 @@
+{
+  "docId": "h-947c5dc755be9beb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-100% HHS PIG Base = 100% write off"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101-115% HHS PIG Base = 75% write off",
+        "161-175% HHS PIG Base = 5% write off"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If applicable, the patient's insurance is filed and payment is received from the insurance company before determining any financial assistance adjustment."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If applicable, the patient's insurance is filed and payment is received from the insurance company before determining any financial assistance adjustment."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

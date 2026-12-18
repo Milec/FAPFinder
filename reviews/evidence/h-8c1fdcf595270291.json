@@ -1,0 +1,39 @@
+{
+  "docId": "h-8c1fdcf595270291",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "There is a discounted/sliding fee schedule based on family size and income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The CARES program is a sliding fee scale program allowing patients who are uninsured or underinsured to receive health care services at a reduced cost"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "at BCMH and the BCMH Physician Group Rural Health Clinic"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The CARES program is a sliding fee scale program allowing patients who are uninsured or underinsured to receive health care services at a reduced cost"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

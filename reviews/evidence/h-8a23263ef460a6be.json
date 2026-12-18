@@ -1,0 +1,54 @@
+{
+  "docId": "h-8a23263ef460a6be",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "We offer a discount for patients who do not have health insurance coverage."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "qualify for charity care for the full amount of hospital charges related to appropriate hospital-based medical services that are not covered by private or public third-party sponsorship"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "qualify for discounts from charges related to appropriate hospital-based medical services in accordance with the hospital's sliding fee schedule"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "those unable to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payer"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services covered under the Charity Care Program shall include only appropriate hospital-based or participating physician practice medical services."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Manageable monthly payments as low as $25 based on your balance"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "those unable to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payer"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

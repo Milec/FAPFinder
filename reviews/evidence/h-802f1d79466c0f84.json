@@ -1,0 +1,25 @@
+{
+  "docId": "h-802f1d79466c0f84",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.382Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Charity Care Program[BCI](https://www.connallymmc.org/author/bci/)2019-06-04T16:30:56-05:00"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
