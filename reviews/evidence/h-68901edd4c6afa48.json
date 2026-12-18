@@ -1,0 +1,52 @@
+{
+  "docId": "h-68901edd4c6afa48",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.195Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "LCHD No. 1 uses the “Amounts Generally Billed” (AGB) formula to determine the discount amounts that will be offered to uninsured patients, who otherwise do not qualify for financial assistance."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Our discounts range from 15% to 100%, based on the Federal Poverty Guidelines.",
+        "You may qualify for free care or reduced-price care based on your family size and income"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "We provide financial assistance to eligible patients on a sliding fee scale for medically necessary services."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You may qualify for free care or reduced-price care based on your family size and income, even if you have health insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Under 42 CFR Section 413.89, Medicare is to reimburse deductible and coinsurance amounts for Medicare beneficiaries that remain unpaid after the provider has made a reasonable effort to collect.",
+        "Debts are adjusted as Medicare bad debt and are not considered a contractual adjustment."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Arbor Health clinic providers (physicians, physician assistance, nurse practitioners and licensed clinical Social workers."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "even if you have health insurance"
+      ]
+    }
+  }
+}

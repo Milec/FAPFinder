@@ -1,0 +1,34 @@
+{
+  "docId": "h-55a5d3f28cbfe06f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with income of less than 300% of the federal poverty level may be eligible for charity care or financial assistance and may qualify for nominal payments or discounted rates, depending on family size and household income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured or underinsured patients should contact our financial assistance office."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured or underinsured patients should contact our financial assistance office."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
