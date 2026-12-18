@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "UCHealth self-pay price list for uninsured patients (CPT-level prices by hospital and service). It is a price list, not a policy, so type is Other. It says posted prices already reflect the hospital's uninsured discount and do not include additional financial assistance discounts, which it treats as separate (counted as separate cash-pay pricing). No FAP thresholds, dates, or eligibility terms are given. Physicians bill separately."
+  "summary": "NOT A POLICY: UCHealth self-pay price list web page (CPT-level prices by hospital for outpatient, emergency and inpatient services). It says posted prices already reflect the hospital's uninsured discount and do not reflect additional financial assistance discounts, so the discount is treated as separate from financial assistance. No eligibility thresholds, dates or FAP terms. Scored cash-pay separation Yes (borderline)."
 }

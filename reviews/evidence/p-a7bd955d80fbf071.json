@@ -1,7 +1,8 @@
 {
   "docId": "p-a7bd955d80fbf071",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:06.443Z",
+  "reviewed_at": "2026-12-17T21:11:50.720Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -10,7 +11,7 @@
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Origination 9/19/2011 Last Approved 2/12/2026 Effective 2/12/2026 Last Revised 2/12/2026"
+      "Last Approved 2/12/2026 Effective 2/12/2026 Last Revised 2/12/2026"
     ]
   },
   "criteria": {
@@ -22,19 +23,19 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Services eligible under this policy will be made available to the patient on a sliding fee scale, in accordance with need."
+        "250-400% FPL 75%"
       ],
       "page": 4
     },
     "insured_charity_care": {
       "quotes": [
-        "Eligible uninsured or underinsured patients may receive"
+        "Eligible uninsured or underinsured patients may receive:"
       ],
       "page": 4
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Patients experiencing catastrophic medical events may qualify for up to a 75% discount if"
+        "Patients experiencing catastrophic medical events may qualify for up to a 75% discount if: a. Medical expenses over the past 240 days plus anticipated 90-day expenses equal or greater than 30% of income"
       ],
       "page": 4
     },
@@ -43,12 +44,6 @@
         "MHC may grant financial assistance based on presumptive eligibility."
       ],
       "page": 4
-    },
-    "explicit_medicaid_noncovered_los": {
-      "quotes": [
-        "Medicaid or Medicaid HMO recipient who incur medically necessary, but non-payable charges"
-      ],
-      "page": 23
     },
     "insured_opt_out_red_flag": {
       "quotes": [

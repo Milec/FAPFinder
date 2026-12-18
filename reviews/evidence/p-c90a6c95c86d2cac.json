@@ -1,16 +1,17 @@
 {
   "docId": "p-c90a6c95c86d2cac",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:06.425Z",
+  "reviewed_at": "2026-12-17T21:12:00.838Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance is available for medically necessary hospital-based health care services"
+      "This policy and procedure applies to patients who qualify for Charity Care or Financial Assistance"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Origination 05/1997 Last Approved 05/2026 Effective 05/2026 Last Revised 05/2026"
+      "Last Approved 05/2026 Effective 05/2026 Last Revised 05/2026"
     ]
   },
   "criteria": {
@@ -22,31 +23,26 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Sliding Scale Financial Assistance - Income levels between 300.5% and 400% of the FPL."
+        "Sliding Scale Financial Assistance - Income levels between 300.5% and 400% of the FPL"
       ],
       "page": 3
     },
     "insured_charity_care": {
       "quotes": [
-        "to the extent that the persons are unable to pay for the care or to pay deductible or coinsurance amounts required by a third-party payer"
+        "to pay deductible or coinsurance amounts required by a third-party payer based on the criteria in this policy"
       ],
       "page": 2
     },
-    "catastrophic_tier_above_fpg": {
-      "quotes": [
-        "Catastrophic Determinations: Responsible Party may qualify for a Catastrophic Discount."
-      ],
-      "page": 7
-    },
     "presumptive_eligibility": {
       "quotes": [
-        "If these reviews determine the patient may be at 300% or below of the FPL, an adjustment will be taken automatically"
+        "MHS may utilize third party vendor software or software applications to determine an account's collectability.",
+        "an adjustment will be taken automatically assuming the account otherwise qualifies for Financial Assistance"
       ],
-      "page": 7
+      "page": 6
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "to pay deductible or coinsurance amounts required by a third-party payer"
+        "to pay deductible or coinsurance amounts required by a third-party payer based on the criteria in this policy"
       ],
       "page": 2
     },
@@ -56,7 +52,7 @@
     },
     "includes_international_patients": {
       "quotes": [
-        "Eligibility determinations for International Patients for non-medically necessary services will be considered on a case-by-case basis by a committee representing Physician Leadership, Revenue Cycle and Finance"
+        "Eligibility determinations for International Patients for non-medically necessary services will be considered on a case-by-case basis"
       ],
       "page": 4
     }

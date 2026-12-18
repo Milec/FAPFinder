@@ -1,6 +1,6 @@
 {
   "file_name": "h-fca86d52aa67cac4.md",
-  "policy_type": "FAP",
+  "policy_type": "Other",
   "effective_or_approval_date": null,
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -12,8 +12,8 @@
       "percentage": null
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG: reduced to AGB"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "St. Luke's web page summarizing its financial assistance program. Eligibility: family income at or below 400% FPL, resident of ID/OR/NV/UT/WA, application required. Eligible patients are charged no more than AGB (no uninsured discount as such). Open to uninsured and underinsured patients. Requires charges be billed to insurance when the patient has insurance; treated as a standard requirement, not an opt-out, but borderline. 'Catastrophic medical bills' is named but income is still capped at 400% FPL. No free-care tier stated."
+  "summary": "St. Luke's financial assistance web page (page text is truncated). Eligibility: resident of ID, OR, NV, UT or WA, family income at or below 400% FPG; eligible patients are charged no more than AGB. Open to low-income, uninsured or underinsured patients, with charges billed to insurance first. \"Catastrophic\" bills are mentioned but income must still be at or below 400% FPG, so no catastrophic tier. Scoring AGB-for-all-eligible as a single sliding tier is borderline. Judged Other (web page)."
 }

@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "rural clinics: income-based sliding scale"
+      "percentage": null
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Presbyterian Healthcare Services 'Covering Your Care & Financial Assistance' web page; it links to the FAP and application rather than stating the policy, so type is Other. It offers uninsured patients a 30% discount on all services, but does not say this is part of the FAP, so No. Financial assistance for uninsured/underinsured patients is FPG-based, with no thresholds given; some rural clinics use an income-based sliding fee scale. No date."
+  "summary": "Presbyterian Healthcare Services (NM) \"Covering Your Care & Financial Assistance\" web page, which links to the actual FAP, application and billing policies. States a 30% discount for uninsured patients on all services, but not as part of the FAP, so scored No. FAP uses FPG for \"free or reduced cost\" care with no thresholds given. Sliding scale exists in certain rural clinics (uninsured/underinsured, based on income and dependents). Indigent patients are not pursued for collections. Approval lasts to Dec 31 of the year."
 }

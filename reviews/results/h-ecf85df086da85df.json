@@ -1,6 +1,6 @@
 {
   "file_name": "h-ecf85df086da85df.md",
-  "policy_type": "Uninsured Discount",
+  "policy_type": "Other",
   "effective_or_approval_date": null,
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "M Health Fairview Out-of-Pocket/Self-Pay web page. It describes an uninsured discount for Minnesota and Wisconsin residents that is 'in addition to' the FAP, based on the Attorney General Collection Standards agreement, and 'not a charity care program'. No FAP thresholds, no discount percentage and no date appear. Treated as not part of the FAP and as separate from charity care. Residency limits to MN/WI, so international patients are No."
+  "summary": "M Health Fairview \"Out-of-Pocket / Self-Pay\" web page (bill payment info), not a policy. It says uninsured MN and WI residents get an uninsured discount based on the Attorney General Collection Standards agreement that \"is not a charity care program\", so not scored as part of the FAP; no percentages given. Self-pay is defined as uninsured or opting out of insurance, but no assistance is denied to such patients here. Judged Other; scored cash-pay separation Yes as the discount is expressly outside charity care (borderline)."
 }

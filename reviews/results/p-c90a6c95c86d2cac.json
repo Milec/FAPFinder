@@ -1,7 +1,7 @@
 {
   "file_name": "p-c90a6c95c86d2cac.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "May 2026",
+  "effective_or_approval_date": "05/2026",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "300.5–400% FPG: sliding scale"
+      "percentage": null
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": "case-by-case, no income ceiling stated"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "MultiCare Health System (Washington) Financial Assistance policy for hospital-based services, effective 05/2026. 100% assistance at or below 300% FPL, sliding scale from 300.5% to 400% FPL (rates in Appendix A, not in the text). Covers balances after third-party coverage, including deductibles and coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances apply. Hard calls: catastrophic discount has no stated income ceiling, so Yes; physician list names both accepting and non-accepting providers, so No; international patients only considered case by case for non-medically necessary care."
+  "summary": "MultiCare (WA) hospital-based Financial Assistance policy, effective 05/2026. 100% assistance at or below 300% FPL and a sliding scale at 300.5–400% FPL, after third-party sources are exhausted; the sliding-scale percentages sit in Appendix A, which is not in the extracted text (table not readable). Covers deductibles/coinsurance. Presumptive scoring, Medicaid-in-lieu and homeless/deceased circumstances. \"Catastrophic\" is case-by-case with no defined trigger. International patients are considered case-by-case, but the text limits this to non-medically-necessary services. Physician list is only referenced by website."
 }

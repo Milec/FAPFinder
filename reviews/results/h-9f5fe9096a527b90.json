@@ -1,6 +1,6 @@
 {
   "file_name": "h-9f5fe9096a527b90.md",
-  "policy_type": "Uninsured Discount",
+  "policy_type": "Other",
   "effective_or_approval_date": null,
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Essentia Health Uninsured Patient Discount web page. A discount is applied automatically to gross charges for uninsured patients regardless of state; rates 'vary by location' with no number. It is described as separate from the Financial Assistance Program, so not counted as in the FAP. Excludes insured patients who choose not to bill insurance (red flag). Minnesota sites may offer an additional discount up to $125,000 income. Intro mentions assistance for uninsured or underinsured patients with income and asset criteria."
+  "summary": "Essentia Health web page on its Uninsured Discount Program: automatic discount off gross charges for uninsured patients (rates \"vary by location\", none given), plus an extra discount for MN patients with income up to $125,000. It is described as \"in addition to\" the Financial Assistance Program, so not scored as part of the FAP. Opt-out red flag: does not apply to insured patients who choose not to bill their insurer. Intro mentions assistance for uninsured or underinsured patients. Judged Other (web page)."
 }
