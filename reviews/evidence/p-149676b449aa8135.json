@@ -1,0 +1,65 @@
+{
+  "docId": "p-149676b449aa8135",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:35.835Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SBAMH has established the SBAMH Financial Assistance Program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are determined to be financially indigent with a gross household income of 0%-200% of Federal Poverty Guidelines",
+        "may be eligible for a financial assistance of 100% of gross charges"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {},
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: SBAMH provides financial assistance for medically necessary and emergency care at no charge to patients who reside in our service area locations and who have insurance but are left with a private pay balance"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who are determined to be medically indigent with a gross hous ehold over 200% of Federal Poverty Guidelines may qualify if their medical bills exceed thirty percent (30%) of their family income or assets"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A presumptive eligibility determination in unusual or extenuating circumstances (such as homelessness) when a patient is unable to submit a complete application."
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "who have insurance but are left with a private pay balance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any assets that can be convertible to cash must be at or below $5,000 in order for the application to be approved."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy is applicable to medically necessary and emergency services provided by the Hospital, physician practices and/or any other practices or facilities owned by the Hospital."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

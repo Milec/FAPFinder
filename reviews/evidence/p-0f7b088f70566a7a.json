@@ -1,0 +1,49 @@
+{
+  "docId": "p-0f7b088f70566a7a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "will provide free or discounted care to uninsured patients who require emergency or other medically necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {},
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligibility for Financial Assistance, and the amount of Financial Assistance that will be provided, is generally determined by measuring the patient's gross family income against the Federal Poverty Guidelines"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {},
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {},
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "is committed to providing Financial Assistance for Covered Services to uninsured patients who are unable to pay"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Covered Provider - UP Health System Portage and Portage Physician Practices."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "docId": "p-10faa5b1461d0913",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.242Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not meet these income requirements will receive a discount of 10% on gross charges for medically necessary and emergency care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE ISSUED: 06/28/2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not meet these income requirements will receive a discount of 10% on gross charges for medically necessary and emergency care."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income at or below 150% of the Federal Poverty Guidelines (FPG) may receive Free Care (100% discount)."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals with annual household income of 200% of FPG will be eligible for a 50% discount off of gross charges."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income at or below 150% of the Federal Poverty Guidelines (FPG) may receive Free Care (100% discount)."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient is eligible for food stamps"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: Insured patients whose out-of-pocket medical costs far exceeds their ability to resolve their financial liability."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "services deemed necessary by MRH and its Provider-Based Physician Offices"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

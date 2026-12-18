@@ -1,0 +1,64 @@
+{
+  "file_name": "p-13c0ffea8e12971e.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "05/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "Level 2: 55% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, episode >$30,000"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Monadnock Community Hospital (NH) Financial Assistance policy, effective 05/2025. Gross household income <400% FPG qualifies for level 1 (100% discount) or level 2 (55% discount); band thresholds are in Appendix D, not in the text (table not readable). Applies to insured and uninsured; catastrophic relief when responsibility exceeds $30,000 per episode; presumptive 100% write-off. Requires enrollment in insurance contracted with MCH (out-of-network exclusion). A \"self-pay discount\" is mentioned but not defined. NH residency rule only."
+}
