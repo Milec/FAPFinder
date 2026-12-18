@@ -1,0 +1,39 @@
+{
+  "docId": "h-50f9e71d24d17063",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:04:54.141Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care is available for an uninsured patient whose family income is 200% or less of federal poverty guidelines."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial discounts are available for insured and uninsured patients between 201% and 400% of the federal poverty guidelines."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Partial discounts are available for insured and uninsured patients between 201% and 400% of the federal poverty guidelines."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Partial discounts are available for insured and uninsured patients between 201% and 400% of the federal poverty guidelines."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

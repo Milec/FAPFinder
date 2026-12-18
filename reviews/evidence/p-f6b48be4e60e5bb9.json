@@ -1,0 +1,69 @@
+{
+  "docId": "p-f6b48be4e60e5bb9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:35.968Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Rev. 1/1/26 Financial Assistance Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your annual family income is up to 250% of the FPG, you will receive free care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If your annual family income is between 251% and 400% of the FPG, you will receive care discounted from gross charges to the \"amount generall y billed\" to Insured Patients for such services."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "An Uninsured or Insured patient who does not otherwise qualify for financial assistance under this Policy but is unable to pay for the cost of Emergency Care or Medically Necessary Care may seek assistance in the following circumstances"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Patients who have excessive medical expenses that have resulted in a balance due to CC Florida on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who have excessive medical expenses that have resulted in a balance due to CC Florida on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured Patients that CC Florida determines through third party verification databases to have Annual Family Income at or under 400% of the FPG will be deemed eligible for financial assistance without further information or documentation."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients are not eligible for financial assistance if the applicable health insurance lists Cleveland Clinic as out-of-network or if the patient's health insurance covers services on a non -contracted basis"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Most services provided by CC employed physicians at CC Florida facilities in Indian River, Martin, and St. Lucie Counties working at each facility are covered by this FAP."
+      ],
+      "page": 7
+    }
+  }
+}

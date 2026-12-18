@@ -1,0 +1,65 @@
+{
+  "docId": "p-ed663760d7e72fe6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:25.537Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy shall automatically assume Medically Uninsured patients are eligible for self-pay discount and will have a financial assistance adjustment equal to a 35% discount generated at the time of bill."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Latest Revision Date: 01/17/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Financial Assistance Policy shall automatically assume Medically Uninsured patients are eligible for self-pay discount and will have a financial assistance adjustment equal to a 35% discount generated at the time of bill."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients approved for financial assistance with an income below 200% FPL, hospital shall collect 0% of gross charge rate."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients approved for financial assistance with an income 251% to 300% FPL , hospital shall collect no more than the amount generally billed which is 33% of gross charges (67% discount)."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The Financial Assistance Policy is applicable to individuals without health insurance, or patients whose health insurance leaves a balance for emergency or medically necessary services."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "UHS will use external sources or other program enrollment information to assist in a decision when the patient lacks documentation to support eligibility."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Financial Assistance Policy is applicable to individuals without health insurance, or patients whose health insurance leaves a balance for emergency or medically necessary services."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments will not exceed 10% of gross monthly income of the patient."
+      ],
+      "page": 7
+    }
+  }
+}

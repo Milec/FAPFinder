@@ -1,0 +1,57 @@
+{
+  "docId": "p-cea4b310034a90b7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:35.951Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "ORIGINAL EFFECTIVE DATE: 12/29/2015"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the patient is an Eligible Patient but is not eligible for free care, Aultman Health Foundation will provide the patient with a billing statement"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The amount of assistance provided is determined by applying a sliding scale percentage discount against the applicable Aultman's Gross Charges for the care received"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are insured and their gross family income is at or below 200% of the Federal Poverty Income guidelines may be eligible to receive financial assistance."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Aultman Health Foundation may make a presumptive determination about the patient's eligibility for financial assistance for an Episode of Care."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that are insured and their gross family income is at or below 200% of the Federal Poverty Income guidelines may be eligible to receive financial assistance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Emergency Medicine Canton Aultman Emergency Physicians, Inc. Yes"
+      ],
+      "page": 12
+    }
+  }
+}
