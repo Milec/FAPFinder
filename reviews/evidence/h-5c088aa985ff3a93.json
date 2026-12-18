@@ -1,0 +1,44 @@
+{
+  "docId": "h-5c088aa985ff3a93",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "York Hospital provides a 40% discount for all eligible, uninsured self-pay balances."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "York Hospital provides free care at 200% or below the federal poverty guidelines as outlined below."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may include unpaid co-insurance and deductibles if the patient meets the financial assistance eligibility requirements."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Only York Hospital-owned Physician Practices and York Hospital Facilities are covered through the Financial Assistance Program."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may include unpaid co-insurance and deductibles if the patient meets the financial assistance eligibility requirements."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

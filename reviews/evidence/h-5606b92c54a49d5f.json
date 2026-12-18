@@ -1,0 +1,35 @@
+{
+  "docId": "h-5606b92c54a49d5f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "If you are uninsured, underinsured, or facing financial hardship, we encourage you to explore the support available through this program."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "While most providers operating within Kittson Healthcare are included under the Community Care Policy",
+        "Any provider not listed above is eligible for financial assistance under the Community Care Policy."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If you are uninsured, underinsured, or facing financial hardship, we encourage you to explore the support available through this program."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

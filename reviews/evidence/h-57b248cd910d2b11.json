@@ -1,0 +1,29 @@
+{
+  "docId": "h-57b248cd910d2b11",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "are uninsured, underinsured, or are not eligible for a government or any other insurance programs"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "are uninsured, underinsured, or are not eligible for a government or any other insurance programs"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "docId": "h-684405e5191acb3f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.195Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If you don't qualify for financial assistance, you may be extended a self-pay discount of up to 25% of the total account balance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
