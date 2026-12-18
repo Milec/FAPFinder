@@ -1,0 +1,59 @@
+{
+  "docId": "p-cc0b66e921f55591",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:46.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will receive a discount off gross charges on all medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 09/03/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will receive a discount off gross charges on all medically necessary services. This is applied automatically"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full charity care shall be provided to uninsured patients earning 200 percent or less of the federal poverty guideline (FPG)."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% Family income is 201% to 300% of FPG 50% Family income is 301% to 400% of FPG"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who qualify and are receiving benefits from the following programs may be presumed eligible for 100 percent financial assistance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy is applicable to uninsured patients who:"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A listing of clinicians who are included in this Financial Assistance Policy will be updated biannually"
+      ],
+      "page": 5
+    }
+  }
+}

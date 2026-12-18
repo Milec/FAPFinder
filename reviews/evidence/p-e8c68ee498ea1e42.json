@@ -1,0 +1,51 @@
+{
+  "docId": "p-e8c68ee498ea1e42",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:36.208Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "In addition, other discounts may be available to uninsured patients. A 60% discount for self-pay is applied at time of service."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: 10.27.2014, 10.21.2015, 4-21-16, 5.23.2016, 4.03.2017, 2.28.2018; 12.20.2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "In addition, other discounts may be available to uninsured patients. A 60% discount for self-pay is applied at time of service."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "DMH provides financial assistance for emergency and other medically necessary services to patients whose family income does not exceed 200% of the Federal Poverty Guidelines."
+      ],
+      "page": 1
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If the patient is eligible for Medicaid and his/her benefits have been exhausted, share of cost not met, or the services provided are not a covered benefit under the patients assigned Medicaid program, documentation of the account shall be accepted as approved."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The services of Doctors Memorial Hospital employed physicians and mid-level providers for emergency or medically necessary care are covered by the DMH financial assistance policy."
+      ],
+      "page": 6
+    }
+  }
+}

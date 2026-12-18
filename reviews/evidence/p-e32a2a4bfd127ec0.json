@@ -1,0 +1,55 @@
+{
+  "docId": "p-e32a2a4bfd127ec0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:55.856Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The AnMed Coverage Assistance And Financial Assistance Program (CAFA) policy supports AnMed's goal of providing appropriate levels of charity care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 4/1/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who can demonstrate that their total Household Financial Income is at or below 200% of FPL is eligible for a 100% discount for a period of 360 days (180 retro, 180 forward)."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who can demonstrate that their total Household Financial Income is between 201%-300% FPL is eligible for a 85% discount",
+        "Patients who can demonstrate that their total Household Financial Income is at or below 301%-400% of FPL is eligible for a 75% discount"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "AnMed will use a presumptive process to determine financial assistance eligibility for Category II services."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have current insurance coverage",
+        "Do not have current health insurance coverage"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to hospital services received at the following AnMed facilities"
+      ],
+      "page": 1
+    }
+  }
+}

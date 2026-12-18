@@ -1,0 +1,59 @@
+{
+  "docId": "p-e891598049ef39b7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:36.184Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Policy is to describe financial assistance programs provided by Southwell Facilities."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: September 26, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive free care (discount of 100% of patient liability);"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is between 201%-400%of the FPL are eligible to receive discounted rates; however, the discounted rates shall not be greater than the amounts generally billed to (received by the hospital for) Medicare patients"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured (Balance After Insurance) Financial Discount Percentage"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for Indigent Care or Charity Care is considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "hospital-based physician services to include Anesthesiologists, Cardiovascular Surgery Critical Care Physicians, , Hospitalists and Oncology and other physician clinics that fall under the scope of this policy"
+      ],
+      "page": 2
+    }
+  }
+}

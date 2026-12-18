@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ca6371f83b89deb0.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2018-07-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 37%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–300% FPG: partial free care / AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG (full); 300% FPG (partial)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 12 months"
+    }
+  },
+  "summary": "Heywood Hospital FAP (FIN001A-2), revised 07/18/2018. Eligibility follows MassHealth/Health Safety Net rules: full free care at or below Column I (about 150% FPG), partial free care up to Column II, and the PLS says a sliding scale to 300% FPG. Uninsured patients not eligible for MassHealth are billed at the AGB rate automatically (Combined). Covers uninsured and partly insured patients. Employed physicians are covered in the body, but the PLS says physicians billing separately are not. Massachusetts residency required; international patients not mentioned."
+}

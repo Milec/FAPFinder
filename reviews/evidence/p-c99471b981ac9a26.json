@@ -1,0 +1,54 @@
+{
+  "docId": "p-c99471b981ac9a26",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:19.918Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "50% AGB discount will be applied to all uninsured patient accounts"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "10/23 , 1/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "50% AGB discount will be applied to all uninsured patient accounts"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% discount for those bet ween 0-150% of the poverty guidelines"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% discount for those betwe en 151-200% of the poverty guidelines",
+        "25% discount for those between 226 -250% of the poverty guidelines"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive assistance will be provided to those uninsured patients who are not able to provide complete financial information."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The BVRHC financial assistance program is designed to address needs for financial assistance to uninsured patients for all eligible services"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
