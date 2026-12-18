@@ -1,0 +1,78 @@
+{
+  "docId": "p-a5e00ccf784f0b82",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:32.845Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not qualify for Financial Assistance would be eligible for a 50% discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "MWHC Board of Trustees: 04/21/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not qualify for Financial Assistance would be eligible for a 50% discount."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients are presumed to be eligible with Annual Household Income at or",
+        "below 200% of the Federal Poverty Level; such uninsured patients will be eligible for 100% Financial Assistance;"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients with Annual Household Income of 201% through 500% of the Federal Poverty Level on any remaining balance may be eligible for 70% Financial Assistance."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with health insurance may be eligible for financial assistance based on their need for Emergency Care and Medically Necessary Services at MWHC"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Both insured and uninsured patients with a self-pay balance for MWHC medical expenses that exceeds a threshold of twenty-five percent (25%) of their annual household income with no available assets"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MWHC will approve patients for 100% financial assistance when the patient meets one or more of the following categories"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Personal balances to be covered by health savings account, medical savings account, or flexible spending accounts are not eligible for discounts."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following Physician Groups and their Providers have agreed to provide the same level of Financial Assistance to patients when the patient meets the MWHC Financial Assistance criteria"
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients who qualify will have their accounts adjusted to twenty-five percent (25%) of their annual household income to be paid over three years."
+      ],
+      "page": 4
+    }
+  }
+}

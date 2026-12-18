@@ -1,0 +1,74 @@
+{
+  "docId": "p-a875598f493c0bb5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:29.816Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance discounts are available to uninsured patients and are applied to remaining gross charges after a self-pay discount.",
+      "If the patient is uninsured, the patient will receive a self-pay discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Effective: 3/22/02 Date Reviewed: 03/24/03"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If the patient is uninsured, the patient will receive a self-pay discount and the remaining balance will be billed directly to the patient or guarantor."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with gross family income at or below 200% of the federal poverty level and assets less three times the federal poverty level will quality for full free care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Financial Assistance Scale (Attachment A) will be used as a guide to identify the amount of financial assistance granted using the applicant's Personal Financial Statement"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance discounts are available to insured patients on remaining patient liability including coinsurance, deductible and copayments and after exhausting benefits."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Care: financial assistance provided to eligible patients with annual family income in excess of 400% of the federal poverty guidelines with financial obligations in excess of 25% of their annual family income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may qualify for assistance in the absence of completed forms based on presumptive eligibility criteria to include: Patient is homeless;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out of Network Payer Plans are ineligible for financial assistance discounts"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any deductible and coinsurance amount claimed as Medicare bad debt is to be excluded from reporting of charity care."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services provided by Nebraska Medicine employed physicians are covered under this policy."
+      ],
+      "page": 5
+    }
+  }
+}

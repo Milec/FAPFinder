@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a875598f493c0bb5.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-02-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, obligations >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Nebraska Medicine FAP (FN15), effective 3/22/02 with many reviews, latest 2/17/2025 (used as the current-version date). Free care at or below 200% FPG with an asset test; a sliding Attachment A scale is referenced but its table is not readable (percentage null). Catastrophic care covers income above 400% FPG with obligations over 25% of income. Uninsured patients receive a self-pay discount, so typed Combined. Out-of-network plans are ineligible (red flag). Medicare bad-debt deductibles and coinsurance are excluded from charity care. Undocumented patients are presumptively eligible, not scored as international."
+}

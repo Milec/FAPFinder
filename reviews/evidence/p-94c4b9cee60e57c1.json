@@ -1,0 +1,47 @@
+{
+  "docId": "p-94c4b9cee60e57c1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:29.659Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Amberwell Health provides care to patients in our service area without regard to their ability to pay for the services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Review: 07/2016, 8/2025 Revised: 12/2014, 12/2017, 05/2019, 06/2020, 11/2020, 06/2025, 9/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose income is up to 200% of the Federal Poverty Guidelines may be eligible for presumptive charity."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The discount applies to uninsured and insured patients."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who meet presumptive eligibility criteria may be granted financial assistance without completing the application."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The discount applies to uninsured and insured patients."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

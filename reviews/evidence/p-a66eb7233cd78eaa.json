@@ -1,0 +1,47 @@
+{
+  "docId": "p-a66eb7233cd78eaa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:46.107Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BILLING AND COLLECTIONS POLICY FOR PATIENT RESPONSIBILITY ACCOUNTS"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed 11/29/2023 Effective 12/31/2023"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Medically Underinsured: means any patient who has insurance and has a balance due greater than $5,000 for any singular medical encounter."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Medically Underinsured: means any patient who has insurance and has a balance due greater than $5,000 for any singular medical encounter."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Self-Pay Account: means a patient who elects to not file their insurance plan or elects to be self-pay/private pay for another reason. These patients will follow the process outlined in section U of this policy."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients will not receive additional discounts or financial assistance policy will not apply to these encounters."
+      ],
+      "page": 4
+    }
+  }
+}

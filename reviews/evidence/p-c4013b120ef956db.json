@@ -1,0 +1,65 @@
+{
+  "docId": "p-c4013b120ef956db",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:59.251Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy describes the financial assistance program (the \"Assistance Program\") available to individuals who demonstrate an inability to pay for the cost of the medically necessary services they receive."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: Reissue Date: Review Date: 06/2006 05/2026 05/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The Hospital provides 100% discounts for eligible patients up to 600% FPL and lower discounts for eligible patients up to 800% FPL."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Hospital provides 100% discounts for eligible patients up to 600% FPL and lower discounts for eligible patients up to 800% FPL."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "amounts for deductibles and coinsurance for eligible patients with insurance or other third-party payor coverage;"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital may utilize credit -scoring software for purposes of establishing income and financial assistance eligibility."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "elective procedures for patients enrolled in commercial insurance plans which do not contract with the Hospital and will not reimburse the Hospital for elective services or do not have out-of-network benefits"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "For patients who are not residents of New York State, the Assistance Program is available to patients who meet the criteria set forth in this Policy only with respect to emergency services"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the patient will not be charged interest and the monthly amount due will not exceed five percent (5%) of the patient's gross monthly income."
+      ],
+      "page": 5
+    }
+  }
+}

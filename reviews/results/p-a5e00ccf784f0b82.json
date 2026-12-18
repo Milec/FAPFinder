@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a5e00ccf784f0b82.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-04-21",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "50%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: 70%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, balance >25% of income, no available assets"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "25% of annual household income over 3 years"
+    }
+  },
+  "summary": "Mary Washington Healthcare Patient Financial Assistance Program (Mary Washington and Stafford Hospitals), approved by the Board 04/21/2026. Free care to 200% FPG and 70% assistance from 201-500% FPG for uninsured and underinsured alike, a 25%-of-income medical subsidy with no income ceiling, and a 50% discount for uninsured patients who do not qualify, so typed Combined. Balances payable from HSA/MSA/FSA accounts are excluded from discounts, scored as an insured cost-sharing exclusion (borderline). Medicaid clinical/technical denials are written off, but this is not explicit non-covered-services language, so No."
+}
