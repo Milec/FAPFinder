@@ -1,0 +1,39 @@
+{
+  "docId": "h-9a1c3977b5b392f9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:32.454Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CRHS Financial Assistance and Standard Charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will receive a 30% discount off gross charges on all medically necessary hospital services.",
+        "The uninsured discount is applied automatically, and no action is needed by the patient to receive this discount."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients will qualify for 100% assistance based on the following key criteria:",
+        "Income up to 200% of the federal poverty guidelines based on family size"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Columbus Regional Healthcare System offers charity care to our patients who are unable to pay due to financial hardships."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

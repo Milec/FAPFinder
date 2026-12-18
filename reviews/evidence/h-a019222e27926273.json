@@ -1,0 +1,58 @@
+{
+  "docId": "h-a019222e27926273",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:03.351Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy is intended to ensure that patients who are at or near the federal poverty level"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 6/30/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If gross family income is at or below 200% of the current federal poverty guidelines (consistent with WAC code 246-453-050, these patients shall receive a 100% adjustment on their patient balance."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding fee scale shall be used to determine the amount that shall be discounted for patients with incomes greater than 200% and less than or equal to 300% of the current federal poverty level."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to pay deductible or coinsurance amounts required by a third-party payer based on the criteria in this policy"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Such individuals are determined to have presumptive eligibility (e.g., have qualified under the state Medicaid or Apple Health program)."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to pay deductible or coinsurance amounts required by a third-party payer based on the criteria in this policy"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Those services are rendered at the clinic offices by LCH Members."
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Financial Assistance will not be denied based on resident or immigration status."
+      ]
+    }
+  }
+}

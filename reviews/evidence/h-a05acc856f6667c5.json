@@ -1,0 +1,42 @@
+{
+  "docId": "h-a05acc856f6667c5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:25.759Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The following is an overview of the financial assistance programs provided by our hospital."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patients are eligible for our Compact with Uninsured discounts."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You may qualify for hospital financial assistance if your household income is below 350% of the federal poverty limit or if your annual out of pocket medical costs exceeded 10% of your household income in the past twelve months."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if your annual out of pocket medical costs exceeded 10% of your household income in the past twelve months"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care is available to patients who do not have the means to pay for hospital expenses and do not qualify for any government programs."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

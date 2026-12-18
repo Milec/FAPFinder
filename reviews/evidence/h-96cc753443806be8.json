@@ -1,0 +1,50 @@
+{
+  "docId": "h-96cc753443806be8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:11.450Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care/Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective April 1st, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose income is not more than 300 percent of the federal poverty level, adjusted for family size, shall be deemed charity care patients for the full amount of the patient responsibility portion of their hospital charges"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "All patients and their guarantors whose income is between 301 and 350 percent of the federal poverty level, adjusted for family size, shall be entitled to a 80 percent discount",
+        "whose income is between 351 and 400 percent of the federal poverty level, adjusted for family size, shall be entitled to a 75 percent discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "or for balances after payments from other sources, patients shall be considered for Charity Care/Financial Assistance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "This same criteria holds true for deceased patients where OMC cannot identify a spouse,estate or other assets."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "or for balances after payments from other sources, patients shall be considered for Charity Care/Financial Assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Overlake will not use assets to determine eligibility for charity care assistance."
+      ]
+    }
+  }
+}
