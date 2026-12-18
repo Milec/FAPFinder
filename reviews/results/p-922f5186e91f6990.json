@@ -1,0 +1,64 @@
+{
+  "file_name": "p-922f5186e91f6990.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "10/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "resolved within 1 year"
+    }
+  },
+  "summary": "Queen's Health Systems (Hawaii) FAP SW-26-051, last revised 10/2026. Free care and discounts depend on FPG tiers in Attachment B, which is not in the text (table not readable), so tiers are Yes with no numbers. Uninsured allowance for all uninsured not qualifying (rate not stated). Insured balances after insurance are eligible. Medical indigence is case-by-case with no defined trigger (No). Covers employed-provider professional fees; excludes self-pay flat rate procedures; payment plans expected to resolve within one year."
+}

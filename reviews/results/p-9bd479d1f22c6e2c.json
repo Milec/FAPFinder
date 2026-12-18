@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9bd479d1f22c6e2c.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "80%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤300% FPG: 100%; ≤600% FPG: 80%; others 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, balance >20% of household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "up to 50% off non-covered services"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Rush (Illinois) FAP effective 07/01/2025. Presumptive Charity Care 100% for uninsured at 0–200% FPG; Charity Care 100% to 300% FPG for uninsured or insured (deductibles/coinsurance only, not copays); 80% uninsured discount to 600% FPG; 80% underinsured discount at 301–400% FPG; Catastrophic program caps at 20% of household income; 50% self-pay discount for other uninsured. Out-of-network insured excluded except emergencies. Illinois residency generally required. Excluded physician groups are listed."
+}

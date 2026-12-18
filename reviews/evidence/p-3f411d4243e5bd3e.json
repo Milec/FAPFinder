@@ -1,0 +1,59 @@
+{
+  "docId": "p-3f411d4243e5bd3e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:06.240Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy describes the Financial Assistance Program available to patients provided services at any of IHOs not-for-profit hospitals"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date October 1, 2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Generally, patients are eligible for OfullO Financial Assistance when their monthly Family Income is at or below 200% of FPG."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Generally, patients are eligible for OpartialO Financial Assistance when their monthly Family Income is between 201% and 350% of FPG."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "IH will provide hospital services to uninsured or under-insured persons who may not have the personal resources to fully or partially cover such services."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "IH may override the need for a formal financial assistance application in certain circumstances, and grant FA using presumptive indigence as a basis."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "IH is committed to providing financial assistance to patients who require emergent or other medically necessary hospital care, are uninsured or underinsured"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The FA Program does not include other discounts that IH may offer, e.g. prompt pay discounts, single case discounts, or uninsured discounts."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
