@@ -1,0 +1,64 @@
+{
+  "file_name": "p-398c37332661ba72.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: sliding fee scale"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >30% of gross income and assets"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Bryan Health (Nebraska) Financial Assistance Policy BFI.PFS001, effective 1/1/2022. 100% discount at or below 200% FPL, sliding scale 201–400% FPL (scale not reproduced), and catastrophic discount when bills exceed 30% of income and assets. Automatic self-pay uninsured discount (rate not stated) applies without application. Covers insured copays/deductibles, but excludes those who opt out of insurance or go out of network. Presumptive eligibility and Medicaid length-of-stay exhaustion are covered. Physician clinics are named in scope; separately billed provider fees are excluded (ambiguous)."
+}

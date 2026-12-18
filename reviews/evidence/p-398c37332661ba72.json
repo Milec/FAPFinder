@@ -1,0 +1,77 @@
+{
+  "docId": "p-398c37332661ba72",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:58.160Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The uninsured patient discount shall be automatically applied to patients who are classified as \"self-pay\"."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 01/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The uninsured (self-pay) patient discount is a percentage off of gross charges for services at a Bryan Health facility."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "are at or below 200% of the FPL, are eligible to receive a 100% discount off of their account balance"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income and assets are at or above 201%, but not more than 400% of the FPL, are eligible for discounts on a sliding fee scale"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care financial assistance discounts may also apply to eligible co-pays, deductibles, co-insurance, and certain non-contracted denials."
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic assistance discounts will be made available to eligible patients when their medical bills from all Bryan Health- related facilities, after payment by all third parties, exceed 30% of the patient's total gross income and assets"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined in certain situations, and based on the approval of Bryan Health's management, on the basis of individual life circumstances"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Have exceeded the length of stay for Medicaid or other indigent care programs;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "People who opt out of available insurance coverage or choose to go out of network for non-emergent care;"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Bryan Physician Network Merrick Medical Center Crete Physicians Clinic"
+      ],
+      "page": 1
+    }
+  }
+}

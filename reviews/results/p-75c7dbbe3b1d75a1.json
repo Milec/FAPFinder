@@ -1,0 +1,64 @@
+{
+  "file_name": "p-75c7dbbe3b1d75a1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-02-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "University of Michigan Health–Sparrow FAP (Jan 2026 file; latest revision-history entry 2/1/2026 FPL update). 100% discount for Michigan residents at or below 300% FPL, insured or uninsured, with a $10,000 liquid-asset cap and Medicaid/Marketplace denial requirement. Uninsured self-pay patients automatically get AGB pricing with no criteria. Presumptive scoring and Medicaid-ESO/deceased categories. Employed physicians covered; case-by-case hardship has no defined trigger. Medicaid non-covered scored Yes (ambiguous, wording is for Medicaid-eligible insured)."
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-817b8a4cd816fb34.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-08-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG, charges above 20% of family income written off"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Memorial Health (Illinois) Financial Assistance Policy 154-0207, last reviewed 8/23/2024 (original effective 10/01/2016). All uninsured patients get an automatic income-blind discount; uninsured up to 300% FPG get 100% assistance; above 301% partial assistance down to a maximum out-of-pocket, capped at 20% of family income per 12 months (Exhibit 1 schedule not in text; table not readable). Insured below 300% FPG qualify with proof of listed categories. Presumptive eligibility and Medicaid non-covered services covered. Plan-rule failures excluded from medically necessary. Catastrophic otherwise case-by-case."
+}

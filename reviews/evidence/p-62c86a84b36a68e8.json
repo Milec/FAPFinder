@@ -1,0 +1,77 @@
+{
+  "docId": "p-62c86a84b36a68e8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:08:24.683Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will automatically receive a 20%* discount at time of bill which does not require any criteria to be met except an uninsured status and no application is required."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 6/19/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will automatically receive a 20%* discount at time of bill which does not require any criteria to be met except an uninsured status and no application is required."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with household income less than or equal to 200% of the Federal Poverty Level (\"FPL\") are eligible for 100% financial assistance coverage"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: 80% discount of charges and patients will not pay more than 10% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The financial assistance program is available to assist these patients with co-insurance, deductibles and co-payments for services received"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "An individual with out-of-pocket medical costs accumulated in the past 12 months that amount to more than 10% of the individual's gross income is considered Under-insured and eligible for financial assistance regardless of federal poverty level limits."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may also be considered presumptively eligible for 100% financial assistance:"
+      ],
+      "page": 13
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The financial assistance program is available to assist these patients with co-insurance, deductibles and co-payments for services received"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all of the medical services offered by the hospital and clinics, including school based clinics."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments cannot exceed more than 5% of family gross income and will be expected to be paid in a twelve-month period and in no instance shall payment terms extend beyond twenty four months for the self-pay balance due."
+      ],
+      "page": 17
+    }
+  }
+}

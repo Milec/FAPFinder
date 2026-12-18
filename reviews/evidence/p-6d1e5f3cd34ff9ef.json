@@ -1,0 +1,59 @@
+{
+  "docId": "p-6d1e5f3cd34ff9ef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:01:47.775Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PSH may offer a self-pay discount equal to the AGB discount for any non-covered services or procedures."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance Policy PFS-053 Penn State Health Revenue Cycle Effective Date February 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "who have family income at or below 300% of the U.S. Federal Poverty Level will be eligible for free care under the auspice of this policy."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Income based insurance plans with co-payment or deductible patient balances may be considered eligible for Financial Assistance."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Factors that support Presumptive Charity include, but are not limited to homelessness, no income, eligibility for Women's, Infants and Children's programs (WIC), food stamp eligibility"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Income based insurance plans with co-payment or deductible patient balances may be considered eligible for Financial Assistance."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers/Services Covered by the Financial Assistance Program *See Providers/Services Not Covered by the Financial Assistance Program"
+      ],
+      "page": 8
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This shall not be confused with the charity care (financial assistance) discount which is applied at 100% if the individuals FAP is approved."
+      ],
+      "page": 1
+    }
+  }
+}

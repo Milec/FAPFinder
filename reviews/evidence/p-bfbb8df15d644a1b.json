@@ -1,0 +1,59 @@
+{
+  "docId": "p-bfbb8df15d644a1b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:42.559Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients with no health insurance or other third-party payment source that fall outside of the presumptive qualification for 100% adjustment will receive an uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISIONS EFFECTIVE: 09/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will receive an uninsured discount"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients whose family income is at or below 275% of the FPL will qualify for a"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patient eligibility will be determined based on presumptive screening criteria"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the patient's medical bills for the 12 months immediately preceding treatment are greater than or equal to twenty percent (20%) of their annual family income"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Financial Assistance may be granted via a Financial Assistance Scoring Model."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patient: A low-income person who has private healthcare insurance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
