@@ -1,0 +1,36 @@
+{
+  "docId": "h-0366bae83ff9c21f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.908Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "MCHD provides financial help on a sliding scale, based upon the federal poverty level (“FPL”) guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "MCHD provides financial help on a sliding scale, based upon the federal poverty level (“FPL”) guidelines."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "meet certain household income levels that show a genuine need for charity resources and are currently uninsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Medically necessary services prescribed by an MCHD employed or contracted physician such as:"
+      ]
+    }
+  }
+}

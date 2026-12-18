@@ -1,0 +1,67 @@
+{
+  "docId": "p-f07cc846c7e65aa4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "LH-ADM1.1.110 - Luminis Health Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed By: BOT 3/2026, PRC-Admin 4/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Luminis Health provides free Medically Necessary care to patients with household income at or below 200% of the Federal Poverty Level (FPL)."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%-250% FPL - 75% Reduction",
+        "251%-300% FPL - 60% Reduction"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with and without insurance having family income above 300 percent and up to 500 percent of the Federal Poverty Level (FPL) may qualify for financial assistance"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Financial Hardship means that the patient or the patient's family has incurred Medical Debt for Medically Necessary care within a 12-month period that exceeds 25 percent of the family's gross household income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Predictive scoring tools using publicly available data to estimate income and household size."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Voluntary self-pay balances for patients who have active insurance coverage but elect not to use it.",
+        "Financial assistance is not available for elective or non-emergent services provided to patients who have active health insurance coverage but seek care at Luminis Health that is not covered due to non-participation with their insurer."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Luminis Health, Inc. (LH) policy applies to hospital services provided at Luminis Health Anne Arundel Medical Center, Inc. (LHAAMC)"
+      ],
+      "page": 1
+    }
+  }
+}

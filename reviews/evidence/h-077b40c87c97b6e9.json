@@ -1,0 +1,29 @@
+{
+  "docId": "h-077b40c87c97b6e9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.908Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "committed to providing financial assistance to people who are without insurance, underinsured, ineligible for a government program, or otherwise unable to pay"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "people who are without insurance, underinsured, ineligible for a government program"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f79fbc37d32d3d12.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-03-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, charges >200% of income; pay <=10% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Shannon Medical Center (TX) FAP, effective 10/1/23, revised 3/14/24. 100% discount at or below 200% FPG; a Medically Indigent discount capping payment at 10% of income when charges exceed 200% of income (as written). Covers Medicaid non-covered services, copays and deductibles, and Shannon Clinic physicians. Uninsured Patient Discount is a separate policy. AGB (23% of charges) is stated for all who qualify, so no tiered sliding scale was scored. Assistance is 'generally reserved for U.S. citizens and residents', so international is No."
+}
