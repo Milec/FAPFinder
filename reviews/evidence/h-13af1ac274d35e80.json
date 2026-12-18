@@ -1,0 +1,52 @@
+{
+  "docId": "h-13af1ac274d35e80",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:03.780Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay patients will have their payment amounts established at 20 percent of current established rates and charges.",
+      "Patients who qualify for Charity, i.e., whose income is up to 200% of Federal Poverty Guidelines (FPG) will be eligible for Full Charity total free care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients will have their payment amounts established at 20 percent of current established rates and charges."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who qualify for Charity, i.e., whose income is up to 200% of Federal Poverty Guidelines (FPG) will be eligible for Full Charity total free care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose income exceeds the FPG but is less than 400% of FPG will be eligible for Partial Charity free care (See attached Schedule)."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who have insurance, Medicare, or Medi-Cal coverage and who also qualify for Full Charity care shall be entitled to total free care for the portion of the bill for which they are responsible."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "This payment plan will require that monthly payments not exceed 10% of a patient’s familial income for one month"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have insurance, Medicare, or Medi-Cal coverage and who also qualify for Full Charity care shall be entitled to total free care for the portion of the bill for which they are responsible."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

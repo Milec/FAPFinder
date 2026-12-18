@@ -1,0 +1,47 @@
+{
+  "docId": "h-21b70066942d27c5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.998Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance is generally determined by a sliding scale of total household Family Income"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with Family Income between 0-200% of the Federal Poverty Guidelines may receive a 100% discount for emergency and medically necessary services."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a Family Income between 201-250% of the Federal Poverty Guidelines may receive a 60% discount",
+        "Patients with a Family Income between 251-300% of the Federal Poverty Guidelines may receive a 40% discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who is uninsured or underinsured, has recently qualified for financial assistance, or is determined eligible under the Policy guidelines may receive financial aid"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Some patients may be presumptively eligible based on their previous qualification or eligibility for Medicaid or other federal or state indigent care programs."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who is uninsured or underinsured, has recently qualified for financial assistance, or is determined eligible under the Policy guidelines may receive financial aid"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
