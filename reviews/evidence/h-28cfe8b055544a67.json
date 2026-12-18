@@ -1,0 +1,40 @@
+{
+  "docId": "h-28cfe8b055544a67",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:03:05.791Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "charity care may pay for some or all of your Confluence Health bill"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A discounted/sliding fee schedule is available based on family size and income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You don’t have health insurance, or your insurance doesn’t cover the full cost of your care, **and**",
+        "Your household income is at or below 300% of the *federal poverty level adjusted for family size."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If you don’t have insurance, or your insurance doesn’t cover everything, charity care may pay for some or all of your Confluence Health bill."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

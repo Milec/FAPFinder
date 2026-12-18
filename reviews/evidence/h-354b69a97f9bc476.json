@@ -1,0 +1,49 @@
+{
+  "docId": "h-354b69a97f9bc476",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:04:01.727Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "WeliaCare, to assist persons with medical expenses incurred at Welia Health with limited ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date | February 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Discounts on all charges for medical services given to patients that are considered uninsured or medically indigent at the time of service."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient’s family liquid assets must be less than $20,000 to be eligible to receive free care under the WeliaCare program."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with Medicare A & B only are encouraged to apply for assistance with co-pays, deductible and non-covered services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medicaid spend down co-payments"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients must have both Medicare A & B to qualify for WeliaCare."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "ADDENDUM B – PROVIDERS COVERED UNDER WELIA HEALTH"
+      ]
+    }
+  }
+}
