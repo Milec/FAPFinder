@@ -1,12 +1,12 @@
 {
   "docId": "p-c6adbff80f33440e",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:00.961Z",
+  "reviewed_at": "2026-12-18T02:02:17.508Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "BH offers charity care, discounts, and other financial assistance to eligible patients",
-      "This Financial Assistance Policy [FAP] shall be implemented and consistently carried out by each BH hospital"
+      "All uninsured patients receiving emergency or medically necessary care are given a discount from gross charges that limits payment responsibility to the amounts generally billed [AGB] by each hospital."
     ]
   },
   "effective_or_approval_date": {
@@ -23,31 +23,27 @@
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "whose Income plus Liquid Assets is less than or equal to 300% of the current Federal Poverty Guideline for his or her family size is eligible for a full discount under the FAP"
+        "Less than or equal to 300% of the Federal Poverty Guideline (Full FAP Assistance)"
       ],
       "page": 4
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "is between 301% and 400% of the current Federal Poverty Guideline for his or her family size is eligible for an 50% discount of the amount for which the Patient or Guarantor is responsible"
+        "Between 301% and 400% of the Federal Poverty Guideline (Partial FAP Assistance)",
+        "is eligible for an 50% discount of the amount for which the Patient or Guarantor is responsible"
       ],
       "page": 4
     },
     "insured_charity_care": {
       "quotes": [
-        "Full FAP discount represents gross charges less the amount paid by all other healthcare resources and, as applicable, any uninsured discounts or contractual discounts with third-party payers."
+        "Discount for the Uninsured and Underinsured"
       ],
       "page": 4
     },
-    "catastrophic_tier_above_fpg": {
-      "quotes": [
-        "BH may use reasonable discretion in approving assistance for persons who do not meet the eligibility guidelines of this policy when approval is justified by other factors that warrant consideration."
-      ],
-      "page": 3
-    },
     "presumptive_eligibility": {
       "quotes": [
-        "Patients who are homeless and do not have a physical address may be presumptively eligible without the need for additional assessment hereunder."
+        "BH may determine Financial Assistance eligibility based on information other than that provided by the Patient or Guarantor",
+        "Patients who are homeless and do not have a physical address may be presumptively eligible"
       ],
       "page": 3
     },
@@ -58,10 +54,8 @@
       "page": 5
     },
     "medicare_bad_debt_asset_carveout": {
-      "quotes": [
-        "Liquid Assets Cash on hand or an asset that can be readily converted to cash."
-      ],
-      "page": 15
+      "quotes": [],
+      "silent": true
     }
   }
 }

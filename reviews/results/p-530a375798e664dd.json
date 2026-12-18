@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "251–600% FPG: Cost-of-Care Discount (at least AGB)"
+      "percentage": "251–600% FPG: Cost-of-Care Discount (≤AGB)"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -24,12 +24,12 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": "250–600% FPG: payments capped at 20% (uninsured) / 25% (insured) of income"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": "100%"
+      "percentage": "100% (Free Care)"
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -48,11 +48,11 @@
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "includes_international_patients": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "default_payment_plan_cap": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Northwestern Memorial HealthCare (Illinois) Financial Assistance policy FIN 03.0012, effective 02/06/2025, with appendices. Illinois residents only (non-residents get emergency care only). Uninsured: free at or below 250% FPL, Cost-of-Care discount (at least AGB) up to 600% FPL, payments capped at 20% of income. Insured: 100% off coinsurance/deductibles at or below 250% FPL, discount up to 600%, 25% cap. Red flag Yes: out-of-network care and co-payments are excluded. Hard calls: package-priced services excluded (counted as separate pricing); non-residents of Illinois treated as including international for emergencies only."
+  "summary": "Northwestern Memorial HealthCare (IL) Financial Assistance policy, effective 02/06/2025, with separate insured and uninsured appendices, covering Illinois residents. Free care at or below 250% FPL for insured and uninsured; 251–600% FPL gets a cost-of-care discount (never above AGB) for uninsured and an AGB-or-better discount for insured. Payment caps of 20%/25% of income apply inside the 250–600% band, so no separate catastrophic tier. Red flag: insured copays, out-of-network costs and (above 250% FPL) coinsurance/deductibles are excluded. Non-residents get aid only for emergency services; no explicit non-U.S. rule."
 }

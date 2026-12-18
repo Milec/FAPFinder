@@ -1,7 +1,8 @@
 {
   "docId": "p-530a375798e664dd",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:29.718Z",
+  "reviewed_at": "2026-12-18T02:01:55.149Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -17,7 +18,7 @@
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "An Applicant with Household Income equal to or less than 250% of the then current Federal Poverty Guideline applicable to the Applicant's Family Size shall be eligible for Free Care."
+        "Free Care: An Applicant with Household Income equal to or less than 250% of the then current Federal Poverty Guideline applicable to the Applicant's Family Size shall be eligible for Free Care."
       ],
       "page": 15
     },
@@ -29,13 +30,7 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "Insured Illinois Residents with Household Income of 250% or less of the then current Federal Poverty Guideline applicable to the Applicant's Family Size, shall be eligible for a 100% discount."
-      ],
-      "page": 14
-    },
-    "catastrophic_tier_above_fpg": {
-      "quotes": [
-        "total payment shall not exceed, during any twelve-month period, 25% of the Applicant's Household Income."
+        "Insured Illinois Residents with Household Income of 250% or less of the then current Federal Poverty Guideline applicable to the Applicant's Family Size, shall be eligible for a 100% discount. The discount shall be applied to co -insurance and deductibles"
       ],
       "page": 14
     },
@@ -53,34 +48,21 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Financial Assistance is not available for out -of-network costs.",
-        "Co-payments;"
-      ],
-      "page": 4
-    },
-    "medicare_bad_debt_asset_carveout": {
-      "quotes": [
-        "if there is reason to believe that an Applicant may have assets in amounts in excess of 600% of the then current Federal Poverty Guideline"
+        "Free Care and Discounted Care for Insured Patients shall not be available for the following services:",
+        "Co-payments;",
+        "Financial Assistance is not available for out -of-network costs."
       ],
       "page": 13
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
     },
     "covers_physician_services": {
       "quotes": [
         "NMHC Physician Affiliates to which this policy applies are listed on Appendix A-2."
       ],
       "page": 10
-    },
-    "excludes_cash_pay_special_pricing": {
-      "quotes": [
-        "Self-Pay Package-Priced Services; and"
-      ],
-      "page": 13
-    },
-    "includes_international_patients": {
-      "quotes": [
-        "there shall be no residency requirement for Uninsured Applicants receiving Emergency Services."
-      ],
-      "page": 15
     }
   }
 }
