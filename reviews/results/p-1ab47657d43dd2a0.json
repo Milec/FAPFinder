@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1ab47657d43dd2a0.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "09/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB (courtesy discount 47%–73% by facility)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "250–350% FPG: 75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "WVU Medicine (Butler, Clarion, Frick, Latrobe, Westmoreland) FAP, approved 09/2026. Charity care is 100% below 250% FPG and 75% from 250% to 350% FPG; insured, underinsured and uninsured patients may apply. A Courtesy (Uninsured) Discount at AGB is offered to uninsured patients regardless of income (Appendix D, 47%–73% by facility). Presumptive eligibility includes homelessness, food stamps, deceased with no estate. Appendix C lists covered medical groups. No payment-plan cap or international terms."
+}

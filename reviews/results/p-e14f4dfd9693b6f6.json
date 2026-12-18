@@ -1,0 +1,64 @@
+{
+  "file_name": "p-e14f4dfd9693b6f6.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "45% self-pay (hospital services); 80%–100% FAP"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">200% FPG, bills >25% of family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "TriHealth hospital and physician-office financial assistance policy, effective 7/1/2026. Free care at or below 200% FPL and an 80% discount at 201–400% FPL for uninsured and underinsured patients (Ohio HCAP free care also). Separate self-pay discount, not based on financial need but included in the policy (45% hospital, 25% primary care, 35% specialty). Hardship assistance above 200% FPL when bills exceed 25% of income, reviewed case by case. Presumptive eligibility via homelessness, WIC, SNAP and credit data. Covers employed TPP physicians. Services not covered by Medicaid are excluded."
+}

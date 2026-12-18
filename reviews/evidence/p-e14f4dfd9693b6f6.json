@@ -1,0 +1,66 @@
+{
+  "docId": "p-e14f4dfd9693b6f6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:44.459Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discount - Not Based on Financial Need",
+      "An Underinsured/Uninsured patient may receive a discount between eighty to one hundred percent (80%-100%) of the patient balance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "CURRENT EFFECTIVE DATE: 7/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Underinsured/Uninsured Discount: An Underinsured/Uninsured patient may receive a discount between eighty to one hundred percent (80%-100%) of the patient balance",
+        "A patient who is Uninsured and has not applied for Financial Assistance or is presumed to be ineligible for Financial Assistance will receive an initial discount off charges for Eligible Services"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose Family Income is equal to or less than 200% of the FPL as determined by the financial assessment will receive a 100% discount for Eligible Services provided by TriHealth."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose Family Income exceeds 201% but is equal to or less than 400% of the FPL as determined by a financial assessment will receive an 80% discount for Eligible Services provided by TriHealth."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "persons who have healthcare needs and are Uninsured, Underinsured, ineligible for a government program, or otherwise unable to pay for Medically Necessary care"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who are determined to be above 200% of the Federal Poverty Guidelines may still be eligible for Financial Hardship Assistance.",
+        "that exceed 25% of their total Family Income, will be reviewed on a case-by-case basis for a Hardship discount"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured or Underinsured patients, who meet any of the following criteria, may be granted eligibility presumptively:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "persons who have healthcare needs and are Uninsured, Underinsured, ineligible for a government program, or otherwise unable to pay for Medically Necessary care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services delivered by TriHealth Physicians in a TriHealth facility (professional bill)"
+      ]
+    }
+  }
+}

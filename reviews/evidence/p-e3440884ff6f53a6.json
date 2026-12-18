@@ -1,0 +1,71 @@
+{
+  "docId": "p-e3440884ff6f53a6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:08.437Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This is the official Financial Assistance (Charity Care) Policy (FAP) and Emergency Medical Care Policy for each Providence hospital in Alaska."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Implementation Date: 1/ 1 /202 6"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients without insurance will receive a discount."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual family income, adjusted for family size, is at or below 300% of the current FPL guidelines, The patient is determined to be financially indigent and qualifies for financial assistance 100% write-off on patient responsibility amounts for Eligible Services."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Annual family income, adjusted for family size, is between 301% and 350% of the current FPL guidelines, The patient is eligible for a discount of 87% from original charges"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are participating in state Medicaid programs are eligible for presumptive assistance.",
+        "The patient is eligible for a 100% presumptive charity write-off on patient responsibility amounts for Eligible Services."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient account balances resulting from charges for Eligible Services that are non-reimbursable by Medicaid or other government-sponsored low income assistance programs may be eligible for full charity write-off",
+        "Denied inpatient days of care"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Providence will consider and collect information related to assets as required by the Centers for Medicare and Medicaid Services (CMS) for Medicare cost reporting, which applies to Medicare patients who do not also have Medicaid insurance."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "this policy applies to the employees of covered facilities"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The payment plan will include monthly payments (without interest or late fees) that are not more than 10% of a patient's or their family's monthly income, minus the patient's usual living costs"
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-047b7fa085dbb738.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "12/25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: up to 10% of Medicaid amount; 301–400%: up to 20%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of income out-of-pocket"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100% (≤200% FPG)"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income"
+    }
+  },
+  "summary": "Garnet Health (NY) FAP; latest change-log entry 12/25 (date approximate). All uninsured patients are charged about cost plus a slight markup, plus further reductions: 100% at or below 200% FPG and sliding scales capped at 10% (201–300%) and 20% (301–400%) of the Medicaid amount. 'Underinsured' means out-of-pocket costs above 10% of income, so insured access has a hurdle. Presumptive credit-scoring, incl. out-of-state Medicaid. Installments capped at 5% of gross monthly income. Visitors to the service area and immigration status are not barred (international scored Yes, ambiguous). Covers employed-physician charges."
+}

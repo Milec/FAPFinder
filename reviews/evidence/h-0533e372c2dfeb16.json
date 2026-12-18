@@ -1,0 +1,45 @@
+{
+  "docId": "h-0533e372c2dfeb16",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:53.096Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All self-pay, uninsured patients are offered discounts on charges and interest-free payment plan options extending up to two years for discounted account balances."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients receiving 100% financial assistance will be asked to pay a minimal fee at each visit while their assistance is in effect."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient’s family income must be at or below 400 percent of the current Federal Poverty Guidelines as calculated by the Sliding Scale."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Baptist Health has established a Hospital Charity/Financial Assistance Program for patients who are uninsured.",
+        "Patients must attest that they are uninsured, do not qualify for any third-party payment programs"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "interest-free payment plan options extending up to two years for discounted account balances"
+      ]
+    }
+  }
+}
