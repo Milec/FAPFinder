@@ -1,0 +1,78 @@
+{
+  "docId": "p-1d73aebabd964bc8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:21.184Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discount: Financial assistance that provides an allowance off billed charges",
+      "Inpatient: 80% off billed charges Outpatient: 85% off billed charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed & Revised: 08/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Inpatient: 80% off billed charges Outpatient: 85% off billed charges"
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care patients are Self-Pay or patients with High Medical Costs who are at or below one hundred percent (100%) of the current FPL"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "High Medical Cost Discount: Financial Assistance that provides an allowance off billed charges, applied after the Financial Assistance application process has been completed and approved for patients at or below four hundred percent (400%) of the FPL that have High Medical Costs"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "annual out-of-pocket costs incurred by the individual at Natividad that exceed the lesser of ten percent (10%) of the patient's current family income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient who is not covered by Medicare may be presumed eligible for Financial Assistance in the absence of a completed application if other available information substantiates a financial hardship."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient Financial Services will adjust Medi-Cal denials as Charity Care when the patient has limited/emergency-only Medi-Cal, the services are denied because they are non-covered"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "such as Medicare copays or Medi-Cal cost sharing"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy is limited to services provided by and billed by Natividad, including Natividad Hospital Based Physicians"
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments that are not more than ten percent (10 %) of a patient's family income for a month, excluding deductions for essential living expenses"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

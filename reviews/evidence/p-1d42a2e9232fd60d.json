@@ -1,0 +1,65 @@
+{
+  "docId": "p-1d42a2e9232fd60d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:49.268Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "committed to providing Financial Assistance for Medically Necessary Care to persons who are Uninsured, Underinsured, ineligible for a government program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 9/28/2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "shall provide a 100% Financial Assistance discount for eligible services to patients whose Family Income is at 200% of the FPL Guidelines or less"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose Family Income falls in the range of 200% to 400% FPL may be eligible to receive a 75% discount where the patient will owe 25%."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance applies to patient liability only, including but not limited to, deductibles, co-payments, and co-insurances"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients may also be presumed to be eligible for Financial Assistance for charges on Technical Services"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medically Necessary charges not covered by Medicaid or indigent care programs may be presumed eligible for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance applies to patient liability only, including but not limited to, deductibles, co-payments, and co-insurances"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial Assistance is available for all Professional Services and Technical Services, except for Pre-paid, fixed price services."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
