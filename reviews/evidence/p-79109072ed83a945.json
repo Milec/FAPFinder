@@ -1,0 +1,78 @@
+{
+  "docId": "p-79109072ed83a945",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.074Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy outlines the criteria and process used to determine eligibility for Financial Assistance for WMCHN patients who are uninsured or underinsured",
+      "The maximum amount an uninsured patient will be responsible for under this policy shall not exceed the rate established under the Medicaid FFS for the facility"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED OR _X_ REVISED date: 2/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The maximum amount an uninsured patient will be responsible for under this policy shall not exceed the rate established under the Medicaid FFS for the facility, in accordance with NYS Public Health Law 2807."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patient Responsibility (% Cost Sharing) 1 400% or less 0% 0% *Not to exceed the Medicaid FFS rate"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are insured or underinsured may apply for Financial Assistance by completing an application or by speaking with a financial counselor at any time."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "WMCHN shall consider Family (Household) Income when determining eligibility for Financial Assistance for Underinsured patients who can provide paid household out - of- pocket medical expenses (excluding premiums) accumulated in the past 12 months that amount to 10% or more of the household's gross income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "WMCHN may also use presumptive Financial Assistance data to consider eligibility for Financial Assistance at any point before or after service(s) are rendered"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patient\" means a patient who has some form of health insurance coverage but has out of pocket medical costs"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Advanced Physician Services, P.C. and Bon Secours Medical Group will honor financial assistance for eligible patient balances arising from hospital-based encounters."
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Eligibility for Financial Assistance for non-residents of New York State for Emergency Medical Care or other Medically Necessary services shall be determined on a case-by-case basis and requires Senior Leadership approval."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "WMCHN shall not charge interest, and the monthly payment(s) shall not exceed 5% of the patient's gross monthly income."
+      ],
+      "page": 5
+    }
+  }
+}

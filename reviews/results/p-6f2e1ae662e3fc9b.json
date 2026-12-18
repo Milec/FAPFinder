@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6f2e1ae662e3fc9b.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2025-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "115% of Medicare fee schedule"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Jefferson Health (legacy LVHN) standalone Uninsured/Self-Pay Discount Policy, effective 7/1/2025; states it replaces all self-pay references in the LVHN FAP, so scored as part of the FAP. Uninsured/self-pay patients are charged no more than 115% of the Medicare fee schedule; FAP-eligible patients get the FAP instead. No income tiers. Covers some insured patients without coverage for a service, but Private Pay (opt-out of insurance) is excluded. International individuals are decided case by case by VPs, though Appendix A lists them as excluded; scored Yes (conditional). Ambiguous: 'part of FAP' call and intl conflict."
+}

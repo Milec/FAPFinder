@@ -1,0 +1,78 @@
+{
+  "docId": "p-3494e832e428133d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.073Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients are eligible for a discount of 65% of Carilion hospital facility charges and 50% for provider charges.",
+      "Carilion provides financial assistance to persons who receive emergency or other medically necessary care, are uninsured or underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origin Date: 10/1997 Last Updated: 2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% Financial Assistance will be provided to patients with available assets of less than $25,000 and family income less than 300% of FPG."
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "All other patients eligible for financial assistance will receive a discount equal to the AGB percentage."
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "100% financial assistance is provided to patients with available assets of less than $25,000 and family income less than 300% of FPG."
+      ],
+      "page": 10
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "financial assistance is available if a patient's financial responsibility for covered services provided by Carilion (including Carilion dental and transportation services) is greater than 20% of total annual family income plus total available assets"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients will be screened for presumptive eligibility for 100% discount of eligible gross charges."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligibility for other state or local assistance programs that are unfunded (Medicaid spend-down; other Medicaid non-covered services)."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have non-contracted/non-network employer health coverage or \"reference-based pricing\" coverage, as defined herein, are not eligible for financial assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Carilion hospital facilities and providers operate under this policy."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Certain discounts, including the uninsured discount, are not considered financial assistance under this Policy."
+      ],
+      "page": 3
+    }
+  }
+}

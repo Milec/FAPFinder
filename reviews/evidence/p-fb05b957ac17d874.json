@@ -1,0 +1,73 @@
+{
+  "docId": "p-fb05b957ac17d874",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.076Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Rate: Means the discount afforded to uninsured patients who do not qualify for Charity Care, and which is equal to 100% of the expected Medicare rate for the same service.",
+      "Financially Indigent: Means an Uninsured Patient with an annual Income below 200% of the Federal Poverty Level"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 12/31/24 Previous Versions: 06/07/22, 10/01/16 Approved By: Executive Leadership Team Approval Date: 12/31/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Upon a determination that a patient is an Uninsured Patient, the patient will be billed the Uninsured Rate, unless and until such time as it is determined that the patient is Financially Indigent"
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financially Indigent: Means an Uninsured Patient with an annual Income below 200% of the Federal Poverty Level"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured Patients, Patients with High Medical Costs, and those who are at or below 400% of the federal poverty level, shall be eligible for either full or partial discounts under Tenet's Charity Care program"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The following includes types of accounts where a Charity Care Discount may be offered without a Financial Assistance application or documentation of Income"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid accounts-Exhausted Days/Benefits; Medicaid spend down accounts"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient co-pays and deductibles are not considered \"Non-Covered Services.\"",
+        "Individuals who do not qualify for a Charity Care Discount under this Policy, because they are either seeking Elective Service or because they are not Uninsured Patients"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "may be eligible for discounts under Tenet Regulatory Compliance policy COMP-RCC 4.57 (Cash Pay Rates)"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "This payment plan will allow for monthly payments that do not exceed more than 10% of a Patient's household Income for a month"
+      ],
+      "page": 7
+    }
+  }
+}

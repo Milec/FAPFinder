@@ -1,0 +1,68 @@
+{
+  "docId": "p-349cacf3e6e4fbcc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.073Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To identify and assist those patients who are uninsured or underinsured and who are financially eligible to receive discounts for specified medical expenses through the Carle Financial Assistance Program.",
+      "Illinois Uninsured Hospital Patient Discount Program Limits patient's Carle medical expenses to 20 % of the household's gross annual income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date 04/01/2010 Next Review Date: 06/16/2028 Approval Date 06/16/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Illinois Uninsured Hospital Patient Discount Program Limits patient's Carle medical expenses to 20 % of the household's gross annual income."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Carle Financial Assistance Program 100% Discount 50% Discount Yearly expenses capped at 40% of gross annual income."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal Poverty Level ≤ 200% 201 - 300% ≤ 400% ≤ 600% Carle Financial Assistance Program 100% Discount 50% Discount Yearly expenses capped at 40% of gross annual income."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any patient or responsible party may apply for the Carle Financial Assistance Program, regardless of insurance coverage."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Carle will use Experian to identify those patients who may be presumptively eligible for Carle Financial Assistance Program at the 100% discount level."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Non-emergent, out -of-network care including out-of-state Medicaid that would be paid by the patient's insurance company elsewhere will not be eligible for the Carle Financial Assistance Program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients covered by Medicare Part A or Part B must complete a Carle Financial Assistance application which includes a request that the patient provide a federal tax return and a defined list of assets."
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Non-residents may be approved for a one -time discount for emergency medical services."
+      ],
+      "page": 3
+    }
+  }
+}

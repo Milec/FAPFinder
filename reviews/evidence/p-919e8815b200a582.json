@@ -1,0 +1,52 @@
+{
+  "docId": "p-919e8815b200a582",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.075Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Highlands Medical Center to treat all emergent patients regardless of their ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "<125% of poverty guidelines - 100%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        ">125% but <150% of poverty guidelines - 75%",
+        ">175% but <200% of poverty guidelines - 25%"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "In cases where the patient has Medicare, Medicaid, or other insurance, Highlands Medical Center will bill these payers before any charity is applied."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If the patient has, or is approved for Medicaid and Medicaid subsequently denies the claim for benefits exhausted, the patient will automatically qualify for charity care."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances related to the deductibles and co-insurance amounts are only covered by charity care if the application is approved at the 100% level."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
