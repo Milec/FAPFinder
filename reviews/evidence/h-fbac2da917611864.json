@@ -1,0 +1,36 @@
+{
+  "docId": "h-fbac2da917611864",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Richmond University Medical Center’s Financial Assistance Program provides discounts to qualifying individuals based on your income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The amount of the discount varies based on your income and the size of your family."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "who either have no health insurance or who have a balance remaining after their health insurance has paid"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "does not cover co-pays, deductibles, or co-insurance for insured patients"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
