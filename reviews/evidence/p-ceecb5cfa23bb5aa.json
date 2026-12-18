@@ -1,0 +1,64 @@
+{
+  "docId": "p-ceecb5cfa23bb5aa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:52.826Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "April 2022, May 2023, December 2024, January 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a Household Income equal to or less than 500% of FPL are eligible for 100% Financial Assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted care is available for patients with a Household Income up to 700% of the FPL"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial assistance may be granted in the absence of a completed application in situations where the patient does not apply but other available information substantiates a financial hardship."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "such as charges for days beyond a length-of-stay limit, exhausted benefits, balance from restricted coverage, Medicaid-pending accounts, and payor denials",
+        "Non-covered services"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with out-of-network (non-contracted) third-party coverage who wish to obtain non-emergent hospital-based services at Cottage Health will not be eligible for financial assistance"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the monthly payment will not exceed 10% of the guarantor's family income for a month"
+      ],
+      "page": 9
+    }
+  }
+}

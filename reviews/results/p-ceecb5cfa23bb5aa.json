@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ceecb5cfa23bb5aa.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "January 2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "501–700% FPG: 95%–0% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "700% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income; interest-free"
+    }
+  },
+  "summary": "Cottage Health (California) FAP; latest revision January 2026 (Attachment A effective 01/01/2026). 100% charity care at or below 500% FPL; discounts from 95% down to 0% for 510–700% FPL. Applies to uninsured and insured patients (copays, deductibles), plus Medicaid denied/non-covered charges. Medically Indigent path is discretionary with no defined trigger, so catastrophic is No. Non-emergent out-of-network patients are excluded. Physician fees are not covered. Payment plans capped at 10% of monthly family income."
+}
