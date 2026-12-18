@@ -1,0 +1,30 @@
+{
+  "docId": "h-efd951e8246b71b1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Weems Memorial Financial Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Approval is determined on a sliding scale methodology, based on the current year Federal Poverty Guideline"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

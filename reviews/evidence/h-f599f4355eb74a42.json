@@ -1,0 +1,36 @@
+{
+  "docId": "h-f599f4355eb74a42",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We are committed to helping eligible patients who are not able to pay for all or part of their care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Our commitment is to provide full financial assistance (100% discount) or partial discounts to eligible patients who are low income, uninsured or under-insured."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "eligible patients who are low income, uninsured or under-insured"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "eligible patients who are low income, uninsured or under-insured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "docId": "h-f4f72f5474f5a6b7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The NGH charity program provides financial relief to Davidson County Residents who are unable to meet their financial obligations"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Nashville General Hospital has retained Firstsource to assist its uninsured and underinsured patients in obtaining financial assistance to help pay their hospital and physician bills."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "assist its uninsured and underinsured patients in obtaining financial assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In all cases, minimum payment is $50/month; payments are accepted for up to 12 months with a balloon payment."
+      ]
+    }
+  }
+}
