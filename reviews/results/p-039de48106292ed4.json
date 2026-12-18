@@ -1,0 +1,64 @@
+{
+  "file_name": "p-039de48106292ed4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2022-11-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–350% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Bayhealth (Delaware) FAP, effective Nov 16, 2022. Free care at or below 300% FPG and a 50% write-off at 301-350% FPG with a payment plan. Open to uninsured and underinsured. Presumptive scoring (PARO), homeless and migrant workers, and Medicaid length-of-stay and non-covered balances are written off as charity. Bayhealth Medical Group and employed physician groups are covered; contracted groups may not honor it. No outright international rule beyond 'regardless of immigration status'."
+}

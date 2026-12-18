@@ -1,0 +1,58 @@
+{
+  "docId": "p-07ec73ff61cfa10f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.138Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients - excluding those receiving cosmetic procedures will be given an uninsured discount of 5%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: 03/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients - excluding those receiving cosmetic procedures will be given an uninsured discount of 5%."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "At or below 100% FPG 100%"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "At or below 200% FPG 75%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This includes patients who are insured, but determined to be unable to pay all or a portion of their co-payments, co-insurance, and deductibles."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are unable to complete an application form may be eligible for Financial Assistance if other evidence is available which may indicate financial hardship."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This includes patients who are insured, but determined to be unable to pay all or a portion of their co-payments, co-insurance, and deductibles."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This policy does not apply to assisted living, skilled nursing facility, cash-only, or optical services."
+      ]
+    }
+  }
+}

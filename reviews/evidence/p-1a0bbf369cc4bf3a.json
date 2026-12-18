@@ -1,0 +1,58 @@
+{
+  "docId": "p-1a0bbf369cc4bf3a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.144Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance, or charity care, may be provided to patients with a demonstrated inability to pay, whether those patients are uninsured or underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision/Review Date: 06/18, 07/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The discount will be 100% of the balance for family income at or below 200% of FPL."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The discount will be 80% of the balance for family income between 200% and 300% of FPL."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The balance eligible for discount for underinsured will be based on deductibles, co-insurance and co-pays or amounts not otherwise covered by the payer."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients whose family income is over 400% and whose medical or hospital bills from all related or unrelated providers, after payment by all third parties, exceed 25% of such patients' family income are eligible to receive a discount of 50%"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "or they have a denial for length of stay. These would apply to any commercial or government payer."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients, whether uninsured or underinsured, may qualify for financial assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

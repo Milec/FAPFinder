@@ -1,0 +1,43 @@
+{
+  "docId": "p-16656aed6bf2dd2b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.143Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: FINANCIAL ASSISTANCE POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Review Date: 11/4/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 200% 0% (free care)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "251% to 400% Lesser of 30% or Income Cap (discounted care)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Balances due from patients that hold insurance coverage (deductibles, co- insurance, copayments, non-covered services) and all sums due from patients without insurance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances due from patients that hold insurance coverage (deductibles, co- insurance, copayments, non-covered services)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

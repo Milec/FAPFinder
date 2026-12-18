@@ -1,0 +1,64 @@
+{
+  "file_name": "h-afdb9016d97543c8.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-08-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 80%–20% assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hackensack Meridian Health consolidated FAP effective Aug 1, 2025. Combines NJ Charity Care (free at or below 200% FPG, sliding cost share to 300% FPG, with asset test) with Compassionate Care: automatic Medicare-rate pricing for all uninsured (AGB), 50% further discount for uninsured to 600% FPG, and 50% off cost share for insured to 600% FPG. Physician fees may not be eligible. Pre-scheduled international patients are excluded."
+}

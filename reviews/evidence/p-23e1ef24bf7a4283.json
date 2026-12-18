@@ -1,0 +1,51 @@
+{
+  "docId": "p-23e1ef24bf7a4283",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.147Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "WIREGRASS MEDICAL CENTER FINANCIAL ASSISANCE POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0 - 100% 100% of Charges"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "100% - 200% 70% of Charges 200% - 300% 55% of Charges 300% - 400% 43% of Charges (AGB)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Approved applications apply to Wiregrass Medical Center's Hospital accounts only and apply to the patient responsibility amount (amount due after insurance)."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients already enrolled in certain means-tested programs are deemed eligible for financial assistance on a presumptive basis."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to provide financial assistance to uninsured and under- insured members of our community"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All emergency and other medically necessary care services provided by Wiregrass Medical Center CRNA providers."
+      ]
+    }
+  }
+}

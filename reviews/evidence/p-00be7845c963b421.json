@@ -1,0 +1,58 @@
+{
+  "docId": "p-00be7845c963b421",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.135Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients with a poverty level scoring higher than 200% will only receive an 85% uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Policy Number: 1220 - A Effective Date: 07/10/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients with a poverty level scoring higher than 200% will only receive an 85% uninsured discount."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients who have a poverty level scoring less than or equal to 200%, will be approved for 100% financial assistance."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For insured patients, a sliding scale based on the balance due after insurance payment is used, to determine the level of financial assistance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient is automatically eligible for financial assistance if they have Medicaid or if they qualify for EBT benefits."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "inpatient days beyond any limit imposed by Medicaid for Medicaid eligible patients, will be eligible for financial assistance"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance to Uninsured and Insured patients with a self -pay balance is based upon:"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "SJ/C Medical Group (Medical Group)"
+      ]
+    }
+  }
+}

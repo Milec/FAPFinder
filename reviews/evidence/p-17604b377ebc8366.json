@@ -1,0 +1,70 @@
+{
+  "docId": "p-17604b377ebc8366",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.144Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Persons will be eligible for a 40% uninsured discount when they have no health insurance coverage"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 02/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Persons will be eligible for a 40% uninsured discount when they have no health insurance coverage"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discount of 100% of the patient's balance owed for household incomes at or below 200% of the Federal Poverty Guideline for their household size."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount of 75% of the patient's balance owed for household incomes between 201%-250% of the Federal Poverty Guideline for their household size."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance will apply to balances after all third- party coverage has been collected and will not apply to health insurance co-pays."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients denied Financial Assistance based on income exceeding 300% of the Federal Poverty Guidelines or based on non-North Carolina residency status will be considered for Catastrophic Financial Assistance.",
+        "should produce a medical debt-to-income ratio of greater than 20%"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Non-income based presumptive financial assistance is a benefit where 100% of the patient's balanced owed for all medically necessary services will be written off"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance shall not cover costs associated with cosmetic services as defined by the Division of Health Benefits Clinical Coverage Policy No: 1-O-1, balances covered by external funding sources, and health insurance copays."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare patients who are eligible for the Medicaid programs MQB-B and MQB-E qualify for a Financial Assistance adjustment of the balance remaining after payment by Medicare"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "UNC Medical Center includes all UNC Hospitals' facilities (including Hillsborough campus) and the clinical patient care programs of the School of Medicine of UNC-Chapel Hill (including UNC Faculty Physicians)."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a payment plan that does not exceed a duration of 36 months with monthly payments no greater than 5% of monthly household income"
+      ]
+    }
+  }
+}

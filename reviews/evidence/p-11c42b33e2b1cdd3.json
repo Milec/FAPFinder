@@ -1,0 +1,43 @@
+{
+  "docId": "p-11c42b33e2b1cdd3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.143Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy and Procedure"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Approved05/16/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If this total is at or below the 200% level, 100% of the patient responsibility balance on approved accounts will be forgiven."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to indigent persons when third -party coverage, if any, has been exhausted, to the extent that the persons are unable to pay for the care or to pay deductibles or coinsurance amounts required by a third -party payer"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Astria Health will grant Charity Care based solely on this initial determination. In these cases, Astria Health is not required to complete a full verification or documentation."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "offers financial assistance to qualified patients who are exempt from insurance in accordance with the ACA (Affordable Care Act) or are underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

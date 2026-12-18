@@ -1,0 +1,48 @@
+{
+  "docId": "p-1d2d64cac424ea9a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.145Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "LECOM Medical Center and Behavioral Health Pavilion Finance Policy #402 Charity Care Hospital Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 11/2013, 7/2016, 01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 140% of the FPL are eligible to receive free care;"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 141% but not more than 200% of the FPL are eligible to receive services based on a sliding scale of income per attached"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care to eligible individuals also includes deductibles, co-insurance, or co-payment responsibilities."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless or received care from a homeless clinic;"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care to eligible individuals also includes deductibles, co-insurance, or co-payment responsibilities."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

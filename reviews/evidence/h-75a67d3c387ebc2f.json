@@ -1,0 +1,25 @@
+{
+  "docId": "h-75a67d3c387ebc2f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.130Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care may be granted for a portion, or for the total balance, of the hospital or outpatient bill"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

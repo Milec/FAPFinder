@@ -1,0 +1,69 @@
+{
+  "docId": "p-205c70818bcc69bd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:38.146Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount a. Patient is an Uninsured Patient"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Edited 2/11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "35% write-off of CMC 's undiscounted charges for Covered Services."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient has a family income at or below 400% of the most recent FPL"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient has a family income between 401% and 450% of the most recent FPL."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Complete write-off of the Patient Responsibility Amount for Covered Services."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "exceed the lesser of 10% of the Patient's family income or the Patient's family income in the last twelve (12) months."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If the demographic software indicates the Patient likely qualifies for Full Charity Care, CMC will provide the Patient with a complete write-off"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Income-eligible Medi-Cal Patients may apply for Financial Assistance for denied stays, denied days of care, and non-covered services."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Complete write-off of the Patient Responsibility Amount for Covered Services."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Monetary assets will not be considered when determining family income."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments that are not more than 10 percent of a Patient's family income for a month"
+      ]
+    }
+  }
+}
