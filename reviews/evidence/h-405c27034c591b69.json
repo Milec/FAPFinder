@@ -1,0 +1,30 @@
+{
+  "docId": "h-405c27034c591b69",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.869Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients without health insurance, or whose insurance does not fully cover medically necessary care, may qualify for reduced-cost or discounted services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "whose insurance does not fully cover medically necessary care, may qualify for reduced-cost or discounted services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

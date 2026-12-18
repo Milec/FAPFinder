@@ -1,0 +1,46 @@
+{
+  "docId": "h-4de6213864fd9fa2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.871Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We offer discounts based on financial need, which may cover all or part of a patient’s account balance(s)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "can receive a 100 percent discount."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with household incomes above 200 percent but below 600 percent of the federal poverty level can receive an 80 percent discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All patients may apply for financial assistance if they have a balance due after their insurer has paid its share of a bill(s)."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients whose UChicago Medicine bills for one year total 20 percent or more of their annual adjusted gross income will not have to pay more than 20 percent of their income for all those bills."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "if they do not have health insurance or if their insurance does not cover their entire bill"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

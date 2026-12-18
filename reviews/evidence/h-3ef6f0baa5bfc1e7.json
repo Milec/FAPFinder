@@ -1,0 +1,42 @@
+{
+  "docId": "h-3ef6f0baa5bfc1e7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.869Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NJ Charity Care is free or reduced charge care which is provided to patients who receive inpatient and outpatient services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "less than or equal to 200% | 0%"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "greater than 200% but less than or equal to 225% | 20%",
+        "greater than 275% but less than or equal to 300% | 80%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only for part of the bill"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only for part of the bill"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
