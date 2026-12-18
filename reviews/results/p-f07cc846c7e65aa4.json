@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f07cc846c7e65aa4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "4/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75%–60% reduction"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG with hardship"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300–500% FPG, medical debt >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Luminis Health (Maryland) FAP. Free care at or below 200% FPL; 75% and 60% reductions at 201–300%; hardship reductions of 50%–35% to 500% FPL when medical debt exceeds 25% of income (insured and uninsured). Presumptive eligibility includes SNAP, homelessness and predictive scoring. Red flag: excludes voluntary self-pay by insured patients and non-emergent out-of-network care. Date is only the review stamp (BOT 3/2026, PRC-Admin 4/2026). Non-Maryland residents are considered only for emergencies; no non-U.S. rule."
+}

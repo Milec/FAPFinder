@@ -1,0 +1,28 @@
+{
+  "docId": "h-0f3ab789c0397975",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.908Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Total household income must be less than 300% of the Poverty Guidelines published annually by the Department of Health and Human Services. See Exhibit 1 for discounts based on income and household size."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

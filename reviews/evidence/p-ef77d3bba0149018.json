@@ -1,0 +1,61 @@
+{
+  "docId": "p-ef77d3bba0149018",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "DCH is committed to providing financial assistance in the form of Charity Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approval Date: January 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients with annualized family incomes not in excess of 250% of the Federal Poverty Guidelines may be eligible for fully discounted care."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient: An individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses for medical services provided by DCH."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Financial assistance that provides a discount to eligible patients with annualized family income in excess of 250% of the Federal Poverty Guidelines and financial obligations resulting from medical services provided by any DCH entity or provider that exceed 10% of annualized family income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "It also includes patients that have third party coverage, but have either exceeded their benefit cap, been denied coverage or does not provide coverage for the particular Medically Necessary healthcare services for which the patient is seeking treatment from DCH."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patient: An individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses for medical services provided by DCH."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "After 120 days from placement with the third party agency if adequate payments arrangements are not obtained, the account is closed and written off as Medicare Bad Debt."
+      ],
+      "page": 8
+    }
+  }
+}
