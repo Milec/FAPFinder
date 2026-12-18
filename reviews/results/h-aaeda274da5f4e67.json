@@ -4,12 +4,12 @@
   "effective_or_approval_date": "2016-07-01",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "60% off hospital charges"
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "No",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "$25/month minimum; max 12–36 months by balance"
+      "percentage": "$25/month minimum; 12–36 months by balance"
     }
   },
-  "summary": "CommonSpirit Mountain Region (Colorado) billing and financial services web page, not the FAP itself. It says charity care is for incomes under 250% FPL (no free-care or sliding terms are given) and describes an uninsured discount of 60% off hospital charges and 50% off physician charges for patients who do not qualify for charity; that discount is not tied to the FAP, so uninsured_discount_in_fap is No. The only date is the program's 501(r) effective date of July 1, 2016, used as the date. Payment plans have stated maximum terms and a $25 minimum."
+  "summary": "CommonSpirit Mountain Region (Colorado) billing and financial services web page. Charity care for incomes under 250% FPL (Colorado SB 14-50). Uninsured patients not qualifying for assistance get 60% off billed hospital charges and 50% off physician charges. Payment plans have maximum durations by balance and a $25 minimum monthly payment. The only date is the program's July 1, 2016 effective date; no insured, Medicaid or other terms are stated. Page type is Other; whether the uninsured discount belongs to the FAP is ambiguous."
 }

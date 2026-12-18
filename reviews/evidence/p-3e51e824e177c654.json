@@ -1,19 +1,44 @@
 {
   "docId": "p-3e51e824e177c654",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:01:51.380Z",
+  "reviewed_at": "2026-12-18T02:03:36.317Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "System Self-Pay Minimum Discount Effective October 1, 2026 FY27"
+      "IRS 501r Charity Requirements System Self-Pay Minimum Discount"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "System Self-Pay Minimum Discount Effective October 1, 2026 FY27"
+      "Effective October 1, 2026"
     ]
   },
   "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": []
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": []
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
     "insured_opt_out_red_flag": {
       "quotes": [],
       "silent": true
@@ -21,6 +46,18 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

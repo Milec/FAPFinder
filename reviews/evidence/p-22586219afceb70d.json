@@ -1,11 +1,13 @@
 {
   "docId": "p-22586219afceb70d",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:13.192Z",
+  "reviewed_at": "2026-12-18T02:04:42.851Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "This Financial Assistance Policy (FAP) outlined herein is intended to address the dual interests of providing access to care"
+      "to offer a discount from billed charges for those who are able to pay a portion of the cost of their care",
+      "Uninsured Discounts - will be included in financial assistance adjustments"
     ]
   },
   "effective_or_approval_date": {
@@ -16,7 +18,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "f. Uninsured Discounts - will be included in financial assistance adjustments."
+        "Uninsured Discounts - will be included in financial assistance adjustments"
       ],
       "page": 5
     },
@@ -28,7 +30,7 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "between 225% and 450% of the Federal Poverty Guidelines",
+        "FAP-Eligible Individuals having annual Household Income between 225% and 450% of the Federal Poverty Guidelines",
         "may be eligible for a partial discount, based on a sliding scale of income, on AGB charges."
       ],
       "page": 4
@@ -39,16 +41,18 @@
       ],
       "page": 2
     },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Household income up to 300% of Federal Poverty Guidelines or Medically Indigent status",
         "Medically Indigent means the total per claim out-of-pocket expense for specialty pharmacy exceeds 25% of a patient's monthly gross income."
       ],
-      "page": 8
+      "page": 3
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Such information obtained from a third party, i.e., credit agencies, Social Security Administration, can be used to establish income and family size.",
+        "Medicaid Eligible Patients will qualify for 100% financial assistance and not be required to complete the required documentation",
         "Deceased patients with no estate will qualify for 100% financial assistance"
       ],
       "page": 6
@@ -67,16 +71,23 @@
       "page": 2
     },
     "medicare_bad_debt_asset_carveout": {
-      "quotes": [
-        "the patient's equity in the following assets that in the aggregate exceeds $25,000 (\"Asset Value\") will be considered"
-      ],
-      "page": 4
+      "quotes": [],
+      "silent": true
     },
     "covers_physician_services": {
       "quotes": [
-        "Covered Providers means those physicians and other non-hospital individuals, if any, whose Emergent and other Medically Necessary services are covered by the FAP."
+        "Applies to each Hospital, Physician Clinic, or other healthcare provider delivering Covered Services"
       ],
-      "page": 2
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

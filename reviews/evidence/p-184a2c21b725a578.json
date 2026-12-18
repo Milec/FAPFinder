@@ -1,15 +1,18 @@
 {
   "docId": "p-184a2c21b725a578",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:02.809Z",
+  "reviewed_at": "2026-12-18T02:03:28.393Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance Policy 3259250-02-03-2026 BJC Health"
+      "Patients without insurance will automatically receive a 40 percent discount on the billed charges and will be considered for assistance."
     ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "Financial Assistance Policy 3259250-02-03-2026"
+    ]
   },
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -18,12 +21,23 @@
       ],
       "page": 1
     },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
     "uninsured_sliding_scale": {
       "quotes": [
-        "The amount of financial assistance you receive is based on Federal Poverty Level information set by the U.S. government each year.",
-        "In addition to your income, the discount will also take into account the size of your family."
+        "To be eligible for a discount, your family income must not be more than three times the Federal Poverty Level (300 percent)."
       ],
       "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "It also does not apply to the portion of your services that have been paid for by a third party such as an insurance company or government program."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
@@ -34,8 +48,7 @@
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Patients who have been enrolled in Medicaid in the last six months automatically qualify for financial assistance for medical services that are not covered by Medicaid.",
-        "patients may be approved for financial assistance based on the use of a standard analytic approach which estimates the patient's financial and/or socio-economic position"
+        "patients may be approved for financial assistance based on the use of a standard analytic approach which estimates the patient's financial and/or socio-economic position."
       ],
       "page": 1
     },
@@ -54,6 +67,18 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
     }
   }
 }

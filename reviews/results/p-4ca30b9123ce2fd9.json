@@ -5,7 +5,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "AGB (Attachment IV)"
+      "percentage": "AGB discount (Attachment IV)"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "catastrophic illness: liable for care up to 2x annual AGI"
+      "percentage": "any income, long-term illness, liability up to 2x annual AGI"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "West Virginia University Health System / WVUH Financial Assistance Policy. Free care at or below 200% FPG (and no substantial assets); uninsured applicants who have not completed the process get an AGB-limited discount (details in Attachment IV, not in this text); AGB discount may extend to insured patients with high out-of-pocket costs. Insured patients with a liability after third-party coverage may apply. Catastrophic illness path above the threshold; electronic screening can waive application. International patients eligible only with green card or student visa. The header revision/effective dates are blank, so date is null. Asset language is generic (not 413.89), so No."
+  "summary": "West Virginia University Health System FAP. The header shows Effective/Revised/Reviewed fields with no dates, so the date is null (the file name's 10202022 does not count). Free care at or below 200% FPG with no substantial assets. Uninsured applicants meeting criteria but not completing the process get an AGB discount (Attachment IV). Long-term catastrophic illness (liability up to 2x income) may be considered above 200% FPG. International patients are considered only with a green card or student visa. Insured patients with liability after third-party coverage may apply. Whether the AGB discount makes it Combined is ambiguous; typed FAP."
 }

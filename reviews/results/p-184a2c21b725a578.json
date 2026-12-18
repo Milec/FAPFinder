@@ -1,7 +1,7 @@
 {
   "file_name": "p-184a2c21b725a578.md",
-  "policy_type": "Other",
-  "effective_or_approval_date": null,
+  "policy_type": "Combined",
+  "effective_or_approval_date": "3259250-02-03-2026",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
@@ -13,11 +13,11 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "≤300% FPG: discount by income and family size (chart not in document)"
+      "percentage": "≤300% FPG: chart not in document"
     },
     "insured_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "payments ≤20% of annual family income"
+      "percentage": "any income, catastrophic event: payments ≤20% of annual family income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "BJC HealthCare one-page plain-language summary of its Financial Assistance Policy (document code '3259250-02-03-2026'; no clear effective date, so null). Uninsured patients get an automatic 40% discount; assistance up to 300% FPG (family income over $100,000 excluded) with a chart not reproduced here, so sliding scale is inferred from 'based on Federal Poverty Level' and family size. Catastrophic events cap payment at 20% of annual income; Medicaid enrollees in the last six months qualify for Medicaid non-covered services. Insured access is not addressed beyond excluding amounts paid by third parties (treated as No). Residents of KS, MO, IL only (plus NHSC sites)."
+  "summary": "BJC HealthCare one-page financial assistance policy. Uninsured patients automatically get 40% off billed charges and are also considered for aid. Aid applies up to 300% FPL (and under $100,000 family income); the income and discount chart is not in the document, so the sliding scale is scored Yes with no numbers. Catastrophic events cap payments at 20% of annual family income. Medicaid enrollees qualify for non-covered services; residency limited to KS, MO, IL. The only date is the code '3259250-02-03-2026', which may be a document number plus 02-03-2026. Insured access is implied (only the third-party-paid portion is excluded)."
 }

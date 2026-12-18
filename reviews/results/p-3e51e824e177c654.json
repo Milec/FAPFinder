@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "One-page Baptist (BMHCC) table of FY27 'Self-Pay Minimum Discount' percentages per entity (53%–82%), effective October 1, 2026. It is a standalone self-pay discount list with no eligibility ladder, insured access, or FAP text. It cites 'IRS 501r Charity Requirements' but does not say the discount is part of or adopted under the FAP, so uninsured_discount_in_fap is treated as No."
+  "summary": "One-page Baptist Memphis system table of FY27 self-pay minimum discounts by entity (53%–82%), effective October 1, 2026. It is labelled an IRS 501r charity requirement, but never says the discount is part of or adopted under the FAP, so uninsured_discount_in_fap is No. No FPG thresholds, insured access or other terms; red-flag topics are not addressed."
 }

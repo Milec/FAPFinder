@@ -1,12 +1,12 @@
 {
   "docId": "p-f129e667ba3aed65",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:00.206Z",
+  "reviewed_at": "2026-12-18T02:04:07.242Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance: Includes full or partial discounts under Tenet's Charity Care program, implementation of Tenet's Compact with Uninsured Patients",
-      "the patient will be considered for a partial discount under the Compact or Cash Pay Rates."
+      "Financial Assistance: Includes full or partial discounts under Tenet's Charity Care program, implementation of Tenet's Compact with Uninsured Patients (the \"Compact\"), and Cash Pay Rate policies."
     ]
   },
   "effective_or_approval_date": {
@@ -17,14 +17,13 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "the patient will be considered for a partial discount under the Compact or Cash Pay Rates."
+        "If the Facility determines that a patient does not qualify for Charity Care under this policy, the patient will be considered for a partial discount under the Compact or Cash Pay Rates."
       ],
       "page": 4
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "patients who qualify as Financially Indigent will be afforded Charity Care Discounts of 100% of the Facility's Gross Charges",
-        "An Uninsured Patient with an annual Income below 200% of the Federal Poverty Level"
+        "patients who qualify as Financially Indigent will be afforded Charity Care Discounts of 100% of the Facility's Gross Charges"
       ],
       "page": 4
     },
@@ -42,13 +41,16 @@
     },
     "insured_high_medical_cost_hurdle": {
       "quotes": [
-        "annual out-of-pocket costs at the Facility that exceed 10% of the Patient's family Income in the prior 12 months"
+        "incurred or whose family has incurred annual out-of-pocket costs at the Facility that exceed 10% of the Patient's family Income in the prior 12 months"
       ],
       "page": 6
     },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
     "presumptive_eligibility": {
       "quotes": [
-        "Charity Care Discount may be offered without a Financial Assistance application or documentation of Income"
+        "a Charity Care Discount may be offered without a Financial Assistance application or documentation of Income"
       ],
       "page": 3
     },
@@ -60,20 +62,28 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "To provide direction and processes for facilities owned by Tenet Entities (each a \"Facility\") to identify Uninsured Patients who qualify for Financial Assistance.",
-        "Patient co-pays and deductibles are not considered \"Non-Covered Services.\""
+        "Financially Indigent: An Uninsured Patient with an annual Income below 200% of the Federal Poverty Level"
       ],
-      "page": 1
+      "page": 2
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
-        "a Facility may consider Income and monetary assets of the patient"
+        "Patient co-pays and deductibles are not considered \"Non-Covered Services.\""
       ],
-      "page": 7
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
     },
     "default_payment_plan_cap": {
       "quotes": [
-        "This payment plan will allow for monthly payments that do not exceed more than 10 % of a Patient's household Income for a month"
+        "allow for monthly payments that do not exceed more than 10 % of a Patient's household Income for a month, excluding deductions for Essential Living Expenses"
       ],
       "page": 6
     }

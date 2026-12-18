@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "<200% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -21,7 +21,7 @@
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "Yes",
-      "percentage": "10% of gross annual income"
+      "percentage": "out-of-pocket > 10% of gross annual income"
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "No",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "5% of gross monthly income; interest ≤2%"
+      "percentage": "≤5% of gross monthly income; interest ≤2%"
     }
   },
-  "summary": "NYS Uniform Hospital Financial Assistance Application (UPMC Chautauqua copy): an application form with a guidelines page. Free care below 200% FPL; sliding scale to 400% FPL (up to 10% / 20% of the Medicaid rate), for uninsured and underinsured alike. Underinsured means out-of-pocket costs above 10% of income, which is a hurdle for insured patients. Installments are capped at 5% of gross monthly income. No policy date in the document. Immigration status is not an eligibility criterion, but non-U.S. residents are not addressed, so No."
+  "summary": "NOT A FULL POLICY: New York State uniform financial assistance application with an eligibility and minimum-discount guide (UPMC Chautauqua); no policy date. Waives all charges below 200% FPL; 200–400% FPL pays up to 10% then 20% of the Medicaid rate (uninsured) or of cost sharing (underinsured). Insured access is via out-of-pocket costs over 10% of income or exhausted benefits (hurdle scored Yes, ambiguous). Immigration status is not a criterion, but non-U.S. residents are not addressed. Installment plans capped at 5% of gross monthly income."
 }

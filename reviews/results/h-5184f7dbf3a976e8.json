@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "OSF HealthCare financial assistance web page that links to the FAP, plain-language summary, provider list and application, but does not contain the policy terms. It says aid is based on family income and size and covers the uninsured and underinsured, and that state-law uninsured discounts (Illinois, Michigan) go up to 100%. Those discounts are described as 'in addition to' OSF's own assistance, so they are not counted as FAP discounts. No thresholds or dates are given."
+  "summary": "OSF HealthCare financial assistance web page with links to the FAP, application and summaries; no thresholds, discounts or dates are stated. It says state-law uninsured discounts (Illinois Uninsured Discount Act, Healthy Michigan) go up to 100% by income, and that OSF separately offers financial assistance to the uninsured, underinsured and others lacking resources. Typed Other; only insured access is scoreable. Uninsured discount treated as separate from the FAP since it is described as required by law."
 }
