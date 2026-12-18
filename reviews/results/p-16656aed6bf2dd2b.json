@@ -1,0 +1,64 @@
+{
+  "file_name": "p-16656aed6bf2dd2b.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-11-04",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: patient pays 5%–30% of balance (cap 15% of income)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "ProHealth Care (Waukesha, WI) FAP; effective 6/7/2019, review date 11/4/2025 (used as current). Residual-balance sliding scale: free below 200% FPG, then patient pays the lesser of 5%-30% of the balance or 15% of income up to 400% FPG. Insured residual balances (deductibles, coinsurance, copays) are included. Assets must not exceed $100,000; Wisconsin service-area residency for 6 of 8 months. 'Presumptive determination' is only defined, with no grounds stated, so No. Appendix B provider list is 'None'."
+}

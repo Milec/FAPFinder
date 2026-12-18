@@ -1,0 +1,59 @@
+{
+  "docId": "p-03ccc31c7eea7ac4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.121Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program and Emergency Medical Care Policy, O-136"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 07/2026 Last Revised 07/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "patients with a family income at or below 200% of the current Federal Poverty Guidelines receives a 100% adjustment for the patient owed portion of the billed charges (full write-off)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a family income between 201% and 400% of the current Federal Poverty Guidelines receive an adjustment based on Billings Clinic's sliding-scale"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients with insurance coverage are not personally responsible to pay more than AGB after all payments by the health insurer have been applied."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical debt is defined as medical debt which is more than 25% of the annual income of the patient's family."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Once determined, due to the inherent nature of the presumptive circumstances, the discount granted is a 100% write off from the account balance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services performed with Non Participating, Out of Network coverage whereby the patient knowingly elects to pursue services regardless of non-coverage benefits or penalty."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The analysis of the beneficiaries' assets for easily convertible to cash and unnecessary for the beneficiary's daily living and income"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The policy covers professional services by physicians and other providers employed directly by Billings Clinic."
+      ]
+    }
+  }
+}

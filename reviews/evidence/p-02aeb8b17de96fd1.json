@@ -1,0 +1,58 @@
+{
+  "docId": "p-02aeb8b17de96fd1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.119Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The other types of assistance are not need-based and are not part of the Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: February 20, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is at or below 200% of the Federal Poverty Level (FPL) will be eligible for a 100% discount on the charges for services received."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A Patient eligible for this level of Financial Assistance will not be charged more than the calculated Amounts Generally Billed (AGB)."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "due to catastrophic circumstances medical expenses for an episode of care exceed 20% of Family Income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Trinity Health may identify patients as presumptively eligible for Financial Assistance based on available information"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The other types of assistance are not need-based and are not part of the Financial Assistance Policy"
+      ]
+    }
+  }
+}

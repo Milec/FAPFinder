@@ -1,0 +1,45 @@
+{
+  "docId": "h-8620218b5bc15015",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.115Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "If your household income is less than or equal 400% of the federal poverty limit, you may be eligible for Financial Assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "self-pay patients receiving care at a Med Center Health hospital are automatically entitled to a 40% discount"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with household incomes less than or equal to 200% of this limit may be eligible for 100% discounts of their bill"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with household incomes between 201% and 300% of the federal poverty limit may be eligible for a 50% discount, and those with household incomes between 301% and 400% may be eligible for a 25% discount"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "If you received a bill for eligible care at a Med Center Health physician clinic or other facility, you may be entitled to several different forms of assistance"
+      ]
+    }
+  }
+}
