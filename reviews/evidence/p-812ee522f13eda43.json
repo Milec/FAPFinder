@@ -1,0 +1,27 @@
+{
+  "docId": "p-812ee522f13eda43",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.074Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Policy Name: Billing & Collections Policy Policy Number: 503"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved by: Bon Secours Mercy Health, Inc. Board of Directors Effective Date: 3/1/2026 Version: 7.0"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

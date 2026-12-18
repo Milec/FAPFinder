@@ -1,0 +1,92 @@
+{
+  "docId": "p-f020440dc0f31c95",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.076Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount: Patients with no third-party coverage will be provided an uninsured discount at the time that the undiscounted charges are rendered.",
+      "Based on an assessment of an applicant's family income, assets, and medical obligations, eligible applicants may receive the following assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date Next Revision Date Financial Assistance GL-2555 Revenue Cycle Revenue Cycle Admin Corporate Shannon Carey 4/1/2023",
+      "approved by the GHS Finance Committee and Board on February 17, 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "GHS applies a courtesy discount based on the Amounts Generally Billed to uninsured patients for most hospital services."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose gross family income is at or below 200% of the current federal poverty level with assets below the equivalent of 600% of the FPL threshold"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family income above 200% FPL but equal to or less than 225% FPL are eligible to receive a 80% discount on the patient balance due.",
+        "Family income above 275% FPL but equal to or less than 400% FPL are eligible to receive a 20% discount on the patient balance due."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance will be offered to eligible underinsured patients, providing such assistance is in accordance with insurer's contractual agreement."
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, or their guarantors, may be eligible for catastrophic care assistance if they have incurred out of-pocket obligations resulting from medical services provided by GHS that exceed 25% of family income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There may be instances under which a patient's qualification for financial assistance is established without completing the formal financial assistance application."
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients or guarantors who qualify for State Medicaid programs, will be eligible for assistance for any cost-sharing obligations associated with the program or uncovered services."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Deductibles and coinsurance associated with medically necessary services provided to patients out-of-network as defined by their insurers."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services of providers employed by GHS are covered under this policy."
+      ],
+      "page": 5
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "available to all patients meeting the eligibility requirements set forth in this policy, regardless of geographic location or residency status"
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a payment plan may be extended for up to 36 months or 3 years for any balance remaining after discounts have been granted"
+      ],
+      "page": 7
+    }
+  }
+}

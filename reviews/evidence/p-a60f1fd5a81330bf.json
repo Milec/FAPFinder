@@ -1,0 +1,65 @@
+{
+  "docId": "p-a60f1fd5a81330bf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.075Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to define the requirements of Kettering Health's (KH) Financial Assistance Program including processes for application."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE 11/06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Assistance - Extended 0% - 250% 100%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial Assistance - Basic 251% - 400% 80%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Individual is insured but qualifies for assistance based on financial need to pay for the individual's balance after insurance"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals may be presumed eligible for KH Financial Assistance Program without a completed application on file."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance will be considered for those individuals who are uninsured and underinsured with eligible medical costs"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "KH adopts this policy for KH Main Campus, KH Miamisburg, KH Dayton, KH Washington Township, KH Greene Memorial, Soin Medical Center, KH Wilmington, KH Hamilton, KH Troy, KH Medical Group"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Such discounts shall not be combined with other discount programs unless explicitly allowed by such programs."
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "docId": "p-d83c8193e79c2442",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.076Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes Orlando Health's financial assistance processes"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 3/18, 9/19, 2/20, 11/20, 8/23, 1/25, 1/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will receive a sixty percent (60%) self-pay discount on total charges for all services with the exception of exclusions listed in Section G below"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Individuals or family/households with insurance/third party coverage who meet two hundred twenty five percent (225%) or below of FPG will qualify for financial assistance for their self-pay after insurance financial responsibility"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients/Guarantors deemed medically indigent or who meet catastrophic guidelines of balances exceeding fifteen percent (15%) of their family/household income, but no greater than five hundred percent (500%) FPG, will be considered for free care."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured or underinsured and meet one or more of the following are presumed to be eligible for financial assistance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients with Florida Medicaid health coverage will be considered eligible for free care if Florida Medicaid denies payment for emergency and/or non-covered medically necessary services."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients covered by a plan that uses reference-based pricing for payment of hospital services"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Disclosure of assets that are convertible to cash and unnecessary for daily living."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Orlando Health employed physicians must follow Orlando Health's FAP."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Special package-priced programs such as cosmetics, bariatric, etc."
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "docId": "p-76f4c64f09079f2b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.074Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "an uninsured discount is applied as 70% of gross charges per patient encounter for all WTH acute-based and emergent care facilities",
+      "We will provide financial assistance for all emergency, medically necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 07/30/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Effective 10/1/23, an uninsured discount is applied as 70% of gross charges per patient encounter for all WTH acute-based and emergent care facilities"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "< 200% 100% Uninsured and Insured"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% - 300% 60% Uninsured 300% - 400% 40% Uninsured"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Applicants may be uninsured or insured through a managed care or other contracted or non-contracted third-party health insurance carrier."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "In the case of a catastrophic medical event, an additional discount will be applied to reduce the balance(s) to 25% of the patient's annual household income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual circumstances that may include: a. Homeless or received care from a homeless clinic b. Food stamp eligibility"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "services denied by Medicaid or other governmental payers for length of stay, or admission order and validation"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "200% - 300% 60% Uninsured 300% - 400% 40% Uninsured",
+        "Services not covered by a patient's insurance plan due to being out-of-network will not be eligible for financial assistance if the services could have been provided by an in-network provider."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "West Tennessee Medical Group and Medical Associates: Acute Care Surgery Cardiology"
+      ],
+      "page": 8
+    }
+  }
+}

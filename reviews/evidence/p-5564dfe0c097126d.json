@@ -1,0 +1,65 @@
+{
+  "docId": "p-5564dfe0c097126d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.074Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy for MUSC Health is to ensure equitable access to healthcare services for all patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Originated December 16, 2004 Effective Date July 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A program at MUSC Health which provides free or discounted healthcare to Patients who are at or below the Federal Poverty guidelines outlined in Appendix"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "is available to individuals with Family Income that is less than the FAP Sliding Scales set forth in Exhibit A"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy aims to identify and assist uninsured or underinsured individuals by offering financial support and resources"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MUSC Health may deem individuals presumptively eligible if they demonstrate the following conditions or eligibility in the following means-tested programs"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients qualifying for Medicaid will be eligible for assistance associated with emergency or medically necessary services not covered by the Medicaid program."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has some level of health insurance or third-party assistance but may have out-of-pocket expenses that exceed a patient's ability to pay."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "University Medical Associates of the Medical University of South Carolina locations (\"MUSC Physicians\")"
+      ],
+      "page": 1
+    }
+  }
+}

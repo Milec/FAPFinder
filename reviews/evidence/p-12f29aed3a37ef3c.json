@@ -1,0 +1,72 @@
+{
+  "docId": "p-12f29aed3a37ef3c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.073Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Logan Health will offer a 35% discounted priced to qualified uninsured patients for Medically Necessary Care.",
+      "Logan Health will provide financial assistance to eligible Patients for the cost of Emergency Care and Medically Necessary Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 06/2016 Last Approved 03/2026 Effective 03/2026 Last Revised 02/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A 35% uninsured discount will apply to medically necessary inpatient and outpatient services at Logan Health."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If a Patient's Family Income is less than 200% of the Federal Poverty Guidelines, the Patient is eligible for a 100% adjustment of up to the amount of the Self-Pay Balance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the Patient's Family Income is more than 200% but less than 400% of the Federal Poverty Guidelines, the Patient is eligible for a partial discount of the Self-Pay Balance, using a sliding scale"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance can include a full or partial discount to a Self-Pay Balance, including balances related to the copayment, coinsurance and deductible for a Patient with health insurance"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Self-Pay Balance is considered catastrophic if the Self-Pay Balance is more than Seventy-five Thousand Dollars ($75,000)."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Approval for financial assistance using presumptive eligibility methods will result in qualification for 100% financial assistance for the episode of care that is reviewed."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The uninsured discount does not apply if the Patient chooses not to utilize their healthcare benefits or insurance."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy has been adopted by the Board of Trustees of Logan Health and applies to all employed Logan Health Providers."
+      ],
+      "page": 3
+    }
+  }
+}
