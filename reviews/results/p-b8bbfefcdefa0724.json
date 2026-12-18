@@ -4,8 +4,8 @@
   "effective_or_approval_date": "2026-03-01",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "70% (Southern VA hospitals); 40% others"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–400% FPG: 59%–91% (hospital-specific)"
+      "percentage": "201–400% FPG: 59%–91% by hospital"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "bills >25% of reported income"
+      "percentage": "any income, bills >25% of income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -49,7 +49,7 @@
     },
     "excludes_cash_pay_special_pricing": {
       "yes_no": "Yes",
-      "percentage": "40%"
+      "percentage": "40%–70% self-pay (not means-tested)"
     },
     "includes_international_patients": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Bon Secours Mercy Health (BSMH) Healthcare Financial Assistance Policy 502 v7.0, effective 3/1/2026, for Mercy Health and Bon Secours hospitals (Medical Group and Urgent Care have separate policies). Free care at or below 200% FPG; discounted care at 201-400% FPG per a hospital chart (59%-91%); covers uninsured and underinsured, with deductibles on a sliding scale. A non-means-tested self-pay discount (40%, 70% at three Southern Virginia hospitals) is in the same document. Catastrophic tier for bills over 25% of income. Asset test uses the 'convertible to cash and unnecessary' wording."
+  "summary": "Bon Secours Mercy Health HFA Policy v7.0, effective 3/1/2026. Free care at or below 200% FPG; 201–400% FPG discounts of 59%–91% by hospital (most generous: Southside). Catastrophic assistance when bills after third parties exceed 25% of income. Deductibles/copays covered by sliding scale. An automatic uninsured self-pay discount (40%–70%) is expressly not means-tested and outside 501(r)/Schedule H, so Combined with uninsured_discount_in_fap No. Uses the 413.89 asset wording. Medicaid non-covered charges are presumptively eligible."
 }

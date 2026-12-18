@@ -48,8 +48,8 @@
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "Yes",
-      "percentage": "57%; 20% prompt pay"
+      "yes_no": "No",
+      "percentage": null
     },
     "includes_international_patients": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "North Mississippi Health Services Uninsured/Self Pay Policy & Procedure: a standalone policy giving uninsured and self-pay patients (incl. non-covered services for insured patients) a 57% discount off total charges, plus a 20% prompt-pay discount at point of service. It applies only to patients who do not qualify under the separate Charity Care Financial Assistance Policy, so uninsured_discount_in_fap is No. Underinsured patients may apply for financial assistance on balances after insurance. Professional fees excluded. Date used is the latest revision (origination 6/1/2018; reviewed 8/1/2025); no effective date is stated."
+  "summary": "North Mississippi Health Services standalone Uninsured/Self-Pay Discount procedure: flat 57% discount off total charges for uninsured/self-pay patients who do not qualify under the separate Charity Care FAP. Not stated to be part of the FAP, so scored No for uninsured_discount_in_fap (ambiguous). Underinsured patients may apply for financial assistance for balances after insurance pays. Revised 4/15/2022 and 10/01/2024 (reviewed 08/01/2025). Professional services excluded."
 }

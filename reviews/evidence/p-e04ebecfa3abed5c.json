@@ -1,34 +1,27 @@
 {
   "docId": "p-e04ebecfa3abed5c",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:50.142Z",
+  "reviewed_at": "2026-12-17T21:11:19.433Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Allina Health system-wide Policy: Uninsured Discount Program"
+      "The purpose of this policy is to provide a discount on billed charges to uninsured patients, and insured patients who receive uninsured treatment"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Updated: June 2023"
+      "Allina Health system-wide Policy: Uninsured Discount Program Updated: June 2023"
     ]
   },
   "criteria": {
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "Uninsured patients and insured patients who receive uninsured treatment will be eligible for a discount based upon their income level and the location of the services provided."
-      ],
-      "page": 2
+      "quotes": [],
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "See Attachment 1 for the list of hospital-based clinics and employed physicians that are included in this policy."
-      ],
-      "page": 1
     }
   }
 }

@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "PeaceHealth systemwide Financial Assistance Policy, effective 7/25/2024 (filed with the Oregon Health Authority). 100% at 0-300% FPG, 85% at 301-350%, 70% at 351-400%; assets are not considered. Section 7 also awards an uninsured discount to uninsured patients and insured patients with non-covered services, referencing a separate Uninsured Discount Policy (no percentage), so Combined is borderline. FA is described as secondary to insurance (insured access implied). Medicare accounts are zeroed through bad debt instead of charity. Residents of WA, OR and AK only."
+  "summary": "PeaceHealth systemwide FAP, effective 7/25/2024. Free care at 0–300% FPG, 85% at 301–350%, 70% at 351–400%; assets are not considered. Section 7 grants an uninsured discount (amount in a separate policy) to uninsured patients and insured patients with non-covered services, so Combined. FA is secondary to insurance, so insured balances qualify. Predictive-model and categorical presumptive eligibility. Presumptive Medicare balances go to bad debt. Non-PeaceHealth providers that agreed to comply are listed. Residency limited to WA, OR, AK."
 }

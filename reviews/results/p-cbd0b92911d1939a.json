@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Sentara Uninsured and Self-Pay Discount Policy #2917, effective 4/15/2024: a standalone policy giving uninsured and self-pay patients (including insured patients who choose not to bill insurance) an automatic 50% discount off gross charges regardless of income. It refers to the separate Financial Assistance Policy but does not say it is adopted under it, so uninsured_discount_in_fap is No. Covers Sentara medical groups. No FPG tiers, insured assistance or payment plan terms."
+  "summary": "Sentara Uninsured and Self-Pay Discount Policy (standalone): automatic 50% discount off gross charges for all uninsured and self-pay patients regardless of income, including those found over-income under the separate Financial Assistance Policy. Not stated to be part of the FAP, so uninsured_discount_in_fap is No (ambiguous). 'Self-Pay' includes insured patients who choose not to bill insurance; this is within the discount's own scope. Medical groups are covered entities of this discount policy, not stated as covered by the FAP. Revised April 15, 2024."
 }

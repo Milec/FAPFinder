@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Allina Health system-wide Uninsured Discount Program, updated June 2023: a standalone discount on billed charges (set yearly from the most favored insurer's average rate) for uninsured patients and insured patients receiving uninsured treatment with income at or below $125,000. It points patients at or below 275% FPG to the separate Partners Care FAP for free care, so the discount is not counted as part of the FAP. Covers hospital-based clinics and their employed physicians (Attachment 1). The discount percentage is not stated."
+  "summary": "Allina Health system-wide Uninsured Discount Program (standalone), updated June 2023. Uninsured patients and insured patients receiving uninsured treatment with income at or below $125,000 get a facility-class discount set annually (percentage not stated). Patients at or below 275% FPL are referred to the separate Partners Care policy for free care. Not stated to be part of the FAP, so scored No (ambiguous). Employed-physician clinics are listed as included in the discount, not in the FAP."
 }

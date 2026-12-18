@@ -5,7 +5,7 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "Yes",
-      "percentage": "25% (40% Wentworth-Douglass)"
+      "percentage": "25% (Wentworth-Douglass 40%)"
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "150.1–300% FPG: 85%–70%"
+      "percentage": "150–300% FPG: 85%–70% (acute hospitals)"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -25,11 +25,11 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">300% FPG: bills >30% of income (>40% above 600% FPG)"
+      "percentage": ">300% FPG: medical expenses >30% (>40% above 600% FPG) of income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": "100% (HSN Full); 70% (HSN Partial) for Physician Orgs"
+      "percentage": "100% (full HSN) / 70% (partial HSN)"
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "No",
@@ -37,28 +37,28 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
-      "percentage": "<201% FPG"
+      "percentage": "family <201% FPG, declaration of inability to pay incl. assets"
     },
     "covers_physician_services": {
       "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "includes_international_patients": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "non-residents: emergency treatment"
     },
     "default_payment_plan_cap": {
       "yes_no": "No",
       "percentage": null
     }
   },
-  "summary": "Mass General Brigham FY2026 Financial Assistance and Uninsured Patient Discount Policy, effective 1/1/2026. Acute hospitals: 100% at 0-150% FPG, 85% at 150.1-250%, 70% at 251-300%; above 300% FPG only if medical bills exceed 30% (40% above 600% FPG) of income. All uninsured patients also get a flat 25% discount (40% at Wentworth-Douglass) regardless of income. Presumptive via Health Safety Net. Red flag: patients who knowingly go out of network are typically not eligible. Medicare bad debt path for <201% FPG with asset declaration. Non-residents of MA/NH only for emergencies."
+  "summary": "Mass General Brigham combined Financial Assistance and Uninsured Patient Discount Policy, FY2026, effective 01/01/2026. FA: 100% to 150% FPG, 85%–70% for 150–300% FPG (acute hospitals), and medical-expense tiers above 300% FPG (30%) and 600% FPG (40% of income). Uninsured discount 25% (WDH 40%) for all uninsured regardless of income. Presumptive via HSN. Insured patients who knowingly go out of network are typically excluded. Medicare bad debt written off for patients under 201% FPG. Non-residents eligible for emergency treatment."
 }
