@@ -1,0 +1,33 @@
+{
+  "docId": "p-397054cde8867861",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:47Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "UC Health Financial Assistance Policy Covered Providers"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Updated 7/1/2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "UC Health Financial Assistance Policy Covered Providers"
+      ],
+      "page": 1
+    }
+  }
+}

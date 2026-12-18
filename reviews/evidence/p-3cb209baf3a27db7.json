@@ -1,0 +1,56 @@
+{
+  "docId": "p-3cb209baf3a27db7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:47Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy - Billing and Collection Policy",
+      "All uninsured patients that do not qualify for a Government program as described in Part III, Section 1, above will be deemed eligible for the New Jersey uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE Date: 01/01/2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients will be billed for Hospital services at the Hospital's self -pay rate, which is equal to the Hospital's current Medicare rate.",
+        "all uninsured patients will be eligible for discounts available under Internal Revenue Code Section 501(r)"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The New Jersey Charity Care program covers 100% of charges for patients with a family gross income of less than or equal to 200% of FPL."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "this program discounts a portion of charges for patients with family gross income greater than 200% and less than or equal to 300% of FPL",
+        "Patients may be eligible for discounts under the Hospital Financial Assistance Program/Subsidy Program if their family's gross income is between 225% and 550% of FPL."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients with family gross income between 300% and 550% of FPL may be eligible for discounted charges under Internal Revenue Code Section 501(r)."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured patients with family gross income between 300% and 550% of FPL may be eligible for discounted charges under Internal Revenue Code Section 501(r)."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

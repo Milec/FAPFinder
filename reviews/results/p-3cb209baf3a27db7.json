@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3cb209baf3a27db7.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2016-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Medicare rate (AGB)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–550% FPG: partial discounts"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "550% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Inspira Health Network (NJ) combined FAP / Billing & Collection policy, effective 01/01/2016 (a 11/23/2026 review date is also shown). NJ Charity Care: 100% at or below 200% FPL, partial discounts to 300%; hospital subsidy program 225-550% FPL; uninsured billed at the Medicare rate with automatic NJ uninsured discount; underinsured eligible at 300-550% FPL under 501(r). Appendix A says no listed providers are covered. Non-NJ residents may get emergency charity care, but non-U.S. residents are not addressed."
+}
