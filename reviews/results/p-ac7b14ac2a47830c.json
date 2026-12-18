@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ac7b14ac2a47830c.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-10-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "highest-volume commercial payor rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: pay 5%–100% of AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of annual gross income out-of-pocket in past 12 months"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income; min $25/month, balance >=$100"
+    }
+  },
+  "summary": "62-page NY Attorney General Best Practices Agreement with Northwell Health (June 2024) that embeds the Financial Assistance Policy (App. B), plain language summary, and collection policy (App. D). FAP takes effect on the later of Oct 20, 2024 or a state law date (date used: 2024-10-20). Free care at or below 200% FPG; 201–500% FPG pay 5%–100% of AGB; all uninsured get an income-blind reduction to the top commercial payor rate. Underinsured means out-of-pocket above 10% of income. Non-NY residents case by case. Payment plans capped at 5% of income."
+}

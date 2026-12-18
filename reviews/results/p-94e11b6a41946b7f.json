@@ -1,0 +1,64 @@
+{
+  "file_name": "p-94e11b6a41946b7f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: charges limited to 20% of Medicaid rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of gross family income out-of-pocket in past 12 months"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly family income"
+    }
+  },
+  "summary": "Catholic Health (Long Island, NY) Hospital FAP, effective 7/1/2026. 100% assistance at or below 300% FPL; lesser sliding discounts 301–400% FPL (charges limited to 20% of the Medicaid rate). Insured patients qualify only as 'underinsured' (out-of-pocket >10% of income in 12 months), scored as a hurdle. Self-pay and prompt-pay discounts sit in a separate 'Discounts Other than Financial Assistance' section (so not in-FAP). Physician services excluded; out-of-country visitors covered for emergencies; payments capped at 5% of monthly income."
+}
