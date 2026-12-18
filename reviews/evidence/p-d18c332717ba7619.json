@@ -1,0 +1,81 @@
+{
+  "docId": "p-d18c332717ba7619",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:00.160Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The discount for all uninsured patients is 50% for hospital and professional services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 4/28/2022, 4/9/2024, 7/3/2024, 1/23/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The discount for all uninsured patients is 50% for hospital and professional services."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured or underinsured patients receiving medically necessary care and exhibiting financial need according to the Federal Poverty Guideline (FPL), are eligible to receive financial assistance.",
+        "0% - 200% 200%-300% 300%-400% DISCOUNT 100% 75% 50%*"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "0% - 200% 200%-300% 300%-400% DISCOUNT 100% 75% 50%*"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured or underinsured patients receiving medically necessary care and exhibiting financial need"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "the amount due from the patient is twice the amount of the household's annual income, they will qualify for partial financial assistance",
+        "no matter the residency or Federal Poverty Level of the patient"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If patient is awarded Arizona Health Care Cost Containment System (AHCCCS) coverage but coverage is not retroactive to the date of service, the patient will be considered eligible for financial assistance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible but service is not a covered benefit",
+        "AHCCCS covered patients who exceed maximum allowable days"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For eligible services provided at NAH clinics, all amounts due from the patient, with the exception of copays, are included",
+        "Financial assistance is not given for co-payments or for amounts that are due after insurance when the patient fails to get the needed referrals or approvals when insurance requires it."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Northern Arizona Healthcare Medical Group Clinics including the following"
+      ],
+      "page": 14
+    }
+  }
+}

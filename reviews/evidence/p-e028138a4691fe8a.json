@@ -1,0 +1,51 @@
+{
+  "docId": "p-e028138a4691fe8a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:08.685Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program (FAP) Policy Summary"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Wellstar provides a Minimum Charitable Allowance (MCA) for all uninsured individuals, equal to the difference between the charges for medically necessary services and the federally defined \"Amounts Generally Billed (AGB)\""
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "individuals or families at 125 percent FPL or below have by its definition, limited means to pay for medically necessary hospital services, and as a result, provides for additional financial assistance above the MCA to these individuals, such that they will receive 100% free hospital care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For individuals or families between 126 percent and 200 percent of FPL, Wellstar provides additional financial assistance up to 97% of the federally defined AGB."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "To be considered for the FAP, uninsured or underinsured patients must complete an application"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "To be considered for the FAP, uninsured or underinsured patients must complete an application"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

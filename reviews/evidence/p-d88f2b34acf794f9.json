@@ -1,0 +1,47 @@
+{
+  "docId": "p-d88f2b34acf794f9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:31.912Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide financial assistance for emergency and medically necessary healthcare services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date of Board Approval: 11-28-17"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient's Household income (as defined below) must be less than 200% of the poverty level to receive 100% financial assistance."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "indigent, medically indigent, uninsured or underinsured"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to give a 100 percent discount to patients who are eligible because of one of the following examples"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has limited insurance coverage that does not provide coverage for the medically necessary care rendered or the maximum liability under insurance coverage has been exceeded."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

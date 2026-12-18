@@ -1,0 +1,64 @@
+{
+  "file_name": "p-e32a2a4bfd127ec0.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-04-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 85%–75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "AnMed Coverage Assistance and Financial Assistance policy (Revision 6), effective 4/1/26. Category I (inpatient, or large balances) uses an application: 100% off at or below 200% FPL, 85% at 201–300%, 75% at 301–400%. Category II (smaller outpatient/ER balances under $40,000) gives 100% off by third-party score without an application. Both apply to uninsured patients; insured patients are excluded from Category II and Category I is described for uninsured patients (red flag). South Carolina and Georgia residents only. Physician coverage rests only on the scope listing of AnMed physician offices; some physician groups are excluded."
+}

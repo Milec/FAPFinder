@@ -1,0 +1,79 @@
+{
+  "docId": "p-d1bb2c135b126eec",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:21.296Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured and Underinsured Discount (Section IV(i))",
+      "All Uninsured patients who meet the conditions of this policy are eligible for a discount of up to 30%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All Uninsured patients who meet the conditions of this policy are eligible for a discount of up to 30%."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Size 100% FPL Up to 150% FPL Up to 300% FPL Greater than 301% FPL",
+        "Inpatient Discount 100% 49.40% 30%"
+      ],
+      "page": 11
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who meet this threshold shall not be charged more than the Amount Generally Billed (AGB) for emergency or medically necessary care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who have balances resulting from having \"exhausted\" benefits under their insurance plan"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if they can demonstrate that their medical expenses exceed 20% of their family income"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient co-payments, deductibles, and co-insurance are excluded from coverage under this policy."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "To qualify, the patient must have an income of less than 201% of the FPL and assets of less than $10,000 for the first family member with an additional $3,000 allowed for each additional family member."
+      ],
+      "page": 10
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Tufts Medicine, which includes Tufts Medical Center, Lowell General Hospital, MelroseWakefield Healthcare, and the network of employed practices"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Non-US residents and US residents who meet the requirements of Section III(c) of this policy but who do not meet FPL qualifying criteria may be entitled to the Uninsured and Underinsured Discount"
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "such payment plan shall be at least a one-year, interest-free plan with a minimum payment of no more than $25 per month"
+      ],
+      "page": 8
+    }
+  }
+}

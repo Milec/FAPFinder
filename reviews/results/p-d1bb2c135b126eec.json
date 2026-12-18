@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d1bb2c135b126eec.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "30%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–300% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG (non-covered/exhausted benefits only)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "MA residents above 300% FPG, medical expenses >20% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "assets < $10,000 (+$3,000 per additional family member); income < 201% FPG"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum; 1 year (≤$1,000) / 2 years (>$1,000)"
+    }
+  },
+  "summary": "Tufts Medicine FAP; no policy date appears in the text (Appendix C is for 2026 only). Three programs: Low Income discount (100% up to 150% FPL, AGB up to 300% FPL; the Appendix C column alignment is inferred), a Medical Hardship discount for MA residents whose bills exceed 20% of income, and an uninsured/underinsured discount of up to 30% at any income (Combined). Copays, deductibles and coinsurance are excluded (red flag). Includes a Medicare bad-debt indigence path with a $10,000 asset test. Non-US residents are eligible for the uninsured discount."
+}

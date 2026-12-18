@@ -1,0 +1,71 @@
+{
+  "docId": "p-d3f5f312c405ee97",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:56.806Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BHS provides financial assistance to low- income uninsured and underinsured patients who are Massachusetts residents and who meet income qualifications"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Financial Assistance Discount Rates - Uninsured Patients Family Income as % of FPG"
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who qualify for Health Safety Net (full or partial) will receive a 100% discount for all services that would be reimbursable by the Health Safety Net."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients that qualify for Health Safety Net Primary or Health Safety Net - Secondary with MassHealth MAGI Household income or Medical Hardship Family Countable Income between 150.1% and 300% of the FPG may be subject to an annual deductible"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances, such as being homeless or incarcerated."
+      ],
+      "page": 11
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following Berkshire Health System locations and practices are covered under Berkshire Health Systems' Financial Assistance Policy"
+      ],
+      "page": 13
+    }
+  }
+}
