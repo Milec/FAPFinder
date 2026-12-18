@@ -37,14 +37,14 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": "up to 30 months, no interest"
     }
   },
-  "summary": "ARH (Kentucky/Virginia) Patient Financial Assistance policy E-III-10A; the ADOPTED field is blank, so no date. Within the same policy uninsured patients automatically get a self-pay discount of up to 40%, and a Sliding Fee Scale gives 'free or discounted care', but the scale's thresholds are not in the text (free/sliding marked Yes with no number, ambiguous). Eligibility requires being uninsured; insured out-of-network patients are excluded (red flag). Presumptive 100% for WIC/SNAP/homeless, etc. Payment plans up to 30 months, interest-free."
+  "summary": "Appalachian Regional Healthcare (ARH) Patient Financial Assistance policy E-III-10A; the ADOPTED field is blank, so no date. Uninsured patients automatically get a Self-Pay Discount of up to 40%. Charity eligibility uses a Sliding Fee Scale that is linked but not in the text ('free or discounted care'), so free and sliding scored Yes with table not readable. Only uninsured patients qualify, and non-network HMO/PPO patients are denied. Presumptive 100% for WIC/SNAP/homeless etc. Interest-free plans up to 30 months for partial assistance."
 }

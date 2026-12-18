@@ -1,11 +1,12 @@
 {
   "docId": "p-3589cd79c3616c57",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:52.607Z",
+  "reviewed_at": "2026-12-17T21:12:12.427Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "This is the official Financial Assistance (Charity Care/Discount Payment) Policy (FAP) and Emergency Medical Care Policy for each Providence hospital in California."
+      "Patients without insurance will receive a discount."
     ]
   },
   "effective_or_approval_date": {
@@ -34,8 +35,7 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy.",
-        "coinsurance, deductible, and copayment amounts related to insured patients"
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
       ],
       "page": 2
     },
@@ -47,8 +47,7 @@
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "may be eligible for full charity write-off, including but not limited to non-reimbursable charges for Eligible Services related to the following:",
-        "Denied inpatient days of care"
+        "Patient account balances resulting from charges for Eligible Services that are non-reimbursable by Medicaid, Medi-Cal or other government-sponsored low-income assistance programs may be eligible for full charity write-off"
       ],
       "page": 5
     },
@@ -64,12 +63,6 @@
         "Providence will consider and collect information related to assets as required by the Centers for Medicare and Medicaid Services (CMS) for Medicare cost reporting"
       ],
       "page": 3
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "Each Providence hospital has a list of those physicians, medical groups, or other healthcare providers who are and who are not covered by this policy."
-      ],
-      "page": 2
     },
     "default_payment_plan_cap": {
       "quotes": [

@@ -1,7 +1,8 @@
 {
   "docId": "p-8a41c161af042fea",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:26.443Z",
+  "reviewed_at": "2026-12-17T21:11:00.442Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -16,31 +17,32 @@
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "the individual will qualify for 100% financial assistance. The individual's remaining liability will be $0."
+        "the individual will qualify for 100% financial assistance"
       ],
       "page": 2
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "If an individual's total income is greater than 100% of FPG but less than 200% of FPG"
+        "the individual will qualify for 50% parGal financial assistance"
       ],
       "page": 2
     },
     "insured_charity_care": {
       "quotes": [
-        "The financial assistance discount will apply to the individual responsibility aher any insurance payments."
+        "The financial assistance discount will apply to the individual responsibility"
       ],
       "page": 2
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Homeless or received care from a homeless clinic;"
+        "Homeless or received care from a homeless clinic;",
+        "Eligible for food stamps;"
       ],
       "page": 3
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "The financial assistance discount will apply to the individual responsibility aher any insurance payments."
+        "The financial assistance discount will apply to the individual responsibility"
       ],
       "page": 2
     },

@@ -1,22 +1,23 @@
 {
   "docId": "p-61d36dc9a749f6b4",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:04.570Z",
+  "reviewed_at": "2026-12-17T21:10:41.341Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "TITLE: Operations - Financial Assistance Policy (Charity Care)"
+      "Operations - Financial Assistance Policy (Charity Care)"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Original Effective Date: 10/31/2012 Revision Dates: 10/7/2013, 06/15/2015, 08/01/2016, 1/10/2017, 12/04/2019, 12/04/2020, 06/10/2025"
+      "Revision Dates: 10/7/2013, 06/15/2015, 08/01/2016, 1/10/2017, 12/04/2019, 12/04/2020, 06/10/2025"
     ]
   },
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "Federal Poverty Guidelines Financial Assistance Discount 0% - 200% 100%"
+        "0% - 200% 100%"
       ],
       "page": 11
     },
@@ -28,21 +29,13 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "The discount is applied to the patient's remaining liability after insurance for insured patients and after the uninsured discount is applied for uninsured patients"
+        "The discount is applied to the patient's remaining liability after insurance for insured patients"
       ],
       "page": 8
     },
-    "catastrophic_tier_above_fpg": {
-      "quotes": [
-        "Medically indigent patients include persons with catastrophic medical costs for whom payment of medical bills would threaten the household financial viability.",
-        "Generally, patient liability will be adjusted to no more than 25% of gross family income."
-      ],
-      "page": 4
-    },
     "presumptive_eligibility": {
       "quotes": [
-        "Presumptive Financial Assistance may be granted to patients without the necessary documentation",
-        "PARO 1, 3, or 5 100%"
+        "Presumptive Financial Assistance may be granted to patients without the necessary documentation"
       ],
       "page": 7
     },
@@ -54,19 +47,13 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Patients that seek non-emergent services at SSM Health hospitals, out of network of their insurance plan, are not eligible for Financial Assistance if other providers within SSM Health hospital Eligible Service Area has in-network providers capable of providing the service."
+        "Patients that seek non-emergent services at SSM Health hospitals, out of network of their insurance plan, are not eligible for Financial Assistance"
       ],
       "page": 7
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "A list of providers that are covered under this FAP, and those that are not covered, is maintained and available for free"
-      ],
-      "page": 9
     },
     "includes_international_patients": {
       "quotes": [

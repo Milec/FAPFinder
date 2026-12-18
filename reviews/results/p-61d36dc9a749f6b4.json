@@ -9,23 +9,23 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "0–200% FPG: 100%"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–400% FPG: 80%–20% discount"
+      "percentage": "201–400% FPG: 80%–20% of amount over $2,000"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": ">200% FPG, liability generally capped at 25% of gross family income"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,14 +37,14 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "SSM Health system FAP (original effective 10/31/2012; most recent revision 6/10/2025 used as date). Sliding scale for uninsured and underinsured: 100% at 0-200% FPG, 80% to 20% (of amount over $2,000 above 300%) up to 400% FPG, plus a case-by-case medical indigence path (liability ~25% of family income). Presumptive eligibility via PARO score. Non-emergent out-of-network care is excluded (red flag). International patients excluded except emergencies. Asset test is generic, not 413.89 (No). 'Uninsured discount' is mentioned but never specified (No). Provider list claimed as covered (borderline)."
+  "summary": "SSM Health system FAP, latest revision 06/10/2025. Free care at 0-200% FPG; sliding scale 201-400% FPG (80% down to 20% of amount over $2,000); applies to uninsured and underinsured (insured balances after insurance). Presumptive eligibility via PARO score, homelessness, etc. Medicaid non-covered/denied services count as FA. Non-emergent out-of-network care excluded. Internationals excluded except emergent/no-other-provider cases. 'Medical indigence' is case-by-case (generally liability capped at 25% of income) so treated as no defined trigger; an 'uninsured discount' is mentioned but never defined."
 }

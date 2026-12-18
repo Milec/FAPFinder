@@ -1,24 +1,23 @@
 {
   "docId": "p-0d5e55de234c36d4",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:24.741Z",
+  "reviewed_at": "2026-12-18T02:02:53.652Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Financial Assistance Policy",
-      "MHC will offer patients with no insurance and patients who indicate an inability to pay their out-of-pocket costs after insurance, the opportunity to apply for financial assistance"
+      "MHC Financial Assistance Policy"
     ]
   },
   "effective_or_approval_date": {
     "quotes": [
-      "Origination 7/1/2016 Last Approved 3/16/2026 Effective 3/16/2026 Last Revised 3/16/2026"
+      "Last Approved 3/16/2026 Effective 3/16/2026 Last Revised 3/16/2026"
     ]
   },
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "Financial assistance guidelines are based on 400% of the Federal Poverty Guidelines (FPL) published annually in the Federal Register.",
-        "1 $0 $63,840 100%"
+        "2026 McLaren Health Care Financial Assistance Up to 400% of the Federal Poverty Level"
       ],
       "page": 3
     },
@@ -42,7 +41,7 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Patients must seek non-emergency care within their established insurance networks. Financial assistance approval is not intended to replace insurance benefits."
+        "Patients must seek non-emergency care within their established insurance networks."
       ],
       "page": 3
     },

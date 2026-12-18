@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "HSHS web page that introduces its Financial Assistance Program and links to the policy, application, AGB percentage, billing policy, plain language summaries and provider list (none included here). The only substantive statement is that the program serves uninsured and underinsured people who cannot afford their member liability, so insured_charity_care is Yes; no thresholds or discounts appear. Other: page that only links to the policy. No date."
+  "summary": "HSHS financial assistance landing page that links to the policy, application, plain language summary and AGB; it states no thresholds or discounts. The only eligibility statement is that the program is for persons with no insurance or who are underinsured and cannot afford member liability, scored as insured_charity_care. Typed Other; no date on page."
 }

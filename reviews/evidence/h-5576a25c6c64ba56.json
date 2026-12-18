@@ -1,11 +1,12 @@
 {
   "docId": "h-5576a25c6c64ba56",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:03.933Z",
+  "reviewed_at": "2026-12-17T21:11:39.545Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "UnityPoint Health Plain Language Summary, Financial Assistance Policy, Financial Assistance Application and Billing Collections Policy for Patients of IA/IL"
+      "Financial Assistance for Healthcare Costs"
     ]
   },
   "effective_or_approval_date": {

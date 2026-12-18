@@ -1,7 +1,7 @@
 {
   "file_name": "p-ebf261b8c5cf6cc3.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "January 2026",
+  "effective_or_approval_date": "2026-07-01",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": "≤300% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "No",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG (NC residents only)"
+      "percentage": "≤300% FPG: 100%–50% discount (NC residents)"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "5% of monthly household income, 36 months, no interest"
+      "percentage": "36 months, ≤5% of monthly household income"
     }
   },
-  "summary": "Novant Health NC hospitals FAP. Header says 'Effective Date: Jan26+' (read as January 2026); revision list also shows 07/01/2026 additions. Uninsured at or below 300% FPG get a 100% adjustment; NC-resident insured patients get 100% below 200%, 75% at 200-250%, 50% at 250-300% FPG, with a 36-month, 5%-of-income interest-free plan at 200-300%. Eligibility is limited to NC residents plus three SC counties (international not included). A separate Uninsured Discount policy exists but is not part of this document. Provider coverage rests on a provider list; non-employed physicians excluded."
+  "summary": "Novant Health NC hospitals FAP. Uninsured patients at or below 300% FPG get a 100% adjustment; there is no uninsured sliding scale. NC-resident insured patients get 100% below 200% FPL, 75% at 200-250%, 50% at 250-300% (after copays), with a 36-month, 5%-of-income payment plan. Presumptive eligibility via Medicaid/WIC/SNAP, homelessness and third-party data. Date taken as the latest revision entry (07/01/2026, which adds two facilities); header just says 'Jan26+'. Non-employed physicians excluded; 'Uninsured Discount' is a separate related policy. Residency limits (NC / three SC counties) are not an international rule."
 }

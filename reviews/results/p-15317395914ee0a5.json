@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "200% FPG"
+      "percentage": "≤200% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -24,8 +24,8 @@
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "Yes",
-      "percentage": "case-by-case hardship"
+      "yes_no": "No",
+      "percentage": null
     },
     "presumptive_eligibility": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "OhioHealth one-page FAP, effective 7/1/2016 (reviewed 10/18/22). Charity Program: 100% discount at or below 200% FPG, 80% up to 300%, 65% up to 400%, applied to the patient's payment responsibility. Hardship Program covers catastrophic cases case by case. Both are programs of last resort. Insured access is not explicit ('payment responsibility', 'other payment resources'), so insured_charity_care is No. Scope includes employed physician practices."
+  "summary": "OhioHealth one-page FAP, effective 7/1/2016 (a 10/18/22 'date reviewed' is not used). Charity Program: 100% discount at or below 200% FPG, 80% to 300%, 65% to 400%. Hardship Program is case-by-case for 'catastrophic, unusual, or extraordinary' hardship with no defined trigger, so catastrophic = No. Insured patients are not mentioned (discount is off 'payment responsibility'; treated as No). Scope covers employed physician practices."
 }

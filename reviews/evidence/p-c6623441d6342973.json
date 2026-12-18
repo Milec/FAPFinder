@@ -1,11 +1,12 @@
 {
   "docId": "p-c6623441d6342973",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:10.106Z",
+  "reviewed_at": "2026-12-18T02:02:40.784Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "This is the official Financial Assistance (Charity Care) Policy (FAP) and Emergency Medical Care Policy for each Providence hospital in Washington."
+      "Patients without insurance will receive a discount."
     ]
   },
   "effective_or_approval_date": {
@@ -22,7 +23,7 @@
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "The patient is determined to be financially indigent and qualifies for financial assistance 100% write-off on patient responsibility amounts for Eligible Services."
+        "is determined to be financially indigent and qualifies for financial assistance 100% write-off on patient responsibility amounts for Eligible Services"
       ],
       "page": 9
     },
@@ -34,8 +35,7 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy.",
-        "coinsurance, deductible, and co-payment amounts related to insured patients"
+        "Financial assistance is available to both uninsured and insured patients if they meet the requirements of this policy."
       ],
       "page": 2
     },
@@ -63,12 +63,6 @@
         "Providence will consider and collect information related to assets as required by the Centers for Medicare and Medicaid Services (CMS) for Medicare cost reporting, which applies to Medicare patients who do not also have Medicaid insurance."
       ],
       "page": 3
-    },
-    "covers_physician_services": {
-      "quotes": [
-        "Each Providence hospital has a list of those physicians, medical groups, or other healthcare providers who are and who are not covered by this policy."
-      ],
-      "page": 2
     },
     "default_payment_plan_cap": {
       "quotes": [

@@ -1,23 +1,23 @@
 {
   "file_name": "p-9ce27002800cf17b.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": null,
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "250% FPG"
+      "percentage": "≤250% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "251–400% FPG: 96%–87% (most generous facility), not above AGB"
+      "percentage": "251–400% FPG: 96%–49% discount by facility"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "400% FPG"
+      "percentage": "≤400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "no ceiling; balance >50% of income plus resources"
+      "percentage": "any income, balance >50% of Family Income and Financial Resources"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -52,7 +52,7 @@
       "percentage": null
     },
     "includes_international_patients": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "default_payment_plan_cap": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "UCHealth (Colorado) FAP. 100% discount at or below 250% FPG; at 251-400% FPG a facility-specific discount (Appendix A, up to 96%-87% at the most generous hospital) that never exceeds AGB; catastrophic assistance when a balance exceeds 50% of income plus resources, with no income ceiling. Uninsured and under-insured eligible. A self-pay discount is mentioned but lives in a separate policy (not counted). The text has no date of its own (file name shows 09_28_26 only), so date is null. Colorado residency required, with discretionary emergency exception."
+  "summary": "UCHealth (Colorado) FAP; the body has no policy date (only a file-name date and AGB 'as of 2/1/26', which are not used). 100% discount at or below 250% FPG; 251-400% FPG discounts of roughly 49%-96% by facility (Appendix A); catastrophic balance (>50% of income plus resources) at any income. Uninsured and underinsured eligible. Self-pay guarantors automatically get a discount that is reversed on FA approval, so typed Combined (borderline). Colorado residency required; non-residents' emergency exception is discretionary and international patients are not addressed (No)."
 }

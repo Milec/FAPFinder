@@ -16,8 +16,8 @@
       "percentage": null
     },
     "insured_charity_care": {
-      "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "yes_no": "No",
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -29,7 +29,7 @@
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
       "yes_no": "No",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "excludes all insured"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Piedmont Healthcare system FAP, effective 5/7/2025. Uninsured Georgia residents (plus listed AL/SC counties) at or below 300% FPG get a 100% discount; no sliding scale. Assistance is defined for uninsured persons only, though presumptive eligibility is said to apply 'regardless of insurance status' (ambiguous; counted as insured access, with red flag also Yes). Applicants must cooperate with Medicaid/SSI. Covers employed physicians. Immigrant status is not considered but Georgia residency is required (No)."
+  "summary": "Piedmont Healthcare system FAP (Version effective 5/7/2025). Free care (100% discount) for uninsured Georgia residents (plus listed Alabama/South Carolina counties) at or below 300% FPG; no sliding scale. Financial assistance is defined as care for uninsured persons, so insured patients are excluded. Presumptive eligibility via third-party screening tool. Covers employed physicians. Immigrant status is not considered, but non-U.S. residents are not expressly addressed (treated as No)."
 }

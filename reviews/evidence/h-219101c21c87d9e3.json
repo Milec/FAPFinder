@@ -1,7 +1,8 @@
 {
   "docId": "h-219101c21c87d9e3",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:17.864Z",
+  "reviewed_at": "2026-12-17T21:11:55.063Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -18,8 +19,9 @@
       ]
     },
     "insured_opt_out_red_flag": {
-      "quotes": [],
-      "silent": true
+      "quotes": [
+        "are underinsured, and cannot afford to pay for their healthcare or member liability under their insurance program"
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

@@ -1,7 +1,8 @@
 {
   "docId": "p-6aaa827888c49db6",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:02:16.386Z",
+  "reviewed_at": "2026-12-17T21:10:51.071Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -10,7 +11,7 @@
   },
   "effective_or_approval_date": {
     "quotes": [
-      "MC5815-03rev0924 Financial Assistance Policy"
+      "MC5815-03rev0924"
     ]
   },
   "criteria": {
@@ -28,19 +29,13 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "This policy serves to establish and ensure a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+        "for uninsured and under-insured patients to apply and be considered for financial assistance"
       ],
       "page": 1
     },
-    "catastrophic_tier_above_fpg": {
-      "quotes": [
-        "Catastrophic Circumstances: Mayo Clinic retains the right to offer financial assistance on a case-by-case basis when the patient has experienced extreme financial difficulties"
-      ],
-      "page": 3
-    },
     "presumptive_eligibility": {
       "quotes": [
-        "the patient does not need to complete an application for financial assistance and will automatically be deemed eligible for 100% adjustment of the self-pay balance, if any"
+        "the patient does not need to complete an application for financial assistance and will automatically be deemed eligible for 100% adjustment of the self-pay balance"
       ],
       "page": 3
     },

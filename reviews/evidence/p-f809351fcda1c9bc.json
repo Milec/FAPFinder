@@ -1,7 +1,8 @@
 {
   "docId": "p-f809351fcda1c9bc",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:03.915Z",
+  "reviewed_at": "2026-12-17T21:11:39.544Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -16,14 +17,13 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "This policy, together with Regulatory Compliance policy COMP-RCC 4.57 Cash Pay Rates, is part of Regulatory Compliance policy COMP-RCC 4.53 Financial Assistance for Uninsured Patients.",
-        "The Compact Rate for Emergent Services shall be a rate no higher than any applicable Managed Care Rate at the Tenet Facility."
+        "This policy, together with Regulatory Compliance policy COMP-RCC 4.57 Cash Pay Rates, is part of Regulatory Compliance policy COMP-RCC 4.53 Financial Assistance for Uninsured Patients."
       ],
-      "page": 3
+      "page": 1
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "The Compact Rates are available to Patients who are Uninsured, regardless of income level."
+        "A Federal health care program beneficiary is not Uninsured, and is therefore, not eligible for the Compact Rate under any circumstances."
       ],
       "page": 3
     },

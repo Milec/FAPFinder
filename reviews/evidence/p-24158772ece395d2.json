@@ -1,11 +1,12 @@
 {
   "docId": "p-24158772ece395d2",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:52.182Z",
+  "reviewed_at": "2026-12-18T02:03:19.119Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "The purpose of this Financial Assistance Policy is to establish consistent guidelines for providing Financial Assistance to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients",
+      "Amounts Generally Billed Discount for Uninsured Patients",
       "Financial Assistance via a reduction in Patient Responsibility to the Amounts Generally Billed is available to all Uninsured Patients presenting for services at an IU Health hospital facility."
     ]
   },
@@ -21,28 +22,34 @@
       ],
       "page": 3
     },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "IU Health limits the hospital facility charges billed to patients eligible for Financial Assistance due to financial Hardship to not more than the Amounts Generally Billed (AGB)",
+        "The FPL income threshold under this section is as follows"
+      ],
+      "page": 5
+    },
     "insured_charity_care": {
       "quotes": [
-        "IU Health may extend Financial Assistance via a reduction in Patient Responsibility to Insured Patients receiving Non- Covered Services, as follows:",
-        "An Uninsured or Underinsured patient or their guarantor may be eligible for Financial Assistance if the Household's outstanding Patient Responsibility exceeds 5% of the patient's or their guarantor's annual household income."
+        "to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients, regardless of their ability to pay for services"
       ],
-      "page": 3
+      "page": 1
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "If approved, the Household's balance will be reduced to 5% of the patient or guarantor's annual household income."
+        "An Uninsured or Underinsured patient or their guarantor may be eligible for Financial Assistance if the Household's outstanding Patient Responsibility exceeds 5% of the patient's or their guarantor's annual household income."
       ],
       "page": 4
     },
     "presumptive_eligibility": {
       "quotes": [
-        "IU Health will deem patients or their guarantors presumptively eligible for Financial Assistance if they are found to be eligible for one of the following programs and the patient received Qualifying Care"
+        "IU Health will deem patients or their guarantors presumptively eligible for Financial Assistance if they are found to be eligible for one of the following programs"
       ],
       "page": 5
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "The purpose of this Financial Assistance Policy is to establish consistent guidelines for providing Financial Assistance to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients"
+        "to all qualifying Indiana University Health (\"IU Health\") Insured Patients and Uninsured Patients, regardless of their ability to pay for services"
       ],
       "page": 1
     },
@@ -64,7 +71,7 @@
     },
     "includes_international_patients": {
       "quotes": [
-        "International humanitarian aid; and"
+        "International humanitarian aid"
       ],
       "page": 4
     }

@@ -1,11 +1,12 @@
 {
   "docId": "p-3a79f51b2b3567fb",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:30.001Z",
+  "reviewed_at": "2026-12-18T02:02:01.809Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Title of Policy: Financial Assistance Policy & Billing/Collection Policy",
+      "Financial Assistance Policy & Billing/Collection Policy",
       "These patients will only be billed the lessor of 110% of Medicare or the Amount Generally Billed (AGB) as described in the FAP."
     ]
   },
@@ -41,20 +42,19 @@
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Once the account is identified as meeting these criteria they are \"Presumed\" eligible for Financial Assistance at 100% and written off the system."
+        "they are \"Presumed\" eligible for Financial Assistance at 100% and written off the system"
       ],
       "page": 8
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "Non-covered and denied services provided to Medicaid eligible beneficiaries are considered a form of charity care.",
         "The non-covered charges for days exceeding length-of-stay limit for patients covered by Medicaid or other indigent care programs"
       ],
       "page": 6
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Insured patients are not eligible for uninsured/true self pay rates. Insured patients electing not to use their insurance coverage for services will be billed at their insurance plan's expected reimbursement"
+        "Insured patients electing not to use their insurance coverage for services will be billed at their insurance plan's expected reimbursement"
       ],
       "page": 1
     },
