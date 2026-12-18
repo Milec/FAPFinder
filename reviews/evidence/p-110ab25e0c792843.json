@@ -1,0 +1,80 @@
+{
+  "docId": "p-110ab25e0c792843",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:27.011Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To establish a Financial Assistance Program (FAP) and to ensure that patients and the community at large:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients receiving medically necessary services whose gross family income is between 0% and 200% of FPL at the time the patient is first billed, are eligible for full charity care (i.e., free care)."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients receiving medically necessary services whose gross family income is above 200% of FPL and up to and including 400% of FPL at the time the patient is first billed are eligible to receive discounted care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Under-insured patients receiving medically necessary services with high medical cost whose gross family income is between 0% and 400% FPL at the time the patient is first billed are eligible to receive discounted care."
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs incurred by a patient at AVMC that exceed the lesser of 10% of the patient's current Family income or Family income in the prior 12 months"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are eligible for government sponsored, low-income assistance programs (i.e., Medi-Cal, out of state Medicaid, California Children's Services and any other applicable Federal, State or local low-income program) are presumed to be indigent."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who presumptively qualify for Medi-Cal, but where AVMC does not receive payment for their entire stay are eligible for charity care for denied stays, denied days of care, and non-covered services."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Under-insured - A patient who has some amount of insurance or health coverage but still has out-of-pocket expenses or high medical cost that exceed their ability to pay."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "and Medicare does not ultimately provide bad debt reimbursement will also be included as charity."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {
+      "quotes": [
+        "financial assistance is available to all individuals regardless of where they live for medically necessary services."
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the patient's monthly payments will be limited to no more than 10% of the patient's Household Unit income for a month, excluding deductions for Essential Living Expenses."
+      ],
+      "page": 9
+    }
+  }
+}

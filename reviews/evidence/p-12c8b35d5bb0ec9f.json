@@ -1,0 +1,77 @@
+{
+  "docId": "p-12c8b35d5bb0ec9f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "EMERGENCY CARE, CHARITY CARE, FINANCIAL ASSISTANCE AND UNINSURED DISCOUNT POLICY",
+      "TITLE: EMERGENCY CARE, CHARITY CARE, FINANCIAL ASSISTANCE AND UNINSURED DISCOUNT POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISION: January 14, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "TUH shall charge an Uninsured Patient the full amount listed on the Uninsured Fee Schedule for Emergency Care and other medically necessary care.",
+        "The amounts on the Uninsured Fee Schedule are less than the Gross Charges."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care - Medical care provided by Chestnut Hill Hospital (CHH) to patients who qualify for free care pursuant to this policy."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "See attached Exhibit A which sets forth in tabular form the Federal Poverty Guidelines used to establish eligibility for Financial Assistance and the amount of Financial Assistance that may be provided."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "An Insured Patient may seek assistance for contractual out of pocket liabilities and balances due after insurance payment."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {},
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If a patient is eligible for Medicaid and his/her benefits have been exhausted or a medically necessary service(s) provided is not a covered/reimbursable charge, the patient will automatically qualify for charity care for the non-covered/non-reimbursable service."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "An Insured Patient may seek assistance for contractual out of pocket liabilities and balances due after insurance payment."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all emergency or other medically necessary care administered by any provider at TUH facilities."
+      ],
+      "page": 5
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall pay a minimum of 50% of the total fees due in advance of service and shall sign a Financial Agreement to pay the balance in monthly installments."
+      ],
+      "page": 5
+    }
+  }
+}

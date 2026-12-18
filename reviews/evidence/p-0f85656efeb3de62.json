@@ -1,0 +1,47 @@
+{
+  "docId": "p-0f85656efeb3de62",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance - Caring Program The Caring Program may provide financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Poverty Level 100% 125% 150% 175% 200% >200% Family Size 0% Pay 20% Pay 40% Pay 60% Pay 80% Pay 100% Pay"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Poverty Level 100% 125% 150% 175% 200% >200% Family Size 0% Pay 20% Pay 40% Pay 60% Pay 80% Pay 100% Pay"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {},
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {},
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

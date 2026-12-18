@@ -1,0 +1,62 @@
+{
+  "docId": "p-0f80ae2c7f85e53b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy (the \"Policy\") at City of Hope"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 09/2/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients with Gross Family Income less than or equal to 200% of the Federal Poverty Level (FPL) who are approved for financial assistance qualify for a 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {},
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with Gross Family Income less than or equal to 200% of the FPL, who have limited medical benefits or have fully exhausted their medical benefits"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial assistance awarded after CoH uses an automated, predictive scoring tool that predicts the likelihood of a patient qualifying for financial assistance"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are insured under coverage that provides no out of network benefits to cover care at CoH are not eligible for financial assistance regardless of their income."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "including Medicare deductible or coinsurance and Medicaid Share of Cost"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "City of Hope, Arizona Medical Group physicians"
+      ],
+      "page": 12
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

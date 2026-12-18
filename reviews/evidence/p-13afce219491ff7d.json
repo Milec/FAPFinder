@@ -1,0 +1,55 @@
+{
+  "docId": "p-13afce219491ff7d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Please complete the following information and return to the front desk to determine if you or members of your family are eligible for a discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "St. Vincent Health Financial Assistance Application 2026 Financial Assistance Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0 -150% 0% of charges 0% of charges 0% of charges 0% of charges 100%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151 -299% 20% of charges 20% of charges 20% of charges 20% of charges 80%",
+        "300 -399% 30% of charges 30% of charges 30% of charges 30% of charges 70%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {},
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {},
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "PATIENT RESPONSIBILITY (OUTPATIENT RECURRING, PHYSICIAN SERVICES, PHYSICAL THERAPY)"
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

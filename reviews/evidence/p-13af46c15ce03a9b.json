@@ -1,0 +1,70 @@
+{
+  "docId": "p-13af46c15ce03a9b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:35.836Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Scheurer Health is committed to providing Financial Assistance to patients/Guarantors who have healthcare needs and are Uninsured, Underinsured, or are otherwise unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a family income of 175% or less of the FPG will receive free care for eligible services."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those patients eligible for Financial Assistance at Scheurer Health who have a family income that is between 176% and 300% of the Federal Poverty Guidelines (FPG) will receive a discount on their healthcare bills down to the AGB level."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All Uninsured and Underinsured patients presenting for services who are determined to be eligible under this Policy will not be Charged more than the Amounts Generally Billed (AGB)."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient has been approved for Medicaid coverage (including a spendown) and has outstanding bad debts those debts can be written off as 100% financial assistance"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If a patient who has Medicare primary and Medicaid secondary and receives services that are approved by Medicare but aren't payable by Medicaid they will automatically be qualified for 100% financial assistance"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "\"Underinsured Patient\" means a patient who, despite having insurance coverage, finds the obligation to pay insurance, copayments, coinsurance and deductibles a financial burden."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Primary Care Services provided by a Scheurer Health Provider are COVERED SERVICES under this FA policy."
+      ],
+      "page": 10
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

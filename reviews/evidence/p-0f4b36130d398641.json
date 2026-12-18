@@ -1,0 +1,60 @@
+{
+  "docId": "p-0f4b36130d398641",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.223Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "will only be eligible to receive SPH's self-pay discount without further Community Care discounts"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date of Approval: 07/06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPL Income Discount 0-100% 100% 101-200% 75% 201-300% 50% or AGB discount, whichever is greater 301-400% AGB discount"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPL Income Discount 0-100% 100% 101-200% 75% 201-300% 50% or AGB discount, whichever is greater 301-400% AGB discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility will be considered for individuals who are uninsured, underinsured, inel igible for governmental health plans"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient is deceased with no estate."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility will be considered for individuals who are uninsured, underinsured, inel igible for governmental health plans"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}
