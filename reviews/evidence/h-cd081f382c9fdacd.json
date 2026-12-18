@@ -1,0 +1,41 @@
+{
+  "docId": "h-cd081f382c9fdacd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Updated August 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "At or below 100% FPG:** 100% adjustment (free care)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Above 100% through 150% FPG:** 75% adjustment"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Help may include free care or a discount on the patient-responsibility portion of a hospital bill."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Help may include free care or a discount on the patient-responsibility portion of a hospital bill."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

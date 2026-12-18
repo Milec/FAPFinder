@@ -1,0 +1,33 @@
+{
+  "docId": "h-c2b67e183136f21c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.670Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Grand River Health’s Sliding Scale is based on 400% of the Federal Poverty Level Guidelines."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are homeless or transient are generally considered automatically eligible for 100% charity care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

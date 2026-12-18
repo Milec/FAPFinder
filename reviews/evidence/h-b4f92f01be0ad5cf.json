@@ -1,0 +1,44 @@
+{
+  "docId": "h-b4f92f01be0ad5cf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:10.480Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Assistance is granted at 100 percent of eligible balances for income at or below 250 percent of FPG"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75 percent for income between 250-300 percent of FPG, 50 percent for income between 300-350 percent of FPG, and 40 percent for income between 350-400 percent of FPG"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "designed to assist those patients who are either uninsured, under-insured, or have limited financial resources"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "particularly in those instances in which patients have subsequently qualified for Medicaid or are deceased with no estate"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "designed to assist those patients who are either uninsured, under-insured, or have limited financial resources"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
