@@ -1,0 +1,64 @@
+{
+  "file_name": "p-00faa81ca65c64d8.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–24%"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Pioneer Memorial Hospital & Health Services (SD) Financial Assistance policy, reviewed/revised 01/08/2026. 100% assistance at or below 200% FPL, sliding 75%/50%/24% from 201% to 350% FPL; self-pay patients are capped at the Medicaid-based AGB. Presumptive eligibility lists WIC, food stamps, homelessness, deceased with no estate, and others. Insured patients are not explicitly addressed (treated as No/silent); non-PMH&HS physician groups excluded. No payment plan cap."
+}

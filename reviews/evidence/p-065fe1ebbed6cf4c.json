@@ -1,0 +1,66 @@
+{
+  "docId": "p-065fe1ebbed6cf4c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "If you are uninsured, you will receive a 50% discount on your bill."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If you are uninsured, you will receive a 50% discount on your bill."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 200% of federal poverty level will receive 100% discount"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% of federal poverty level will receive 75% discount",
+        "251-300% of federal poverty level will receive 50% discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "DMH's financial assistance policy is designed to assist uninsured and underinsured patients"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are deemed presumptively eligible (PE) for financial assistance based on certain non-income-based criteria."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "DMH's financial assistance policy is designed to assist uninsured and underinsured patients"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "with a term of no more than thirty-six (36) months and payments no greater than five percent (5%) of monthly house hold income"
+      ],
+      "page": 3
+    }
+  }
+}

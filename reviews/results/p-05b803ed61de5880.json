@@ -1,0 +1,64 @@
+{
+  "file_name": "p-05b803ed61de5880.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-02-21",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 59% (41% discount)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150–200% FPG: 75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Wood County Hospital (OH) combined Financial Assistance and Billing/Collections policy, last revised Feb 21, 2024. Uninsured patients get a 41% AGB discount; free care up to 150% FPG (HCAP up to 100%, Uncompensated Care 101-150%), 75% at 150-200%, prompt-pay only above 201%. Presumptive 100% for uninsured homeless, deceased, bankrupt. Lists covered/non-covered physician services. Insured access is not stated (purpose statement frames eligibility around uninsured patients; scored No, not a red flag)."
+}

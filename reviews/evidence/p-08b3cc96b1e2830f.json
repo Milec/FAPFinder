@@ -1,0 +1,64 @@
+{
+  "docId": "p-08b3cc96b1e2830f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 06/16/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If an uninsured patient's family income is 200% or less of the established poverty income level, based upon current FPL Guidelines, and the patient meets all other Financial Assistance qualification requirements, the patient qualifies for full charity care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201 - 225% 20% 226 - 250% 40% 251 - 275% 60% 276 - 400% 80%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If an insured patient's family income is between 0% and 400% of the established poverty income level, based upon current FPL Guidelines, and the patient meets all other Financial Assistance qualification requirements"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The following circumstances are deemed to qualify with our charity program: 1) Homeless patients"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients that are eligible for government sponsored low-income assistance programs when such programs deny payment or make only partial payment. For example, denied days or denied charges."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If an insured patient's family income is between 0% and 400% of the established poverty income level, based upon current FPL Guidelines, and the patient meets all other Financial Assistance qualification requirements"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "As a general guideline, payment plans will be structured to last no longer than 12 months.",
+        "A \"Reasonable payment plan\" means monthly payments that are not more than 10 percent of a patient's family income for a month, excluding deductions for essential living expenses."
+      ],
+      "page": 5
+    }
+  }
+}
