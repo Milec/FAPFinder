@@ -1,12 +1,12 @@
 {
   "docId": "p-b8bbfefcdefa0724",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:03:06.105Z",
+  "reviewed_at": "2026-12-18T02:02:17.895Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "BSMH extends an automatic (self-pay) discount to their hospital bills as outlined on Attachment",
-      "This self-pay discount is not means - tested"
+      "For those uninsured patients who do not qualify for any of the financial assistance discounts described in this policy, BSMH extends an automatic (self-pay) discount"
     ]
   },
   "effective_or_approval_date": {
@@ -15,13 +15,6 @@
     ]
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "BSMH extends an automatic (self-pay) discount to their hospital bills as outlined on Attachment",
-        "Uninsured/Self - Pay Discount Mercy Health - Lourdes Hospital 100% 79% 79% 40%"
-      ],
-      "page": 4
-    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "Individuals with an income level at 200% FPG or below receive free care."
@@ -36,14 +29,13 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured)",
-        "balances attributed to the patients' deductible (including co -pay and co -insurance amounts) will require payment based on a sliding scale"
+        "balances attributed to the patients' deductible"
       ],
-      "page": 1
+      "page": 5
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Catastrophic financial assistance is defined as a patient that has medical or hospital bills after payment by all third parties that exceed 25% of the patient's total Reported Income and the patient is unable to pay the remaining bill."
+        "Catastrophic financial assistance is defined as a patient that has medical or hospital bills after payment by all third parties that exceed 25% of the patient's total Reported Income"
       ],
       "page": 7
     },
@@ -55,25 +47,25 @@
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "Non-covered charges occur on a Medicaid eligible encounter ; and"
+        "Non-covered charges occur on a Medicaid eligible encounter"
       ],
       "page": 5
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria described herein."
+        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured)"
       ],
       "page": 1
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
-        "BSMH may evaluate and require documented proof of any assets that are categorized as convertible to cash and unnecessary for the patient's essential daily living expenses."
+        "categorized as convertible to cash and unnecessary for the patient's essential daily living expenses"
       ],
       "page": 4
     },
     "excludes_cash_pay_special_pricing": {
       "quotes": [
-        "This self-pay discount is not means - tested, and therefore is not subject to the section 501(r) AGB requirement, and is not reported by BSMH as financial assistance on Form 990, Schedule H."
+        "and therefore is not subject to the section 501(r) AGB requirement"
       ],
       "page": 4
     }

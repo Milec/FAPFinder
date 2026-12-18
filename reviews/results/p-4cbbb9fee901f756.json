@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": ">300% FPG: patient responsibility >25% of income"
+      "percentage": ">300% FPG, patient responsibility >25% of income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Aspirus system-wide Financial Assistance Policy, shown as 'Status Pending, Effective Upon Approval, Last Revised 08/2025' (no firm effective date, so the last-revised date is used). One sliding scale: 100% at 0-200% FPG, 75% at 200-300% FPG, catastrophic discount above 300% FPG when patient responsibility exceeds 25% of income. Red flag: out-of-network plans and limited benefit plans are excluded from Aspirus Financial Aid. Asset limits are generic (cash over $4,000; net assets under 800% FPG). Participating non-Aspirus provider groups are listed in Addendum 5."
+  "summary": "Aspirus system-wide FAP (PolicyStat, status Pending), last revised 08/2025. Free care at 0–200% FPG, 75% at 200–300%; over 300% only the catastrophic/medical-indigent exception when patient responsibility exceeds 25% of income. Uninsured and underinsured eligible, but insured patients in out-of-network or limited-benefit plans are excluded. Presumptive approvals at 100%. Asset tests apply (generic). Participating non-Aspirus physician groups are listed. Marked 'Pending' approval, so currency is uncertain."
 }

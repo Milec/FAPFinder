@@ -1,7 +1,8 @@
 {
   "docId": "p-2aede17aa8d8b543",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:04:35.229Z",
+  "reviewed_at": "2026-12-18T02:02:58.252Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -28,8 +29,7 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "committed to providing financial assistance to persons who have health care needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay",
-        "Medical Debt Out-of-pocket expenses, including co -payments, coinsurance, and deductibles, incurred at UMMS member organizations for medically necessary treatment."
+        "providing financial assistance to persons who have health care needs and are uninsured, underinsured, ineligible for a government program"
       ],
       "page": 2
     },
@@ -47,8 +47,7 @@
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "Medical Assistance and Medicaid Managed Care patients for services provided in the ER beyond the coverage of these programs",
-        "Non-Eligible Medical Assistance services for Medical Assistance eligible patients"
+        "Medical Assistance and Medicaid Managed Care patients for services provided in the ER beyond the coverage of these programs"
       ],
       "page": 7
     },
@@ -60,7 +59,7 @@
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
-        "UMMS may consider household monetary assets in determining eligibility for free and reduced-cost care under the financial assistance policy in addition to income -based criteria."
+        "The following monetary assets that are convertible to cash shall be excluded:"
       ],
       "page": 6
     },

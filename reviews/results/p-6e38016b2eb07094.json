@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "bills >20% of annual income: 15%–50% adjustment"
+      "percentage": "any income, bills >20% of income: 15%–50%"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "10% of family income per year; $25/month minimum"
+      "percentage": "10% of family income/yr; $25/month minimum"
     }
   },
-  "summary": "Franciscan Alliance Charity Care and Uninsured Patient Discount Policy 301.01, last revised and approved 1/18/2017 (an older version; the PDF was retrieved in 2019). Uninsured patients automatically get a discount at the average allowed rate of private payers incl. Medicare. Charity: 100% at or below 200% FPG, then 80%/60%/40%/20% up to 400% FPG, for uninsured and underinsured. Medical financial hardship adjustment of 15%-50% when bills exceed 20% of income. Presumptive list incl. enrollment in programs at or below 200% FPG. Payment plans capped at 10% of family income per year, $25 minimum monthly."
+  "summary": "Franciscan Alliance Charity Care and Uninsured Patient Discount Policy 301.01, last revised 1/18/2017 (old). Automatic uninsured discount at average private-payer/Medicare allowed rates (a contractual discount, not charity). Charity care: 100% at ≤200% FPG, then 80%/60%/40%/20% through 400% FPG, for uninsured and underinsured. Medical financial hardship adjustment (15%–50%) when bills exceed 20% of income. Presumptive categories. Payment plans limited to 10% of income. Employed/network physicians covered. Treating the uninsured discount as FAP-part is a judgement call."
 }

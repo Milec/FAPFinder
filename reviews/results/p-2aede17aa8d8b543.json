@@ -1,7 +1,7 @@
 {
   "file_name": "p-2aede17aa8d8b543.md",
   "policy_type": "FAP",
-  "effective_or_approval_date": "2019-09-18",
+  "effective_or_approval_date": "2025-07-01",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% of MDH limits"
+      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -25,7 +25,7 @@
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "Yes",
-      "percentage": "medical debt >25% of family annual income"
+      "percentage": "any income, medical debt >25% of annual income"
     },
     "presumptive_eligibility": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "University of Maryland Medical System Financial Assistance Policy RCS-01. Effective 9/18/2019 (revised 7/1/2025; the earlier effective date is used per the codebook). Free care up to 200% of Maryland Department of Health income limits, sliding-scale reduced-cost care at 200-300% of those limits (Attachment A not in the text), and financial hardship aid when medical debt exceeds 25% of income. Serves uninsured and underinsured. Presumptive free care incl. Medicaid non-covered ER services. Red flag: patients may be deemed ineligible when insurance denies access to UMMS due to plan restrictions. Physician network charges are covered."
+  "summary": "University of Maryland Medical System FAP (RCS-01), revised 07/01/25 (original 09/18/19). Free care to 200% and sliding discounts for 200–300% of Maryland Department of Health income limits (Attachment A not in text), for uninsured and underinsured patients. Financial hardship assistance when 12-month medical debt exceeds 25% of income, with no income ceiling. Broad presumptive list including Medicaid beyond-coverage ER services. Patients may be ineligible if insurance denies access due to plan limits. UM Physician Network charges covered. Income limits are MDH-based, not stated in FPG."
 }

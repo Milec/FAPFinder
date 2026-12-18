@@ -1,7 +1,8 @@
 {
   "docId": "p-4c4610b27fa58cd3",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:07:09.990Z",
+  "reviewed_at": "2026-12-18T02:03:24.056Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
@@ -16,50 +17,50 @@
   "criteria": {
     "uninsured_discount_in_fap": {
       "quotes": [
-        "All Mass General Brigham entities generally provide Uninsured Patients a discount from charges, for most services. This program is inclusive of patients at all income levels with no financial qualifications or application required."
+        "Uninsured Discounts and Exclusions 1. Available discounts The following discount are available at the following entities",
+        "All Mass General Brigham entities generally provide Uninsured Patients a discount from charges, for most services."
       ],
-      "page": 15
+      "page": 16
     },
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "Family Income % FPG Acute Care Hospitals listed in Appendix 1 EXCEPT WDH Wentworth-Douglass Hospital (WDH) 0 to 150% 100% 1 100% 150.1 to 250% 85% 2 100%"
+        "Family Income % FPG Acute Care Hospitals listed in Appendix 1 EXCEPT WDH Wentworth-Douglass Hospital (WDH) 0 to 150% 100% 1 100%"
       ],
       "page": 12
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "150.1 to 250% 85% 2 100% 251 to 300% 70% 3 0% 300.1 - 600% 70% IF medical expenses exceed 30% of income per Section III(B)(1)"
+        "150.1 to 250% 85% 2 100% 251 to 300% 70% 3 0%"
       ],
       "page": 12
     },
     "insured_charity_care": {
       "quotes": [
-        "This policy has been developed to assist uninsured patients and underinsured patients with limited financial resources.",
-        "Patient Liability: The financial responsibility that is due to the facility/provider as a result for receiving health care services; the amount is determined according to a patient's insurance benefits for the specific scheduled service; including deductibles, co-payments, co-insurance, and non-covered services."
+        "This policy has been developed to assist uninsured patients and underinsured patients with limited financial resources."
       ],
       "page": 3
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Patients with a family income of more than 300% but less than or equal to 600% of the FPG may still qualify if they can demonstrate that their annual medical expenses exceeded 30% of their income in the most recent 12 -month period."
+        "Patients with a family income of more than 300% but less than or equal to 600% of the FPG may still qualify if they can demonstrate that their annual medical expenses exceeded 30% of their income"
       ],
       "page": 6
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Per Section III(F)(2) below, patients with Health Safety Net Full and Health Safety Net Partial will be presumptively eligible for Financial Assistance"
+        "patients with Health Safety Net Full and Health Safety Net Partial will be presumptively eligible for Financial Assistance"
       ],
       "page": 14
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "present themselves for service at a Mass General Brigham facility for a service that could have been delivered at a facility covered by their health plan or where other financial support was available, will typically not"
+        "Patients who know in advance that their health insurance plan will not cover services at a Mass General Brigham facility either due to contracting, network limitations or prior - authorization requirements"
       ],
       "page": 9
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
-        "When a patient is covered by Medicare, excluding Medicare Advantage Plans, there is a goal to report any balances written off as Medicare Bad Debt. Balances can only be co-insurance or deductibles, the patient family must be less than 201% of the FPG, the patient must issue a declaration that they are unable to pay the balances, including use of assets."
+        "When a patient is covered by Medicare, excluding Medicare Advantage Plans, there is a goal to report any balances written off as Medicare Bad Debt."
       ],
       "page": 7
     },
@@ -68,13 +69,6 @@
         "Physicians Organizations Massachusetts General Physicians Organization (MGPO) Brigham and Women's Physicians Organization (BWPO)"
       ],
       "page": 19
-    },
-    "excludes_cash_pay_special_pricing": {
-      "quotes": [
-        "Other non-medically necessary services that are billed according to a pre- determined self-pay fee schedule",
-        "MGB Urgent Care Self-Pay services are billed on a fixed self-pay only fee schedule."
-      ],
-      "page": 10
     },
     "includes_international_patients": {
       "quotes": [

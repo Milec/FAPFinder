@@ -1,6 +1,6 @@
 {
   "file_name": "p-db61ff74cd6247dd.md",
-  "policy_type": "FAP",
+  "policy_type": "Combined",
   "effective_or_approval_date": "2025-05-20",
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -13,15 +13,15 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": ">250% FPG: up to 90%"
+      "percentage": "251–400% FPG: up to 90%"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "250% FPG"
+      "percentage": "250% FPG (free); 400% FPG (sliding)"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "Yes",
-      "percentage": "10% of household income"
+      "percentage": "out-of-pocket ≥10% of household income (prior 12 months)"
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "No",
@@ -37,14 +37,14 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": null
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "Yes",
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Avera Health System Financial Assistance and Billing Practices Policy, effective 5/20/2025. Uninsured and under-insured patients up to 250% FPG get 100% charity care; above 250% FPG a sliding scale up to 90% applies, with discretionary non-charity discounts above 400% FPG. Under-insured means out-of-pocket costs of 10% or more of household income. Red flag: patients 'Uninsured by Choice' are denied charity. Asset test uses liquid assets 'unnecessary for the patient's essential daily living expenses' (counted as the 413.89-style test, borderline). Self-pay reduction is in a separate Avera Discount Policy."
+  "summary": "Avera Financial Assistance and Billing Practices Policy, effective 5/20/2025. Free care up to 250% FPG for uninsured and under-insured (under-insured = out-of-pocket at least 10% of household income); up to 90% sliding discount from 250% to 400% FPG. Above 400% FPG only discretionary discounts, not counted as charity (separate Avera Discount Policy), so typed Combined with uninsured_discount_in_fap No (judgement call). 'Uninsured by Choice' patients are denied. Presumptive scoring and Medicaid non-covered charges. Uses the 413.89-style liquid-asset wording."
 }

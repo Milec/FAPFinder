@@ -1,11 +1,12 @@
 {
   "docId": "p-b95c0699bae1032f",
   "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:05:59.480Z",
+  "reviewed_at": "2026-12-18T02:01:45.272Z",
+  "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
     "quotes": [
-      "Title: Corporate Financial Assistance Policy"
+      "Corporate Financial Assistance Policy"
     ]
   },
   "effective_or_approval_date": {
@@ -28,33 +29,31 @@
     },
     "insured_charity_care": {
       "quotes": [
-        "An \"Underinsured Patient\" is defined as an individual who elects third party insurance coverage with high out of pocket insurance benefits or a patient with Medicare coverage resulting in large patient account balances.",
-        "\"Medical Debt\" means out-of-pocket expenses, including co-payments, coinsurance, and deductibles, for medical costs."
+        "Free Care (100% Financial Assistance) will be available to uninsured and underinsured patients with family incomes between 0% and 200% of the FPL."
       ],
-      "page": 2
+      "page": 5
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "MedStar Health will provide Reduced-Cost Care to patients, both uninsured and underinsured, with family incomes between 201% and 500% of the FPL that, over a 12-month period, have incurred Medical Debt at the same hospital or hospital-based physician practice in excess of 25% of the patient's family income."
+        "Medical Debt at the same hospital or hospital-based physician practice in excess of 25% of the patient's family income"
       ],
       "page": 7
     },
     "presumptive_eligibility": {
       "quotes": [
-        "Patients already enrolled in certain means-tested programs are deemed eligible for Free Care on a presumptive basis.",
-        "Patients determined to have income scoring up to 200% of the FPL will be deemed presumptively eligible for Free Care."
+        "Patients already enrolled in certain means-tested programs are deemed eligible for Free Care on a presumptive basis."
       ],
       "page": 8
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "committed to ensuring that uninsured and underinsured patients meeting eligibility criteria, and patients determined eligible for presumptive eligibility within Maryland, the District of Columbia, or northern Virginia who lack financial resources have access to medically necessary hospital services."
+        "An \"Underinsured Patient\" is defined as an individual who elects third party insurance coverage with high out of pocket insurance benefits"
       ],
-      "page": 1
+      "page": 2
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [
-        "MedStar Health considers only household monetary assets in excess of $100,000, excluding Retirement assets for which the IRS has granted preferential treatment as a retirement account"
+        "MedStar Health considers only household monetary assets in excess of $100,000"
       ],
       "page": 7
     },
