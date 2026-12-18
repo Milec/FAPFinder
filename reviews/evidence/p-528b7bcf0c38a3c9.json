@@ -1,0 +1,23 @@
+{
+  "docId": "p-528b7bcf0c38a3c9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:24Z",
+  "codebook_version": 2,
+  "unreadable": true,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

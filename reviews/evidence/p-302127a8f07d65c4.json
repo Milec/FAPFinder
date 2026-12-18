@@ -1,0 +1,33 @@
+{
+  "docId": "p-302127a8f07d65c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:24Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "DISPOSITION OF UNCOLLECTIBLE ACCOUNTS"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Sarasota Memorial Hospital - Sarasota 04/12/82 09/24/21"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans normally, should not be less than $50 per month or extend longer than a year."
+      ],
+      "page": 4
+    }
+  }
+}

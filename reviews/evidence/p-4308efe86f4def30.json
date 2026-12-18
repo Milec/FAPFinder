@@ -1,0 +1,72 @@
+{
+  "docId": "p-4308efe86f4def30",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:58Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Administrative Policy",
+      "Uninsured patients who are not eligible for financial assistance may be provided a self-pay discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "An uninsured patient under the 600% threshold may not be charged more than the hospital's charges less the amount of the Uninsured Discount."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "UW Health offers both free care and discounted care, depending on individuals' family size, income and type of health care service."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients who do not qualify for free care may receive a sliding scale discount off of the gross charges for their medically necessary services based on their family income as a percent of the Federal Poverty Guidelines."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "To the extent permitted by governmental or private insurers, deductibles, co-insurance, or co-payments may be eligible for consideration under Financial Assistance."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient must have either annual household incomes below 600% of the Federal Poverty Guidelines or have excessive medical debt (greater than 50% of gross income)"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptively eligible approvals apply to outstanding balances only and not to any future balances. These accounts are approved for 100% discount."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are members of insurance plans that deem UW Health to be \"out of network,\" UW Health may reduce or deny the financial assistance that would otherwise be available to Patient"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency and medically necessary care delivered by the providers listed in Attachment E (Eligible Providers Other than UW Health) to this policy, are also covered under this policy"
+      ],
+      "page": 8
+    }
+  }
+}

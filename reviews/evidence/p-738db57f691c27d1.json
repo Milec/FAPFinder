@@ -1,0 +1,78 @@
+{
+  "docId": "p-738db57f691c27d1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:58Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Under this Financial Assistance Policy (the \"Policy\"), OH intends to address the dual interests of providing access to care at no charge"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "POLICY INFORMATION Policy Number: 100-317 Effective 1/6/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients and Patients with a balance due after insurance that have a household income (including Assets such as checking or savings accounts) at or below 400% of the Federal Poverty Guidelines are eligible for 100% assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding scale of discounted charges is available for those Uninsured Patients and Patients with a balance due after insurance that have a household income of up to 450% of the Federal Poverty Guidelines"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with a balance due after insurance and copays if applicable"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "An individual is considered medically indigent if they do not qualify for the Financial Assistance Program due to income being over the FAP guidelines under Section III.C.",
+        "The individual must have OH medical bills that are equal to or more than 50% of his/her yearly income (including Assets)."
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "A FAP-Eligible Individual qualifies for Medicaid and Medicaid denies coverage for particular covered services (100% discount)."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Claims processed and/or denied as OON are not eligible for Financial Assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "EXHIBIT A List of Providers Who Follow OH's Financial Assistance Policy- All Owensboro Health Medical Group providers"
+      ],
+      "page": 8
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This Policy excludes any special package pricing that has been agreed upon with these communities."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "To participate in OH's payment plans, the Patient's remaining balance must be a minimum of $25 a month and/or paid off in 36 months."
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4308efe86f4def30.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "up to 600% FPG: sliding scale (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">600% FPG, medical debt >50% of gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "UW Health (WI/IL) Financial Assistance Policy 2.16, effective January 1, 2026. Free or sliding-scale discounts for household income up to 600% FPL, or medical debt over 50% of income at higher income; the Attachment D adjustment table is not in the extracted text (table not readable), so thresholds are null. Uninsured Discount applies to uninsured under 600% FPL, and uninsured patients above FAP limits may get a self-pay discount. Underinsured eligible; out-of-network plans may reduce or deny. Presumptive eligibility approves 100%. Visiting non-emergent international patients are excluded."
+}

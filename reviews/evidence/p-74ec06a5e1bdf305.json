@@ -1,0 +1,67 @@
+{
+  "docId": "p-74ec06a5e1bdf305",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:58Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Admitting Policy and Procedure FINANCIAL ASSISTANCE POLICY",
+      "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges for non-elective services provided by the Hospital to self-pay patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Governing Board Approval: 01/23/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges for non-elective services provided by the Hospital to self-pay patients."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An uninsured self-pay patient additionally qualifies for charity care if the income of the Patient's Family does not exceed three hundred percent (300%) of the current Federal Poverty Level."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who do not qualify for charity care but do qualify for the discounted payment program shall receive a total reduction of ninety percent (90%) off of the full billed charges"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may qualify for the discounted payment program if he or she has a Family"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Services provided to Medicaid beneficiaries with restricted Medicaid",
+        "Charges related to days exceeding a length of stay limit"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital does not qualify for charity care"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
