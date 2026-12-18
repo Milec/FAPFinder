@@ -1,0 +1,64 @@
+{
+  "file_name": "p-08272c7f71bc7eed.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-09-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "88% hospital, 54% professional"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: discounted (rate not stated)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Baptist Health Deaconess (KY) Financial Assistance Policy, revised September 23, 2026. Free care at or below 200% FPL, discounted rates from 200% to 350% FPL, for uninsured and underinsured (incl. coinsurance, deductibles, copays). Uninsured patients automatically get a standard uninsured discount (88% hospital, 54% professional from Oct 1, 2026). Above 350% only discretionary case-by-case. Medicaid non-covered charges adjusted to charity. Insureds with Faith Based Ministry or Amish/Mennonite coverage are denied. Medical Group listed in scope though individual providers are not covered."
+}

@@ -1,0 +1,51 @@
+{
+  "docId": "p-068c01b231d1ed6a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To the extent the hospital charges related to appropriate hospital based medical services are not covered by third-party coverage, a 100% Charity Care reduction may be provided"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% TO 300% 80% 301% TO 400% + 60%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The unpaid balance after third party payments for patients meeting these criteria will be discounted according to the following sliding fee scale"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off the account balance"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The unpaid balance after third party payments for patients meeting these criteria will be discounted according to the following sliding fee scale"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
