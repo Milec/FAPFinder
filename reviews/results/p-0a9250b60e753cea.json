@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0a9250b60e753cea.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "August 2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75%–50% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG, medical debt >25% of annual income: 15%–50% discount"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mid Valley Hospital (WA) Health Care Assistance Policy, approved/revised 08/2026. 100% write-off to 200% FPG, 75% at 201-250%, 50% at 251-300%; catastrophic tiers above 300% FPG when medical debt exceeds 25% of income (15%-50%). Applies to insured and uninsured. Medicare indigent bad debt and the 413.89-style asset standard are included. Provider list is only referenced (not scored). Payment plans are interest-free but no cap or term is stated, so No."
+}

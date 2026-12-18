@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0ca9292a187861e0.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-04-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 45% of gross charges"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–450% FPG: 75%–65% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, expenses >50% of family income (discretionary)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "up to 100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Bristol Hospital (CT) Financial Assistance Policy, approved 4/29/2026. Eligible uninsured/self-pay patients get an AGB discount (45% of gross charges), then 100% off at or below 200% FPL, 75% at 201-350%, 65% at 351-450%. Insured patients are expected to pay in full, which is an exclusion. Catastrophic expenses over 50% of income may get a discretionary discount (scored Yes, ambiguous). Residency/citizenship limits apply, but ineligible patients may qualify case-by-case for EMTALA emergency care (scored as conditional international inclusion, ambiguous). No covered providers."
+}

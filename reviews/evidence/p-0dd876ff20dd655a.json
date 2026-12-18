@@ -1,0 +1,41 @@
+{
+  "docId": "p-0dd876ff20dd655a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:02.980Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Willapa Harbor Hospital (WHH) is committed to the provision of medically necessary health care services to all persons in need of medical attention regardless of ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Official Date: 3/2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "These patients shall receive a 100% adjustment on their patient balance.",
+        "whose income is at or below 200% of the current federal poverty level"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Seventy-five percent of patient or guarantor responsibility for hospital charges will be determined to be charity care",
+        "Fifty percent of uncovered hospital charges will be determined to be charity care"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

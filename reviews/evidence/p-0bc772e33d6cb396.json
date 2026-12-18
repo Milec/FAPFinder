@@ -1,0 +1,57 @@
+{
+  "docId": "p-0bc772e33d6cb396",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:23.916Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Services eligible under this Policy will be made available to the patient on a sliding fee scale, in accordance with financial need"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 150% of the FPL are eligible to receive 100% charity care."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is at or below 400% of the FPL are eligible to receive reduced rates, based on a sliding fee scale."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with Medicare and commercial HMO/PPO coverage are eligible for Charity Care."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients whose out-of-pocket medical expenses exceed 10% of their prior 12 months of income may be eligible for financial assistance at the discretion of SHD."
+      ],
+      "page": 1
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Inpatient days denied by Medi-Cal as not medically necessary become eligible for Charity Care if the denial is upheld following SHD appeal."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with Medicare and commercial HMO/PPO coverage are eligible for Charity Care."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

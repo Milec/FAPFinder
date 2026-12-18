@@ -1,0 +1,71 @@
+{
+  "docId": "p-0ce05cd3375aa133",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:53.140Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Presumptive eligibility will be assumed to all patients that require medically necessary care and are without insurance and are ineligible for a government health care program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: July 1, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A formal application process is not necessary to receive the AGB discount for patients without insurance."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient share of usual charges not covered by Insurance, Medicare, Medicaid, etc. $0 of amount owed."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The first $500 of amount owed. The first $1,000 of amount owed. The first $1,500 of amount owed. The first $2,000 of amount owed."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The discount would be provided after the insurance company or government payer has fully adjudicated the claim amounting to the difference between insurance payments/discounts and AGB."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be assumed to all patients that require medically necessary care and are without insurance and are ineligible for a government health care program."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third-party assistance but still has significant amounts due that exceed the Amount Generally Billed."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Central Valley Medical Center and Physicians in the CVMC Emergency Department, Nephi Medical Clinic, Santaquin Medical Clinic and Fountain Green Medical Clinic are covered under this financial assistance policy."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "In addition to the assistance provided in this policy a cash discount may be granted if paid timely to help satisfy any remaining balances after the AGB discount is applied."
+      ],
+      "page": 2
+    }
+  }
+}

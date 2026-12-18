@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0bbb7137cd7ee412.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG: sliding scale (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of household gross monthly income"
+    }
+  },
+  "summary": "Nathan Littauer Hospital (NY) FAP, no policy date in the text. Eligible below 400% FPG on a sliding fee scale (Attachment A percentages not in the text); 100% discount at or below 200% FPG. Uninsured and underinsured eligible, including spend-down, copays and deductibles. Homeless automatically eligible. Payment plans capped at 10% of gross monthly income. Residency is not a factor for patients at or below 200% FPG. Medicare accounts 'reported as Medicare bad debt' after collection; treated as not a charity-care exclusion (ambiguous). Physicians only referenced by list."
+}

@@ -1,0 +1,27 @@
+{
+  "docId": "p-0d75ba47c1b05506",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:23.916Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide discount for timely payment of patient bills, a 15% discount for prompt payment will be given"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 1/1/2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

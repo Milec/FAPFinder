@@ -1,0 +1,66 @@
+{
+  "docId": "p-0ca9292a187861e0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:07:21.121Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay and uninsured patients who meet the eligibility criteria set forth in this policy and qualify for financial assistance will receive the Standard Self-Pay / Uninsured Discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved by the BOD _4/29/2026____"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Bristol Health will limit amounts charged for emergency or medically necessary care provided to self-pay and eligible uninsured patients who qualify for financial assistance under this policy at Bristol Hospital to not more than AGB.",
+        "Bristol Hospital 45% of gross charges"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If family income is verified to be less than or equal to 200% of the FPL, the patient will qualify for a 100% discount against the patient's account balance."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 350% of the FPL 75% discount 351% - 450% of the FPL 65% discount"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If a patient is determined to be unable to pay his/her medical bills due to catastrophic medical expenses that exceed at least 50% of his/her family income , the patient may qualify for a discount on a case -by-case basis in the sole discretion of Bristol Hea lth."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient may receive a sliding scale discount up to a 100% write-off of the account balance based on individual circumstances"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients are expected to pay in full, and charges will not be waived."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Any patient who is not eligible to apply for financial assistance as described above may qualify for financial assistance if the patient receives emergency care required by EMTALA, and is determined to be eligible for financial assistance based on a case-by-case review"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "docId": "p-0e3cde6fcec60ac8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:22.303Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance-Charity Care Policy For Medically Necessary hospital care received on or after July 1, 2022"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "For Medically Necessary hospital care received on or after July 1, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured discounts: We offer a discount for patients who do not have health insurance coverage."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of patient or guarantor responsibility for hospital charges will be determined to be charity care for a patient or their guarantor whose income is at or below 300% of the current federal poverty level"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Seventy-five percent of patient or guarantor responsibility for hospital charges will be determined to be charity care",
+        "Fifty percent of uncovered hospital charges will be determined to be charity care"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient may qualify for free or discounted care based on family size and annual income, even if they have health insurance."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient may qualify for free or discounted care based on family size and annual income, even if they have health insurance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Such information may include reporting of assets convertible to cash and unnecessary for the patient's daily living."
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "docId": "p-0c28a18a316379dc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:53.136Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Trigg County Hospital shall ensure eligible patients are supported to secure financial assistance in order to pay for their medical expenses."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Date Reviewed: September 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients meeting established guidelines shall be billed nominal fee with some patients not being required to pay anything (i.e. being charge $0 for services)."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The current AGB percentage and AGB discount percentages are listed in Appendix A.",
+        "Patients meeting established guidelines shall be billed nominal fee"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients shall be able to get financial assistance if uninsured, underinsured, not eligible for a government program"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients shall be able to get financial assistance if uninsured, underinsured, not eligible for a government program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

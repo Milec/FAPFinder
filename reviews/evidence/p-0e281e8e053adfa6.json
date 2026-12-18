@@ -1,0 +1,74 @@
+{
+  "docId": "p-0e281e8e053adfa6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:08:22.299Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Prime Healthcare provides Charity Care and self-pay discounts adhering to the requirements of state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Formulated: 02/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will not exceed the greater of the amount the Hospital would expect to receive for providing services from Medicare or Medicaid, whichever is greater (the \"Discounted Payment Maximum\")",
+        "A self-pay patient qualifies for the Discount Payment Program if the patient's Family Income does not exceed 450% of the current Federal Poverty Level."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "(3) the income of the Patient's Family does not exceed 350% of the current Federal Poverty Level."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Qualifying self-pay patients who do not have third party coverage from a health insurer",
+        "whose Family Income does not exceed 450% of the Federal Poverty Level shall be eligible for the Discount Payment Program."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances as listed below (presumptive eligibility)."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid or other indigent care program denials;",
+        "Charges related to days exceeding a length of stay limit; and"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital does not qualify for Charity Care but may qualify for the Discount Payment Program."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "docId": "p-093c6b0690f07295",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:04:53.931Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Charity Care Policy establishes the criteria and procedures for providing free care to financially qualified patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 06/30/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financially qualified patients with family income at or below 200 percent of the federal poverty level qualify for charity care (free care)."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-300% FPL: 75% discount under the Discount Payment Policy",
+        "301-400% FPL: 50% discount under the Discount Payment Policy"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Out-of-Pocket Costs: Any expenses for medical care that are not reimbursed by insurance or a health coverage program, such as Medicare copays, Medi-Cal cost- sharing, deductibles, coinsurance"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs at this Hospital exceeding the lesser of 10% of current or prior 12-month family income"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the Hospital may presumptively determine eligibility based on other information or a prior determination"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Hospital may waive or reduce Medicare and Medi-Cal cost-sharing amounts as part of this charity care program."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "For Medicare cost-sharing, the Hospital may consider patient monetary assets to the extent required for Medicare bad debt reimbursement under federal law."
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "docId": "p-0b5e0ddefc882050",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:21.078Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "it is the policy of this facility, as a non-profit, to provide care to patients who are not able to meet the financial obligation (in part or total) due to their income restrictions"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date Revise Date Business Office Manual November 2018 August 2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients qualifying for financial assistance may receive fully discounted care or pay a discounted fee under this policy."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "to determine eligibility under its Sliding Fee Scale financial assistance policy"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient: A person receiving healthcare services who is not qualified to participate in a governmental program"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured may be considered eligible for the most generous financial assistance in the absence of a completed Financial Assistance Application (FAA), and provided 100% charity if:"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patient: A person receiving healthcare services who is not qualified to participate in a governmental program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
