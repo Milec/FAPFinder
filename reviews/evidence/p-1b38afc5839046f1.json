@@ -1,0 +1,59 @@
+{
+  "docId": "p-1b38afc5839046f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.238Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the purpose of this policy is to provide patients with information on the Financial Assistance available at Carroll County Memorial Hospital (CCMH) facilities"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 04/08/07 Reviewed: 10/08, 01/12, 02/19, 11/24, 4/26 Revised: 09/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For those patients eligible under this policy, based upon their family income, CCMH will discount the patient's maximum liability based upon the following scale: Family Size (Monthly Income) Discount 1 2 3 4 5 6 7 8 100% 1330 1803"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "90% 1463 1984 2504 3025 3546 4066 4587 5108"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for Financial Assistance will be considered for those individuals who are Uninsured, Underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for Financial Assistance will be considered for those individuals who are Uninsured, Underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers employed by CCMH Corporation that practice at Carroll County Memorial Hospital, and Carroll County Memorial Hospital clinics"
+      ],
+      "page": 10
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Other Discounts Available: a. Prompt Pay Discount - to receive this discount, the patient must make payment in full within 30 days of discharge date. The patient may receive a 40% discount of total gross charges."
+      ],
+      "page": 6
+    }
+  }
+}

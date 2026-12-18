@@ -1,0 +1,45 @@
+{
+  "docId": "p-1860ba2fda8259a6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.233Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Applicants who are self-pay will automatically receive a 40% discount from total standard charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 07/2009"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Community Care- The provision of health care services free or at a discounted rate to individuals who meet the criteria established pursuant to this policy."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial assistance is provided on a sliding scale based on the clinical nature of the service, household size, gross household income"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "F. Non Qualifying Discounts and Payment Plans Applicants who are self-pay will automatically receive a 40% discount from total standard charges."
+      ],
+      "page": 3
+    }
+  }
+}

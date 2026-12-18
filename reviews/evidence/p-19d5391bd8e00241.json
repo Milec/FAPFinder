@@ -1,0 +1,57 @@
+{
+  "docId": "p-19d5391bd8e00241",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.238Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care: 100% free medical care for Emergency or Medically Necessary Services provided by Sioux Center Health."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "who have family incomes not in excess of 150% of the Federal Poverty Guidelines may be eligible to receive up to 100% Charity care based on their financial assistance application"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "are eligible to receive Partial Charity Care in the form of a discount of up to 90% off of net inpatient, outpatient and/or clinic charges"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay for medically necessary care based on their individual financial situation"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Sioux Center Health shall grant only 100% charity care discounts to patients determined to have presumptive charity care eligibility."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Indigent by Design: Patients who were offered health insurance but chose not to participate in the employers health plan."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Sioux Center Health organizations have the option to provide a prompt pay discount. Such discounts are at the discretion of the organization and will NOT be counted as charity care."
+      ],
+      "page": 5
+    }
+  }
+}

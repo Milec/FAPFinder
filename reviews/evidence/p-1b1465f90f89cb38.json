@@ -1,0 +1,72 @@
+{
+  "docId": "p-1b1465f90f89cb38",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.238Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to provide financial assistance to patients who meet specific eligibility criteria."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "1891 EFFECTIVE 01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Have family incomes at or below 400 percent of the FPL.",
+        "Are uninsured but are ineligible for third party assistance OR are insured but have high medical costs."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "It also applies to insured patients with high medical costs whose medical expenses exceed 10% of their family annual income and whose income is at or below 400% of the FPL."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Out-of-pocket medical expenses in prior twelve (12) months (whether incurred in or out of any hospital) exceed 10 percent of Patient's Family income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are homeless or expire while admitted to UC Davis Health and/or have care by its emergency room physicians and have no source of funding or responsible party or estate may be eligible for charity care even if a financial assistance application has not been completed."
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "No Medi-Cal/Medicaid coverage or patients who qualify but who do not receive coverage for all services or for the entire stay."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It also applies to insured patients with high medical costs whose medical expenses exceed 10% of their family annual income and whose income is at or below 400% of the FPL."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians who provide medically necessary and emergency services at the hospital are covered by the FAP."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "UC Davis Health shall create a Reasonable Payment Plan, where monthly payments are not more than 10% of the patient's monthly family income, excluding deductions for essential living expenses."
+      ],
+      "page": 9
+    }
+  }
+}

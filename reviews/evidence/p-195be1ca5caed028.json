@@ -1,0 +1,47 @@
+{
+  "docId": "p-195be1ca5caed028",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.233Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Presentation Medical Center/Clinic (PMC) ROLLA, ND FINANCIAL ASSISTANCE POLICY Charity Care Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "01/18"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Services eligible under this Policy will be made available to the patient on the federal poverty guidelines sliding fee scale, in accordance with financial need"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "PMC shall determine whether or not patients are eligible to receive charity for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

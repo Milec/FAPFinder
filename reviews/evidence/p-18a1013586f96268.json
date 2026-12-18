@@ -1,0 +1,33 @@
+{
+  "docId": "p-18a1013586f96268",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.233Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BILLING AND COLLECTIONS POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 03/26/24"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Such discounts are not part of the Financial Assistance Policy and may not be combined with Financial Assistance discounts."
+      ],
+      "page": 4
+    }
+  }
+}
