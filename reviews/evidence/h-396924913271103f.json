@@ -1,0 +1,39 @@
+{
+  "docId": "h-396924913271103f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:04:07.176Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligibility for and the amount of benefit, if any, are determined based on a sliding income scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured persons are welcome to apply for Financial Assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured and underinsured persons are welcome to apply for Financial Assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In-house payment plans are allowed for 6 months or less."
+      ]
+    }
+  }
+}

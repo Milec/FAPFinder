@@ -1,0 +1,64 @@
+{
+  "file_name": "h-3ed65a3cbd522ad5.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "60% hospital / 45% physicians"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "hospital: income < $39,900 (family of 1)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "hospital: $39,901–$63,840 (family of 1), sliding scale"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 18 months, interest free"
+    }
+  },
+  "summary": "Web page on University of Missouri Health Care financial assistance (no date). Uninsured patients get self-pay discounts (60% hospital, 45% physician); separate income tables give full or sliding-scale assistance for hospital and University Physicians, with dollar limits by family size (no FPG percentages stated). Requires no third-party payer and excludes co-pays, deductibles and coinsurance, so the insured red flag is Yes. Non-Missouri residents or those not lawfully present are reviewed case by case (conditional international eligibility). Payment plans up to 18 months interest-free."
+}
