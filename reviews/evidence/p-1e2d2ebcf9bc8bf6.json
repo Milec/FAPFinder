@@ -1,0 +1,63 @@
+{
+  "docId": "p-1e2d2ebcf9bc8bf6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:02:11.446Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Maui Health (MH) is committed to providing programs that facilitate access to care for vulnerable populations."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: 2/13/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 200% 100% Discount"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% 50% Discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "An eligible insured patient receives a discount on patient cost for all eligible services which (1) the patient is personally responsible for, and (2) is not paid by their insurance carrier."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient of any gross household income level with incurred out-of-pocket medical and pharmacy expenses for eligible services over the 12-month period prior to application greater than or equal to 10% of annual household income is eligible for financial assistance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient who is prequalified (as summarized in section 5.5.1) for FAP eligibility will receive a 100% FAP discount on the patient cost or charges for services provided for which the patient is responsible."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Denied Services. Medical services, prescriptions, pharmacy supplies, and DME that are not covered by the state Medicaid program but determined to be medically necessary"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "regardless of a patient's age, disability, gender, race, religious affiliation or immigration status, sexual orien tation, national origin, and whether the patient has health coverage"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "The patient is a non -U.S. citizen without sponsorship, social security number, tax records, or valid billing addresses; has not communicated with MH about their account; and reasonable collection efforts demonstrate the patient does not have financial or a sset resources in their country of origin."
+      ]
+    }
+  }
+}
