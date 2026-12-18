@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a02216e8c769b969.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-08-12",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 90%–60% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Conemaugh Health System (Pennsylvania) FAP, last revised 08/12/2025 (approved 11/2015). Limited to uninsured patients; assistance does not apply to amounts covered by insurance. 100% discount at or below 200% FPG, then 90%/80%/70%/60% at 201–300% FPG. Conemaugh Physician Practices covered. Unspecified 'other discounts' outside the policy are mentioned but are not cash-pay pricing per se, so No. Filed title mentions billing/collections but content is the FAP."
+}

@@ -1,0 +1,48 @@
+{
+  "docId": "p-a02216e8c769b969",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:02:31.030Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Conemaugh Health System has developed this policy to outline the circumstances under which Conemaugh Health System service locations will provide free or discounted care to uninsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved: 11/2015 Last Revised: 08/12/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Less than or equal to 200% 201% - 225% 226% - 250% 251% - 275% 276% - 300% Family Income as a Percent of 2024 Federal Poverty Guidelines Discount Applied 100% Discount [90%] Discount [80%] Discount [70%] Discount [60%] Discount"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Less than or equal to 200% 201% - 225% 226% - 250% 251% - 275% 276% - 300% Family Income as a Percent of 2024 Federal Poverty Guidelines Discount Applied 100% Discount [90%] Discount [80%] Discount [70%] Discount [60%] Discount"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources.",
+        "Conemaugh Health System is committed to providing Financial Assistance for Covered Services to uninsured patients who are unable to pay"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy applies to Conemaugh Physician Practices to the extent of Covered Services provided by Conemaugh Physician Practices physicians within the Hospital Facility."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
