@@ -1,0 +1,28 @@
+{
+  "docId": "h-8ac8ee6b2b3b93e3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Charity Care allowance is determined by the percentage of income the family has above the Poverty Guidelines as listed in the Charity Percentages Table."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
