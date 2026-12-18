@@ -1,0 +1,62 @@
+{
+  "docId": "h-7ad308be48ca9c77",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Plain Language Summary: Missouri Delta Medical Center Charity Care Policy (Financial Assistance)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the 75% discount on gross charges for uninsured patients"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "At or below 100% of FPG"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If you are uninsured, you may get a 20% discount off the patient balance"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If you have insurance, you may get an 80% discount on balances owed after your insurance has paid."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "You may still qualify for a discount, especially if you have a **large medical bill** (over 10% of your income)."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Even if you don’t submit an application, the hospital might still offer assistance based on your situation."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Are uninsured or underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Your eligibility is based on:"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Any patient, whether insured or uninsured, may apply for the sliding fee discount"
+      ]
+    }
+  }
+}

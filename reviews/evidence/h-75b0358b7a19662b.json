@@ -1,0 +1,42 @@
+{
+  "docId": "h-75b0358b7a19662b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Southeast Colorado Hospital District (SECHD) is committed to providing charity care to persons who have healthcare needs and are uninsured, underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Includes eligibility criteria for financial assistance -- free and discounted (partial charity) care"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Services eligible under this Policy will be made available to the patient on a sliding fee scale, in accordance with financial need"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Southeast Colorado Hospital District shall determine whether or not patients are eligible to receive charity for deductibles, co-insurance, or co-payment responsibilities."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Take into account the patient's available assets, and all other financial resources available to the patient"
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "docId": "h-726fd06d49029fe9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To apply for state and federal programs that provide financial assistance, you and your family must start with your local State of Iowa Department of Health and Human Services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

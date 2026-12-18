@@ -1,0 +1,41 @@
+{
+  "docId": "h-703d166c72181b17",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Auburn Community Hospital’s financial assistance program provides discounts to qualifying individuals based on your income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients that qualify at or below 100 % of the federal poverty level will not be charged."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The amount of discount varies based on your income and the size of your family."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is available for patients with limited incomes and/or no health insurance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available for patients with limited incomes and/or no health insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

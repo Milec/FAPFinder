@@ -1,0 +1,41 @@
+{
+  "docId": "h-731a99cf62c71c18",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.179Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We offer a Charity Care Discount under our Financial Assistance Program to patients who qualify under our policy, based on multiples of the U.S. Federal Poverty Guidelines"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will receive a discount from the hospital's billed charges, referred to as the \"Uninsured Discount.\""
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "a patient may also be eligible for a \"Catastrophic Care Discount,\" in the event the patient's account exceeds a certain percentage of the patient's gross annual income."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

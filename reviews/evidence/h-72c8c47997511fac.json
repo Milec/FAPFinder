@@ -1,0 +1,46 @@
+{
+  "docId": "h-72c8c47997511fac",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The hospital offers a financial assistance program for the underinsured and the uninsured."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "LPRH utilizes the Federal Poverty Guidelines along with income information from the patient to establish levels of free care (charity) or reduced cost care (discounted)."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding scale will determine eligibility for either free or discounted care."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The hospital offers a financial assistance program for the underinsured and the uninsured."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "regardless of the inability to pay or Medicare, Medicaid or Children Health Program coverage"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Those who are employed by LPRH are subject to this financial assistance policy."
+      ]
+    }
+  }
+}
