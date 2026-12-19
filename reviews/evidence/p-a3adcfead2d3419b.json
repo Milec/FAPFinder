@@ -1,0 +1,62 @@
+{
+  "docId": "p-a3adcfead2d3419b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:17Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Subject: Patient Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income % of Current Federal Poverty Level Charge Discount Less Than or Equal to 200% 100% Discount"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 225% 80% Discount 226% - 250% 60% Discount 251% - 275% 40% Discount 276% - 300% 20% Discount",
+        "will not exceed the greater of the amount the Hospital would expect to receive for providing services from Medicare, Medicaid, NJ FamilyCare"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may qualify for the Charity Care or Discount Payment Program.",
+        " Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility does not convey an entitlement for future services.",
+        "Food stamp eligibility;"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and",
+        "Medicaid or other indigent care program denials;"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital may qualify for the Charity Care or Discount Payment Program."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

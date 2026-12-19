@@ -1,0 +1,67 @@
+{
+  "docId": "p-9c4d38aa92e5f658",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:20Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All self-pay patients are given a 20% discount off total charges.",
+      "Hampton Regional Medical Center will provide medically necessary care to Uninsured Patients with household income levels at or below 200% of the federal poverty level (FPL) at no cost to the patient."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Latest Revision Date: 2-27-2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All self-pay patients are given a 20% discount off total charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Hampton Regional Medical Center will provide medically necessary care to Uninsured Patients with household income levels at or below 200% of the federal poverty level (FPL) at no cost to the patient."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% 301% - 400%",
+        "MAXIMUM INCOME FOR 75% WRITE OFF MAXIMUM INCOME FOR 50% WRITE OFF"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient- an individual having some form of health insurance that does not offer complete financial protection resulting in a residual balance that is beyond the patient's financial means."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who qualify and are receiving benefits from the following programs may be presumed eligible for 100% Financial Assistance:",
+        "Homelessness"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Covered services include emergency and medically necessary services received at Hampton Regional Medical Center or its physician owned practices."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy is applicable to all uninsured and underinsured patients in the service area."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-9c34894e5b624865",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:11Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Assistance and Charity Care Policy",
+      "Washington Hospital maintains a separate discount policy entitled Cash Discount Policy for Uninsured and Underinsured Patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient's family income does not exceed 400% of the FPL; and (c) The patient is a Self-Pay Patient or High Medical Cost Patient."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient is a Self-Pay Patient or High Medical Cost Patient.",
+        "Patient Financial Services will screen low-income patients with third-party coverage for high medical costs."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs incurred by the individual at Washington Hospital that exceed the lesser of 10 percent of the patient's current family income or family income in the prior 12 months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who have been recognized as homeless and deceased patients with no estate may be deemed eligible without having to meet the documentation requirements."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medically necessary services (as defined below) provided to Medi-Cal/Medicaid eligible beneficiaries that are not covered under their respective program"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Washington Hospital maintains a separate discount policy entitled Cash Discount Policy for Uninsured and Underinsured Patients"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out of pocket costs and expenses mean any expenses for medical care that are not reimbursed by insurance or a health coverage program, such as Medicare copays or Medi-Cal cost sharing."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Out of pocket costs and expenses mean any expenses for medical care that are not reimbursed by insurance or a health coverage program, such as Medicare copays or Medi-Cal cost sharing."
+      ]
+    }
+  }
+}

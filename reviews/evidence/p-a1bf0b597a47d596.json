@@ -1,0 +1,73 @@
+{
+  "docId": "p-a1bf0b597a47d596",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:11Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Subject: Financial and Charity Care Program",
+      "Individuals not qualifying for financial assistance may receive a discount of 15% on balanced owed."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial and Charity Care Program 2 Rev. 08/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Individuals not qualifying for financial assistance may receive a discount of 15% on balanced owed."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured individuals with documented income and family size levels that fall at or below 200% FPL will be entitled to 100% DISCOUNT specified under the State's Nominal Payment Guidelines"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured individuals whose documented income and family size fall between 201-300% of the FPL guidelines will be entitled to discounted fees based on a sliding scale",
+        "Uninsured individuals whose documented income and family size fall between 301-400% of the FPL guidelines will be entitled to discounted fees based on a sliding scale"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients without insurance and earning up to 400% FPL, and \"underinsured\" patients earning up to 400% FPL are eligible to apply for financial assistance."
+      ],
+      "page": 5
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured is defined as patients whose paid medical expenses have exceeded 10% of their income in the last 12 months."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Individuals whose income and family size levels exceed 400% FPL and those with insurance may apply and qualify for financial assistance under certain circumstances",
+        "Patients must provide documentation that 10% of their gross income has been paid toward medical bills within the last 12 months."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments cannot exceed 5% of gross monthly income."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients without insurance and earning up to 400% FPL, and \"underinsured\" patients earning up to 400% FPL are eligible to apply for financial assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

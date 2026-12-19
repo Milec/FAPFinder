@@ -1,0 +1,79 @@
+{
+  "docId": "p-a00af257aaa2c14c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:35Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will be provided an uninsured patient discount for emergency services or medically necessary services performed at its hospital locations.",
+      "Charity care will be available to uninsured or underinsured persons"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 1/18/2017"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will be provided an uninsured patient discount for emergency services or medically necessary services performed at its hospital locations.",
+        "the uninsured patient discount is based on the average rate of the respective Franciscan hospital facility's average allowed rates for private health care payers, including Medicare"
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual Family Income Amount of Write-Off ≤ 200% of FPG 100%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% of FPG 80% 251-300% of FPG 60% 301-350% of FPG 40% 351-400% of FPG 20%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care will be available to uninsured or underinsured persons who receive emergency services"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Uninsured and underinsured patients/guarantors who do not qualify for charity care, but have medical bills that exceed 20% of their annual income (unless they have qualifying assets) may be given a medical financial hardship adjustment"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There are circumstances where a patient may meet criteria for Presumptive Eligibility for financial assistance.",
+        "Homeless patient, with no evidence of income or assets"
+      ],
+      "page": 8
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians employed by Franciscan and Franciscan Physician Network follow this policy."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans will not exceed 10% of the patient's / guarantor's family income per year unless the family has qualified assets for which a higher payment plan may be established. The minimum monthly payment amount is $25."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care will be available to uninsured or underinsured persons"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

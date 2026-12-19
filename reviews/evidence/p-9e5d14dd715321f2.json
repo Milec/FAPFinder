@@ -1,0 +1,60 @@
+{
+  "docId": "p-9e5d14dd715321f2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:34Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Policy Name: Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/31/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a Financially Indigent patient will be eligible for a discount from total gross billed charges in an amount equal to the Current Patient Balance Due at the time of the eligibility determination, of his or her hospital bill less the amount (if any) they are deemed able to pay."
+      ],
+      "page": 12
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ],
+      "page": 10
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Medically Indigent patient is one whose annual income falls between 251% - 500% of the Federal Poverty Income Level (FPIL) and unpaid Texas Health bills (after payment by all third parties) exceeds 5% (or more) of their Annual Income",
+        "exceeds 100% of the patient's total reported Annual Income and the patient is unable to pay the Current Patient Balance Due."
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Texas Health routinely screens uninsured patients using independent thi rd-party sources for financial assistance eligibility.",
+        "those who have health coverage under traditional Medicaid are considered indigent based on the Medicaid screening"
+      ],
+      "page": 12
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Texas Health Physician Group (THPG) clinics"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

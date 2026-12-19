@@ -1,0 +1,53 @@
+{
+  "docId": "p-9d6eb210f592a457",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:20Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SUBJECT: Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 1/1/2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 200% 100% of Patient responsibility"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% - 300% 75% of Patient responsibility 300% - 350% 50% of Patient responsibility 350% - 400% 25% of Patient responsibility"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "any insured patient who indicates an inability to pay their deductible and co -insurance will also be offered an application for financial assistance"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient is enrolled in the Supplemental Nutrition Assistance Prog ram or Food Stamp Program;",
+        "Patient is deceased with no estate;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "any insured patient who indicates an inability to pay their deductible and co -insurance will also be offered an application for financial assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

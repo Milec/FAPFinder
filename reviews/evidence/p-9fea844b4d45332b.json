@@ -1,0 +1,57 @@
+{
+  "docId": "p-9fea844b4d45332b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:20Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PA-002 Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "these patients are considered eligible for 100% financial assistance under the financially indigent definition"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Great Plains Regional Medical Center (GPRMC) provides a charity discount for eligible patients based on Federal Poverty Level Guidelines."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The charity care discount is applied to the patient's remaining liability after insurance for insured patients"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "provides 100% financial assistance for non-elective services under the presumptive guidelines",
+        "Is Homeless or received care from a homeless clinic"
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Policy applies to services provided by the Great Plains Regional Medical Center (GPRMC) and all physicians covered under this policy, which are listed under (Addendum A)."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

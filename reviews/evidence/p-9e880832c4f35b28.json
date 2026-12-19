@@ -1,0 +1,56 @@
+{
+  "docId": "p-9e880832c4f35b28",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:44Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE AND BILLING AND COLLECTION POLICY A. FINANCIAL ASSISTANCE POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "patients whose household income is equal to or less than 200% of the published federal poverty guidelines are provided free care with respect to the patients' out of pocket portion of the bill for Eligible Services"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance does not include Bad Debt or contractual shortfalls from government programs, but may include insurance copayments or deductibles, or both."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Individuals whose household income exceeds 200% of the federal poverty guidelines, and have a catastrophic illness or injury resulting in expenses that are greater than 25% of their annual income, may be eligible for a catastrophic charity adjustment."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Virginia Hospital Center may utilize a third-party to conduct an electronic review of patient information to assess financial need."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to services provided by physicians directly employed by Virginia Hospital Center or its subsidiaries such as the Virginia Hospital Center Physician Group, LLC"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to uninsured or underinsured patients whose household income is equal to or less than 200% of the published Federal Poverty Guidelines."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
