@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5a425471626b60c1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-04-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "73% inpatient; 82% outpatient"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201-400% FPG: 85%-80% adjustment"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG, balance over $1,500"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "$1,500 balance"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, balance >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "$100,000 liquid assets"
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "CHSPSC (North Okaloosa Medical Center) FAP, revised 01/01/2025 and signed 2025-04-14. Uninsured: 100% adjustment to 200% FPL, 85% at 201-300%, 80% at 301-400% (presumptive path gives 90% at 101-200%); separate flat uninsured discount (73% inpatient, 82% outpatient); catastrophic cap at $50,000. Insured: only for Emergency Services and only on balance over $1,500 (100%/50%/20% by FPL band), so non-emergency insured balances are excluded. Medical indigency above 400% FPL when balance exceeds 25% of income gets 80%. Medicare patients need an asset test (liquid assets limit $100,000)."
+}

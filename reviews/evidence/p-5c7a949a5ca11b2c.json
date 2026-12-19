@@ -1,0 +1,47 @@
+{
+  "docId": "p-5c7a949a5ca11b2c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:10.934Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Onslow Memorial Hospital Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 10/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below three hundred percent (300%) of the FPL are eligible to receive free care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "OMH shall determine whether or not patients are eligible to receive charity for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are deemed presumptively eligible for financial assistance if they have household income up to 300% FPL"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "the patient cannot not qualify as \"underinsured.\""
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

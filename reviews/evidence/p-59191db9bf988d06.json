@@ -1,0 +1,75 @@
+{
+  "docId": "p-59191db9bf988d06",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:10:19.447Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Care discounted at to 135% of hospital cost for uninsured Illinois residents"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Care discounted at to 135% of hospital cost for uninsured Illinois residents with family incomes up to 600% FPL in urban areas, and 300% FPL in rural areas."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full charity care is available to patients: ¥ Whose family incomes are at or below 200 percent of the most recent federal poverty level guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal Poverty Guideline 200% 300% 400% Fee Reduction 100% 80% 68%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance may be provided for the entire account balance for self-pay patients or for coinsurance, deductibles and non-covered, non-elective services, if the patient meets the eligibility criteria."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "\"A patient with High Medical Cost\" means a person whose medical cost at the hospital exceed 20% of gross family income"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Special circumstances charity care may be considered as presumptive eligibility for charity care and does not require a charity care application to be on file."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "eligible for special circumstance charity care for denied stays, denied days of care, and non-covered services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "patients may not receive charity care for the Medicaid share of cost"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Financial assistance does not include bad debt contractual allowances, or self-pay discounts."
+      ],
+      "page": 1
+    }
+  }
+}
