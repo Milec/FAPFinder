@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6c15ae7e22d6537c.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "05/18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–500%+ FPG: liability capped at 10%–20% of income or 5%–10% of net worth"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "no income ceiling, bills above 20% of income / 10% of net worth at 501%+ FPG"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Decatur Health (KS) Patient Financial Assistance policy; revision dates 05/18 (original 09/15/16). Free care at or below 150% FPL ('Financially Indigent'); 'Medically Indigent' path above that with no income ceiling, where liability is capped at 10%/15%/20% of income or 5%/7.5%/10% of net worth by FPL band, limited to AGB (100%). Hard call: the medically-indigent table is both the tiered scale and the only above-150% path, so both sliding scale and catastrophic are Yes. Insured/uninsured status never addressed. Net-worth test is generic, not 413.89."
+}

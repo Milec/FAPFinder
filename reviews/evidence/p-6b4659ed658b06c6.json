@@ -1,0 +1,44 @@
+{
+  "docId": "p-6b4659ed658b06c6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Memorial will offer a Sliding Fee Discount Program to all who are unable to pay for their services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 100% of poverty will receive a full 100% discount for healthcare services."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 100% of poverty, but at or below 400% of poverty, will be charged a nominal fee according to the attached sliding fee schedule."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This program is designed to provide free or discounted care to those who have no means, or limited means, to pay for their medical services (uninsured or underinsured)."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "(uninsured or underinsured)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

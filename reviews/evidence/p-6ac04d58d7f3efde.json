@@ -1,0 +1,71 @@
+{
+  "docId": "p-6ac04d58d7f3efde",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "provides for both charity care and discounts to patients who financially qualify under the terms and conditions of the JCF Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVED BY DATE 07/07/2025 SUPERSEDES 03/12/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the patient's family income is 200% or less of the established poverty income level, based upon current FPL Guidelines, and the patient meets all other Financial Assistance Program qualification requirements, the entire (100%) patient liability portion of the bill for services will be written off."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the patient's family income is between 201% and 350% of the established poverty income level, based upon current FPL Guidelines"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who are unable to pay patient liabilities after their insurance has paid, or those who experience high medical costs may also be eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "As a general guideline, any account with a patient liability for services rendered that exceeds $30,000 may be considered for eligibility as a catastrophic medical event."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If the patient is determined to be homeless he/she will be deemed eligible for charity care."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Specifically included as Charity Care are charges related to denied stays, denied days of care, and non-covered services."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any evaluation for financial assistance relating to patients covered by the Medicare Program must include a reasonable analysis of all patient assets, liabilities, income and expenses"
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "As a general guideline, payment plans will be structured to last no longer than 12 months."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

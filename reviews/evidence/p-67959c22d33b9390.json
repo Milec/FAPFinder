@@ -1,0 +1,53 @@
+{
+  "docId": "p-67959c22d33b9390",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care/Financial Assistance means \"medically necessary hospital health care rendered to indigent persons"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVIEWED: 07/13/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of the hospital charges will be determined to be charity care for a patient who's gross family income is at or below 200% of the current federal poverty level"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The following sliding fee schedule shall be used to determine the amount that shall be written off for patients with incomes between 200% and 300% of the current federal poverty level."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to the extent that the person(s) are unable to pay for the care or to pay their deductible or coinsurance amounts required by a third-party payer"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Prima facie write-offs. In the event that the responsible party's identification as an indigent person is obvious to hospital personnel"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "or to pay their deductible or coinsurance amounts required by a third-party payer"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "or share of cost and Medicare deductibles may be considered for charity eligibility."
+      ]
+    }
+  }
+}

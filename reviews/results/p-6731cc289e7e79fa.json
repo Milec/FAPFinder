@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6731cc289e7e79fa.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-03-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Charges discounted to 135% of cost-to-charge ratio"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Wabash General Hospital (IL) Financial Assistance policy, activated 3/30/2026. Two tracks: Illinois Uninsured Discount (IL residents, no insurance, income up to 300% FPG; charges discounted to 135% of cost-to-charge ratio, 20% income collection cap) and Charity (discount based on FPG, tiers not stated in text, so no free-care or sliding-scale Yes). Charity extends to insured co-pays/deductibles/non-covered charges. Presumptive eligibility questions include Medicaid-eligible/non-covered services. Illinois residency requirement noted; international patients not addressed."
+}
