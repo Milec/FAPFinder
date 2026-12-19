@@ -1,0 +1,35 @@
+{
+  "docId": "p-63b7f46916bc70a3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:56.449Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Notice 2026 Free Care Guidelines Medical Care for Those Who Cannot Afford to Pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Notice 2026 Free Care Guidelines"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "this hospital is required to provide Free Care to residents of Maine, whose income fall below the following income guidelines"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "ask you to show that insurance and a government medical assistance program will not pay for your care"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

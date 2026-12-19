@@ -1,0 +1,71 @@
+{
+  "docId": "p-5deba24443820aff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:56.448Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Lake Region Healthcare and Prairie Ridge Hospital and Health Services offers both free care and discounted emergency or other medically necessary care, depending on an individual's family size and income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Enhanced: January, 23 rd 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured or underinsured patients who do not qualify for free care may receive a sliding scale discount off the gross charges for their medically necessary services"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose gross family income is at or below 175% of the current federal poverty level"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family income above 175% FPL but equal to or less than 184% FPL are eligible to receive a 80% discount on the patient balance due."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "for any uninsured or underinsured patient, or patient guarantor, whose gross family income is greater than 175% but less than or equal to 215%"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients or guarantors who qualify for State Medicaid programs, will be eligible for assistance for any cost-sharing obligations associated with the program or uncovered services."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: Insured patients who have inadequate insurance coverage, such as high deductible plans or high out of pocket expenses."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency and medically necessary care delivered by the providers listed below is also covered under this financial assistance policy"
+      ],
+      "page": 11
+    }
+  }
+}

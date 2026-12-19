@@ -1,0 +1,66 @@
+{
+  "docId": "p-60c3feddcc1e841b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:56.449Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A self-pay/uninsured pricing will be applied as Community Care Rate or as a Community Care Discount from gross charges.",
+      "No self-pay or uninsured patient will be expected to pay full charges even if previously were referred to bad debt at full charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Title: Community Care Financial Assistance Policy & Fair Billing Policies Rev. Date: 01/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A self-pay/uninsured pricing will be applied as Community Care Rate or as a Community Care Discount from gross charges."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Limit expected payment for services it provides to a self-pay, uninsured patient at or below 400 percent of the federal poverty level, to the amount of payment the hospital would expect, in good faith, to receive for providing services from Medicare"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are insured but are responsible for a large portion of their charges that are not covered by third-party coverage from a health insurer."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "a hospital may presumptively determine that a patient is eligible for charity care or discounted payment based on information other than that provided by the patient"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are insured but are responsible for a large portion of their charges that are not covered by third-party coverage from a health insurer."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Oroville Hospital and the emergency room physicians listed on section D will adopt the following"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "REASONABLE PAYMENT PLAN or FORMULA means a monthly payment that is not more than 10 percent of a patient's family income for a month"
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5deba24443820aff.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "20%–80% sliding discount off gross charges"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "175% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "176–215% FPG: 80%–20%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "215% FPG (underinsured)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Lake Region Healthcare / Prairie Ridge (Minnesota) Financial Assistance Policy, enhanced January 23, 2026 (origination 2016, board-effective April 2019). Free care at or below 175% FPG and sliding discounts of 80% to 20% from 175% to 215% FPG for uninsured or underinsured patients. Presumptive eligibility and Medicaid cost-sharing/uncovered services are covered. Provider inclusion list (Exhibit A) covers listed physicians. No payment-plan cap."
+}
