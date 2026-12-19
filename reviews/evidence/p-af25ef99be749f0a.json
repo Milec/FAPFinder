@@ -1,0 +1,35 @@
+{
+  "docId": "p-af25ef99be749f0a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:32.270Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "we will provide charity services to eligible patients who are uninsured, under-insured, ineligible for government programs, or otherwise unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 05/2026 Effective 05/2026 Last Revised 05/2026"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Individuals within two (2) times the Federal Poverty Income Guidelines Income Guidelines may also have some medical insurance coverage. The patient deductible and non- covered services may be large enough that the individual is incapable of paying the amount off"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "we will provide charity services to eligible patients who are uninsured, under-insured, ineligible for government programs, or otherwise unable to pay"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

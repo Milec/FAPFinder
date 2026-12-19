@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b0333d0e0e64842a.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2025-01-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income, interest free"
+    }
+  },
+  "summary": "Stanford Health Care Tri-Valley standalone Uninsured Patient Discount Policy, last approved January 2025 (final approval 1/29/2025). Automatic 60% off hospital charges and 50% off professional services for uninsured patients who do not qualify under the separate Financial Assistance Policy, so uninsured_discount_in_fap is No (not part of the FAP). International patients eligible. Post-insurance balances (copays, coinsurance, deductibles) are excluded; Cash Price Services are not eligible. Payment plans default to 10% of income, interest free."
+}

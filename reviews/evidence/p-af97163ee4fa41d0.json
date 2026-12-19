@@ -1,0 +1,52 @@
+{
+  "docId": "p-af97163ee4fa41d0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:02.279Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "MCHD will provide charity care to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay",
+      "Services eligible under this Policy will be made available to the patient on a sliding fee scale"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 300% of the FPL are eligible to receive free care;"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 301% but not more than 399% of the FPL are eligible to receive services at amounts no greater than the amounts generally billed to"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third-party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "docId": "p-b29f7e87e8cf18f6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:06:07.047Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For those uninsured patients who do not qualify for any financial assistance discounts described in this policy. PHS extends a (self-pay) discount on their hospital bills."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Rev: 07/2024; 11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "PHS extends a (self-pay) discount on their hospital bills."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "qualify for a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%-300% of the current Federal Poverty Income Guidelines qualify for 80% Hospital Financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy applies uniformly to both inpatient and outpatient services provided by PHS to those patients that are uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, whose patient responsibility after all eligible discounts is greater than 25% of the gross annual family income, may be eligible for Catastrophic financial assistance and awarded 100% on open balances"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility for financial assistance may be granted at the discretion of PHS for the following unique circumstances:"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is a recipient of a Non-contracted Medicaid HMO, or OOS Medicaid, or incurs charges not covered by their plan"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy applies uniformly to both inpatient and outpatient services provided by PHS to those patients that are uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Applicants for Financial Assistance are required to disclose all household assets as part of the eligibility determination process."
+      ],
+      "page": 2
+    }
+  }
+}

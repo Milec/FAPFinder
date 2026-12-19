@@ -1,0 +1,45 @@
+{
+  "docId": "p-b006319960b25ad4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:25.951Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "JCH HealthCare [JCH] is committed to providing financial assistance to people who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "< 100% (100% Write Off)"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101% -150% (75% Write Off) 151% - 200% (50% Write Off) 201%-300% (25% Write Off)"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third-party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

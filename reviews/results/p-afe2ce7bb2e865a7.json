@@ -1,0 +1,64 @@
+{
+  "file_name": "p-afe2ce7bb2e865a7.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "01/2020",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–60% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Parrish Medical Center (FL) Financial Assistance policy 9500-5014, effective/revised 01/2020. 100% assistance at 0-200% FPG; Care Pass discounts 80% (201-249%) and 60% (to 400% FPG); the extracted award table is garbled, so tier bands are best reading. Internally inconsistent on insurance: eligibility requires no coverage and 'individuals with health insurance' may be ineligible, yet balances after insurance (copays, coinsurance, deductibles) at or below 200% FPG may be considered. Non-residents with emergencies considered. Independent physicians not covered."
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b1c851a9f3b55b35.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-11-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "40% FPG (and homeless)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "41–400% FPG: copays rising to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free up to 36 months; HDC 6% of monthly income"
+    }
+  },
+  "summary": "National Jewish Health (CO) Financial Assistance Policy, effective 7/1/2025, approved 11/17/2025. Income up to 400% FPG on a state-approved copay table: $0 at 0-40% FPG and homeless, small copays through 300% FPG, AGB at 301-400%. Uninsured and underinsured eligible, but coinsurance/deductibles/copays required by Medicaid or other need-based programs and physician-service copays are excluded, and patients whose plan denies access to NJH are ineligible. Non-Colorado residents may apply; undocumented Colorado residents excluded from NJFAP. Interest-free plans up to 36 months."
+}
