@@ -1,0 +1,66 @@
+{
+  "docId": "p-46e00c3a3516043a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:36.683Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy of Jefferson Hospital serves to provide financial assistance to uninsured or underinsured patients based on the Federal Poverty Guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household incomes that are at or below 150% of the FPG are eligible to receive discounted care. This is classified as indigent care.",
+        "DISCOUNT 100% 100% 90% 85% 80% 75%"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household incomes that exceed 151% of the FPG, but are at or below 250% of the FPG qualify for a discounted payment based on a sliding scale as shown below."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "serves to provide financial assistance to uninsured or underinsured patients based on the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient may be deemed presumptively eligible for financial assistance without a formal application"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Jefferson Hospital employees who waive insurance coverage"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the affiliated providers that are covered by this Financial Assistance Policy include all Providers employed by Jefferson Hospital and Physicians' Health Group network"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patient Responsibility cannot be more than 25% of total charges."
+      ],
+      "page": 5
+    }
+  }
+}

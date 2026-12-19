@@ -1,0 +1,56 @@
+{
+  "docId": "p-44d0022336f36279",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:42.411Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy (\"FAP\") is to define a process for identifying and providing financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "PUBLICATION DATE: 10/04/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If an uninsured patient's Annual Gross Family Income is equal to or less than two hundred percent (200%) of the current Federal Poverty Guidelines"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "exceeds two hundred percent (200%) but not more than four hundred percent (400%) of the current Federal Poverty Guidelines may be eligible for a discount of charges to the amount generally billed (AGB) to insured patients"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Both uninsured and insured patients can apply for Financial Assistance"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients meeting the following criteria will be considered Presumptively Eligible for a one hundred percent (100%) reduction of emergent or eligible service charges",
+        "If the ESM score indicates a high probability the account would qualify"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Both uninsured and insured patients can apply for Financial Assistance"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "MHHS's FAP does not require documentation of assets or expenses."
+      ],
+      "page": 10
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "docId": "p-487ccd203ede2537",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:58.535Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Charity Care Financial Aid Policy (the \"Policy\") reflects our commitment to provide charity care financial assistance to persons in our community"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care is available for patients who are uninsured, underinsured, ineligible for government programs, or who are unable to pay for their care under this Policy."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care is available for patients who are uninsured, underinsured, ineligible for government programs, or who are unable to pay for their care under this Policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "If a patient requests a payment plan, the following applies as a guideline which may be modified for a patient based upon extenuating circumstances"
+      ],
+      "page": 8
+    }
+  }
+}

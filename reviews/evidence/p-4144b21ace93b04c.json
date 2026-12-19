@@ -1,0 +1,65 @@
+{
+  "docId": "p-4144b21ace93b04c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:44.438Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This self pay rate is immediately applied to all outgoing bills for our uninsured patients",
+      "Montefiore Nyack Hospital is guided by a mission",
+      "This policy will constitute the official Financia l Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED SUPERSEDES: DATE: 10/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This Self pay rate is immediately applied to all outgoing bills for our uninsured patients."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The hospital provides additional discounts for all patients that are determined unable to pay the entire Self pay rate based on their financial situation.",
+        "patient financial responsibility will be limited to the self-pay payment rates listed below for the following services"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and Underinsured patients residing in the Hospital's primary service area receiving medically necessary services or emergency care"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may also be based on prior FAP Eligibility",
+        "Participation in Women, Infants and Children programs (WIC)"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "non-covered charges for days exceeding a length-of-stay limit for patients either eligible for or covered by Medicaid who otherwise meet the hospital's policy criteria"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured and Underinsured patients residing in the Hospital's primary service area receiving medically necessary services or emergency care"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Decisions are based on annual income only. Assets are not considered."
+      ],
+      "page": 4
+    }
+  }
+}

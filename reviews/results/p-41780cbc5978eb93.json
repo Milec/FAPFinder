@@ -1,0 +1,64 @@
+{
+  "file_name": "p-41780cbc5978eb93.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-06-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%–90% discount"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: 90%–40% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG (underinsured); medically indigent any income"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income >200% FPG: balance >10% of income, reduced to 10–40% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Rapides Regional Medical Center FAP (Policy #25), revisions approved June 23-24, 2025. Free care below 200% FPL for uninsured/underinsured; Uninsured Discount sliding scale 90%-40% from 201-500% FPL; catastrophic tier reducing balance to 10-40% of income at any income above 200% FPL. Typed Combined because an uninsured discount is applied to patients who do not qualify for charity (somewhat ambiguous). Covers independent physicians on the FAP provider list. Presumptive via Medicaid/WIC/food stamps and credit scoring."
+}

@@ -1,0 +1,73 @@
+{
+  "docId": "p-443bcc0573a7fdbd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:18.654Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "GCFHH offers two types of financial assistance: general and catastrophic financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED:5/8/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For uninsured patients whose household income is at or below 250% of FPL, we will waive (i.e., 100% discount) the amount generally billed for emergency and medically necessary services rendered (i.e., the care is free)."
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For uninsured patients whose household income is between 250% FPL and 300% FPL, we will discount all out-of-pocket costs for emergency and medically necessary services rendered by 80%.",
+        "For uninsured patients whose household income is between 300% FPL and 350% FPL, we will discount all out-of-pocket costs for emergency and medically necessary services rendered by 60%."
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients shall have a discount applied to their out-of-pocket expenses.",
+        "For insured patients whose household income is at or below 250% of FPL, we will waive (i.e., 100% discount) all out-of-pocket costs for emergency and medically necessary services rendered"
+      ],
+      "page": 10
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the total amount owed for emergency and medically necessary services rendered exceeds 20% of the household income, then the amount owed shall be reduced so that it is equal to 20% of the patient's household's income."
+      ],
+      "page": 11
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "GCFHH may presumptively deem a patient eligible for financial assistance based on information in the hospital's possession."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For all patients, regardless of immigration status, the patient's refusal to apply for private health insurance shall not be used as a reason to deny them financial assistance."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all emergency and medically necessary health care services provided by the hospital employees who are covered by this policy."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall offer a payment plan that does not exceed five percent of the patient's gross monthly household income"
+      ],
+      "page": 12
+    }
+  }
+}

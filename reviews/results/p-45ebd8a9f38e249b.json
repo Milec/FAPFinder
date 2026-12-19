@@ -1,0 +1,64 @@
+{
+  "file_name": "p-45ebd8a9f38e249b.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "1/2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–60% reduction"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Daniels Memorial Healthcare Center (MT) Financial Assistance/Sliding Fee policy, effective and approved 1/2024 (original 3/1/2002; attachments note 2026 guidelines pending). Under 200% FPG: 100% charity; 201-300%: 80%; 301-400%: 60%, applied to balances after third-party payment, so insured patients qualify. Administrator discretion for hardship above 200% FPG has no defined trigger (not catastrophic). Presumptive eligibility via program participation. Attachment A provider list is unreadable, so physician coverage is not scored."
+}

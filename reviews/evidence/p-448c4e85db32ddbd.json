@@ -1,0 +1,70 @@
+{
+  "docId": "p-448c4e85db32ddbd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:42.390Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Crane Memorial Hospital shall provide Charity Care with no or a discounted obligation to pay for services rendered to those uninsured and underinsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved: 03/08, 4/13, 8/18, 3/19,8/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "will automatically be designated as Charity Care"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If net monthly household income is not more than 25% above the federal poverty guidelines, then 75% of the Crane Memorial Hospital balance owed will be designated as Charity Care.",
+        "If net monthly household income is not more than 75% above the federal poverty guidelines, then 25% of the Crane Memorial Hospital balance owed will be designated as Charity Care."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "those uninsured and underinsured patients who have a net monthly income less than or equal to 200% of the Federal Poverty Guidelines for the household's size"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is 100% write off of the account balance",
+        "Participation in Women, Infants and Children programs (WIC)"
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement, or non-covered services",
+        "The patient qualifies for Medicaid, but the service provided is not a Medicaid covered service"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "those uninsured and underinsured patients who have a net monthly income less than or equal to 200% of the Federal Poverty Guidelines for the household's size"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Crane Memorial Hospital may consider other financ ial assets and liabilities of the patient when determining their ability to pay."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician services rendered at Rural Health Clinic."
+      ],
+      "page": 6
+    }
+  }
+}

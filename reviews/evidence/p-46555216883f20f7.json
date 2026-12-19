@@ -1,0 +1,68 @@
+{
+  "docId": "p-46555216883f20f7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:02.477Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy has been developed to ensure that financial assistance for emergency or medically necessary services is provided to eligible individuals."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 11/2019 Last Revised 11/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income 0% to 200% of Federal Poverty Guidelines: Account reduction will be 100% of charges"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income 201% to 250% of Federal Poverty Guidelines: Collections will not exceed 115% of the Medicare Fee for Service as calculated by the Hospital periodically"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients providing documentation substantiating current eligibility for Federal or State indigent programs will categorically be eligible for this program without need for further processing"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This includes services that are not covered by the Federal or State indigent program."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have a co-pay and/or deductible balance will not qualify for assistance.",
+        "Patient or responsible party refuses Group Health Insurance or opt out of Medicare Part B."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients who have a co-pay and/or deductible balance will not qualify for assistance."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial Assistance Policies will apply to all Hospital Services, Provider Based Clinics and Physician Services"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The extended payment plan cannot extend beyond 18 months."
+      ],
+      "page": 4
+    }
+  }
+}

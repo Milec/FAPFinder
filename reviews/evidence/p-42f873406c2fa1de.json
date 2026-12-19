@@ -1,0 +1,57 @@
+{
+  "docId": "p-42f873406c2fa1de",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:03.543Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Calhoun-Liberty Hospital is committed to providing charity care to persons who have healthcare needs and are uninsured, underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: December 1, 2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is in the range of 0-100% of the Annual FPG are eligible to receive a discount of 100%."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is in the range of 101%-150% of the Annual FPG are eligible to receive a discount of 90%.",
+        "Patients whose family income is in the range 251%-300% of the Annual FPG are eligible to receive a discount of 30%."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Take into account the patient's available assets, and all other financial resources available to the patient"
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "See Appendix D for Providers that are covered under Calhoun-Liberty Hospital's Financial Assistance Program.",
+        "Covered Providers: Garrett Chumney, MD"
+      ],
+      "page": 10
+    }
+  }
+}
