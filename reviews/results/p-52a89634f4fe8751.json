@@ -1,0 +1,64 @@
+{
+  "file_name": "p-52a89634f4fe8751.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-04-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 95%–85% assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, medical debt ≥ household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Northwest Hills Surgical Hospital (Ascension, TX) FAP, April 1, 2025. 100% charity at or below 250% FPL, 95%/90%/85% assistance for 251–400% FPL, and a means test above 400% FPL when total medical debt is at least household gross income; applies after insurer payment. Residents of the community only. Separate uninsured discount (highest-paying payor) and prompt-pay discount are labeled not need-based and outside 501(r), so uninsured_discount_in_fap is No while type is Combined. Red flags: out-of-network plans may be reduced/denied, and refusing to assign insurance proceeds can mean denial."
+}
