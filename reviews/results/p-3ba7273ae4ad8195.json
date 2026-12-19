@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3ba7273ae4ad8195.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2019-08-31",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–175% FPG: 90%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "175% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG, bills >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Coteau des Prairies Health Care System (SD) FAP, revised 8-31-2019. Financially indigent (uninsured/underinsured): 100% off to 150% FPG, 90% off 151–175% FPG, with a net-worth test (20% of bills). Medically indigent: income up to 400% FPG and bills over 25% of income get the 25% discount level. Underinsured cost-sharing eligibility depends on the managed care contract. Presumptive eligibility gives 100%. Must apply for Medicaid when potentially eligible."
+}

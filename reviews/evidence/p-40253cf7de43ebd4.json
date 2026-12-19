@@ -1,0 +1,45 @@
+{
+  "docId": "p-40253cf7de43ebd4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:11.820Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this program is to provide free or discounted care to those who have no means, or limited means, to pay for their medical services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 100% of poverty will receive a full 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 100% of poverty, but at or below 200% of poverty, will be charged according to the attached sliding fee schedule."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy includes those patients who may be uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy includes those patients who may be uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

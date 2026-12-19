@@ -1,0 +1,47 @@
+{
+  "docId": "p-3a15c7aaded3bf08",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:30.449Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "financial assistance is available in the form of a discount of billed charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revise/Review Date June 6, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients who do not qualify for other financial assistance programs will automatically qualify for assistance under this policy."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "UMC Health System may rely on external sources and/or other program enrollment resources to determine eligibility."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured qualify for"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "all emergency and medically necessary care delivered by all providers in the groups listed below is also covered under this financial assistance policy"
+      ],
+      "page": 3
+    }
+  }
+}

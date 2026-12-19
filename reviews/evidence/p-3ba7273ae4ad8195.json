@@ -1,0 +1,65 @@
+{
+  "docId": "p-3ba7273ae4ad8195",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:45.922Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CDPH shall provide an avenue to apply for and receive free or discounted care consistent with requirements of the Internal Revenue Code and implementing regulations."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 04-01-2019 Revised 8-31-2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income is at or below 150% of the FPL receive a 100% discount on eligible care."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income is over 150% of the FPL and does not exceed 175% of the FPL receive a 90% discount off of gross charges on eligible care."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "the patient must be Uninsured or Underinsured and have a Family Income of equal to or less than 175% of Federal Poverty Level"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "the patient's total household income shall be at or below 400% of the current Federal poverty Income Guidelines and their hospital medical expenses for the proceeding 12month period exceeds 25% of the annual gross income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients granted financial assistance under presumptive eligibility shall be provided a 100% discount."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "CDPH shall determine whether underinsured patients are eligible to receive financial assistance for deductibles, co-insurance, or co-payment responsibilities based upon the managed care agreement between CDPH and the insurer."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Eligible care provided by CDPH and CDPH-employed physicians and practitioners within licensed hospital space is covered by this policy."
+      ],
+      "page": 2
+    }
+  }
+}

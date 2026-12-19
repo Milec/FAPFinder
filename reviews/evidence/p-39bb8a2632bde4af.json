@@ -1,0 +1,53 @@
+{
+  "docId": "p-39bb8a2632bde4af",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:14.850Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the Board of Trustees establishes the following guidelines for the provision of patient financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "October 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive 100% financial assistance;"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 200% but not more than 400% of the FPL are eligible to receive financial assistance equal to 77% of gross charges."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Willis Knighton Health shall determine whether insured patients are eligible to receive financial assistance for deductibles, co-insurance, or co-payment responsibilities on a case-by-case basis."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility for 100% financial assistance adjustment may also be determined on the basis of eligibility or presence of any of the following:"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "People who fail to reasonably comply with insurance requirements, such as obtaining authorizations or referrals or seeking services from a provider designated by their insurance as being in-network."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

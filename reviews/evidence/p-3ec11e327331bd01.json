@@ -1,0 +1,59 @@
+{
+  "docId": "p-3ec11e327331bd01",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:26.251Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Lakewood Health System offers both free care and discounted care, depending on individuals' family size and income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed: 11/10/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will have their charges discounted to reflect the lowest total amount the provider would be reimbursed for that service or treatment from a nongovernmental third-party payor."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients at 110% of Federal Poverty Guidelines or below may qualify for a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients who do not qualify for free care will receive a sliding scale discount off the gross charges for their medically necessary services based on their family income as a percent of the Federal Poverty Guidelines."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income between 100% and 240% of Federal Poverty Guidelines may receive discounted care."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Lakewood Health System may refer to or rely on external sources and/or other program enrollment resources to determine eligibility when:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income between 100% and 240% of Federal Poverty Guidelines may receive discounted care."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

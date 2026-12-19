@@ -1,0 +1,53 @@
+{
+  "docId": "p-3c27366b5a252536",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:45.903Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "LMHS provides emergency and other medically necessary services at no charge, or at a reduced charge, to persons eligible under the financial assistance policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 6/25/2026 Effective 6/25/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Medically necessary services may be available at no charge to persons in need of care whose household income does not exceed one- hundred percent (100%) of the current poverty income guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Annual Family Income Amount of Discount Less than 100% FPG 100% 100% - 150% FPG 80% 150% - 200% FPG 50% 200% - 250% FPG 45%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "insured (including Medicare) and uninsured patients who do not have the means to pay for services provided at Licking Memorial Health Systems may request to be considered for financial assistance under this policy."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "insured (including Medicare) and uninsured patients who do not have the means to pay for services provided at Licking Memorial Health Systems may request to be considered for financial assistance under this policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "For a list of physician groups or other entities who are covered by this financial assistance policy, please refer to Appendix A."
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3b4faf4bbde311c7.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: reduced to AGB (look-back discount)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, charges >25% of annual household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Tampa General Hospital DeSoto FAP effective October 1, 2026. Free care to 300% FPG, AGB look-back discount for 301–400% FPG, and a catastrophic path (charges over 25% of income, no income ceiling). Underinsured eligible, but services not covered by insurance are excluded (borderline red flag; scored as excluding insured balances). Medicaid non-covered/LOS days explicit; presumptive list includes homeless, deceased, Medicaid-eligible. Medicare beneficiaries need independent resource verification (scored as Medicare asset path). Eight listed providers follow the FAP."
+}
