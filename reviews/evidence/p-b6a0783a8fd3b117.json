@@ -1,0 +1,53 @@
+{
+  "docId": "p-b6a0783a8fd3b117",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:41.595Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Miners' Colfax Medical Center recognizes the need to provide financial assistance for medically necessary services to the uninsured and underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE ORIGINATED: 08/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income below 100% Federal Poverty Level = 100% Discount"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income from 100-124% Federal Poverty Level = 80% Discount Income from 125-149% Federal Poverty Level = 60% Discount"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who qualify for financial assistance may be eligible for financial assistance for deductible balances."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Information obtained from the Department of Human Services may be used to assist in determining eligibility for financial assistance if the patient is unable to complete an application."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Refusal to purchase or enroll in a health insurance program by an individual who is able to do so may disqualify that individual from receiving financial assistance from MCMC."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
