@@ -1,0 +1,65 @@
+{
+  "docId": "p-736d44da0c871f75",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:12.224Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "UUnniinnssuurreedd ppaattiieennttss wwhhoo ddoo nnoott mmeeeett tthheessee iinnccoommee rreeqquuiirreemmeennttss wwiillll rreecceeiivvee aa ddiissccoouunntt ooff 1122%% oonn ggrroossss cchhaarrggeess ffoorr mmeeddiiccaallllyy nneecceessssaarryy aanndd eemmeerrggeennccyy ccaarree tthhaatt tthheeyy rreecceeiivvee.."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "AApppprroovveedd bbyy:: AAuuddiitt && FFiinnaannccee CCoommmmiitttteeee ooff tthhee BBooaarrdd 99//1177//1188"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "UUnniinnssuurreedd ppaattiieennttss wwhhoo ddoo nnoott mmeeeett tthheessee iinnccoommee rreeqquuiirreemmeennttss wwiillll rreecceeiivvee aa ddiissccoouunntt ooff 1122%% oonn ggrroossss cchhaarrggeess ffoorr mmeeddiiccaallllyy nneecceessssaarryy aanndd eemmeerrggeennccyy ccaarree tthhaatt tthheeyy rreecceeiivvee.."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "PPaattiieennttss wwhhoo aarree uunniinnssuurreedd oorr uunnddeerriinnssuurreedd aanndd hhaavvee aa hhoouusseehhoolldd iinnccoommee aatt oorr bbeellooww 220000%% ooff tthhee FFeeddeerraall PPoovveerrttyy GGuuiiddeelliinneess ((FFPPGG)) ((sshhoowwnn iinn tthhee ttaabbllee bbeellooww)) mmaayy rreecceeiivvee ffrreeee ccaarree ((aa 110000%% ddiissccoouunntt)).."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "IInnddiivviidduuaallss wwiitthh aannnnuuaall hhoouusseehhoolldd iinnccoommeess bbeettwweeeenn 220000%% aanndd 225500%% FFPPGG wwiillll bbee eelliiggiibbllee ffoorr aa 5500%% ddiissccoouunntt ooffff ggrroossss cchhaarrggeess"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "PPaattiieennttss wwhhoo aarree uunniinnssuurreedd oorr uunnddeerriinnssuurreedd aanndd hhaavvee aa hhoouusseehhoolldd iinnccoommee aatt oorr bbeellooww 220000%% ooff tthhee FFeeddeerraall PPoovveerrttyy GGuuiiddeelliinneess ((FFPPGG)) ((sshhoowwnn iinn tthhee ttaabbllee bbeellooww)) mmaayy rreecceeiivvee ffrreeee ccaarree ((aa 110000%% ddiissccoouunntt)).."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "mmaayy rreeffeerr ttoo oorr rreellyy oonn eexxtteerrnnaall ssoouurrcceess aanndd//oorr ootthheerr pprrooggrraamm eennrroollllmmeenntt rreessoouurrcceess ttoo ddeetteerrmmiinnee eelliiggiibbiilliittyy wwhheenn::"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "PPaattiieennttss wwhhoo aarree uunniinnssuurreedd oorr uunnddeerriinnssuurreedd aanndd hhaavvee aa hhoouusseehhoolldd iinnccoommee aatt oorr bbeellooww 220000%% ooff tthhee FFeeddeerraall PPoovveerrttyy GGuuiiddeelliinneess ((FFPPGG)) ((sshhoowwnn iinn tthhee ttaabbllee bbeellooww)) mmaayy rreecceeiivvee ffrreeee ccaarree ((aa 110000%% ddiissccoouunntt)).."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "eemmeerrggeennccyy aanndd mmeeddiiccaallllyy nneecceessssaarryy ccaarree ddeelliivveerreedd bbyy tthhee pprroovviiddeerrss lliisstteedd bbeellooww iiss aallssoo ccoovveerreedd uunnddeerr tthhiiss ffiinnaanncciiaall aassssiissttaannccee ppoolliiccyy"
+      ],
+      "page": 6
+    }
+  }
+}

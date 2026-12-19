@@ -1,0 +1,64 @@
+{
+  "file_name": "p-736d44da0c871f75.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2018-09-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "12%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–250% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "LifeCare Medical Center (MN) financial assistance/charity care policy; the extracted text has every character doubled. Approved by the Board committee 9/17/18 (also 'Reviewed by' Controller 1/26, used only as a review date). Free care for uninsured/underinsured at or below 200% FPG; 50% discount at 200–250% FPG; uninsured who miss the income limits get a 12% discount off gross charges (so typed Combined). Assets over $15,000 disqualify. Listed outside providers are covered; non-employed providers are not."
+}

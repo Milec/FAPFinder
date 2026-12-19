@@ -1,0 +1,71 @@
+{
+  "docId": "p-737c469ba90ef097",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:02.300Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SVMC offers two types of financial assistance: general and catastrophic financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 06/11/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For uninsured patients whose household income is at or below 250% of FPL, we will waive (i.e., 100% discount) the amount generally billed for emergency and medically necessary services rendered (i.e., the care is free)."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For uninsured patients whose household income is between 250% FPL and 400% FPL, we will discount the amount generally billed for emergency and medically necessary services rendered by 70%."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients shall have a discount applied to their out -of-pocket expenses."
+      ],
+      "page": 9
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the total amount owed for emergency and medically necessary services rendered exceeds 20% of the household income, then the amount owed shall be reduced so that it is equal to 20% of the patient's household's income."
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Some common, specific scenarios where a patient may be eligible for presumptive financial assistance are listed below."
+      ],
+      "page": 11
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All insurance guidelines/plan provisions must have been followed including obtaining necessary referrals/authorizations and staying within your plans specified provider network."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers hospital services performed by SVMC and professional services provided by SVMC medical providers."
+      ],
+      "page": 14
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall offer a payment plan that does not exceed five percent of the patient's gross monthly household income."
+      ],
+      "page": 10
+    }
+  }
+}

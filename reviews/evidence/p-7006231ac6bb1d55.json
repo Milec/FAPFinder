@@ -1,0 +1,59 @@
+{
+  "docId": "p-7006231ac6bb1d55",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:41.434Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program, and who are unable to pay for their care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: December 2, 2015____ Effective date: January 1, 2016 Revision date: 12/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive free care;"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 101% but not more than 130% of the FPL are eligible to receive services at amounts no greater than the amounts generally billed to (received by the hospital for) Medicare insured patients"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to the following"
+      ],
+      "page": 6
+    }
+  }
+}

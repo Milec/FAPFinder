@@ -1,0 +1,53 @@
+{
+  "docId": "p-7081119e23d30ddc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:11.466Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients shall be able to get financial assistance if uninsured, underinsured, not eligible for a government program, or not qualify for governmental assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination Date: 12/30/2019 Last Amended Date: 02/06/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal Poverty Level Financial Adjustment 100% or less 100% 101% to 150% 80% 151% to 199% 60% 200% + 40%"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Federal Poverty Level Financial Adjustment 100% or less 100% 101% to 150% 80% 151% to 199% 60% 200% + 40%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients shall be able to get financial assistance if uninsured, underinsured, not eligible for a government program, or not qualify for governmental assistance"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients shall be able to get financial assistance if uninsured, underinsured, not eligible for a government program, or not qualify for governmental assistance"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following providers shall be covered under Caldwell County Hospital, Inc. d.b.a. Caldwell Medical Center and Caldwell Medical Associates' Financial Assistance Policy"
+      ],
+      "page": 7
+    }
+  }
+}
