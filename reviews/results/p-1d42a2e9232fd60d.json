@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1d42a2e9232fd60d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2021-09-28",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: 75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Lane Regional Medical Center (LA/MS residents) Financial Assistance Policy, effective 9/28/2021. 100% discount at or below 200% FPG, 75% discount (patient owes 25%) at 200-400% FPG, applying to patient liability including deductibles, copays and coinsurance, so insured patients qualify. Presumptive eligibility and Medicaid/indigent non-covered charges allowed. A 'Self Pay Discount' is defined but no rate is given. Covers professional services. Residency limited to Louisiana/Mississippi; international patients not addressed."
+}

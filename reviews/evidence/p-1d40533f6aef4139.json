@@ -1,0 +1,74 @@
+{
+  "docId": "p-1d40533f6aef4139",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:27.445Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The intent of this medical Financial Assistance Policy (the \"Policy\") is to satisfy applicable federal and state laws and regulations"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval: (Revised 12/31/2025)"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "< 200% of the current FPL: Free Care"
+      ],
+      "page": 12
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201 - 250% of the current FPL: Clinic Visit $60.00 per visit Emergency Services $100.00 per visit OP Surgery $300.00 per visit Inpatient $300.00 per day Not to exceed $2,000.00 or a 3-year payment arrangement"
+      ],
+      "page": 12
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who is insured but has high medical costs and who is at or below 400% of the FPL may also be eligible and can apply for the Hospital's Charity Care and Discount Payment program."
+      ],
+      "page": 5
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "High medical costs also include any annual out-of-pocket costs incurred by the individual at the hospital that exceed 10 percent of the patient's family income in the prior 12 months."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial assistance may be presumptively granted in the absence of a completed application"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length-of-stay limit",
+        "Non-covered and denied services provided to Medi-Cal eligible beneficiaries are considered a form of charity care."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who is insured but has high medical costs and who is at or below 400% of the FPL may also be eligible"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The Hospital may waive or reduce Medi-Cal and Medicare cost-sharing amounts as part of its Charity Care and Discount Payment program."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments are not more than 10% of the patient's monthly family income"
+      ],
+      "page": 8
+    }
+  }
+}

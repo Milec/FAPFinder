@@ -1,0 +1,60 @@
+{
+  "docId": "p-1ea90f9190e4806c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:01:56.381Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/31/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A Medically Indigent patient is one whose annual income falls between 251% - 500% of the Federal Poverty Income Level (FPIL) and unpaid Texas Health bills (after payment by all third parties) exceeds 5% (or more) of their Annual Income",
+        "These Medically Indigent patients are eligible for a discount as set forth in Attachment"
+      ],
+      "page": 13
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The financial assistan ce will apply to the patient's portion of the charges in excess of payments previously made to the applicable entities for copayments and other out of pocket amounts."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Tier 2 Medically Indigent patient is one whose annua l income is 501% or greater than the FPIL and whose outstanding Current Patient Balance Due after payments by all third parties, exceeds 20% of the patient's total reported Annual Income"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In certain situations, Texas Health may determine that a patient qualifies for financial assistance through review and analysis of financial and other information provided by an independent third-party vendor"
+      ],
+      "page": 12
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ],
+      "page": 10
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Texas Health Physician Group (THPG) clinics"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

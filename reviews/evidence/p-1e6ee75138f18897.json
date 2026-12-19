@@ -1,0 +1,47 @@
+{
+  "docId": "p-1e6ee75138f18897",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:17.534Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HonorHealth Hospital Facilities Financial Assistance Income Guidelines Effective February 1, 2026"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective February 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% Free Care 100% All Medically Necessary Services"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%-400% Discounted 87% All Medically Necessary Services"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "(for insured patients this means amounts due by the patient after insurance adjudication is complete)"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "for insured patients this means amounts due by the patient after insurance adjudication is complete"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

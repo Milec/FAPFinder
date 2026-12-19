@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1e53ffa168fe6768.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-04-25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 85%–90% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG, financial responsibility >25% of annual income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "McBride Orthopedic Hospital (OK) FAP, implemented 04/25/25. Up to 200% FPG: 100% discount; 200-300% FPG: 85-90% discount; above 300% FPG considered only if financial responsibility exceeds 25% of annual income. Insured cost-sharing balances may qualify after insurance is exhausted. Presumptive 100% eligibility; Medicaid non-covered charges are charity. Appendix A lists only 'Hospital and Clinics' as covered providers, so physician coverage is treated as No (ambiguous)."
+}

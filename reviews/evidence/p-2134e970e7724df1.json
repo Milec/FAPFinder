@@ -1,0 +1,39 @@
+{
+  "docId": "p-2134e970e7724df1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:03:05.445Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "North Canyon Medical Center's (NCMC's) Chief Financial Officer (CFO) will budget and fund a reasonable amount of free services on an annual basis to help support the community needs of the indigent."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Date: 3-2006"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Under the poverty guideline, 100% of the account balance will be written off and patient responsibility will be 0%"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "At the poverty guideline to 125%, 75% of the account will be written off and patient responsibility will be 25%"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
