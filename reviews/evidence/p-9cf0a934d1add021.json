@@ -1,0 +1,77 @@
+{
+  "docId": "p-9cf0a934d1add021",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:49Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "all uninsured patients shall qualify for a thirty percent (30%) discount off the full billed charges",
+      "A patient qualifies for Charity Care if all of the following conditions are met"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Governing Board Approval Date: 07/24/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "all uninsured patients shall qualify for a thirty percent (30%) discount off the full billed charges for emergency and other medically necessary services provided by the Hospital to self-pay patients"
+      ],
+      "page": 9
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the income of the Patient's Family does not exceed 350% of the Federal Poverty Level",
+        "shall be reduced to a sum equal to zero dollars ($0) with the remaining balance eliminated and classified as Charity Care"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a self-pay patient qualifies for financial assistance under the Discount Payment Program if the patient's Family Income does not exceed 450% of the Federal Poverty Level",
+        "will not exceed the greater of the amount the Hospital would expect to receive for providing services from Medicare or Medicaid, whichever is greater"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may qualify for the Discount Payment Program if (i) he or she has a Family Income at or below 450% of the Federal Poverty Level",
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 9
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances as listed below (presumptive eligibility)",
+        "Food stamp eligibility;"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and",
+        "Medicaid or other indigent care program denials;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital does not qualify for Charity Care"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

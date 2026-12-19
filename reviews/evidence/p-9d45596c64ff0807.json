@@ -1,0 +1,68 @@
+{
+  "docId": "p-9d45596c64ff0807",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:11Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Guidelines Referred to as Sliding Fee Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 5-3-2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 100% of poverty will receive a full 100% discount."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "B. 100-133% federal poverty level will receive 75% discounted care. C. 134-175% federal poverty level will receive 50% discounted care."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "To make available discount services to those uninsured and underinsured patients who are unable to pay for services will be considered for financial assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include:",
+        "Food stamp eligibility."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This includes services that are non-covered by Medicaid.",
+        "have exhausted days automatically qualify for indigent care"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "These dually eligible accounts are also eligible for inclusion on the Medicare Bad-Debt cost report."
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All other services provided by providers who are employed by Simpson General Hospital."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "To make available discount services to those uninsured and underinsured patients who are unable to pay for services will be considered for financial assistance."
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "docId": "p-9d28c0bb7dcff9a9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:49Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE & DISCOUNT POLICY",
+      "Financial Assistance Discount Program (FADP): The provision of health care services at a reduced expected payment level for individuals who meet certain financial criteria."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Action Date: Updated January 15, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "TABLE 1 UNINSURED DISCOUNTS - FACILITY",
+        "the patient is eligible for some level of discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "UNDERINSURED Persons eligible for assistance will be responsible for a percentage of their balance for facility services only after insurance payments have been applied"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "A review of this report will ensure that any deductible or coinsurance amount that is claimed as Medicare bad debt is excluded from the reporting of financial assistance or charity care."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "TABLE 2 UNINSURED DISCOUNTS - PROFESSIONAL"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "will be offered the option to pay a flat, all-inclusive rate at the time services are rendered and forego further consideration for financial assistance under this policy"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "UNDERINSURED Persons eligible for assistance will be responsible for a percentage of their balance for facility services only after insurance payments have been applied"
+      ]
+    }
+  }
+}

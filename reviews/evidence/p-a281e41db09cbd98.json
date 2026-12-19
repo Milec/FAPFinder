@@ -1,0 +1,66 @@
+{
+  "docId": "p-a281e41db09cbd98",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:37Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Policy Title: Patient Financial Assistance Policy Critical Access Hospital"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 11/25/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial assistance may be provided as a percentage of the AGB based upon where the application falls on the Federal Poverty Guidelines between 100% and 200% of income."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third-party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "with household income greater than 250% of the Federal Poverty level when their hospital balance, for a specific episode of care, exceeds 30% of their household income",
+        "they will have their balance, for that specific episode of care, reduced to an amount equal to 30% of the household income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Medicaid eligibility may be an indication that an individual qualifies for financial assistance under presumptive eligibility"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Livingston HealthCare may apply presumptive eligibility for charges that are considered non-covered services by Medicaid or Out of State, Out of Network Medicaid payers."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who choose not to bill their insurance are not eligible for Financial Assistance under this program."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the policy also covers the rendering of professional services by physicians and other employed or contracted providers, as listed on the \"Providers Providing Care\" attachment to this policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

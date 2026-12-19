@@ -1,0 +1,53 @@
+{
+  "docId": "p-a31094263bccde29",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:49Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance, Charity Care & Billing Practices for Underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revise Date 10/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 400% of the FPL may receive free care"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 400% of the FPL but no more than 600% of the FPL are eligible to receive services at discounted rates"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with high medical costs whose income is at or below 400% of the Federal Poverty Level (FPL)"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs incurred by the individual at the hospital that exceed the lesser of 10% of the patient's current family income or family income in the prior 12 months."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility criteria may include, but is not limited to: i. Patients with income below 400% of the Federal Poverty Level (FPL) ii. No third-party payor"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

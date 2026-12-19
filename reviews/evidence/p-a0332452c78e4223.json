@@ -1,0 +1,51 @@
+{
+  "docId": "p-a0332452c78e4223",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:45Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Purpose: In accordance with our Mission"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the household gross income is less than or equal to 100% of the FPG, 100% of the patient's eligible balance will be forgiven."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the household gross income is more than 100% but equal or less than 200% of the FPG a sliding scale will be applied to determine the amount forgiven."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "offers financial assistance to qualified patients who are exempt from insurance in accordance with the ACA (Affordable Care Act) or are underinsured and do not have adequate resources to pay"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If the patient is determined to qualify for charity care under presumptive requirements the patient receives a 100% discount."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "if the patient qualifies for another program, including, but not limited to: government sponsored insurance, Affordable Care Act insurance plans, and has chosen not to utilize the program(s); they are not eligible for our financial assistance program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
