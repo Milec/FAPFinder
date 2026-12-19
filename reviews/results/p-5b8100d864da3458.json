@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5b8100d864da3458.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "8/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "42%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251-400% FPG: 60%-50% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$251-$4999: max 12 months; >$5000: max 18 months"
+    }
+  },
+  "summary": "Family Health West Financial Assistance for Patients (Colorado). Charity discounts of 60%/55%/50% at 251-300/301-350/351-400% FPL; 0-250% FPL is screened for state Hospital Discounted Care (no rates stated, so no free-care tier scored). A 42% discount applies to all uninsured patients regardless of income. Eligibility includes uninsured and underinsured; insured patients can be screened on request. Payment plans capped at 12 or 18 months by balance. Listed FHW provider services covered. Latest revision shown is 8/2026."
+}

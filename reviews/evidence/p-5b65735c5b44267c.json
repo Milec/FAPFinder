@@ -1,0 +1,47 @@
+{
+  "docId": "p-5b65735c5b44267c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:01:52.942Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SUBJECT: Charity/Uninsured/Underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 01-01-26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "sliding scale of up to 100% of charges and up to a full waiver of co-payments after third-party insurance proceeds based on indigence"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The scale will offer discounts ranging from 20-100% of the AGB based on family size and on published Federal Poverty Guidelines."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "up to a full waiver of co-payments after third-party insurance proceeds based on indigence"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For patients who are uninsured, underinsured or cannot pay their deductible or co-pays"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

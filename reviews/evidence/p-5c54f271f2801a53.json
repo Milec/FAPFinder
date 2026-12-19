@@ -1,0 +1,77 @@
+{
+  "docId": "p-5c54f271f2801a53",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:01:52.943Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "will be eligible for a self-pay discount of 25%"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "1/27/26 Date Eric"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients who do not have insurance and are not eligible for financial assistance will be eligible for a self-pay discount of 25%."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals or families below 200% of FPL 100%"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals or families between 201% and 300% of FPL Discount from Medicaid rates* of 90%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Individuals or families between 201% and 300% of FPL Discount from patient responsibility of 90%"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "medically indigent (those patients above 400% of the FPL whose health insurance coverage, if any, does not provide full coverage for their medical expenses and whose medical expenses, in relationship to their income, would make them indigent if they were to pay full charges.)"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Any estate when an attorney communicates that the estate has no assets or surviving spouse."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with patient responsibility: Level Discount"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following is a list of Oswego Hospital employed and contracted physician groups who participate in our Financial Assistance Program."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "These plans will not be higher than 5% of their monthly gross income."
+      ],
+      "page": 3
+    }
+  }
+}

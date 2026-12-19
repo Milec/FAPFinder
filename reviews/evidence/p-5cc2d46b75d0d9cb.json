@@ -1,0 +1,71 @@
+{
+  "docId": "p-5cc2d46b75d0d9cb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:10.603Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Self-Pay discount of 68% will automatically be applied"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 02/26/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Self-Pay discount of 68% will automatically be applied once the Business Office determines the account meets the above criteria"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Persons whose income is at or up to 200% of the guidelines will be considered for complete forgiveness of their outstanding bill."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Persons whose income is greater than 200% of the guidelines, but not more than 400% of the guidelines, shall be eligible for Community Care on a reduced basis."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Community Care will be applied to all eligible patient balances after insurance and third-party payments and contractual adjustments."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "there may be instances in which a Community Care candidate's income exceeds the previously mentioned guidelines, but their expenses also exceed his or her income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals eligible for a presumptive eligibility discount will not be asked or required to submit a Community Care application."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Community Care will be applied to all eligible patient balances after insurance and third-party payments and contractual adjustments."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Applies to all Fort HealthCare physician clinics;"
+      ],
+      "page": 5
+    }
+  }
+}
