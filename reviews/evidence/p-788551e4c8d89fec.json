@@ -1,0 +1,53 @@
+{
+  "docId": "p-788551e4c8d89fec",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:20.969Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy serves to establish and ensure a fair and consistent method for the review and completion of requests for financial assistance to our patients in need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Assistance % 100% 100% 100% 75% 75% 50% 50%"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Carteret Health Care utilizes a sliding scale to determine the discount percentage that is applied to the eligible patient balance."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any patient with the inability to pay for all or part of their financial responsibility to CHC, that is either insured or uninsured, is eligible for the financial assistance program."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "CHC will evaluate all patients who are NC residents and enrolled in Medicaid for past medical debt within 60 days of the patient's inpatient or outpatient encounter, and must reclassify any past debt as charity care."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any patient with the inability to pay for all or part of their financial responsibility to CHC, that is either insured or uninsured, is eligible for the financial assistance program."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

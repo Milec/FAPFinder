@@ -1,0 +1,74 @@
+{
+  "docId": "p-76f0dfdf4800e3d8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:25.460Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of MarinHealth Medical Center to provide charity care (financial assistance) to the low-income uninsured or underinsured persons to whom we provide services in our community."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Current Revision Date(s) 12/2015, 2/2018, 02/2022, 12/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The maximum expected billing amount for patients who qualify for charity care or discount payment who do not have insurance coverage shall be the full in effect allowable Medicare rate for the service (s)"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full charity care (no payment) is for all patients at 400% or less of the FPL."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who is insured but has \"high medical costs\" and who is at or below 400% of the federal poverty level (FPL) is eligible to apply for charity care."
+      ],
+      "page": 12
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "A patient who is insured but has \"high medical costs\" and who is at or below 400% of the federal poverty level (FPL) is eligible to apply for charity care."
+      ],
+      "page": 12
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "An automatic financial assistance determination of 100% assistance is applied in the following situations provided other eligibility criteria are met"
+      ],
+      "page": 10
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services provided to Medicaid eligible beneficiaries are considered a form of charity care.",
+        "Charges related to days exceeding a length-of-stay limit"
+      ],
+      "page": 11
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care applies to the portion of the bill that is the patient's responsibility, including co-payments, co-insurance and deductibles."
+      ],
+      "page": 12
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The Medical Center will no longer consider a patient's monetary assets when determining that patient's eligibility for discount payment or charity care."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients who do not qualify for Financial Assistance may be eligible to receive discounts based on the prompt payment discount policy."
+      ],
+      "page": 12
+    }
+  }
+}
