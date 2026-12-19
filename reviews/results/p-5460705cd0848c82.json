@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5460705cd0848c82.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-12-02",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "190% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "190–400% FPG: reduced to 135% of cost"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "20% of annual gross income (12-month max)"
+    }
+  },
+  "summary": "Sarah Bush Lincoln Health Center (IL) Financial Assistance Program, last approved 12/2/2026 (Illinois Fair Patient Billing Act / HUPDA). 100% discount below 190% FPG; sliding discount to 400% FPG; uninsured at 190–400% FPG reduced to 135% of cost; collections capped at 20% of annual income. Covers deductibles/coinsurance. Presumptive list includes foreign nationals, Medicaid non-covered services. Notes Medicare regulations require asset information for medically indigent status. Discount matrix (Attachment G) is not in the text. Provider list only referenced."
+}
