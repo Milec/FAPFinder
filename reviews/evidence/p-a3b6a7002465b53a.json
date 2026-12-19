@@ -1,0 +1,39 @@
+{
+  "docId": "p-a3b6a7002465b53a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:17.893Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance at Overlake"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "65-0368-1 (Rev. 2/26)"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the patient's bill will be reduced by 100 percent if their income level is at or below 300 percent of the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the patient's bill will be reduced if their income level is between 301 percent and 400 percent of the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a632304635d6c195.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-02-26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–600% FPG: reduced to AGB-based Discounted Payment Maximum"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare (St. Mary's Kankakee, IL) Patient Financial Assistance Policy approved 2/26/25 with addenda. Charity Care (free) for uninsured at or below 350% FPL; Discount Payment Program up to 600% FPL reduces to AGB-based maximum. Insured patients are excluded from Charity Care but can use the Discount Payment Program only if out-of-pocket exceeds 10% of income. Presumptive eligibility and Medicaid non-covered/length-of-stay write-offs are explicit. Physician coverage only implied ('not employed or contracted'), scored No."
+}
