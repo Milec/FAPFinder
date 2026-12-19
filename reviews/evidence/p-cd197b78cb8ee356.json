@@ -1,0 +1,71 @@
+{
+  "docId": "p-cd197b78cb8ee356",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:43.284Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who express an inability to pay and who meet the policy's financial criteria will be covered under the Financial Assistance Policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective date: 6-25-25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "% of Federal Poverty Level Approval Threshold 0 -20 0% 100% 201 -300% 80% 301 -350% 6 5 %"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "% of Federal Poverty Level Approval Threshold 0 -20 0% 100% 201 -300% 80% 301 -350% 6 5 %"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Medicaid and Healthy Indiana Plan patients with coverage lapses or copays"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A catastrophic event may also be considered as a form of presumptive eligibility whereby the patient's out of pocket amount"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Other scenarios that may qualify for presumptive eligibility include but are not limited to:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insurance denials resulting from the patient's failure to comply with insurance company requests or failure to use in-network services will be ineligible for consideration under the Financial Assistance Policy."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Eligible services provided by Columbus Regional Hospital, Columbus Regional Health Physicians LLC, are covered by the Financial Assistance Policy."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services that are not eligible for assistance can include but not limited to:"
+      ],
+      "page": 2
+    }
+  }
+}

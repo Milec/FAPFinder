@@ -1,0 +1,39 @@
+{
+  "docId": "p-cef9d214b8f6644f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:07.198Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Summary Delta Health System Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "self pay patients are provided care at a discount rate as outlined in the Financial Assistance Policy"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity care will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity care will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

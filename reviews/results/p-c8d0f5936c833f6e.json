@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c8d0f5936c833f6e.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "12/20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–600% FPG: partial assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical debt >25% of family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Adventist HealthCare (Maryland) Financial Assistance Policy AHC 3.19, last revised 12/20. Free care at or below 200% FPL and partial assistance up to 600% FPL; insured patients with high out-of-pocket costs may qualify. A financial-hardship path (medical debt over 25% of family income in 12 months) is scored as catastrophic though a later clause caps income at 600% FPL. Presumptive eligibility via SNAP/WIC/homelessness and predictive scoring. Physician charges are excluded. 1% prompt-pay discount mentioned only as a state allowance."
+}

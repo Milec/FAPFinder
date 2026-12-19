@@ -1,0 +1,78 @@
+{
+  "docId": "p-ca541c4a7a68ee16",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:25.750Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discounts: FSH will apply a standard uninsured discount off of charges for all registered self-pay patients that do not qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 5/24/2024 Last Revised 3/24/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "FSH will apply a standard uninsured discount off of charges for all registered self-pay patients that do not qualify for financial assistance, based on a percentage of the then-current Medicare reimbursement rate"
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A 100% discount for all patient balances will be provided for patients whose family income is at or below 200% of the most recent FPL."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income between 201% and 400% of the Federal Poverty Level Guideline:",
+        "A discount off of total charges equal to the then-current Medicare reimbursement for the same/similar procedure."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "or (3) an insured patient with co-pay, deductible, and co-insurance amounts."
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical indigence occurs when a person is unable to pay some or all of their medical bills because their medical expenses exceed a certain percentage of their family or household income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Examples of presumptive cases include the following:"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered medically necessary services provided to patients qualifying for public assistance programs"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Support cannot be applied to Share of Cost balances."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "consisting of monthly payments that do not exceed 10% of the patient's familial monthly income"
+      ],
+      "page": 7
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-cceef9311e513ffd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:45.944Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "OH offers Financial Assistance to uninsured and underinsured patients at a reduced rate or at no charge"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "02/24, 10/24, 3/25, 7/25, 04/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose Family Income is at or below 200% of the FPG are eligible to receive Emergency Medical Care or Medically Necessary Services at no charge"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% to 250% 5% 5% 251% to 300% 10% 10% 301% to 350% 15% 15% 351% to 400% 20% 20%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient Responsibility (% of Patient's Cost Sharing)"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical costs accumulated in the past 12 months for Emergency Medical Care or other Medically Necessary Services that amount to more than 10% of the individual's annual gross income"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Oneida Health may utilize soft credit inquiries that have no impact on the patient's credit status or ability to obtain future credit to determine eligibility for Financial Assistance on a presumptive basis."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "OH offers Financial Assistance to uninsured and underinsured patients at a reduced rate or at no charge"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "AGB for services provided by physicians employed by Oneida Health at Oneida Health hospital facilities is calculated based on a \"Look-Back\" basis utilizing Medicare rates."
+      ],
+      "page": 3
+    }
+  }
+}

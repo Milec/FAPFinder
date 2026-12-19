@@ -1,0 +1,41 @@
+{
+  "docId": "p-ccee354a5a8270e9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:07.197Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The following services are specifically excluded from financial assistance under this policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      ", December 10, 2020"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with Medicare and/or commercial insurance may apply for financial assistance to assist with co-pays and deductible amounts."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive charity may be determined on the basis of individual life circumstances"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with Medicare and/or commercial insurance may apply for financial assistance to assist with co-pays and deductible amounts."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
