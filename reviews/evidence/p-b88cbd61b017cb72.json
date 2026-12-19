@@ -1,0 +1,41 @@
+{
+  "docId": "p-b88cbd61b017cb72",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:48.919Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "offers financial assistance to all uninsured patients regardless of their income"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE: 12/8/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "all uninsured patient bills are automatically reduced to a percentage of gross charges as described in #1 above"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "non-covered charges, etc. the patient will be billed at the uninsured rate of percentage of gross charges"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The uninsured financial assistance discount is only available to patients without health insurance. If a patient chooses not to use their health insurance for payment of their hospital bill"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
