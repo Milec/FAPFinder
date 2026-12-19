@@ -1,0 +1,71 @@
+{
+  "docId": "p-63384455b145d501",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.705Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Cambridge Health Alliance will offer a 25% discount off published charges to patients who do not qualify after being screened for MassHealth or Health Safety net eligibility"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Cambridge Health Alliance Financial Assistance Policy March 1st, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Cambridge Health Alliance will offer a 25% discount off published charges to patients who do not qualify after being screened for MassHealth or Health Safety net eligibility"
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "including free or partially free care for Health Safety Net eligible services"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between 150.1% and 300% of the FPL may be subject to an annual deductible"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income"
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The hospital may also assist patients with enrolling in the Health Safety Net using a presumptive determination process"
+      ],
+      "page": 12
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This discount will not apply to any coinsurance and/or deductibles."
+      ],
+      "page": 10
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The hospital's Financial Assistance Policy applies to Cambridge Health Alliance which includes three hospitals and the Physician Organization."
+      ],
+      "page": 6
+    }
+  }
+}
