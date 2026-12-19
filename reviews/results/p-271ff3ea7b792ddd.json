@@ -1,0 +1,64 @@
+{
+  "file_name": "p-271ff3ea7b792ddd.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "09/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300–500% FPL, bills >10% of yearly income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Frio Regional Hospital 501(c)(3) charity care policy, effective 09/2022. Free care for gross monthly income above 100% up to 300% FPL (at or below 100% goes to the district indigent program); 300–500% FPL qualifies as 'medically indigent' if the balance after third-party payment exceeds 10% of yearly income; above 500% only case-by-case discretion. Underinsured patients eligible. Presumptive eligibility gives a 100% write-off and includes Medicaid denials for non-covered services. Providers are only referenced via an Appendix A list; extended payment plans have no stated cap."
+}
