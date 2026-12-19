@@ -1,0 +1,72 @@
+{
+  "docId": "p-c47b78c38c061fd3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:42.728Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Copley Hospital may grant financial assistance for medically necessary health care services provided to patients and guarantors who identify themselves as unable to pay all or part of their Copley Hospital bill(s) due to financial hardship."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 07/01/24 Reviewed: 07/01/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPL Up to 300% 301%- 350% 351%- 400% 401% - 600% Discount 100% 75% 50% Excess of 20% of household income"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPL Up to 300% 301%- 350% 351%- 400% 401% - 600% Discount 100% 75% 50% Excess of 20% of household income"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured and uninsured patients shall have a discount applied to the total amount owed for medically necessary services rendered up to 400% of the FPL"
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "For insured and uninsured patients, if the total amount owed for medically necessary services rendered exceeds 20% of the household income, then the amount owed shall be reduced so that it is equal to 20% of the patient's household's income up to 600% of the FPL"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Copley Hospital may presumptively deem a patient eligible for financial assistance based on information in the hospital's possession."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured and uninsured patients shall have a discount applied to the total amount owed for medically necessary services rendered up to 400% of the FPL"
+      ],
+      "page": 8
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy only covers services for medical professionals who are billed by Copley Hospital."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments of more than 5% of their household's gross monthly income for the services rendered",
+        "interest on the amount owed for services"
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

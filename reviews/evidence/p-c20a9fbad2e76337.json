@@ -1,0 +1,61 @@
+{
+  "docId": "p-c20a9fbad2e76337",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:04.331Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care and/ or Financial Assistance means medically necessary hospital health care rendered to indigent persons"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised- 01/15/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of patient or guarantor responsibility for hospital charges will be determined to be charity care for a patient or their guarantor who income is at or below 200% of the current federal poverty level."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% FPL- 75% discount 251-300% FPL- 50% discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to pay deductibles or coinsurances amounts required by a third-party payer"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Coulee Medical Center will grant charity care based solely on this initial determination. In these cases, Coulee Medical Center is not required to complete full verification or documentation."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may qualify for free care or a discount on your hospital bill, whether or not you have insurance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Such information may include reporting of assets convertible to cash and unnecessary for the patient's daily living."
+      ],
+      "page": 8
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers located in our facility are covered by our Financial Assistance/Charity Care policy."
+      ],
+      "page": 2
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "docId": "p-c2155c6320d4d041",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:04.331Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients receive an automatic 20% discount applied prior to the initial billing."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 4/29/2026 Effective 4/29/2026 Last Revised 4/29/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients receive an automatic 20% discount applied prior to the initial billing."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a household income that is <133% of the FPG are eligible for 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a household income between 133% and <175% of the FPG are eligible for a 70% discount.",
+        "Patients with a household income between 175% and 200% of the FPG are eligible for a 50% discount."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured/Underinsured patients may qualify for free care (100% discount) or discounted care (50%-70% discount)."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured/Underinsured patients may qualify for free care (100% discount) or discounted care (50%-70% discount)."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "It applies to medically necessary hospital and professional services, as well."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

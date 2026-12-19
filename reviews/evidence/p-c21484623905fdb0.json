@@ -1,0 +1,75 @@
+{
+  "docId": "p-c21484623905fdb0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:43.106Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Assistance - Discounted Care and Charity Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 8/90, 8/91, 4/97, 9/97, 7/98, 5/01, 2/03, 6/05, 1/07, 2/11, 6/11, 5/13, 6/13, 9/13, 12/14, 3/16, 5/18, 11/18, 2/19, 8/19, 11/19, 2/20, 11/21, 1/22, 5/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If a patient's family income is 200% or less of the FPL, then entire amount of the bill will be forgiven."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a. 201% to 250% = 75 % forgiven b. 251% to 300% = 50% forgiven c. 301% to 400% = 25% forgiven"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who is insured but has \"high medical costs\" and who is at or below 400% of the Federal Poverty Level (FPL)."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "As a general guideline, any account with a patient liability for services rendered that exceeds $100,000 may be considered for eligibility as a catastrophic medical event."
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Casa Colina deems those patients that are eligible for any or all government sponsored low-income assistance programs to be indigent. Therefore, such patients are automatically eligible for Charity Care under the Casa Colina Policy"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Specifically included as Charity Care are charges related to denied stays, denied days of care, and non-covered services."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who receive necessary services at Casa Colina and who do not have third party insurance coverage for their entire bill and who have difficulty paying their bills because of financial hardship are covered under the terms of the financial assistance policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare patients seeking financial assistance for a copayment, co- insurance, or deductible assigned by Medicare are candidates for Medicare Bad Debt after 180 days from the first bill date",
+        "These balances are not considered Charity Care."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "default monthly payments will consist of an amount not more than 10 percent of a patient's family income for a month",
+        "No interest may be charged during the payment period."
+      ],
+      "page": 7
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "docId": "p-c46e7184823c54df",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:20.745Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Central Carolina Hospital will provide free or discounted care to patients who require emergency or other medically necessary care and demonstrate an inability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 10/2021 Last Approved 07/2025 Effective 07/2025 Last Revised 07/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family size Poverty Level 0-200% 201-225% 226%-250% 251%-275% 276%-300% Discounts 100% 90% 80% 70% 60%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family size Poverty Level 0-200% 201-225% 226%-250% 251%-275% 276%-300% Discounts 100% 90% 80% 70% 60%"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The patient may be deemed presumptively eligible for financial assistance based on certain non-income-based criteria."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy applies to Central Carolina Medical Group to the extent of Covered Services provided by Central Carolina Medical Group physicians within the Hospital Facility."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
