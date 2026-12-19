@@ -1,0 +1,67 @@
+{
+  "docId": "p-dc06d545589e6a88",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:02:11.318Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy sets out the criteria for providing free or discounted health care services to patients in need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE POLICY Updated January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If family income is verified to be at or below 250% of the Federal Poverty Level Guidelines, the patient will qualify for a 100% discount against the patient's account balance."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If family income is verified between 250% and 550% of the Federal Poverty Level Guidelines, the patient will qualify for a 15-75% discount against the patient's account balance."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Coinsurance, deductibles, co-payment, and non-covered charge amounts related to insured patient balances after insurance benefits"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "because the medical bills exce ed a certain percentage of the person's family income or family assets even though they have income or assets that otherwise exceed the generally app licable eligibility c riteria"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may be presumed eligible for 100% free care (based on the criteria listed immediately below) without further need to complete a financial assistance application"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to patients who are beneficiaries of Medicaid or other indigent care programs."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "patients with coverage from an entity that does not have a contractual relationship with HHC may also be considered underinsured and eligible for financial assistance after insurance benefits have been applied"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "after taking into account the assets necessary for the patient's daily living"
+      ],
+      "page": 6
+    }
+  }
+}

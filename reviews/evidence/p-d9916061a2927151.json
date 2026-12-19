@@ -1,0 +1,53 @@
+{
+  "docId": "p-d9916061a2927151",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:09.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PFS FINANCIAL ASSISTANCE FOR THE UNINSURED & UNDERINSURED"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Formulated Date: 12/31/2005 Reviewed 10/15/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the full amount of District hospital and/or clinic charges will be determined to be Financial Assistance for a patient whose gross family income is at or below 200% of the current federal poverty guidelines"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPL Percent < 201% 201% - 260% 261% - 400% Discount 100% 80% 65%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "PFS FINANCIAL ASSISTANCE FOR THE UNINSURED & UNDERINSURED"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Such individuals are determined to have presumptive eligibility (e.g., have qualified under the state Medicaid or Apple Health program.)"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is generally secondary to all other financial resources available to the patient"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

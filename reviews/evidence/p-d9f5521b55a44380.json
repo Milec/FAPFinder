@@ -1,0 +1,75 @@
+{
+  "docId": "p-d9f5521b55a44380",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:32.888Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "RMCHCS maintains two types of financial assistance for the purposes of this policy, Financially Indigent and Medically Indigent."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured: The patient has no level of insurance or third party assistance to assist with meeting his/her payment obligations and will receive a 70% discount."
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured and whose family income is at or below 300% of the FPG are eligible to receive care at a fully discounted rate."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and whose family income is above 300% but not more than 500% of the FPG are eligible to receive services at discounted rates no greater than the amounts billed to Medicare patients."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and whose family income is above 300% but not more than 500% of the FPG"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only disco unt that can be granted is a 100% write off of the account balance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy is applicable to all providers employed by RMCHCS."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Special promotional/package priced procedures which have already been discounted or have associated special pricing arrangements."
+      ],
+      "page": 3
+    }
+  }
+}

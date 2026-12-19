@@ -1,0 +1,51 @@
+{
+  "docId": "p-dbe2afa4b8f1a3c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:01:58.097Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Vail Health provides financial assistance on a sliding scale to individuals with an annual household income up to 550% of the annually published Federal Poverty Guidelines (FPG)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPL Discount </= 250% 100% 251% - 350% 80% 351% - 450% 60% 451% - 550% 50%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPL Discount </= 250% 100% 251% - 350% 80% 351% - 450% 60% 451% - 550% 50%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is available to patients with insurance coverage who are at or below 250% of Federal Poverty Level (FPL)."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "a full application is not required. Certain circumstances provide sufficient information to qualify the patient for financial assistance and are deemed presumptively eligible."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available to patients with insurance coverage who are at or below 250% of Federal Poverty Level (FPL)."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

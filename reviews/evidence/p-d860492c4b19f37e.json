@@ -1,0 +1,47 @@
+{
+  "docId": "p-d860492c4b19f37e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:09.221Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "it is the policy of RiverView Health \"RiverView\" to provide care to those in need regardless of their ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVIEWED/REVISED: 07/9/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income is less than or equal to 200% of the Federal Poverty Guidelines (FPG) established by the U.S. Department of Health and Human Services."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The amount that a patient is expected to pay, and the amount of financial assistance offered, depends on the patient's insurance coverage and income"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "RiverView requires payments from insurance, or other sources, to be applied prior to determining the amount of Financial Assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A list of all providers who provide services at RiverView Hospital and Clinics is found online at www.riverviewhealth.org/findadoc/. This is updated quarterly to accurately identify those providers whose services are eligible for Financial Assistance under this policy."
+      ],
+      "page": 2
+    }
+  }
+}
