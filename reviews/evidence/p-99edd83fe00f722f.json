@@ -1,0 +1,63 @@
+{
+  "docId": "p-99edd83fe00f722f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:18.033Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "King's Daughters Medical Center patients who do not qualify for financial assistance based upon the guidelines above are still eligible for the standard uninsured discount rate of 70%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Approved: 09/18/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients are eligible for the standard uninsured discount as stated herein"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who have a household income of ≤150% of the Federal Poverty Guidelines (FPG) are eligible for free care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a household income up to 250% of the FPG will be eligible for discounted care on a sliding scale basis"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "committed to providing financial assistance to eligible patients who are uninsured or underinsured in our community"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic illnesses where the medical bill exceed the annual gross household income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Additional circumstances placing an individual eligible for 100% charity include homelessness"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charges incurred by an individual with healthcare insurance, unless that individual is determined to be underinsured based on the individual's capacity to pay"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional claims for Providers who render inpatient or outpatient services, and are employed or contracted by KDMC, and for whom KDMC performs billi ng"
+      ]
+    }
+  }
+}

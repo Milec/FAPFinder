@@ -1,0 +1,64 @@
+{
+  "file_name": "p-99edd83fe00f722f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-09-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "70% (hospital); 45% (clinic)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–250% FPG: 90%–80%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "bills > annual gross household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "King's Daughters Medical Center FAP, approved 9/18/2024. Free care to 150% FPG, sliding 90%–80% to 250% FPG, plus a standard 70% uninsured discount (45% for physician clinic) for those who do not qualify. Underinsured patients are eligible; other insured charges are excluded. Catastrophic illness (bills exceeding income) is listed as an eligibility criterion but with no stated income ceiling. Non-citizens are excluded. Presumptive grounds include homelessness, SNAP/WIC and Medicaid in another state."
+}

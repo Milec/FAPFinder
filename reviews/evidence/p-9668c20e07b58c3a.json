@@ -1,0 +1,58 @@
+{
+  "docId": "p-9668c20e07b58c3a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Such discounts are at the discretion of the organization and will not be counted as charity care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 05/2022 Effective 05/2022 Last Revised 05/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients whose income/family income does not exceed 125% of the current Federal Poverty Guidelines may be granted up to 100% forgiveness of their charges"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients whose income/family income is greater than 125% of the Federal Poverty Guidelines may be granted up to 90% forgiveness of their charges for emergent or medically necessary care based on a sliding scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are Uninsured or Underinsured for a medically necessary service, and who have family incomes in excess of 125% of the Federal Poverty Guidelines, are eligible to receive Partial Charity Care"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Hendricks Community Hospital Association shall grant only 100% charity care discounts to patients determined to have presumptive charity care eligibility."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Indigent by Design: Patients who were offered health insurance and chose not to participate in the employer's health plan AND whose income is in excess of 400% of the Federal Poverty Guidelines."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers Covered by Hendricks Community Hospital Financial Assistance Policy"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Hendricks Community Hospital Association has the option to provide a prompt pay discount. Such discounts are at the discretion of the organization and will NOT be counted as charity care."
+      ]
+    }
+  }
+}

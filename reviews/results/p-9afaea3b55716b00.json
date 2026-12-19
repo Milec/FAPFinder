@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9afaea3b55716b00.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 95%–70%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG means test"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "20% self-pay and 20% prompt-pay discounts"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Orthopaedic Hospital of Wisconsin FAP effective Jan 1, 2022. Free care to 250% FPL, sliding 95%–70% to 400% FPL, plus a means test above 400%; all capped at AGB. A 20% self-pay and 20% prompt-pay discount for non-FAP patients are stated to be not need-based and outside 501(r), so uninsured_discount_in_fap is No and the type is Combined. AMBIGUOUS: \"Patient\" is defined as uninsured persons (red flag Yes) yet the means test names insured patients (insured access Yes)."
+}

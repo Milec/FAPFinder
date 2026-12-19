@@ -1,0 +1,73 @@
+{
+  "docId": "p-98c4e044a8a51ba3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:18.033Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "In 2006, Oklahoma House Bill 2842 established a discount program for qualified self-pay patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: Business Office 2005 8/15, 8/17, 3/19, 3/20, 3/21, 5/22, 3/23,2/24,1/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients that complete the Application for Payment Assistance process may be approved for a discount based on the estimated Medicare reimbursement for services provided"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "% of Poverty Discount from Charges Classification Below Poverty 100% Indigent"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "100-119% 90% Charity Care 120-139% 80% Charity Care 140-169% 70% Charity Care 170-199% 60% Charity Care 200-249% 50% Charity Care 250-299% 30% Charity Care"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care does not include bad debt, contractual allowances from government programs and insurance, uninsured patient discounts but may include insurance co-payments and/or deductibles."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medically indigent: An individual whose medical bills after payment by third party payer(s), if applicable, exceed 100% of the household's annual gross income and who is unable to pay the remaining balance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The determination of presumptive eligibility for a 100% charity care discount shall be made by GMH"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If the services are denied for service not covered, the patient would qualify for charity based on the state's approval for Medicaid coverage."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care does not include bad debt, contractual allowances from government programs and insurance, uninsured patient discounts but may include insurance co-payments and/or deductibles."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Charity care does not include bad debt, contractual allowances from government programs and insurance, uninsured patient discounts"
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "They are a foreign national."
+      ]
+    }
+  }
+}

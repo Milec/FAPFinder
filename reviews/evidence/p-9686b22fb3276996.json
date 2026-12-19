@@ -1,0 +1,49 @@
+{
+  "docId": "p-9686b22fb3276996",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:18.033Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "St. Croix Health provides assistance to all uninsured and under-insured patients whose family income is less than or equal to 200% of the Federal Poverty Level (FPL)."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a gross family income equal to or above 250% of the FPL, but not more than 300% of the FPL will receive partial financial assistance"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "available to uninsured or under-insured patients based on their ability to pay"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "St. Croix Health may presumptively determine that a patient is eligible for financial assistance"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medically necessary services not covered or payable under a Medicaid program or federal grant rendered to a qualified recipient"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "St. Croix Health provides assistance to all uninsured and under-insured patients"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

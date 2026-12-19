@@ -1,0 +1,47 @@
+{
+  "docId": "p-9876a02fb5aa0d23",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "James Graham: Chief Executive Officer (CEO) 12/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family incomes at or below: 200% of the Federal Poverty Levels: 100% discount."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family incomes between 201% and 250% of the Federal Poverty Levels: 75% discount.",
+        "Patients with family incomes between 251% and 300% of the Federal Poverty Levels: 50% discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "\"You may qualify for free care or a discount on your hospital bill, whether or not you have insurance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "\"You may qualify for free care or a discount on your hospital bill, whether or not you have insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "will be payable in 12 equal monthly installments per hospital policy, without interest or late fees"
+      ]
+    }
+  }
+}

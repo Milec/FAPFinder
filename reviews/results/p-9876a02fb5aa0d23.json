@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9876a02fb5aa0d23.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "12/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "12 equal monthly installments, no interest"
+    }
+  },
+  "summary": "Three Rivers Hospital (WA) Financial Assistance and Charity Care policy, approved 12/2022. 100% discount to 200% FPL, 75% to 250%, 50% to 300%; applies whether or not the patient has insurance, including deductibles and coinsurance. \"Catastrophic charity\" above 300% FPL is discretionary with no defined trigger. Prima facie write-offs exist but no presumptive grounds are listed. Physician fees not billed by the hospital are excluded. Remaining balance payable in 12 interest-free installments."
+}
