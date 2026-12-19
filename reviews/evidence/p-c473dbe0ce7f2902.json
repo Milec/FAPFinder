@@ -1,0 +1,77 @@
+{
+  "docId": "p-c473dbe0ce7f2902",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:20.745Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "an automatic discount will be applied to uninsured accounts that is determined by multiplying NKC Health's amounts generally billed or \"AGB\" percentage"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "F-40 (12/2026) North Kansas City Hospital d/b/a NKC Health Title: Financial Assistance Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "an automatic discount will be applied to uninsured accounts that is determined by multiplying NKC Health's amounts generally billed or \"AGB\" percentage"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percent of Federal Poverty Level % of discount off of balance (after automatic discount or insurance adjudication) 202% or below 100% 203%-300% 75% 301-350% 50% 351-400% 25%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Percent of Federal Poverty Level % of discount off of balance (after automatic discount or insurance adjudication) 202% or below 100% 203%-300% 75% 301-350% 50% 351-400% 25%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who do not have the ability to pay for portions not covered by insurance."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "who have a FPL of greater than 400% but who experience catastrophic events or illnesses and whose medical expenses have depleted individual or family income and resources to the point that medical expenses exceed 25% of annual income"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient has a FCS score of less than or equal to 635 and an estimated FPL of less than or equal to 202%, the patient will receive full financial assistance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid active patients with non-covered charges including length of stay limits."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who receive services at NKC Health and have an insurance plan that does not include NKC Health in the coverage network are eligible only for the automatic discount described in Section 3 below, but not for presumptive eligibility or FAP Application-based financial assistance."
+      ],
+      "page": 3
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients who are not United States Citizens or Permanent Residents, except for those with emergency healthcare needs."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

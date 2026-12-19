@@ -1,0 +1,59 @@
+{
+  "docId": "p-c39cbcd5bbb52e60",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:38.165Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Hospital may offer charity care or financial assistance to individuals who are uninsured, underinsured, ineligible for government programs"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE(S): MAY 25, 2026 MAY 24, 2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured and whose family income is at or below 300% of the FPG are eligible to receive care at a fully discounted rate."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301% - 500% FPG o Eligible for 50% discount adjustment"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and whose family income is above 300% but not more than 500% of the FPG are eligible to receive services at discounted rates"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Upon determination, the current account balance will be eligible for a one-time 100% write off."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement, or non- covered services"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured and whose family income is at or below 300% of the FPG are eligible to receive care at a fully discounted rate."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

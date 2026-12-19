@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c473dbe0ce7f2902.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "12/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "202% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "203–400% FPG: 75%–25% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, medical expenses >25% of annual income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "North Kansas City Hospital (NKC Health, MO) FAP, version F-40 (12/2026) (only a form date; the provider-list appendix is dated December 2, 2026). All uninsured accounts get an automatic AGB discount; presumptive eligibility via predictive score (FPL <=202%) gives 100%; application: 100% at <=202% FPL, 75%/50%/25% up to 400%. Catastrophic above 400% FPL when expenses exceed 25% of income. Out-of-network insured get only the automatic discount. Non-citizens/non-permanent residents only for emergency care. Hospital entity only on provider list."
+}

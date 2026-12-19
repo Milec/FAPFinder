@@ -1,0 +1,51 @@
+{
+  "docId": "p-c5647585f8c2022e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:43.107Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "patients who do not qualify under charity care may be offered a discount of 25% of the billed charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured discount guideline- patients who do not qualify under charity care may be offered a discount of 25% of the billed charges."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial charity care may be provided based on the patient's eligibility."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The financial assistance procedures are designed to assist individuals who are uninsured, underinsured, ineligible for a Federal, State or Local Medical Assistance programs, or otherwise unable to pay."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The financial assistance procedures are designed to assist individuals who are uninsured, underinsured, ineligible for a Federal, State or Local Medical Assistance programs, or otherwise unable to pay."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial assistance is offered to all patients receiving care through inpatient, outpatient, emergency and physician network services provided by Nanticoke employed physicians."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
