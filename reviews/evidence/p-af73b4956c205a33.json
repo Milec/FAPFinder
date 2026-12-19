@@ -1,0 +1,27 @@
+{
+  "docId": "p-af73b4956c205a33",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:32.270Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Application Kootenai Health, Kootenai Clinics, Kootenai Heart Clinics Northwest and Kootenai Imaging"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 12/2018"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

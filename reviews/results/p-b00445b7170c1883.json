@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b00445b7170c1883.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2021-08-27",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: sliding scale, 55% at 300–400%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, debt >25% of annual family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "12-month interest-free payment arrangement"
+    }
+  },
+  "summary": "Stillwater Billings Clinic (MT) Financial Assistance Program O-136, effective 8/27/2021. 100% write-off at or below 200% FPG; sliding scale 201-400% FPG with a 55% discount for 300-400%. Catastrophic medical debt above 25% of annual income is adjusted off for applicants who do not otherwise qualify. Insured/underinsured eligible, but services where the patient knowingly goes out of network, or whose insurance was denied for non-compliance, are excluded (plan-rule red flag). Asset limits apply (generic, not Medicare-specific). Covers employed/contracted physicians. First offer is a 12-month interest-free payment arrangement."
+}

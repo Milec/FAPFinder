@@ -1,0 +1,63 @@
+{
+  "docId": "p-b055b023656760ab",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:52.294Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Lynn County Hospital District (LCHD) will provide free or discounted hospital services to qualified low income, uninsured, and underinsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "LCHD shall provide Indigent Health Care Assistance with no obligation to pay for services rendered to those Lynn County residents who have met the net monthly income less than or equal to the 21% of the Federal Poverty Guidelines"
+      ],
+      "page": 11
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "free or discounted hospital services to qualified low income, uninsured, and underinsured patients"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "after payment by all third parties, exceeds 25% of his or her annual household income, whose annual household income is greater than 250% would coincide with the Federal Poverty Guidelines (FPL)"
+      ],
+      "page": 12
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Lynn County Hospital District will evaluate a patient to determine if the patient is presumptively eligible for financial assistance under this Policy without the patient completing an application."
+      ],
+      "page": 1
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligible for Medicaid or Indigent programs but not on date of service or for non- covered services; Medicaid or Indigent program benefits have been exhausted or exceeded the length of stay"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A fully covered applicant is ineligible for these benefits. If the applicant is not fully covered by one of these programs, then the determination of eligibility will proceed."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Are resident of distant countries/states/counties"
+      ],
+      "page": 5
+    }
+  }
+}

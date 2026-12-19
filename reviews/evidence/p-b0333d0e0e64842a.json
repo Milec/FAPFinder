@@ -1,0 +1,53 @@
+{
+  "docId": "p-b0333d0e0e64842a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:36.869Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Name of Policy: Uninsured Patient Discount Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Committee of the Chair of the Stanford Health Care Tri-Valley Board of Directors, 1/29/2025"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient balances post-insurance processing are generally excluded from the Uninsured Patient Discount, including co-payments, co-insurance and insurance deductibles"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional Services: Healthcare Services provided to Patients by physicians contracted to provide services at SHC-TV."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services that are considered Cash Price Services as defined in the Eligible Services and Criteria for Cash Price Services Policy are not eligible under the Uninsured Patient Discount program"
+      ],
+      "page": 6
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "The Uninsured Patient Discount may be offered to Patients residing in the United States or internationally for hospital services and physician services billed by SHC-TV."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the default payment plan shall be monthly payments that are not more than 10 percent of a Patient's family income for a month"
+      ],
+      "page": 5
+    }
+  }
+}

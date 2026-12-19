@@ -1,0 +1,73 @@
+{
+  "docId": "p-b00445b7170c1883",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:19.421Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy is to ensure that processes and procedures exist for identifying and assisting Stillwater Billings Clinic patients who qualify for a discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 8.27.2021 Original Date: 8.27.2021 Approval Date: 8.27.2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "patients with a family income at or below 200% of the current Federal Poverty Guidelines receives a 100% adjustment patient owed portion of the billed charges (full write-off)"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a family income between 201% and 400% of the current Federal Poverty Guidelines receive an adjustment based on Billings Clinic's sliding-scale for discounts"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients with insurance coverage are not personally responsible to pay more than AGB after all payments by the health insurer have been applied."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical debt is defined as medical debt which is more than 25% of the annual income of the patient's family."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are determined to be Presumptively Eligible may be processed for financial assistance without need for completion of the Financial Assistance Application"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services performed with Out of Network coverage whereby the patient knowingly elects to pursue services regardless of non-coverage benefits or penalty."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The net available assets of the Responsible Parties are no greater than two times the Federal Income Poverty Guidelines as adjusted for household size"
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The policy covers professional services by physicians and other providers employed directly by Billings Clinic or who have been contracted to provide services at Stillwater Billings Clinic"
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients will first be offered a 12-month interest free payment arrangement"
+      ],
+      "page": 5
+    }
+  }
+}

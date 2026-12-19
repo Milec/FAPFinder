@@ -1,0 +1,53 @@
+{
+  "docId": "p-b1bd78e0a2d3ae96",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:29.320Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The hospital is committed to providing free or reduced cost care to persons who have health care needs from all hospital providers and are uninsured, under insured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Munising Memorial Hospital Financial Assistance Policy Effective 8/6/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose household income is at or below 100% of the federal poverty level are eligible to receive free care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is between 100% and 300% of the federal poverty level will be eligible for a percent off discount."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "providing free or reduced cost care to persons who have health care needs from all hospital providers and are uninsured, under insured, ineligible for a government program"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "are uninsured, under insured, ineligible for a government program, or are otherwise unable to pay for medically necessary care"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "all medically necessary services provided by Munising Memorial Hospital, Munising Memorial Hospital Emergency Department Providers and BayCare Rural Health Clinic Providers are potentially eligible for free or reduced cost care"
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-aeae7999fc5bbfed.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2017-06-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% assistance up to $18,090 income (family of 1)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤225% FPG: 100%/75%/50%/25% assistance bands"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ashley County Medical Center (AR) FAP, revised June 1, 2017. Sliding scale up to 225% FPG with 100/75/50/25% assistance bands (table gives dollar income limits only). Open to uninsured and underinsured U.S. citizens, but a patient 'must not qualify for public aid or payment from other third-party sources, including Medicare and/or Medicaid' - a limiting clause that conflicts with the underinsured wording; scored as red flag for cost-sharing. Citizens only (international not eligible). Physician office visits covered; some providers listed as non-participating."
+}

@@ -1,0 +1,75 @@
+{
+  "docId": "p-ae7e0a90539d77ac",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:46.556Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Qualifying patients above 401% of the FPL without insurance are responsible for 40% of the total charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 4/25, 3/26, 10/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Qualifying patients above 401% of the FPL without insurance are responsible for 40% of the total charges."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Qualified patients receiving Charity Care will have 100% of their bill written off",
+        "equal to or less than 250% of the Federal Poverty (FPL)"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "qualifying patients at or below 400% of the FPL, are responsible for paying the prevailing Medicare or Medi- Cal rate, whichever is greater."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is available to uninsured and underinsured patients, as well as the patient responsibility for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial assistance may be granted in the absence of a completed application in situations where the patient does not apply but other available information substantiates a financial hardship such as homelessness."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services provided to Medicaid or other indigent care program eligible beneficiaries are considered a form of charity care.",
+        "Charges related to days exceeding a length-of-stay limit"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "LIFA for Insured Patients: A Financial Assistance adjustment may be applied to the patient liability portion for patients with insurance"
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Presumptive eligibility tools may not be used for Medicare Fee for Service patients (as required by Centers for Medicare and Medicaid Services' bad debt regulations)"
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments are not more than 10% of the patient's monthly family income, excluding deductions for essential living expenses"
+      ],
+      "page": 4
+    }
+  }
+}
