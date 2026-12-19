@@ -1,0 +1,41 @@
+{
+  "docId": "p-2b902c96ac620e23",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:01.258Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Notice of Charity Care and Discount Payment"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 05/11"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Expected discount payment for eligible patients is limited to the amount received from Medicare for similar services."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are at or below 500% of the Federal Poverty Level and are either uninsured or insured with high medical costs are eligible to apply for Charity Care or Discount Payment."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are at or below 500% of the Federal Poverty Level and are either uninsured or insured with high medical costs are eligible to apply for Charity Care or Discount Payment."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

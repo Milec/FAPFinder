@@ -1,0 +1,59 @@
+{
+  "docId": "p-2a222c004cca67d2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:30.320Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy establishes three types of Financial Assistance: (i) Financial Assistance based on a patient's income, (ii) Financial Assistance based on the amount of the patient's medical expenses; or (iii) Financial Assistance based on the patient's status of being uninsured."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 8/4/21, 11/19/21, 5/12/23, 9/7/23, 10/24/23, 6/1/2026, 8/6/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients, as determined by Regional One Health, will be provided with an Uninsured Discount prior to the first billing statement."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients are eligible for 100% Financial Assistance after a $25 payment is met and $50 for specialists."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients deemed medically underinsured will receive a 25% discount."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if the patient can demonstrate that their Family's total medical expenses at Regional One Health exceed the Family's total income for the prior 12-month period, a 100% Financial Assistance Discount will be applied"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual socio-economic factors"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient out-of-pocket liabilities-such as deductibles, copayments, and co-insurance-along with non- covered services, are excluded from this Financial Assistance Program."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

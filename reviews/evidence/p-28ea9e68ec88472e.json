@@ -1,0 +1,71 @@
+{
+  "docId": "p-28ea9e68ec88472e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:06.396Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Valley View (VVH) is commiued to providing health care for all community members who are suffering from illness and do not have a means to pay for their care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "adopted and approved by the Valley View Board of Trustees this 16th day of September, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Presumed eligibility 200% to 299Yo 300% to 399o/o 400% to 500% I 2 J 4 5 Discount 100% r00% 80% 50% 50%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Presumed eligibility 200% to 299Yo 300% to 399o/o 400% to 500% I 2 J 4 5 Discount 100% r00% 80% 50% 50%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Co-pay and deductible balances may be eligible unless precluded by law or contractual agreements."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are presumed to be eligible for the Valley View Financial Assistance Program, without income verification or request"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is eligible forCICP*, CHP+* orMedicaid butincurs anon-covered service"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Co-pay and deductible balances may be eligible unless precluded by law or contractual agreements."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Valley View credentialed providers are covered under this policy"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Total payment due on all accounts during the l2-month FAP eligibility period will be capped at no more than l0% of the gross annual household income."
+      ],
+      "page": 5
+    }
+  }
+}

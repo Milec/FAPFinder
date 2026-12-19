@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2a9ced676dfa6b09.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPL: 50%–35% assistance towards AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly household income"
+    }
+  },
+  "summary": "Mee Memorial Healthcare System (California) Financial Assistance policy; no date of its own (only a '5.2024' reference). Uninsured: ≤200% FPL 100%; 200–300% 50% assistance toward AGB; 300–400% 35%. Insured/high-medical-cost patients ≤400% FPL limited to AGB less insurance payments ('High Medical Costs' has no stated threshold). Covers Medicaid non-covered services and days beyond length-of-stay. Monetary assets may be required for Medi-Cal/Medicare Share of Cost reductions per Medicare bad-debt rules. ER and non-hospital physicians excluded. Payment plan ≤10% of income."
+}

@@ -1,0 +1,59 @@
+{
+  "docId": "p-2b1b7fa490440726",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:01.258Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The following information provides an overview of our financial assistance guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Updated 07/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "You receive full financial assistance if your gross household income is at or below 200% of the federal poverty guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If your income is between 201% - 400% of the federal poverty guidelines, you may qualify for financial assistance on a sliding fee scale."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This category assists those with catastrophic healthcare bills who have exhausted insurance benefits or who exceed the income requirements."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If in any given three (3) month rolling window, your medical bills exceed 20% of your gross household income plus assets for the year, your bill may be eligible to be reduced."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who meet presumptive eligibility criteria may be granted Financial Assistance without completing the Financial Assistance Application."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient has medical/health insurance but seeks treatment at Mary Greeley Medical Center when Mary Greeley Medical Center is not a preferred provider."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
