@@ -1,0 +1,64 @@
+{
+  "file_name": "p-923e744c72b924e1.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "May 2023",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Graham Regional Medical Center (TX) Charity Policy revised May 2023. Financially indigent (defined as uninsured) patients get free care at or below 300% FPL and AGB-capped charges at 301-400% FPL; discretionary case-by-case discounts above 400%. A medically indigent path has no stated trigger and its Attachment A discounts are not in the text. Presumptive eligibility yields a 100% write-off. District residents only. Eligibility tiers are defined for uninsured patients only, so called an exclusion of insured, though the medically indigent route is ambiguous."
+}

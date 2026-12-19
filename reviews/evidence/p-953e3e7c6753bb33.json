@@ -1,0 +1,65 @@
+{
+  "docId": "p-953e3e7c6753bb33",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.328Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Community Care Financial Assistance and Discount Payment Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 04/2025 Last Approved 04/2025 Effective 04/2025 Last Revised 04/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 400% of the FPL may receive free care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is at or above 400% of the FPL but no more than 600% of the FPL are eligible to receive services at discounted rates."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured patients or insured patients with high medical costs whose income is at or below 400% of the Federal Poverty Level (FPL)"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Uninsured patients or insured patients with high medical costs whose income is at or below 400% of the Federal Poverty Level (FPL)"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who have filed for bankruptcy or are deceased with no remaining estate are automatically eligible for full financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "1. Patients whose family income is at or below 400% of the Federal Poverty Level (FPL); and,\n\n2. No third-party payor."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Where monthly pay is not more than 10% of the patient's family income and essential living expenses."
+      ],
+      "page": 2
+    }
+  }
+}

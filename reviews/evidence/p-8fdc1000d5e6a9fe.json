@@ -1,0 +1,75 @@
+{
+  "docId": "p-8fdc1000d5e6a9fe",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.322Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Boone extends an automatic (self-pay) discount to their hospital bills. The self-pay discount is not means-tested"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient's household, income is at or below 200% of the current Federal Poverty Income Guidelines qualify for a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "income is 201%-300% of the current Federal Poverty Income Guidelines qualify for 80% Hospital Financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy applies uniformly to both inpatient and outpatient services provided by Boone to those patients that are uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, who's patient responsibility after all eligible discounts is greater than 25% of the gross annual family income, may be eligible for Catastrophic financial assistance and awarded 100% on open balances"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility for financial assistance may be granted at the discretion of Boone for the following unique circumstances"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is a recipient of a Non-contracted Medicaid HMO, or OOS Medicaid, or incurs charges not covered by their plan"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy applies uniformly to both inpatient and outpatient services provided by Boone to those patients that are uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Boone Physician Services, LLC dba Boone Medical Group and CHAS Physician Services, LLC (collectively referred to herein as \"Boone\")"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The self-pay discount is not means-tested, and therefore is not subject to the section 501(r) AGB requirement, and is not reported by Boone as financial assistance on form 990, Schedule H"
+      ],
+      "page": 2
+    }
+  }
+}
