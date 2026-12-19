@@ -1,0 +1,67 @@
+{
+  "docId": "p-742185f2ed5fa849",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:55.182Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Prime Healthcare provides Charity Care and self-pay discounts adhering to the requirements of state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 2/16/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the patient's Family Income does not exceed 400% of the Federal Poverty Level."
+      ],
+      "page": 13
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A self-pay patient qualifies for the Discount Payment Program if: (i) the patient's Family Income does not exceed 450% of the Federal Poverty Level"
+      ],
+      "page": 14
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the patient has high medical costs that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income"
+      ],
+      "page": 14
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances listed below (presumptive eligibility)."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid or other indigent care program denials; - Charges related to days exceeding a length of stay limit"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The Hospital may waive or reduce the Medi-Cal or Medicare cost-sharing amounts as a part of this Charity Care and Discount Payment Program."
+      ],
+      "page": 6
+    }
+  }
+}

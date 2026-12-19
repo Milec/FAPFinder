@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6d0618718cadc49f.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "1/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPL: reduced to Medicare/Medi-Cal expected payment"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income after essential living expenses"
+    }
+  },
+  "summary": "Community Hospital of the Monterey Peninsula (CA) FAP/Sponsored Care policy AD-1030, effective 1/2022 (administrative table has an unfilled approval date). 100% discount at or below 300% FPL; 301–400% FPL limited to Medicare/Medi-Cal expected payment; discretionary 25% discount for 400–500% FPL. Insured patients qualify only with high medical costs (10% of income). Assets not considered. Presumptive charity care and a 10%-of-income payment plan cap. Non-U.S. residents not mentioned."
+}

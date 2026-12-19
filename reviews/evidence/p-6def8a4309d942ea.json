@@ -1,0 +1,53 @@
+{
+  "docId": "p-6def8a4309d942ea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:38.189Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not qualify for free care (e.g., due to their household income) will receive a discount of 25% off of gross charges for medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVED DATE: 03/15/2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not qualify for free care (e.g., due to their household income) will receive a discount of 25% off of gross charges for medically necessary services."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care is provided only when care is deemed medically necessary and after uninsured patients have been found to meet all financial criteria, including household income at or below 100% FPG."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If household income is over 100% FPG but at or below 200% FPG, then patients may receive a discount based on the sliding scale attached as Appendix"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "patients who are uninsured or underinsured and have a household income within 200% of the Federal Poverty Guidelines (shown in Appendix B) may receive free or discounted care"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients covered under Medicaid do not qualify for this program"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

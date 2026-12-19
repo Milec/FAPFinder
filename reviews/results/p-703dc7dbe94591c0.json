@@ -1,0 +1,64 @@
+{
+  "file_name": "p-703dc7dbe94591c0.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-03-19",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: sliding formula, 40%/75%/100% adjustment"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Kirby Medical Center (IL) Financial Assistance Program, approved 03/19/2025. 100% assistance at or below 200% FPG; 200–500% FPG sliding formula using income and assets, rounded to 40%/75%/100% adjustments (a later section K states different tiers: 100% below 300%, 75% at 301–400%, 40% above 401%; unclear which controls). Applied to patient responsibility after insurance. Income and assets tested; must apply for Medicaid if likely eligible. Presumptive eligibility 100%. Prompt pay and catastrophic discounts governed by other policies."
+}

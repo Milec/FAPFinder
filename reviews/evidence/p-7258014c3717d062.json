@@ -1,0 +1,67 @@
+{
+  "docId": "p-7258014c3717d062",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:33.782Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients and patients who qualify for financial assistance will not be charged for emergency or other medically necessary care at rates higher than the \"amounts generally billed\" to third payers."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 3/5/2025 Revised 5/26/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The current AGB discount of 75% and the Inpatient per diem $1,996 at Dardanelle Regional Medical Center is calculated by using the Medicaid per diem for inpatient"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligibility for uncompensated services is limited to persons whose verifiable family income is equal to or less than 225% of the current poverty income guidelines"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligibility for reduced compensation services is limited to persons whose verifiable income is greater than 225% of the current poverty income guidelines but not greater than 300% of the current poverty income guidelines"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This Policy will be applied equally to all patients regardless of payer source."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In the following situations (known as presumptive financial assistance), a patient is deemed to be eligible for 100% reduction of charges"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If a patient was eligible for Medicaid on the date of service but had exhausted their Medicaid benefits."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This Policy will be applied equally to all patients regardless of payer source."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "For dual eligible IP beneficiaries, upon receiving a denial from Medicaid for the crossover Medicare deductible. Will be placing the claim on the Medicare bad debt log."
+      ],
+      "page": 5
+    }
+  }
+}

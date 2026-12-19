@@ -1,0 +1,41 @@
+{
+  "docId": "p-6c225a3a3d6adeef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:59.289Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Free Care is available when the household Income of a patient and/or Guarantor is either equal to or less than 125 percent"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The Hospital will provide services at no charge for patients with incomes below 125 percent of the federal poverty level"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Charges will be reduced to the Medicare DRG (Diagnosis Related Group) allowable rate for Inpatient Admissions"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Applicant cannot be covered by private insurance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any balance due from patient after Medicare, Medicaid, Medicare HMO's, Medicaid CMO's or Medicare/Medical replacements pays, are not covered under the FAP."
+      ],
+      "page": 4
+    }
+  }
+}
