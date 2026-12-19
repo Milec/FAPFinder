@@ -1,0 +1,47 @@
+{
+  "docId": "p-7998b071cbc945f0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:41.082Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Warren General Hospital maintains a program to provide free or discounted medical services to qualifying individuals."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 05/2016 Effective 05/2016 Last Revised 11/2015"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care is available to individuals whose household income is less than 300% of the Federal Government Poverty Income Guidelines."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted care is available to individuals whose household income is less than 300% of the Federal Government Poverty Income Guidelines. The level of discount will be based upon the individual's income, financial resources, and household size."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "including financial obligations that arise because patients are uninsured or underinsured, or because patients have co- payment, co-insurance and/or deductible obligations under insurance arrangements"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "including financial obligations that arise because patients are uninsured or underinsured, or because patients have co- payment, co-insurance and/or deductible obligations under insurance arrangements"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-7bd27f4e2689c197",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:02:05.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes the criteria for approval for indigent care write-off for scheduled or non-scheduled, urgent, or emergent care services rendered for uninsured or under insured patients at Granville Medical Center."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 8/16/2017 3/14/2018 1/21/2019 1/9/2020 2/3/2020 11/20/20 02/03/21 1/14/22 2/3/23 4/22/24 12/12/24 2/12/25 6/1/25 11/25/25 4/20/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Catastrophic expenses will warrant a 100% Medical Financial Assistance approval if all other program guidelines are met."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Any amount exceeding this criteria will be considered financial assistance and the balance of the account will be adjusted accordingly."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Account balances considered will include only self-pay balances after all third party, governmental and private funding grants have been exhausted."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical expenses will be deemed catastrophic if they exceed the family's total annual gross income for the year."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be used to determine eligibility for financial assistance without requiring documentation for certain patients."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients will be excluded from review for assistance if they have third party insurance available to them and choose not to purchase that coverage"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "will be offered payment plans for up to 36 months in duration with no monthly payments exceeding 5% of their monthly household income"
+      ],
+      "page": 6
+    }
+  }
+}

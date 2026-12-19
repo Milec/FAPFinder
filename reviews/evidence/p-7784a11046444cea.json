@@ -1,0 +1,53 @@
+{
+  "docId": "p-7784a11046444cea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:49.560Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Western Wisconsin Health is committed to providing quality medical care to our patients, including those in need of financial assistance. As a result, our hospital Financial Assistance Policy is referred to as our Community Care Program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 6/96"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0 - 100% of FPG 100% 100% - 200% of FPG 100%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% -300% of FPG 50%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Have no insurance coverage or have health insurance coverage, but are responsible for deductibles, coinsurance, and other medically necessary services."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have no insurance coverage or have health insurance coverage, but are responsible for deductibles, coinsurance, and other medically necessary services."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

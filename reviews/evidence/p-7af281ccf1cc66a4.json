@@ -1,0 +1,51 @@
+{
+  "docId": "p-7af281ccf1cc66a4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:10:01.655Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy is written to ensure a fair and comprehensive system of providing financial assistance to individuals determined unable to pay, within the available resources of the hospital."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 8/6/1992"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Lexington Regional Health Center will expand the eligible income level to 200% of the current federal poverty guidelines using a 10% incremental sliding scale from 100% to 200% of the poverty guidelines in order to provide assistance to patients in need."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Accounts that may qualify for financial assistance without a completed application include: 1. Medicaid share of cost portions."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the patient's balance exceeds more than 40% of their total income, this will be deemed a catastrophic balance."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Accounts that may qualify for financial assistance without a completed application include"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

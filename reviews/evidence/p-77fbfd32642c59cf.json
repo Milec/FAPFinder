@@ -1,0 +1,39 @@
+{
+  "docId": "p-77fbfd32642c59cf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:49.561Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance & Uninsured Discount Schedules (Excludes Federally Qualified Health Center Services)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Outpatient Emergency Room Visit 115% of Medicare rates Opt out of insurance billing 175% of Medicare rates All Other Services 115% of Medicare rates"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Four financial assistance categories are available."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Opt out of insurance billing 175% of Medicare rates"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

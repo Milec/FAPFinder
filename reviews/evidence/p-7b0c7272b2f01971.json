@@ -1,0 +1,59 @@
+{
+  "docId": "p-7b0c7272b2f01971",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:02:05.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "offer financial assistance for emergency and other medically necessary care performed in the hospital or hospital-owned clinics on a sliding scale discount from our normal charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 07/0112019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100%-109% of Federal Poverty Guidelines 100%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "110 -119% of Federal Poverty Guidelines 80% 120- 129% of Federal Poverty Guidelines 60% 130- 139% of Federal Poverty Guidelines 40% 140 -149% of Federal Poverty Guidelines 20%"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "on a sliding scale of up to 100% of charges and up to a full waiver of co-payments after third-party insurance proceeds based on indigence"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Wayne General Hospital may utilize prior FAP-eligibility determinations to presumptively determine a patient's eligibility for financial assistance."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "up to a full waiver of co-payments after third-party insurance proceeds based on indigence"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy will apply to professional billing for emergency and other medically necessary care provided in the Hospital by hospital's employed physicians."
+      ],
+      "page": 6
+    }
+  }
+}
