@@ -1,0 +1,77 @@
+{
+  "docId": "p-dbc8f9fafa7df518",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:57.649Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients may receive an uninsured patient discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "First Approved Date 08/2009 Review/Revised Date 05/14/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients may receive an uninsured patient discount."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income % of FPL Charity approval 125% FPL 100% Financial assistance 150% FPL 85% Financial assistance 175% FPL 75% Financial assistance 200% FPL 71% Financial assistance"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income % of FPL Charity approval 125% FPL 100% Financial assistance 150% FPL 85% Financial assistance 175% FPL 75% Financial assistance 200% FPL 71% Financial assistance"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who do not have the ability to pay for portions not covered by insurance or Medicaid, including length of stay"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Catastrophic Medical Expense is defined as patient's financial responsibility exceeding 50% of the annual income and financial resources available to the patient and/or guarantor."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "HRMC may rely on scoring from a third party for the basis of determining financial assistance when a patient does not complete a financial assistance application."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible patients receiving non-covered medically necessary or emergent services"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients who do not have the ability to pay for portions not covered by insurance or Medicaid, including length of stay"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers affiliated with Hutchinson Regional Medical Center who will provide emergency and Medically Necessary care at HRMC under the terms of HRMC's Financial Assistance Policy:"
+      ],
+      "page": 6
+    }
+  }
+}

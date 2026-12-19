@@ -1,0 +1,70 @@
+{
+  "docId": "p-d8363097cbcbaa47",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:43.217Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NVRH offers two types of financial assistance: general and catastrophic financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For uninsured patients whose household income is at or below 250% of FPL, we will waive (i.e., 100% discount) the amount generally billed for emergency and medically necessary services rendered"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPLG <=0%-250% 251%-300% 301%-350% 351%-400% Grant 100% 70% 60% 50%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients shall have a discount applied to their out-of-pocket expenses."
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "a patient's household income must be equal to or less than 600% FPL",
+        "If the total amount owed for emergency and medically necessary services rendered exceeds 20% of the household income, then the amount owed shall be reduced so that it is equal to 20% of the patient's household's income."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "NVRH may presumptively deem a patient eligible for financial assistance based on information in the hospital's possession."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For insured patients whose household income is at or below 250% of FPL, we will waive (i.e., 100% discount) all out-of-pocket costs for emergency and medically necessary services rendered"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All NVRH employed medical providers rendering care at NVRH and affiliated physician practices are covered under this policy."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall offer a payment plan that does not exceed five percent of the patient's gross monthly household income"
+      ],
+      "page": 8
+    }
+  }
+}

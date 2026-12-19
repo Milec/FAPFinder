@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d9f5521b55a44380.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "70%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–500% FPG: reduced to Medicare-billed amount (AGB)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Rehoboth McKinley Christian Health Care Services FAP; no date in text. Uninsured at or below 300% FPG get full discount (uninsured definition also cites a 70% discount); uninsured or underinsured at 300-500% FPG pay no more than Medicare-billed amounts; above 500% only discretionary. Definition of 'Financial Assistance' says uninsured-only, yet underinsured are eligible in the tiers (ambiguous, scored No red flag). 'Medically Indigent' defined with a 5%-of-income test but tier 2 has no hurdle, so hurdle not scored."
+}

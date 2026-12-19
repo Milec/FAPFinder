@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d8c89933dbd5ced5.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": "01/21",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "Minimum monthly payment schedule: $50 (balance up to $499.99) to $500 (over $10,000)"
+    }
+  },
+  "summary": "Spanish-language one-page summary of Huron Regional Medical Center's billing, payment and financial assistance policy (Other: summary that states terms). Uninsured patients get a 40% discount on request; insured deductibles, coinsurance and copays are exempt from the discount (SD law cited). Includes a minimum monthly payment schedule by balance. No FPG tiers or free care stated. Only date is the form code 01/21."
+}
