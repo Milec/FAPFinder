@@ -1,0 +1,64 @@
+{
+  "file_name": "p-93b82aaaf45e16c8.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-01-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300–500% FPG, bills >5% of income"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "5% of yearly household income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% to <500% FPG, bills >5% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Palo Pinto General Hospital (TX) Charity Care and Financial Assistance Policy, effective 10/1/2017, revised 1/17/2025. Free care for uninsured patients at or below 300% FPG; medically indigent patients (bills after all third-party payment above 5% of income, income 300-500% FPG) also qualify. Free care is defined for uninsured patients, though the purpose line also names the underinsured; treated as an insured-exclusion for the free tier with the medically indigent route giving insured access. Broad presumptive eligibility incl. Medicaid non-covered services (100% write-off). No partial-discount tier."
+}

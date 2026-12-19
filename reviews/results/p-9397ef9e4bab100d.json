@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9397ef9e4bab100d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "9/22",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–50% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, patient responsibility >30% of gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Spanish-language Bozeman Health (MT) financial assistance policy, current date 9/22. Discount off AGB charges: 100% at 100-200% FPL, 80%, 70%, 60%, 50% in 50-point bands up to 400% FPL. A medically indigent limit gives 100% write-off of the excess when patient responsibility exceeds 30% of gross income regardless of FPG. Presumptive eligibility (including Medicaid non-covered services) gives 100%. Financial assistance can include insurance copays and deductibles. Covers employed and contracted physicians. Quotes are in Spanish."
+}

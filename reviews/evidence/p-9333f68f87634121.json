@@ -1,0 +1,53 @@
+{
+  "docId": "p-9333f68f87634121",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.326Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Subject: River Care Sliding Fee Discount Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 06/2018, 02/2021, 12/2021, 11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes below 200% of Federal Poverty Level (FPL) will receive a full 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: sliding scale of up to 10% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any patient that has received services at River Hospital and has an annual income of less than 400% the Federal Poverty Level and who has health insurance, but has spent more than 10% of their income on out-of-pocket medical expenses"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "who has health insurance, but has spent more than 10% of their income on out-of-pocket medical expenses"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patients Definitions: Any patient that has received services at River Hospital and has an annual income of less than 400% the Federal Poverty Level"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

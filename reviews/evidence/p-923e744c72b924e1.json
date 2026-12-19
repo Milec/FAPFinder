@@ -1,0 +1,47 @@
+{
+  "docId": "p-923e744c72b924e1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.325Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Includes eligibility criteria for financial assistance - free and discounted (partial charity) care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "TITLE: Charity Policy Revised: May 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 300% of the FPL are eligible to receive free care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 300% but not more than 400% of the FPL may be eligible to receive services at amounts no greater than the amounts generally billed to (received by the hospital for) commercially insured or Medicare patients;"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write- off of the account balance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A financially indigent patient is a person who is uninsured and is accepted for care with no obligation or a discounted obligation to pay"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

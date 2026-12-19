@@ -1,0 +1,49 @@
+{
+  "docId": "p-91a65989e9ccf46d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.324Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Subject: Charity Care Policy Number: 06 Original Issue Date: 01/09 Revised Date:07/17; 06/22"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date:07/17; 06/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual Household Income Amount of Discount for Uninsured: Annual Household Income Amount of Discount Up to 100% of FPG 100% 101-150% of FPG 75% 151-300% of FPG 60%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts under this policy will be applied according to the following sliding scale:"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured may be considered eligible for financial assistance in the absence of a completed Financial Assistance Application (FAA) if:"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "hospital patients without Medicare, Medicaid, third-party insurance, other local health care financial assistance or adequate health insurance will be offered financial counseling assistance"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The financial assistance assessment methodology shall consider income of the patient / guarantor / household, assets, family size"
+      ],
+      "page": 2
+    }
+  }
+}

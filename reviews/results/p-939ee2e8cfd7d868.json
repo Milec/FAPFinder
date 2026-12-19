@@ -1,0 +1,64 @@
+{
+  "file_name": "p-939ee2e8cfd7d868.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "30%–50% prompt-pay"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–300% FPG: 90%–30% discount by income and balance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Cameron Regional Medical Center (MO) Financial Assistance Policy effective 1/1/25. A 30%/50% prompt-pay discount is offered to all self-pay patients (separate section but not stated to be outside the FAP), plus need-based discounts for income to 300% FPL, ranging from 90% to 30% by income and balance; the 0-100% FPL row has no values in the text so no free-care tier is claimed. Includes underinsured, Medicaid non-covered and length-of-stay cases, and states Medicare bad debt is excluded from charity care. Appendix A lists covered provider specialties. Out-of-network patients may have assistance reduced or denied."
+}
