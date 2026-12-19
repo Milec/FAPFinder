@@ -1,0 +1,79 @@
+{
+  "docId": "p-c1135a629ac8b95f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:06:39.985Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "An account that does not have insurance and is marked as self-pay, will automatically have the 50% self-pay rate applied"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 12/2010 Last Review Date: 06/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "An account that does not have insurance and is marked as self-pay, will automatically have the 50% self-pay rate applied"
+      ],
+      "page": 12
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts are available to patients whose adjusted income is at or below 250% of the FPL."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with Medicare and commercial insurance may apply for financial assistance on any balance remaining after insurance pays as long as all guidelines of the health plan are followed."
+      ],
+      "page": 11
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Extraordinary circumstances may result in eligibility for presumptive financial assistance on a case-by-case basis."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with health insurance may be eligible for financial assistance as long as the guidelines of each health plan are followed."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients with Medicare and commercial insurance may apply for financial assistance on any balance remaining after insurance pays"
+      ],
+      "page": 11
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "BCH employed providers or practices that provide services within a covered facility listed in Addendum"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "A financial assistance discount (Qualified Charity Care Program, WeCare and Hospital Discounted Care discount) and a prompt pay discount cannot be combined together"
+      ],
+      "page": 12
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Applicants that received emergency services and reside outside of the United States- if determined eligible, in these instances, the service provided will be discounted to the current AGB rate."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The payment plan may not exceed four (4) percent of the patient's monthly household income."
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "docId": "p-beb6f5615730b389",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:06.533Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not meet these income requirements will receive a discount of 35% gross charges for medically necessary and emergency care that they receive."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE: 7-28-17; 3-26-19; 5-26-2020, 06- 02-2021, 4-1-2022, 8/29/2022, 10/24/2024, 03/31/2026, 09/22/2026, 10/27/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not meet these income requirements will receive a discount of 35% gross charges for medically necessary and emergency care that they receive."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% Family income is less than or equal to 200% of FPIG."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "70% Family income is less than or equal to 250% of FPIG. 50% Family income is less than or equal to 300% of FPIG."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "b. Lack of medical insurance coverage or adequate coverage."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Indigent Care Criteria section presumes patients qualifying for the programs listed are presumptively eligible for our financial assistance program without application"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for the Sliding Fee Discount Program is not contingent upon application for or enrollment in Medicaid, Marketplace plans, Medicare, or a ny other public or private assistance program."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "GRHC does not use asset tests, net worth calculations, bank account balances, credit history, Medicaid denial letters, or other financial resources"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Please refer to appendix A for a list of covered providers."
+      ],
+      "page": 1
+    }
+  }
+}

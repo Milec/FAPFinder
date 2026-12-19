@@ -1,0 +1,64 @@
+{
+  "docId": "p-bb7a59aa73673203",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:00.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Mon Health extends a self pay charitable reduction/discount to billed chargers for unisured patients receiving medically necessary services excluding cosmetic & exempted procedures equal to 50%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Mon Health extends a self pay charitable reduction/discount to billed chargers for unisured patients receiving medically necessary services excluding cosmetic & exempted procedures equal to 50%."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who can demonstrate their family income is at or below 200% of the federal poverty level w/ cash/equivalent assets less than 25% of household income may still be eligible for a 100% discount."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "MH provides assistance for deductibles, co-insurance, or co-payments in the form of free services."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic consideration can be made on claims greater than 25% of their gross income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MH may provide free services when:",
+        "Patient is eligible for food stamps or subsidized school lunch program"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may be deemed ineligible for services performed out of network."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "professional/physician services delivered by a MH employed provider"
+      ],
+      "page": 1
+    }
+  }
+}

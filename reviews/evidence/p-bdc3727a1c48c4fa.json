@@ -1,0 +1,71 @@
+{
+  "docId": "p-bdc3727a1c48c4fa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:24.984Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Northwestern Medical Center may grant financial assistance for those who are unable to pay all, or part of their Northwestern Medical Center bills due to financial hardship."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care is granted to eligible patients whose household income is at or below 250% of the Federal Poverty Guidelines (FPLG)."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted care is granted to eligible patients whose household income is between 251% and 400% of"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Similarly, for insured patients, in no event will the amount from which the financial assistance discount is taken be more than the charge allowed by the patient's insurance carrier."
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Care may be considered to those who have a household income above 400%, but less than 600% the Federal Poverty Level, additionally the out-of-pocket expenses must exceed 20% of the household income"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "will be granted 100% financial assistance on such balances without further review or documentation from the patient."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Similarly, for insured patients, in no event will the amount from which the financial assistance discount is taken be more than the charge allowed by the patient's insurance carrier."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Please see list of NMC providers who participate in the Northwestern Medical Center Financial Assistance Program here;"
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In no case shall a patient who is eligible for catastrophic or general financial assistance be charged monthly payments of more than 5% of their household's gross monthly income for services rendered."
+      ],
+      "page": 7
+    }
+  }
+}

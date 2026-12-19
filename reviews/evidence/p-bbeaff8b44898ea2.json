@@ -1,0 +1,71 @@
+{
+  "docId": "p-bbeaff8b44898ea2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:00.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This individual automatically qualifies for the standard uninsured discount and may also qualify for financial assistance, if applicable."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Jan 2026, July 2026, October 2026."
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This individual automatically qualifies for the standard uninsured discount and may also qualify for financial assistance, if applicable."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Tier 1* 100% Discount Free Care 101 - 138% Tier 2 75% Discount 139 - 225%"
+      ],
+      "page": 18
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Tier 2 75% Discount 139 - 225% Tier 3 61% Discount 226 - 300%"
+      ],
+      "page": 18
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance/CAP Policy (FAP): GHS Financial Assistance Program for Uninsured and insured patient responsibility"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Hospital Financial Assistance is available to individuals that have medical bills in excess of 30% of their gross household income"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Disability Assistance coverage is an automatic approval for free care."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "GHS Financial Assistance Program for Uninsured and insured patient responsibility"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "GHS policy is applicable to all hospital-based charges and hospital-owned physician group charges as set forth in this policy"
+      ],
+      "page": 1
+    }
+  }
+}

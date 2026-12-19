@@ -1,0 +1,65 @@
+{
+  "docId": "p-babda82e43501bb1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:17.915Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "shall not be charged more than the lowest total reimbursement amount SEMC receives from any nongovernmental commercial payer for the same service"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 07/2026 Effective 07/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients whose annual household income is less than $125,000 and who qualify under Minnesota Statute 144.589 shall not be charged more than the lowest total reimbursement amount SEMC receives from any nongovernmental commercial payer for the same service."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full discount is available for patients with household income is at or below 200% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with household income between 200% and 299% of Federal Poverty Guidelines will be eligible for a 75% discount based on the schedule attached."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "FA shall be considered for patients who are uninsured, underinsured, ineligible for any government programs, or otherwise are unable to pay for their medically necessary care."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "FA will be granted when: ◦ Patient is deceased with no known estate; ◦ Patient is homeless;"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient with non-participating out-of-state Medicaid insurance plans that will not cover services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "FA shall be considered for patients who are uninsured, underinsured, ineligible for any government programs"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
