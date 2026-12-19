@@ -1,0 +1,45 @@
+{
+  "docId": "p-7d18c0d20000654c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:12.770Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hunterdon Medical Center Financial Assistance Policy (FAP) - Plain Language Summary"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance will generally be provided with gross income is less than 200% of the Federal Poverty Guideline."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding scale discount will be applied when household income is above 200% of the Federal Poverty Guideline."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You may be able to get financial assistance if you do not have insurance, are underinsured, or if it would be a financial hardship to pay in full the expected out of pocket expenses"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may be able to get financial assistance if you do not have insurance, are underinsured, or if it would be a financial hardship to pay in full the expected out of pocket expenses"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

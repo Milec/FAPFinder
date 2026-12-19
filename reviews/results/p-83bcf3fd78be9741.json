@@ -1,0 +1,64 @@
+{
+  "file_name": "p-83bcf3fd78be9741.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-05-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: 75%–25% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "maximum possible assistance"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Tri Valley Health System (NE) Financial Assistance Policy, effective 5/29/2025. 100% discount at or below 100% FPG, sliding 75/50/25% at 125/150/175% FPG, 0% at 200%; for uninsured and under-insured patients, with a net-worth test (net worth over 50% of bills disqualifies). Under-insured includes exhausted limits and cost-sharing over 40% of net worth. 'Medically indigent' is defined by bills exceeding resources with no defined trigger (catastrophic No). Presumptive eligibility at hospital's discretion. Employed/contracted physicians covered; independent physicians excluded."
+}

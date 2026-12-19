@@ -1,0 +1,69 @@
+{
+  "docId": "p-86efb4e350aa03ff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:40.409Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program (FAP): Financial Assistance provided to Marshall Browning Hospital patients who meet Financially Indigent, Medically Indigent or Hospital Uninsured Discount Act criteria."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients with annual household income less than or equal to 300% FPL. Under the Act their Hospital or MBMC bills are discounted to 100% minus 135% of Cost."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "MBH may classify all patients whose income is less than or equal to 200% of the Federal Poverty Guidelines as Financially Indigent which results in 100% financial assistance or partial financial assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Financial Assistance is provided on a sliding scale for those patients who qualify under the Hospital Uninsured Patient Discount Act."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent: An uninsured or underinsured person who does not have the ability to pay for services rendered."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "To be considered for classification as a Medically Indigent patient the amount of medical bills owed as compared to Annual Household Income must exceed forty (40) percent and the patient must be unable to pay their remaining balance of their bill(s)."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Medicaid spend down automatically qualify for the FAP program write -off. No application is needed to be completed."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financially Indigent: An uninsured or underinsured person who does not have the ability to pay for services rendered."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "with the exception of the following physicians: Gastroenterology Clinic: Christine Hachem, M.D."
+      ],
+      "page": 5
+    }
+  }
+}

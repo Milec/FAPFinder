@@ -1,0 +1,71 @@
+{
+  "docId": "p-873476ad6e319539",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:52.818Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All true self pay patients will qualify for self-pay discounting, following the parameters within administrative policy number 1.18."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved Date: April 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Appendix A 2026 Sliding Scale 100% 75% Family Size 200% of Federal Poverty Guideline or less 201% to 300% of Federal Poverty Guideline"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Services eligible under this Policy will be made available to the patient on a sliding fee scale, depending on financial need, as determined by Federal Poverty Levels (FPL)"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with these financial liabilities are eligible to apply for financial assistance under this policy."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A catastrophic financial burden is defined as patient financial responsibility that equals or exceeds 25% of the patient's verified annual household income."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Scoring may be utilized in determining eligibility for financial assistance."
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If a patient has Medicaid coverage and is responsible for non- covered services (i.e. self-administered drugs, childbirth education), Covenant will consider those charges to qualify for a Financial Assistance adjustment."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with OON will be eligible to apply for financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The FAP covers hospital services provided at Covenant facilities and professional services provided by employed Covenant physicians."
+      ],
+      "page": 11
+    }
+  }
+}

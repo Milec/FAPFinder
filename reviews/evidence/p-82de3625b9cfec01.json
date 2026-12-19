@@ -1,0 +1,68 @@
+{
+  "docId": "p-82de3625b9cfec01",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:31.105Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not wish to complete a financial assistance application but receive a self-pay discount",
+      "Patients whose income falls at 400%+ the FPG will not need to complete an application to receive the self -pay discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 02/24/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "patients whose family income is at or above 401% of the FPG will receive a discount per AGB calculations (47.8% LMH or 53.2% LMP)"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients without insurance, a discount of up to 100% will be extended to those whose family income is at or below 300% of the FPG."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income falls between 301% and 400% of the FPG will receive a discount of 76%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "they will be eligible for a 100% discount on any co -pay, co-insurance, and deductible after insurance."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient will never be responsible for the out-of-pocket responsibilities that are incurred at Lima Memorial Health System exceeding 25% of the gross annual family income within twelve (12) month period prior to the date of service."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients whom have medical insurance but choose to not have their charges submitted to their medical insurance."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "LMHS will require documentation as proof of those assets that could be converted to cash. Those assets would not be necessary for daily living expenses."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all physicians and providers employed by Lima Memorial Health System"
+      ],
+      "page": 9
+    }
+  }
+}

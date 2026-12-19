@@ -1,0 +1,64 @@
+{
+  "file_name": "p-804ead702305c10f.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB (Medicare rate), 401–550% FPG with high medical costs"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "550% FPG, high medical costs"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "annual out-of-pocket > 10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income after essential living expenses; interest-free"
+    }
+  },
+  "summary": "Arrowhead Regional Medical Center (CA) Patient Discount Payment policy, effective 1/1/2025 (filed as Uninsured Discount, but it covers insured and uninsured alike and charity care is in a separate policy 110.28, so typed FAP). Eligible: family income 401–550% FPG with High Medical Costs (out-of-pocket >10% of income); balance limited to the Medicare rate. Medicare patients limited to unreimbursed cost-sharing not claimed as Medicare bad debt. Covers days beyond length-of-stay/exhausted benefits. Individual physician fees excluded unless contracted. Single band so scored as discount, not sliding scale (judgment call)."
+}

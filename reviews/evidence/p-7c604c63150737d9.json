@@ -1,0 +1,80 @@
+{
+  "docId": "p-7c604c63150737d9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This discount is available to all uninsured patients and is not based on financial need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 3/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "all University Health patients without any kind of healthcare coverage receive financial assistance through an uninsured standardized discount of seventy-five percent (75%) of total charges"
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient with family income at or below 100% of the FPL are eligible to receive a 100% discount on Uninsured Discount assessed on the original patient statement"
+      ],
+      "page": 15
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient with family income above 100%, but not more than 175 % of the FPL are eligible for a 50% discount on Uninsured Discount assessed on the original patient statement"
+      ],
+      "page": 15
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Medically Indigent patients qualify for a discount of their financial responsibility afte r insurance payment"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the total amount due or outstanding medical bills are cumulatively in excess of 5% of the patient's household annual gross income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Once presumptive financial assistance eligibility is systematically determined, then the patient's account qualifies for a one hundred percent (100%) write-off of the account balance."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "exhausted Medicaid benefits, such as \"spell of illness\""
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients seeking financial assistance due to inability to pay their health insurance co-pay responsibility and meets the definition of Medically Indigent"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "includes professional services provided by University Medicine Associates (UMA)"
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

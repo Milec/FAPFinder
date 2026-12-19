@@ -1,0 +1,14 @@
+{"id":"p-844d22e0b6da87bd","type":"Combined","date":"2027-01-01",
+"ptq":["Uninsured Patients who are not eligible for financial assistance will be provided an 90% discount.","although they are not need-based and are not intended to be subject to 501(r)"],
+"dq":["SETON MEDICAL CENTER HARKER HEIGHTS FINANCIAL ASSISTANCE POLICY January 1, 2027"],
+"c":{
+"uninsured_100pct_charity_care":["Yes","250% FPG",["Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% charity care on that portion of the charges for services for which the Patient is responsible following payment by an insurer, if any"],2],
+"uninsured_sliding_scale":["Yes","251–400% FPG: 97%–95% assistance",["Patients between 251% FPL and 300%2FPL will receive 97% assistance","Patients between 351% FPL and 400% FPL will receive 95% assistance"],3],
+"insured_charity_care":["Yes","250% FPG: 100%; 400% FPG: 95%+",["following payment by an insurer, if any"],2],
+"catastrophic_tier_above_fpg":["Yes",">400% FPG, medical debt ≥ household gross income",["if the Patient has excessive total medical debt, which includes medical debt to Seton Medical Center Harker Heights and any other health care provider, for emergency and other medically necessary care, that is equal to or greater than such Patient's household's gross income"],3],
+"presumptive_eligibility":["Yes","100%",["use of presumptive scoring for a Patient with a sufficient unpaid balance within the first 240 days after the Patient's first discharge bill to determine eligibility for 100% charity care"],3],
+"insured_opt_out_red_flag":["Yes","out-of-network / plan rules only",["For a Patient that participates in certain insurance plans that deem the Organization to be \"out-of-network,\" the Organization may reduce or deny the financial assistance that would otherwise be available to Patient"],3],
+"covers_physician_services":["Yes",null,["This policy applies to all emergency and other medically necessary care provided by the Organization, including employed physician services and behavioral health."],1],
+"excludes_cash_pay_special_pricing":["Yes",null,["Uninsured and insured Patients who are not eligible for financial assistance may receive a prompt pay discount."],4]
+},
+"summary":"Seton Medical Center Harker Heights (Ascension, TX) FAP effective January 1, 2027. 100% charity at or below 250% FPG, 97–95% assistance at 251–400% FPG, and a means test above 400% when medical debt equals or exceeds income; applies to the patient balance after insurance. A separate 90% uninsured discount and prompt-pay discount are labeled 'not need-based' and outside 501(r), so the document is Combined but uninsured_discount_in_fap is No. May reduce or deny aid for out-of-network plans. Asset test applies (not Medicare-specific). Community (Bell County) residents only."}

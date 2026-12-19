@@ -1,0 +1,64 @@
+{
+  "file_name": "p-86efb4e350aa03ff.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "100% minus 135% of cost (Illinois Act), ≤300% FPG"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 100% minus 135% of cost; collections ≤20–25% of income"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG (underinsured); medically indigent >40% of income"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "above 200% FPG, bills >40% of annual household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Marshall Browning Hospital (IL) Financial Assistance Policy with application packet; no policy date in the text. Free or partial aid at or below 200% FPG; Illinois Hospital Uninsured Patient Discount Act discount (100% minus 135% of cost, capped at 20–25% of income) for uninsured Illinois residents up to 300% FPG, which is a program separate from the FAP indigent test (Combined). Medically Indigent when bills exceed 40% of household income. Independent physicians excluded except a listed few. Medicaid-related automatic write-offs (spend-down, self-administered drugs) not scored as Medicaid non-covered."
+}

@@ -1,0 +1,14 @@
+{"id":"p-873476ad6e319539","type":"Combined","date":"April 2026",
+"ptq":["All true self pay patients will qualify for self-pay discounting, following the parameters within administrative policy number 1.18."],
+"dq":["Last Approved Date: April 2026"],
+"c":{
+"uninsured_100pct_charity_care":["Yes","200% FPG",["Appendix A 2026 Sliding Scale 100% 75% Family Size 200% of Federal Poverty Guideline or less 201% to 300% of Federal Poverty Guideline"],10],
+"uninsured_sliding_scale":["Yes","201–300% FPG: 75%",["Services eligible under this Policy will be made available to the patient on a sliding fee scale, depending on financial need, as determined by Federal Poverty Levels (FPL)"],4],
+"insured_charity_care":["Yes","300% FPG",["Patients with these financial liabilities are eligible to apply for financial assistance under this policy."],2],
+"catastrophic_tier_above_fpg":["Yes","any income, responsibility ≥25% of annual household income",["A catastrophic financial burden is defined as patient financial responsibility that equals or exceeds 25% of the patient's verified annual household income."],5],
+"presumptive_eligibility":["Yes",null,["Presumptive Scoring may be utilized in determining eligibility for financial assistance."],6],
+"explicit_medicaid_noncovered_los":["Yes",null,["If a patient has Medicaid coverage and is responsible for non- covered services (i.e. self-administered drugs, childbirth education), Covenant will consider those charges to qualify for a Financial Assistance adjustment."],4],
+"insured_opt_out_red_flag":["No",null,["Patients with OON will be eligible to apply for financial assistance."],2],
+"covers_physician_services":["Yes",null,["The FAP covers hospital services provided at Covenant facilities and professional services provided by employed Covenant physicians."],11]
+},
+"summary":"Covenant Medical Center (Saginaw, MI) Financial Assistance Policy AP.130, last approved April 2026. 100% assistance at or below 200% FPG and 75% at 201–300% FPG; insured copays, coinsurance, deductibles, out-of-network and exhausted benefits are eligible. Catastrophic review when responsibility is 25%+ of income. Mentions a self-pay discount under separate policy 1.18 with no terms (typed Combined; uninsured_discount_in_fap No as it is outside this policy). Intended for US citizens or visa/permanent residents (international No). Medicaid non-covered services covered."}
