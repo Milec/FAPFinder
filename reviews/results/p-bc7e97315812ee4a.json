@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bc7e97315812ee4a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-09-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "401%+ FPG, bills >=20% of income: 60%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum, 1-year interest-free (balance ≤$1,000); up to 2 years above"
+    }
+  },
+  "summary": "Southcoast Health System combined financial assistance, credit and collection policy (MA), effective September 8, 2026. No financial responsibility at or below 200% FPG; 201-400% FPG on a sliding scale in Attachment A, whose table is not readable (percentage null). SHG patients at or below 400% FPG are presumptively eligible. 401%+ FPG with bills 20%+ of income get 60% off. Uninsured and underinsured covered. Interest-free payment plans with $25 minimum. The policy applies to Southcoast Physicians Group; the provider list is referenced."
+}

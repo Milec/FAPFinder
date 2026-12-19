@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bcb60bb1ca6c0cba.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-05-11",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "126–400% FPG: 80%–36%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, liability >25% of family income: 75%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Wilson Health (Ohio) FAP, revised 05/11/2026. Charity Care Discount for uninsured or underinsured patients up to 400% FPG: 100% at 100-125%, 80% at 126-150%, 60% at 151-200%, 40%, 38%, then 36% at 301-400%. Medically indigent (liability over 25% of family income) get 75%, with no income ceiling. HCAP free care at or below 100% FPG. Patients enrolled in traditional Medicaid are excluded (spend-down patients allowed), treated as a payer-specific insured exclusion. Presumptive scoring mentioned."
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-babda82e43501bb1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "07/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–299% FPG: 75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "299% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Sleepy Eye Medical Center FAP (approved/effective 07/2026). Free care at or below 200% FPG, 75% discount at 200-299% FPG, none at 300%+. Uninsured and underinsured eligible; presumptive grants for deceased with no estate, homeless, and out-of-state Medicaid plans that will not cover services (borderline Medicaid non-covered call). Separately, uninsured patients under $125,000 income are capped at the lowest commercial payer rate regardless of FAP eligibility, so typed Combined. Interest-free plans, no stated cap. Assets considered generically (not 413.89)."
+}

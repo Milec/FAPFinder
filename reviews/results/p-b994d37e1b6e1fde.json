@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b994d37e1b6e1fde.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-06-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–300% FPG: Medicare rate +40% to Medicare rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">200% FPG insured / >300% uninsured, balance >25% of annual gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Evans Memorial Hospital charity care policy (revised 06/24/2024). Uninsured: free at or below 150% FPG, then Medicare-rate-based adjustments up to 300% FPG. Insured: 100%/80%/70% adjustment of patient liability up to 200% FPG. Catastrophic adjustment up to 75% for insured or uninsured patients whose balance exceeds 25% of annual gross income. Doctors to Go physician charges are excluded. Residency in Evans/Tattnall counties required except emergencies. No general uninsured discount outside the charity scale."
+}
