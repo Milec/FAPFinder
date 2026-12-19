@@ -1,0 +1,63 @@
+{
+  "docId": "p-8dd65306b4bf5a73",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:14.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Emerson Hospital provides Uninsured Patients a discount from charges for most services. This program is inclusive of patients at all income levels with no financial qualifications or application required"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Emerson Hospital provides Uninsured Patients a discount from charges for most services."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household MassHealth MAGI as % of FPG Discount - Charged Service Discount - Co- payment, Deductible 0% to 200% 100% 100% 200% to 400% AGB None"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household MassHealth MAGI as % of FPG Discount - Charged Service Discount - Co- payment, Deductible 0% to 200% 100% 100% 200% to 400% AGB None"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Discount - Charged Service Discount - Co- payment, Deductible"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Discount - Charged Service Discount - Co- payment, Deductible"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "inclusive of care provided by Emerson-employed physicians who provide services at the hospital or in a hospital-licensed clinic"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Those guidelines require a minimum monthly payment of $25 with a payment schedule of one year for balances less than $1,000 and two years for larger balances."
+      ],
+      "page": 5
+    }
+  }
+}

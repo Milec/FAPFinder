@@ -1,0 +1,58 @@
+{
+  "docId": "p-8d11165c12018efe",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:45.209Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will automatically qualify for a Self -Pay Discount of up to 40% of charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will automatically qualify for a Self -Pay Discount of up to 40% of charges"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "which may result in the patient receiving free or discounted care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "PCHC will use the Sliding Fee Scale, which is linked to this policy, to determine eligibility for Financial Assistance and, if the patient is eligible, the amount of such assistance"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "PCHC will provide a 100% discount to patients deemed presumptively eligible for Financial Assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "To qualify for Financial Assistance under this Policy, the patient must:",
+        "A. Be Uninsured."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payment plans lasting up to 30 months will be established for individuals receiving partial Financial Assistance, including those who are Uninsured. No interest will accrue to account balances while payments are being made."
+      ],
+      "page": 8
+    }
+  }
+}

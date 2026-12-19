@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8de245f7a66a78cb.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum; 36 months"
+    }
+  },
+  "summary": "Wayne County Hospital (KY) Financial Assistance Policy with no policy date (approval/review fields blank; exhibits are as of April 30, 2019, used only as context). Program is for uninsured self-pay patients only: 100% discount at or below 150% FPL with a countable-resources test and Medicaid denial required, and no lesser discounts above 150%. All self-pay patients are also capped at AGB regardless of income, hence Combined. Contracted ER, radiology and pathology physicians are excluded (Exhibit B); Exhibit A names covered providers. Interest-free payment plans have a $25 minimum or 36 months."
+}

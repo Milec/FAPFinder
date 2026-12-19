@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8e28c6eb7e259082.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2023-03-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "0–200% FPG (liability over $1,500)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: capped at 3% of income; 301–400%: 4%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "$1,500 out-of-pocket"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "HCA/Parallon charity policy PARA.PP.OPS.016, approved 02/23/2023, effective 03/01/2023. Uninsured and underinsured patients with income 0–200% FPG get a full write-off; at 201–400% FPG balances are capped at 3% or 4% of income, with fixed caps for insured emergency-only accounts. Eligibility generally needs $1,500+ out-of-pocket on an account (managers may review smaller). Uninsured patients are capped at the lesser of this or an unquantified 'uninsured discount model'. Medicare beneficiaries need independent income/resource verification; dual-eligibles and Medicaid non-payment are covered. No payment-plan cap or physician list."
+}

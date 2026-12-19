@@ -1,0 +1,59 @@
+{
+  "docId": "p-8ec7949d463bae53",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:23.185Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The terms \"Community Care Policy\" and \"Financial Assistance Policy\" (or, \"FAP\") may be used interchangeably herein."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 5/13 9/16 3/17 6/17 12/01/17 7/14/21 11/22 1/16/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Community Care Thresholds % of Poverty Community Care % < 150% 100% 151 - 275% 75% 276 - 400% 51%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Community Care Thresholds % of Poverty Community Care % < 150% 100% 151 - 275% 75% 276 - 400% 51%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Discounts will be applied to gross charges and/or patient responsibility after insurance."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Deceased No Assets - based on the conclusion that the decedent has no assets and therefore no ability to pay. No Community Care application needs to be filled out."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Discounts will be applied to gross charges and/or patient responsibility after insurance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Community Care also applies to all charges incurred by RAMC employed physicians at RAMC Physician's Group and RAMC Specialty Center."
+      ],
+      "page": 5
+    }
+  }
+}

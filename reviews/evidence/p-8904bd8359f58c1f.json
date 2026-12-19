@@ -1,0 +1,53 @@
+{
+  "docId": "p-8904bd8359f58c1f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:04.278Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Carson Valley Health offers both free care and discounted care, depending on individuals' family size, assets and income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "09/8/2017, 08/28/2018 Minden Family Medicine & Complete Care 02/07/2019, 03/07/2020,7/14/2020, 4/1/2022, 2/17/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If income is below 200% (shown below) of FPIG eligible for Full write-off."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If income is above 200% but below 350% (shown below) of FPG, eligible for Partial write-off."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients eligible for the following programs/services are deemed medically indigent and may not require a complete Community Care application in order to be considered for the program"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient having some insurance coverage but not enough, or when a patient is insured yet unable to afford the out-of-pocket responsibilities not covered by patient insurer."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
