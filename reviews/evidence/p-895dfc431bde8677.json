@@ -1,0 +1,47 @@
+{
+  "docId": "p-895dfc431bde8677",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:20.560Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients receiving medically necessary services will receive a charitable reduction/discount to total charges equaling 30%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISED: 04/20/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients receiving medically necessary services will receive a charitable reduction/discount to total charges equaling 30%."
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Table I: 2022 Guidelines 200% Actual Federal Poverty Guidelines Family Members 100% Reduction"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: The patient has some level of insurance or third-party assistance, but still has out-of-pocket expenses that exceed his or her financial abilities, such as deductibles or co-pays."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals underinsured"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

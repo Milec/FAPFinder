@@ -1,0 +1,47 @@
+{
+  "docId": "p-88260a897b993e8e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:03:34.273Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Astera Health has elected to provide a reasonable number of services without charge or at a discount to people who cannot afford to pay for needed care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved By: Kim Aagard, CFO 04/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Astera Health has established the income guidelines to be 200% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients may be given financial assistance if they are/or have been enrolled in Medicaid or PMAP coverage within the last 12 months, are incarcerated"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Transfer any medical insurance benefits that apply to the services provided."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "*PLEASE NOTE THAT ALL OTHER PROVIDERS AND SERVICES ARE COVERED UNDER THIS AGREEMENT."
+      ],
+      "page": 7
+    }
+  }
+}

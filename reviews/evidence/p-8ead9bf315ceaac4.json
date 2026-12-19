@@ -1,0 +1,53 @@
+{
+  "docId": "p-8ead9bf315ceaac4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.161Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Mt. SAN RAFAEL HOSPITAL CHARITY CARE POLICY This policy establishes a framework for Mt. San Rafael Hospital to identify patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 11/03/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "care with no obligation or with a discounted obligation to pay for the services rendered"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients may only be granted classification as Financially Indigent if their yearly income as set forth on the Financial Assistance Application is less than or equal to 250% of the poverty guidelines"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent means an uninsured or underinsured person who is accepted for"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient's remaining bill must be greater than 50% of the patient's income, and the patient's income must be greater than 500% of the Federal Poverty Guidelines."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financially Indigent means an uninsured or underinsured person who is accepted for"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-88ead2e0ff6126ee.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-07-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 90%; 301–400% FPG: 80%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Olean General/Bradford Medical Park (NY) financial assistance policy, revised 07/08/2026. Free care at or below 200% FPG, 90% discount at 201–300% and 80% at 301–400% FPG; no asset test. Insured patients qualify only if 'underinsured' (paid medical expenses over 10% of income), so the hurdle is scored Yes. Presumptive eligibility and Medicaid non-covered services are covered. Non-employed physicians are excluded (not a covered-provider list), so physician coverage is No. Immigration status is not a factor, but non-U.S. residents are not addressed. A NYS self-pay fee schedule is mentioned without clear separate status; type kept FAP."
+}

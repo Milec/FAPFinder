@@ -1,0 +1,64 @@
+{
+  "file_name": "p-88260a897b993e8e.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-04-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Astera Health (Wadena, MN) FAP: free or discounted care for those at or below 200% of FPG and under asset limits ($10,000 single/$25,000 family; hospital balances only). Discount depth for eligible patients is not tabulated, and care is limited to AGB (Medicare method). Uncompensated Care gives 100% forgiveness without application to Medicaid enrollees and incarcerated patients. Adjustments apply to 'self-pay balances' after insurance; insured access is not stated explicitly, so insured charity care is No. Date: revised 4/24; exhibits approved 04/01/2024."
+}

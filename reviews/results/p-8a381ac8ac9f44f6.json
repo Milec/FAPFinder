@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8a381ac8ac9f44f6.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "11/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<275% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket ≥30% of income and assets"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Trinity Health (ND/MT) Financial Assistance/Uninsured Policy, approved/revised 11/2025. 100% assistance below 275% FPG with strict liquid/secured asset limits; no tiered discounts. Uninsured patients who do not qualify get an automatic 40% Uninsured Discount (hence Combined). Medical Hardship covers out-of-pocket costs of 30% or more of income and assets (patient pays the lesser of 30% of charges or 30% of income/assets). Applicants must be US citizens/permanent residents of ND/NE Montana, with emergency exceptions. Red flag: assistance may be denied to people who decline coverage or whose plan treats Trinity as out-of-network. Independent physicians are excluded."
+}

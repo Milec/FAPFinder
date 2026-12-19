@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8e2cb6d301024027.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-12-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–450% FPG: discount, payment up to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Coshocton Regional Medical Center (OH, Prime Healthcare) Patient FAP, board-approved 12/08/2025. Charity Care (full write-off) up to 350% FPG for self-pay patients (and Ohio non-Medicaid residents); Discount Payment Program for 351–450% FPG limits payment to AGB. Insured patients do not get Charity Care but can use the Discount Payment Program only if out-of-pocket costs exceed 10% of income (hurdle Yes). I scored the opt-out red flag No because insured cost-sharing remains eligible through the discount program; this is borderline. Covers Medicaid restricted-benefit services and days beyond a length-of-stay limit. Non-employed physicians, and per the application all physicians, are not covered. Extended payment plans are interest-free without a cap."
+}
