@@ -1,0 +1,58 @@
+{
+  "docId": "p-38a7e31a73cc0518",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All Day Kimball Hospital patients who are determined to have no active insurance for a given date of service will have their associated charges adjusted to the hospital's most recently calculated AGB as described above."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "10/1/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All Day Kimball Hospital patients who are determined to have no active insurance for a given date of service will have their associated charges adjusted to the hospital's most recently calculated AGB as described above."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "i. 0 - 100% of Federal Poverty Level 100% discount ii. 101% - 200% of Federal Poverty Level 100% discount"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "iii. 201% - 400% of Federal Poverty Level 75% discount"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients whose patient responsibility after all eligible discounts is greater than 25% of the gross annual family income, may be eligible for Catastrophic financial assistance and awarded 100% on open balances"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured patients who show proof of denial from the State of Connecticut Department of Social Services (DSS) office may qualify for financial assistance if they meet all the following criteria:"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

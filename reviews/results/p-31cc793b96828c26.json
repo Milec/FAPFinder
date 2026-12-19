@@ -1,0 +1,64 @@
+{
+  "file_name": "p-31cc793b96828c26.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-09-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "401–600% FPL: 95%–85% (uninsured)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income, interest-free"
+    }
+  },
+  "summary": "Cedars-Sinai / Huntington Financial Assistance Policy (effective 01/01/25, revision date 09/01/25). Charity care at or below 400% FPL; discount payments 401–600% FPL (uninsured 95%–85%, underinsured 90%–60%). Self-pay patients automatically get a discounted rate without an application (Combined). Covers faculty and employed physicians. Presumptive eligibility via social determinants. Payment plans max 10% of monthly income. 'High Medical Costs' (10% of income) is defined but only a discretionary Medical Indigency path is described, so catastrophic scored No."
+}

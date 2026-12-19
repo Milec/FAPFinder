@@ -1,0 +1,49 @@
+{
+  "docId": "p-36549c34112a75c2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The principal beneficiaries of the Financial Assistance Policy are intended to be Uninsured patients, who are United States citizens, whose Annual Household Income does not exceed 150% of the Federal Poverty Income Guidelines"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: December 10, 2019; May 26, 2020; October 14, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If you are a United States citizen, your Household Income is at or below 150% of the FPG and you do not have assets in excess of $50,000, you will receive 100% financial assistance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:",
+        "The patient is a beneficiary under Women, Infants and Children programs (WIC);"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "if a patient qualifies for Medicaid but funding is not available to pay for Emergency Services and other Medically Necessary Services or Medicaid denies coverage for particular Emergency Services and other Medically Necessary Services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients are not eligible for financial assistance, as provided for in this Policy, if the patient is eligible to receive reimbursement for any portion of a patient's bill from any first or third party payor, including health insurance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the patient is seeking Emergency Services or Medically Necessary Care for inpatient or outpatient hospital or physician services"
+      ]
+    }
+  }
+}

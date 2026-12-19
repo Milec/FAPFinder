@@ -1,0 +1,58 @@
+{
+  "docId": "p-34410a57bfff38ea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy will also provide guidelines for amounts that will be charged to all uninsured individuals that receive emergency or medically necessary services covered by this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVISED: 6/16; 04/17, 6/17; 4/18, 7/19; 6/20, 10/20, 8/22, 02/26, 10/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The amount billed to the individual will not exceed the amount generally billed to Medicare patients (20% discount), prior to receiving the Financial Assistance Application."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household incomes at or below 200% of the Federal Poverty guidelines will qualify for a 100% discount for medically necessary services provided"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household incomes between 201-300% of the Federal Poverty guidelines will qualify for a 50% discount for medically necessary services provided"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance only applies to the patient's liability portion of the charge after all other third-party payments are applied."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients receiving benefits from Iowa Medicaid and/or out of state Medicaid will be presumed eligible for 100% Financial Assistance without completing the Financial Assistance Application."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured patients will not be billed more than the average of the commercial in network rate if their policy is out of network and accepted at the time of the visit."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Compass Memorial Healthcare Employed Providers Emergency Medicine Included"
+      ]
+    }
+  }
+}
