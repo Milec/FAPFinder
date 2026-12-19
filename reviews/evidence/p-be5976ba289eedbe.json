@@ -1,0 +1,53 @@
+{
+  "docId": "p-be5976ba289eedbe",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:06.533Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy defines the process for determining when qualified low income uninsured and underinsured patients of the Contra Costa Regional Medical Center (CCRMC) and Health Centers (HCs) are eligible to receive a partial discount on their medical care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "JUL 2026 Policy for Discount Payment Program"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients are patients who have third party insurance coverage but are considered to have high medical costs because they have annual out-of-pocket medical expenses that exceed the lesser of 10% of the patient's current family income"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "if they have out-of-pocket medical expenses in the prior 12 months (whether or not at CCHS) that exceed 10% of the family's current income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "an attempt will be made to make a presumptive eligibility determination without such documentation."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Ineligible underinsured patients will be billed for any unpaid balance after their third-party insurance payment has been received."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This includes emergency services provided by an emergency physician"
+      ],
+      "page": 2
+    }
+  }
+}
