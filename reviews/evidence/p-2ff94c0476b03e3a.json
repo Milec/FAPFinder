@@ -1,0 +1,53 @@
+{
+  "docId": "p-2ff94c0476b03e3a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:03.682Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Automatic discount for the uninsured: All uninsured patients are given a discount from charges (\"Uninsured Discount\") regardless of financial resources."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 1/18/2012; 07/01/2016; 02/23/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Automatic discount for the uninsured: All uninsured patients are given a discount from charges (\"Uninsured Discount\") regardless of financial resources."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An uninsured Guarantor with Family financial resources less than 200% of the Federal Poverty Guideline for their family size are given \"full\" F.A."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "An insured Guarantor with Family financial resources less than 200% of the Federal Poverty Guideline for their family size will receive full F.A. for the remaining patient liability"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Accounts that are not collectable from guarantors due to filing of bankruptcy should be discounted as F.A."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "including uninsured and under -insured regardless of their ability to pay for all or part of that care"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

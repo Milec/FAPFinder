@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2a9e3a8e9a625ab9.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<100% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "100–200% FPL: 75%, 50%, then AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Box Butte General Hospital FAP (Baird Holm template); no policy date given (only © 2015). Must be 'Uninsured or Underinsured' with income ≤200% FPL; sliding scale: below 100% FPL 100%, 100–133% 75%, 134–166% 50%, 167–200% AGB. Odd net-worth test: bills under 30% of net worth disqualify. 'Underinsured' includes copay/deductible >15% of net worth but also coverage-gap prongs, so not scored as a hurdle. Employed physicians covered; independent physicians per list. Medicaid application required. Presumptive eligibility at hospital discretion."
+}

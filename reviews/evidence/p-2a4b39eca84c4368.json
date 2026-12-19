@@ -1,0 +1,66 @@
+{
+  "docId": "p-2a4b39eca84c4368",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:41.392Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Coffeyville Regional Medical Center (hereinafter referred to as CRMC) provides financial assistance to patients who are eligible pursuant to this Financial Assistance Policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 12/2/2024 Effective 12/2/2024 Last Revised 12/2/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 250% = 100% write off"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "251% - 300% = 75% write off",
+        "351% - 400% = 25% write off"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are self-pay, or who have an outstanding bill after all insurance payments have been received, may qualify for financial assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible patients - verified to be eligible at the time of the application, but was not on the date of service; spenddown; or non-covered services;"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are self-pay, or who have an outstanding bill after all insurance payments have been received, may qualify for financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "including employed physician services and emergency services"
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3005c2067789d2f5.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": "2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–225% FPL: AGB 55.7% + 20% / AGB 55.7%"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "MaineGeneral Medical Center one-page '2026 Income Guidelines' table (not a full policy; typed Other, scored from its terms). Tiers at 150% FPL (FULL), 200% (P-1) and 225% (P-2) with AGB 55.7% based amounts; column/row mapping of FULL vs AGB+100%/+20% is garbled. P-1 and P-2 carry a footnote 'Asset Test / Insured Patients Excluded Unless Benefits are Exhausted' (read as insured exclusion; whether it covers FULL is unclear). Only the guideline year is given as a date."
+}

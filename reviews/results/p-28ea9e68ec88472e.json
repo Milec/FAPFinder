@@ -1,0 +1,64 @@
+{
+  "file_name": "p-28ea9e68ec88472e.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-09-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–299% FPG: 80%; 300–399%: 50%; 400–500%: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of gross annual household income"
+    }
+  },
+  "summary": "Valley View Hospital FAP (CSF.001), board-approved Sept 16, 2025. Sliding discount table is partly garbled (levels 1–5: presumed eligibility, then 200–299%, 300–399%, 400–500% FPG) with discounts 100/100/80/50/50%; the free-care FPG ceiling is not legible, so percentage is null. Co-pays and deductibles may be eligible. Net-asset test ($20,000) is generic, not Medicare-specific. Payments capped at 10% of gross annual household income. No international patient language beyond non-discrimination."
+}

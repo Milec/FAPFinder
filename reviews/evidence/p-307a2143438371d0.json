@@ -1,0 +1,55 @@
+{
+  "docId": "p-307a2143438371d0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:17.642Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy (the \"Policy\") at City of Hope (\"CoH\") is to promote and facilitate access to high quality healthcare"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Date: 06/13 Previous Effective Date: 9/2/22 Effective Date: 7/1/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients with Gross Family Income less than or equal to 250% of the Federal Poverty Level (FPL) who are approved for financial assistance qualify for a 100% discount."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with Gross Family Income less than or equal to 250% of the FPL, who have limited medical benefits or have fully exhausted their medical benefits, and who are approved for financial assistance, qualify for a 100% discount to amounts due after insurance coverage has been applied."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Financial Assistance - Financial assistance awarded after CoH uses an automated, predictive scoring tool"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "New patients who are insured and seek care at CoH when CoH is out of network, and who do not have out of network benefits, are not eligible for financial assistance under this policy."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "as required by third party coverage, including Medicare deductible or coinsurance and Medicaid Share of Cost"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers services billed by CoH including hospitals, physician groups and outpatient care centers."
+      ],
+      "page": 2
+    }
+  }
+}
