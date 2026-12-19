@@ -1,0 +1,39 @@
+{
+  "docId": "p-61145ef048d7b9ff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.704Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care Eligibility Guidline"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 3/17/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% FPL Over 300% FPL 100% 0%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% 50% 201-250% FPL 251-300%FPL"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

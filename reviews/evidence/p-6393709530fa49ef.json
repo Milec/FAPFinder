@@ -1,0 +1,53 @@
+{
+  "docId": "p-6393709530fa49ef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.705Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The full amount of hospital charges that are not covered by public or private sponsorship will be determined to be Financial Assistance for any patient whose gross family income is below 201 percent of the current federal poverty guidelines"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 10/19/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0%-200% 100% 201%-250% 75% 251%-300% 50%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "0%-200% 100% 201%-250% 75% 251%-300% 50%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "sliding fee schedule shall be used to determine the amount which shall be written off for patients that are under-Insured and/or have a primary payment source"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Administration may choose to grant Financial Assistance based solely on the initial determination."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to the extent that the persons are unable to pay for the care or to pay deductible or coinsurance amounts required by a third-party payer"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

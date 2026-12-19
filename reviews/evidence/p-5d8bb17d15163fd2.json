@@ -1,0 +1,60 @@
+{
+  "docId": "p-5d8bb17d15163fd2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.703Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Myrtue Medical Center will provide uninsured patients who receive inpatient or outpatient medically necessary services from Myrtue Medical Center, with an \"uninsured discount\" from Myrtue's charges",
+      "Application of the uninsured discount does not preclude a patient from applying and qualifying for additional financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Rev. 2-2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Myrtue Medical Center will provide uninsured patients who receive inpatient or outpatient medically necessary services from Myrtue Medical Center, with an \"uninsured discount\" from Myrtue's charges"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 100% of poverty will receive a full 100% discount."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 100% of poverty, but at or below 200% of poverty, will be charged according to the Myrtue's sliding fee schedule."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "free or discounted care to those who have no means, or limited means, to pay for their medical services (uninsured or underinsured)"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Myrtue Medical Center may choose to classify delinquent accounts as \"presumptive charity\" when independent results indicate an inability to pay"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "free or discounted care to those who have no means, or limited means, to pay for their medical services (uninsured or underinsured)"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
