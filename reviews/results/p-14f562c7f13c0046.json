@@ -1,0 +1,64 @@
+{
+  "file_name": "p-14f562c7f13c0046.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-10-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Medicare-like rates"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income"
+    }
+  },
+  "summary": "Valley Presbyterian Hospital (CA) Charity Care and Discounted Care policy (PolicyStat, pending approval; last revised 10/14/2026). Charity care for uninsured patients at or below 400% FPG; discounted care for self-pay or high-cost patients up to 400% FPG, plus an Uninsured Discount Program for all uninsured (Combined). Insured patients qualify only with high medical costs (>10% of income). Covers Medi-Cal denied days/non-covered services, presumptive eligibility, 10% payment-plan cap. Physician coverage is conflicting: Exhibit B lists participating groups, yet the summary says FAP does not apply to physician services. Discount percentages not stated."
+}

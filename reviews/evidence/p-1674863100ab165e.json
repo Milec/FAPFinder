@@ -1,0 +1,65 @@
+{
+  "docId": "p-1674863100ab165e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.231Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Assistance Sliding Fee Discount Program O-179"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 2/1/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 200% of current Federal Poverty Guidelines may receive a full 100% discount adjustment patient owed portion of the billed charges (full write - off)."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 200% of poverty, but at or below 400% of current Federal Poverty Guidelines, will be charged according to the attached sliding fee schedule"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "provide free or discounted care to those who have no means, or limited means, to pay for their medical services (insured or uninsured)"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical debt is defined as medical debt which is more than 25% of the annual income of the patient's family. PMC debt in excess of the 25% is adjusted off to financial assistance."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount tha t can be granted is a 100% write off from the account balance"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services performed with Out of Network coverage whereby the patient knowingly elects to pursue services regardless of non-coverage benefits or penalty."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients will first be offered a 12-month interest free payment arrangement or an extended payment arrangement through the PMC loan program."
+      ],
+      "page": 4
+    }
+  }
+}
