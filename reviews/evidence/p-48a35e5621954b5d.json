@@ -1,0 +1,73 @@
+{
+  "docId": "p-48a35e5621954b5d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:22.229Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy constitutes the County's Charity Care and Discount Payment program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "This policy was last updated on December 12, 2024."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income at or below 400% of the Federal Poverty Level 100% Charity Care"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income between 401% - 449% of the Federal Poverty Level 70% Discounted Payment Family Income between 450% - 549% of the Federal Poverty Level 50% Discounted Payment"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Amount of Financial Assistance Available to County Residents Who Are Either Self-Pay Patients or High Medical Cost Patients Based on Family Income"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Incurred annual out-of-pocket healthcare costs at the County that exceed the lesser of 10% of the Patient's current Family Income or Family Income in the prior twelve (12) months"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the Health System may develop and rely on a tool to presumptively enroll patients into the Healthcare Access Program based on existing enrollment in programs such as homeless services, the Women, Infants and Children (WIC) program"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "patients who qualify for a government insurance program but receive services that are not covered under such program, and (b) patients whose benefits are exhausted prior to or during the provision of services"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Examples include, but are not limited to, Medicare copays and Medi-Cal cost sharing, as well as copayments, coinsurance, deductibles, and other cost-sharing amounts due from an insured patient under the patient's health insurance plan."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The County does not consider a patient's assets when determining eligibility for Charity Care or a Discounted Payment."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "consisting of monthly payments that are not more than 10 percent of a patient's Family Income for a month"
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "docId": "p-4632eeb9b0aaefdc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:39.893Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity care is available to patients who qualify under this policy. Underinsured and uninsured patients who do not meet charity guidelines may qualify for discounted care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Issue Date : June 2013 Revision Date: August 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "is less than or equal to 300% of the current Federal Poverty Guidelines (FPG), then the patient is eligible for a 100% reduction of any unpaid balance"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the patient's household income, adjusted for size, is between 300% and 400% of the FPG, the patient shall be eligible for a discount that is annually calculated using a \"look back\" 1 method"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured and uninsured patients who do not meet charity guidelines may qualify for discounted care."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if a patient's non-elective charges from TGH exceed 25% of the patient's annual household income",
+        "the patient is eligible for a 100% reduction of any unpaid balance"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may be eligible for a discount of the full unpaid balance in the absence of a completed Financial Assistance Application Form if the patient meets one or more of the following:"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients eligible for Medicaid or other indigent care programs (i.e. HCHCP) may be eligible for free or discounted care for non-covered services (including charges for days exceeding any length of stay limit)."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services and procedures not covered by a patient's insurance unless deemed necessary by TGH Medical Staff to treat an emergency medical condition under EMTALA and/or Florida law"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "In compliance with federal law, TGH will obtain independent income and resource verification for Medicare beneficiaries."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The providers listed below follow the hospital's financial assistance policy."
+      ],
+      "page": 5
+    }
+  }
+}

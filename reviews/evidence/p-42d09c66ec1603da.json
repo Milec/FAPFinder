@@ -1,0 +1,62 @@
+{
+  "docId": "p-42d09c66ec1603da",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:56.382Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This program is designed to provide free or discounted care to those who have no means or limited means, to pay for their medical services (Uninsured or Underinsured)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE(S): 09/07; 02/09; 07/12; 04/14; 05/15; 07/16;11/17;10/18,12/2019,6/2020,7/21,02/22,03/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Unit Income of 100% or less of the Federal Poverty Guidelines qualifies for a 100% charity discount, which means that their services are free."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Unit Income of 101%-150% of the Federal Poverty Guidelines qualifies for a charity discount of 75% of charges.",
+        "Family Unit Income of 151%-200% of the Federal Poverty Guidelines qualifies for a charity discount of 50% of charges."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients can qualify for a charity discount if their family income falls in the above sliding scale."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Insured and uninsured patients who are not eligible for charity care and the patient's responsibility exceeds 25% of the Family Unit Income may qualify for a catastrophic charity adjustment"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients can qualify for a charity discount if their family income falls in the above sliding scale."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Charity care will be provided to uninsured and insured patients when net assets are not sufficient"
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to Hendry Regional Medical Center and Hendry Regional Specialty Group."
+      ],
+      "page": 1
+    }
+  }
+}

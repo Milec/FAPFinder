@@ -1,0 +1,57 @@
+{
+  "docId": "p-48e2184253a74e77",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:22.233Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Our Community Care program offers free or discounted care to qualified individuals who have healthcare needs and are uninsured, underinsured or otherwise unable to pay for medically necessary care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who can demonstrate a household income that is at or below 250% of the federal poverty guidelines are eligible for a 100% discount of patient balance."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients demonstrating household income of 251%-300% of the federal poverty guidelines are eligible for a 50% discount or discount to the current amount generally billed (AGB) whichever is the greater discount."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient must be uninsured, underinsured, or able to demonstrate a true inability to pay for medically necessary services."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are unable to complete an application may be eligible for Community Care if other evidence is available which may indicate financial hardship."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient must be uninsured, underinsured, or able to demonstrate a true inability to pay for medically necessary services."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "are billed by Mile Bluff Medical Center or MBMC Clinics and are eligible for consideration under the Community Care Program. a. Emergency Medicine Physicians who provide services in the Mile Bluff Medical Center, Inc emergency room."
+      ],
+      "page": 4
+    }
+  }
+}

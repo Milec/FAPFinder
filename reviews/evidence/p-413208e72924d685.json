@@ -1,0 +1,27 @@
+{
+  "docId": "p-413208e72924d685",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:03.250Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Completing this application and providing all required documents will help IMH determine if you qualify for discounted services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is not typically available for: Insurance copayments, Insurance deductibles, failure to comply with reasonable requirements such as obtaining authorizations or referrals and individuals who opt out of insurance coverage."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

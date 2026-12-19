@@ -1,0 +1,60 @@
+{
+  "docId": "p-423ac291e984c8a8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:10.779Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Offering a discount, upon request, limiting the amount that BCMC will charge uninsured patients for emergency or other medically necessary care to no more than the Amount Generally Billed (AGB)",
+      "This reduction is based on a sliding fee scale."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: July 2025, March 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Offering a discount, upon request, limiting the amount that BCMC will charge uninsured patients for emergency or other medically necessary care to no more than the Amount Generally Billed (AGB)"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "It is the policy of BCMC to provide services without charge or at a reduced rate to eligible patients who cannot afford to pay for care."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The program reduces the patient bill based on income and family size. This reduction is based on a sliding fee scale."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Those patients who have some form of third-party payer coverage for health services, but such coverage is insufficient to pay the current bill"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are deceased and have no estate are deemed to have no income for the purpose of determining financial assistance eligibility."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services that would have been covered by government programs, commercial insurance, or other third-party payers had the patient followed the requirements of their policy and/or procedural regulations"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

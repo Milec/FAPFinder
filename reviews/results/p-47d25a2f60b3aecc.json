@@ -1,0 +1,64 @@
+{
+  "file_name": "p-47d25a2f60b3aecc.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-10-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "≤600% FPG: capped at greater of AGB or Medicare/Medicaid"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–600% FPG: capped at greater of AGB or Medicare/Medicaid"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG (with out-of-pocket hurdle)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket expenses > 10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Resurrection Medical Center (Prime Healthcare, Chicago) Patient Financial Assistance Policy, last revised 10/15/2025. Charity Care (free) only for patients with no third-party coverage and income up to 350% FPL; Discount Payment Program up to 600% FPL (balance capped at the greater of AGB or Medicare/Medicaid). Insured patients are excluded from Charity Care and qualify for the discount program only if out-of-pocket costs exceed 10% of income. Broad presumptive list including Medicaid non-covered/length-of-stay. Non-employed physicians not covered. Interest-free plan, no stated cap."
+}
