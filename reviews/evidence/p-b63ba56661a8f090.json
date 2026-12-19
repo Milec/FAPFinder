@@ -1,0 +1,65 @@
+{
+  "docId": "p-b63ba56661a8f090",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:29.519Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Northern Regional Hospital will give all uninsured patients a 32% Self Pay discount on their billed charges regardless if they are approved for Charity Care or not."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Northern Regional Hospital will give all uninsured patients a 32% Self Pay discount on their billed charges regardless if they are approved for Charity Care or not."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Applicants that have gross household income at or below 200% of the Federal Poverty guideline (See Charity Care Matrix) and meet all other qualifications for Charity Care will receive a 100% discount"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients covered by Medicare, Medicare Advantage, Medicaid, or Medicaid Advantage insurance plans may apply for Charity Care once insurance processes and an outstanding account balance remains."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Charity Care will be allowed without an application for the following circumstances:"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Self-Administered Drug charges or non-covered services when a patient has Medicare primary and Medicaid secondary."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any Medicare Co-Insurance and Deductible amounts are not eligible for Charity Care write offs."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "They will be reported on the Medicare Bad Debt Log if Charity Care is approved."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers eligible hospital services provided at Northern Regional Hospital, as well as Hospitalists charges."
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "docId": "p-b60a84833541cd54",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:17.331Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Eligibility for financial assistance will be considered for patients receiving care at PCH who are uninsured, underinsured, ineligible for government programs"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 09/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Maximum annual Household Income for free care (200% of 2024 Federal Poverty Guidelines)"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Maximum annual Household Income for 75% discount (300% of 2024 Federal Poverty Guidelines)"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "patients receiving care at PCH who are uninsured, underinsured, ineligible for government programs"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There are instances when a patient may receive financial assistance discounts without an Application on file."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "who are uninsured, underinsured, ineligible for government programs that would pay for services, or otherwise unable to pay for their care"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The maximum amount PCH will collect in a 12-month period from a patient determined by PCH to be eligible under this section is 20% of the patient's family income."
+      ],
+      "page": 4
+    }
+  }
+}
