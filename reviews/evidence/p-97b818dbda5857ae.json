@@ -1,0 +1,36 @@
+{
+  "docId": "p-97b818dbda5857ae",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved N/A Effective Upon Approval Last Revised 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discounts of 100% on gross charges, known as \"free care\", are available for individual or family income at or below 200% of the most current Federal Poverty Level."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Under this circumstance, any amounts remaining due after payment by the insurer or medical assistance program shall be considered for financial assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "CCH may deny eligibility for Free Care when CCH has strong reason to believe that the applicant failed to comply with provisions of their health care insurance coverage when coverage for services does exist."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

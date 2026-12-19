@@ -1,0 +1,64 @@
+{
+  "file_name": "p-976ac1338a57fb1e.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free, 12–48 months"
+    }
+  },
+  "summary": "Marion Health FAP, revised July 1, 2024. Free care at or below 200% FPL, 75% at 201–275%, 50% at 276–350%, capped at AGB. Separately, self-pay patients (including insured patients who choose not to use coverage) get a 40% discount if not FAP-eligible, so Combined. Deductibles, coinsurance and non-covered services are eligible. Catastrophic assistance is discretionary and only within 250% FPL. Residency in the service area required. Exhibit A lists physician groups that do and do not accept the FAP."
+}

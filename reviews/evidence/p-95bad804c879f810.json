@@ -1,0 +1,63 @@
+{
+  "docId": "p-95bad804c879f810",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:18.033Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All self-pay (uninsured) patients are automatically eligible to receive a self- pay discount without submitting Financial Assistance Application."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 05/2025 Effective 01/2024 Last Revised 05/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients are charged the lesser of AGB or 70% of cost as the self-pay discount."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income up to 200% of the Federal Poverty Guidelines qualifies for a 100% discount."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income 201-400% of Federal Poverty Guidelines qualifies for a 70% discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance may include unpaid coinsurance, deductibles, and non-covered services if the patient meets the hospital's financial assistance eligibility criteria."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This includes non-covered charges for days exceeding Length of Stay limits set forth by individual states."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services that the patient elects under the HIPAA Privacy Act to not have billed to his/her health insurance and instead elects to pay for the services in full."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Provider group covered under this policy includes any and all providers who operate under Covenant's three hospitals."
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-98c4e044a8a51ba3.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "1/25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Self-pay discount based on estimated Medicare reimbursement"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "100–299% FPG: 90%–30%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "299% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical bills >100% of annual household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Grady Memorial Hospital charity/payment assistance policy, last revised 1/25. Discount from charges: 100% below poverty, then 90%–30% up to 299% FPG; underinsured patients and copays/deductibles can qualify. Separate self-pay discount (Oklahoma HB 2842) tied to Medicare reimbursement, stated not to be charity care. AMBIGUOUS: that discount is treated as in-FAP (same application) yet excluded from charity care; \"medically indigent\" is defined but no explicit tier; foreign nationals appear only as a presumptive scenario."
+}

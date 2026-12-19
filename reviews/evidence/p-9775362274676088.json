@@ -1,0 +1,53 @@
+{
+  "docId": "p-9775362274676088",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Formulated: 11/2024",
+      "Last Revised: 11/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the income of the Patient's Family does not exceed 350% of the current Federal Poverty Level"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The payment obligation of a patient eligible for the Discount Payment Program will be determined on a case-by-case basis but will not exceed the Amount Generally Billed (AGB)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances as listed below (presumptive eligibility)"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit;",
+        "Medicaid or other indigent care program denials;"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital does not qualify for Charity Care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

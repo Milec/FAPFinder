@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9ab9fa3c852fdd79.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2021-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "lesser of AGB or 25% of cost"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "up to 600% FPG (grid not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "25% of household gross income per 12 months"
+    }
+  },
+  "summary": "South Shore Hospital (Chicago) FAP effective January 1, 2021 (file name says December 2022; document dates used). Automatic self-pay discount (lesser of AGB or 25% of cost) for all uninsured patients makes it Combined. Sliding scale grid in Exhibit A is garbled (table not readable): percentages 100%–80% appear for bands up to 600% FPG, so tiers are Yes with no percentage. Collections capped at 25% of income for uninsured up to 600% FPG. Illinois residents only."
+}
