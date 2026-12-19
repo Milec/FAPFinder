@@ -1,0 +1,60 @@
+{
+  "docId": "p-c5c8eb470eea69df",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:01:57.047Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy is intended to ensure our patients who are at or near the federal poverty level receive appropriate hospital-based medical services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEW/REVISION DATES: 3/2/2015, 3/23/2016, 4/18/2016, 10/2/2017, 10/1/2018, 5/29/2019, 1/1/2020, 1/12/2022, 07/01/2022, 02/15/2024, 06/17/2024, 10/01/2024 / 08/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 300% of the Federal Poverty Level (FPL) for a 100% financial assistance discount"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301% - 350% of the Federal Poverty Level (FPL) for a 75% financial assistance discount",
+        "351% - 400% of the Federal Poverty Level (FPL) for a 50% financial assistance discount"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to pay deductibles or coinsurance amounts required by a third-party payer based on the criteria in this policy"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Valley Medical Center & Clinics may waive income requirements, documentation, and verification if Financial Assistance eligibility is obvious."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Regardless of insurance (Medicare, Medicaid, Apple Health, Children's Health Insurance Program, etc.), Valley Medical Center & Clinics does not discriminate when providing financial assistance."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "For facility and/or professional services at Valley Medical Center & Clinics:"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
