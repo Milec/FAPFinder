@@ -20,8 +20,8 @@
       "percentage": "600% FPG"
     },
     "insured_high_medical_cost_hurdle": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "≤600% FPG and out-of-pocket >10% of family income"
     },
     "catastrophic_tier_above_fpg": {
       "yes_no": "No",

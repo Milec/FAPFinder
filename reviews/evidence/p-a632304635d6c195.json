@@ -55,6 +55,12 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the patient has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 10
     }
   }
 }

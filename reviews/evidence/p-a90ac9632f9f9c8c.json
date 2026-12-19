@@ -1,0 +1,33 @@
+{
+  "docId": "p-a90ac9632f9f9c8c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:13.698Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FROEDTERT SOUTH, INC. BILLING AND COLLECTION POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "February 10, 2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payments will not be extended beyond 18 months unless there are extenuating circumstances."
+      ],
+      "page": 3
+    }
+  }
+}

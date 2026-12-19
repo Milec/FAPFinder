@@ -1,0 +1,75 @@
+{
+  "docId": "p-a87004af666ea2e0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:57.668Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount: A discount to an uninsured patient's billed charged",
+      "The amounts to be collected from uninsured patients for emergency or other medically necessary care shall not exceed Amounts Generally Billed (AGB)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVISED: April 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The amounts to be collected from uninsured patients for emergency or other medically necessary care shall not exceed Amounts Generally Billed (AGB) as determined by the prospective method based on Medicare."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "updated the sliding scale including 100% discount for up to 200% of FPG and increasing eligibility to 400% of FPG."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients at or below 400% of the current FPG will be eligible for the Financial Assistance Program and discounts will be applied based on the Sliding Fee Schedule included in this policy."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "SMC has a Financial Assistance Policy established to provide financial support to uninsured/underinsured patients who are unable to meet personal payment responsibilities and who meet established criteria."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In certain situations, patients will be presumptively deemed eligible for financial assistance without completing the formal application process."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid unpaid portion for non-covered services",
+        "exceeding length of stay"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "SMC has a Financial Assistance Policy established to provide financial support to uninsured/underinsured patients who are unable to meet personal payment responsibilities and who meet established criteria."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any Deductible, Coinsurance, or Co Pay claimed as Medicare Bad Debt is excluded from being reported as Charity Care"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers practicing in any of the SMC locations are covered by this policy except those listed in Non- Covered Providers."
+      ],
+      "page": 3
+    }
+  }
+}

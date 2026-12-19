@@ -1,0 +1,61 @@
+{
+  "docId": "p-a78100edbfdb93fb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:26.867Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE PROGRAM"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 4/21/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with total household income less than or equal to 200% of the Federal Poverty Level will be eligible for 100% charity care write-off on the portion of the charges for which they are responsible."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with total household income more than 200% of the Federal Poverty Level but does not exceed 300% of the Federal Poverty Level will be eligible for 50% charity care write-off"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "is committed to providing charity care to persons who are uninsured, underinsured, or ineligible for a government program for emergency and other medically necessary care."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance will discount 100% of the self-pay portion without completing an FAP"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient/guarantor does not have insurance which Baker County Medical Services is considered \"Non- Par\" or \"Out of Network with no benefits payable.\""
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Baker County Medical Services will also take into account the beneficiaries total resources according to the Medicare code of federal regulations."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "EXHIBIT B - LIST OF COVERED AND NOT-COVERED PROVIDERS UNDER THE FINANCIAL ASSISTANCE POLICY Covered Providers and Location under this the Financial Assistance Policy"
+      ],
+      "page": 10
+    }
+  }
+}
