@@ -1,0 +1,47 @@
+{
+  "docId": "p-a8e6751ffcdb2378",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:07.850Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy defines the PVHMC Discount Payment Financial Assistance Program including its criteria, systems, and methods."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "05/11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For outpatient services the expected payment shall not exceed the established MediCal or Medicare rates, whichever is greater."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All patients can qualify for a discount payment, this includes uninsured patients or patients with high medical costs."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All patients can qualify for a discount payment, this includes uninsured patients or patients with high medical costs."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the patient's monthly payment shall not exceed 10% of a patient's family income for one month"
+      ],
+      "page": 2
+    }
+  }
+}

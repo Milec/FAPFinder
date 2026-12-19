@@ -1,0 +1,31 @@
+{
+  "docId": "p-a7d9d573bafe59b5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:45.665Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "ADM-Business Office 101 Billing Collection (501 R)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Such discounts are not part of the Financial Assistance Policy and may not be combined with Financial Assistance discount"
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "docId": "p-a7db8689b6434d12",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:45.681Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay accounts in which no insurance is billed are eligible for a 10% discount on the self-pay balance if paid within 30 days from the initial statement."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay accounts in which no insurance is billed are eligible for a 10% discount on the self-pay balance if paid within 30 days from the initial statement."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured or underinsured patients deemed unable to pay will be eligible to receive available financial assistance."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If the patient would have been eligible for other third party coverage but failed to comply with the terms of that payor and payment was denied, the patient will not be eligible for financial assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

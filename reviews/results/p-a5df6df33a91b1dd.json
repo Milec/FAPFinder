@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a5df6df33a91b1dd.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-02-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: lesser of AGB or discount (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket >10% of annual net family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Glenwood Regional (LA) HSA charity care/FAP FIN 27, last revised 2/24/2025. No-cost care at or below 200% FPG; 201–400% FPG gets a discount of the lesser of AGB or a percentage table that is blank in the text (table not readable). Eligible: uninsured, Medicaid-emergency non-covered services, inadequately insured, and insured/uninsured with out-of-pocket above 10% of income, with no stated income ceiling. Presumptive list includes undocumented patients (not scored as international). Physicians not mentioned."
+}

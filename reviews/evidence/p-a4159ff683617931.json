@@ -1,0 +1,33 @@
+{
+  "docId": "p-a4159ff683617931",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:17.908Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PHYSICIAN GROUP FAP Yes/No OFFICE TELEPHONE"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "October 24, 2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Christopher Worthen, M.D. Clay Center Family Physicians Yes (785) 632-2144"
+      ],
+      "page": 1
+    }
+  }
+}

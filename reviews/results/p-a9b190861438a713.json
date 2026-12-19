@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a9b190861438a713.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–600% FPG: 95%–85% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">600% FPG uninsured / >400% FPG insured, medical debt ≥ household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "prompt pay discount (amount not stated)"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ascension Illinois (Alexian Brothers) FAP, no policy date in the text. 100% discount to 250% FPL; sliding scale 95%–85% for uninsured to 600% FPL and 95%–90% for insured to 400% FPL; Means Test above those incomes when medical debt is at least household income. Illinois residents only (not an international rule). Out-of-network plan patients may be reduced or denied. Section B 'Other Assistance' uninsured/prompt-pay discounts are non-need-based and not subject to 501(r), so uninsured_discount_in_fap is No but type is Combined. Collections capped at 20% of income is not a payment-plan cap."
+}
