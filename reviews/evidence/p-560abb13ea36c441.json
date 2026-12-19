@@ -1,0 +1,66 @@
+{
+  "docId": "p-560abb13ea36c441",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:48.264Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Harney County Health District (the \"District\") is committed to providing financial assistance to improve access to care for patients who are unable to pay for healthcare services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED/REVISED: 4/7/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Adjusted Gross Income as a Percent % Discount of Total Patient Responsibility on Account 0% - 200% 100%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% 75% 301% - 350% 50% 351% - 400% 25%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "the District will pre-screen for presumptive financial assistance eligibility before the first bill for services is sent to any patient who is uninsured, is enrolled in a state medical assistance program, or will owe the hospital $1500 or more for an encounter after all adjustments from insurance or third-party payers"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "may not exceed more than 20% of the patient's annual family income in a calendar year",
+        "This same cap at 20% of annual family income also applies to patients that are not FAP-eligible."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the District will pre-screen for presumptive financial assistance eligibility before the first bill for services is sent"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "such financial assistance will be secondary to all other financial resources available to the patient including insurance, government programs, and third-party liability"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments of at least 5% of the original patient responsibility, but no less than $25 per month"
+      ],
+      "page": 5
+    }
+  }
+}

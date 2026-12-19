@@ -1,0 +1,73 @@
+{
+  "docId": "p-55f4097edf68766f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:37.520Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Discounts on hospital charges are available to uninsured patients through an automatic thirty percent (30% ) discount. Uninsured patient discounts are not considered Financial Assistance under this Policy.",
+      "Financial assistance will be provided to patients with a demonstrated inability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 02/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Up to 200% 100% 100% N/A"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201 - 250% 75% Discount equal to 100% of Medicare Cost to Charge Ratio 15% 251 - 300% 50%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance in the form of 100% discounts (free care) are available for patient-liability amounts remaining after insurance payments, for insured patients"
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if medical debt exceeds 15% of the patient's family annual gross income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Great Plains Health reserves the right to provide financial assistance even though an application has not been submitted for the applicable care. Circumstances include homelessness, death without estate"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that have third party insurance coverage do not qualify for the Uninsured Self-Pay Discount if they elect to not bill their insurance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "medical debt including Great Plains Health and Great Plains Health Physicians Network"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients receiving pre-negotiated discounts (package pricing) for services will not be eligible for Financial Assistance.",
+        "This discount is not considered Financial Assistance under this Policy."
+      ],
+      "page": 6
+    }
+  }
+}

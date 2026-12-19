@@ -1,0 +1,66 @@
+{
+  "docId": "p-5106805968ddc831",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:07.397Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of CMCI to provide full or partial financial assistance to patients and/or guarantors"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval: 05/08/2017; 06/03/2020; 09/30/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your household income is at or below 137% of the FPL you may be eligible for a discount of 100%."
+      ],
+      "page": 16
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a household income of 138%-300% of the FPL may qualify for a discount from a scale of 60% to 80%."
+      ],
+      "page": 16
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "patients who are uninsured or underinsured and who have household incomes less than 300% of the federal poverty guidelines"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "or in the alternative, patients who are determined by the hospital to be medically indigent",
+        "their medical bills exceed 30% of the greater or household income or assets"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility - Patients are considered to be eligible for financial assistance if any of the following apply"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "patients who are uninsured or underinsured and who have household incomes less than 300% of the federal poverty guidelines"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services for the listed providers are covered under the CMCI Financial Assistance Policy."
+      ],
+      "page": 12
+    }
+  }
+}

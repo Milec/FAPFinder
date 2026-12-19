@@ -1,0 +1,53 @@
+{
+  "docId": "p-5143a4938691eb77",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:15.336Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 06/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive free care"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 200% but not more than 300% of the FPL are eligible to receive discounts per the federal poverty level guidelines table."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

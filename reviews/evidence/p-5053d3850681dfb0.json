@@ -1,0 +1,47 @@
+{
+  "docId": "p-5053d3850681dfb0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:34.165Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "These programs are under the John Muir Health HELP program and are listed below."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "ACCTG-12 (9/26/2025)"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "John Muir Health offers a substantial discount off the billed charges. This discount is automatically applied to the uninsured patient bill."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You have some form of third-party insurance coverage, but you do not receive a discounted rate from John Muir Health because of that coverage."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "your annual out-of-pocket costs for medical expenses must have exceeded the lesser of 10% of your household family income"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You have some form of third-party insurance coverage, but you do not receive a discounted rate from John Muir Health because of that coverage."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

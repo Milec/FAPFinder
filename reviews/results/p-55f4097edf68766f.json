@@ -1,0 +1,64 @@
+{
+  "file_name": "p-55f4097edf68766f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "02/2018",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–25% off gross charges"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical debt >15% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "30% automatic self-pay discount"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Great Plains Health (NE) Financial Assistance/Charity Care policy 8210-0008, effective 02/2018, last reviewed 03/2024 (effective date used since no revision date). Uninsured: 100% off to 200% FPG, 75/50/25% off gross charges to 350% FPG; insured get 100% to 200% and Medicare cost-to-charge discounts to 350%. Automatic 30% uninsured self-pay discount is expressly not financial assistance, so Combined with uninsured_discount_in_fap No. Catastrophic discount when medical debt exceeds 15% of income. The self-pay discount is denied to insured patients who elect not to bill insurance."
+}

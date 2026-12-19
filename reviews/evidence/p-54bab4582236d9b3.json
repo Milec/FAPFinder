@@ -1,0 +1,65 @@
+{
+  "docId": "p-54bab4582236d9b3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:45.154Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hendricks Regional Health applies an uninsured discount that reduces the amounts charged to uninsured patients to no more than the Amounts Generally Billed (AGB) to patients who have insurance coverage."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Originated: 3/24/14, 8/15/2020 Revised: 9/8/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Hendricks Regional Health applies an uninsured discount that reduces the amounts charged to uninsured patients to no more than the Amounts Generally Billed (AGB) to patients who have insurance coverage."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Total gross income, when compared to the FPG, does not exceed 200% for full reduction or up to 400% FPG for sliding scale reduction (Appendix 1)"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Total gross income, when compared to the FPG, does not exceed 200% for full reduction or up to 400% FPG for sliding scale reduction (Appendix 1)"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "means an uninsured or underinsured patient who, based upon the Patient's Household Income and Size, is eligible for Financial Assistance under this Policy"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "All patients determined to have a Household Income of 200% of poverty or less will be presumptively determined eligible for care at no charge."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who opt out of billing their existing health insurance or third- party liability coverage for specific services will not be eligible for financial assistance for those services."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "We can only guarantee that the providers listed below accept Hendricks Regional Health Financial Assistance Program: Hendricks Regional Health Hospital Hendricks Regional Health Medical Group"
+      ],
+      "page": 5
+    }
+  }
+}
