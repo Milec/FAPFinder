@@ -1,0 +1,53 @@
+{
+  "docId": "p-376b8ba78bdf2b66",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "RMC will provide financial assistance, or charity care, to individuals who meet the criteria established in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 03/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If household income is ≤ 150% of the Federal Poverty Income Guideline (FPIG), you will not have to pay your hospital bill."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount % 100% (100% FPIG) 100% (150% FPIG) 75% (200% FPIG) 50% (250% FPIG) 25% (300% FPIG)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government healthcare benefit program"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The following situations will be allowed for Presumptive Charity: 1) Deceased patients with no estate, 2) Certain patients with out of state Medicaid coverage"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient has some level of insurance or third party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "ELIGIBLE for RMC Financial Assistance (FAP) (services billed by RMC):"
+      ]
+    }
+  }
+}

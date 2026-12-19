@@ -1,0 +1,73 @@
+{
+  "docId": "p-3889a4986d94da24",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients of LRHMC who are not eligible for financial assistance based on the provisions of the policy will receive an Uninsured Discount based on the AGB percentage."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 05/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients of LRHMC who are not eligible for financial assistance based on the provisions of the policy will receive an Uninsured Discount based on the AGB percentage."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To be eligible for a 100% Financial Assistance Adjustment (i.e., full write-off), the patient must be uninsured and the patient's Household Income must be less than or equal to 200% of the current FPG"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the patient's Household Income is greater than 200% and less than or equal to 400% of the current FPG (adjusted for family size), the patient will receive a Financial Assistance Adjustment that is based upon LRHMC's Amounts Generally Billed (AGB) percentage."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This is the only Financial Assistance offered to those patients who are insured and they are subject to the full Financial Assistance Application and documentation required process."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In the following situations, a patient may be deemed to be eligible for a 100% reduction from charges:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "but was not eligible for coverage due to benefits exhausted or benefit not covered through the programs."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "eligible for other third-party coverage but choosing not to use their coverage or patients who seek care outside their provider network"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the related professional fees for services performed at a LRHS facility by providers employed by LRH"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "self-pay bariatric/cosmetic surgical procedures covered under a flat rate agreement, pricing package or an elective cosmetic procedure are not covered under this policy"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the patient will be eligible for a payment plan with an annual payment not exceeding 10% of the patient's Household Income."
+      ]
+    }
+  }
+}

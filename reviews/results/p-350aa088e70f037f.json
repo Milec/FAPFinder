@@ -1,0 +1,64 @@
+{
+  "file_name": "p-350aa088e70f037f.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "04/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of monthly income, 36 months, no interest"
+    }
+  },
+  "summary": "Scotland Health Care System (Scotland Memorial Hospital) FAP, effective 01/2025, last revised/approved 04/2025. Full charity at or below 200% FPG, 75% discount at 201–300% FPG, 50% at 301–400% FPG; applies to balances after other reimbursement (insured included). Broad presumptive list (food stamps, Medicaid enrollment, homelessness, PARO scoring). Payment plans: no interest, 36 months, max 5% of monthly income. Clinician list referenced as included/excluded. Policy text has a garbled sentence on the 0–300% range."
+}

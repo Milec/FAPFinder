@@ -1,0 +1,52 @@
+{
+  "docId": "p-32420471bf9359c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Maximum annual Household Income for free care (200% of 2024 Federal Poverty Guidelines)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Maximum annual Household Income for free care (200% of 2024 Federal Poverty Guidelines)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Maximum annual Household Income for 75% discount (300% of 2024 Federal Poverty Guidelines)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for patients receiving care at any CAH facility who are uninsured, underinsured, ineligible for government programs"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "may make a determination based on a patient's enrollment in other assistance programs not related to CAH",
+        "Supplement Nutrition Assistance Program (SNAP);"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any insured patient may also request to be screened for financial assistance either before or after services are rendered."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The maximum amount CAH will collect in a 12-month period from a patient determined by CAH to be eligible under this section is 20% of the patient's family income."
+      ]
+    }
+  }
+}

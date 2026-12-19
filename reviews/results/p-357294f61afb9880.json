@@ -1,0 +1,64 @@
+{
+  "file_name": "p-357294f61afb9880.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "9/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: $20–$50 per visit; ≤100% FPG $5"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Missouri Delta Physician Services Rural Health Clinics Sliding Fee Discount policy (filed as Uninsured Discount, but it is an income-based discount program on FPG for uninsured and underinsured; clinic visits and POCT charges only). Effective 12/14/2020, revised 01/2021 and 9/2025. At or below 100% FPG pay a $5 nominal fee (not a pure write-off); 101–200% FPG flat fees $20–$50 by tier. No presumptive or insured-exclusion language."
+}

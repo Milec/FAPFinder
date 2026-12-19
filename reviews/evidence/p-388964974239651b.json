@@ -1,0 +1,53 @@
+{
+  "docId": "p-388964974239651b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Hollywood Presbyterian Medical Center (\"HPMC\") to provide Financial Assistance, consistent with this policy, in the form of free or reduced cost care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Approved: May 27, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Whose Family Incomes are at or below 400% of the most recent Federal Poverty Income Guidelines (Exhibit A)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Whose Family Incomes are between 401% - 450% of the federal poverty level according to the most recent Federal Poverty Income Guidelines shall qualify for a discounted percentage of eighty percent (80%)(Exhibit A)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This discount is available to insured patients who meet the following criteria: a. The patient's Family Income is less than 551% of the Federal Poverty Income Guidelines (Exhibit B);"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "exceed 10% of the patient's Family Income"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Income-eligible Medi-Cal patients may apply for Financial Assistance for denied stays, denied days or care, and non-covered services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "however, patients may not receive Financial Assistance for the Medi-Cal Share of Cost."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

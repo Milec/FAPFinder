@@ -1,0 +1,64 @@
+{
+  "file_name": "p-388964974239651b.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-05-27",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "401–550% FPL: 80%–15% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "550% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of Family Income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hollywood Presbyterian Medical Center Financial Assistance and Fair Billing Policy, approved May 27, 2026 (California). Full charity at or below 400% FPL for patients with no payment source; partial 80%/45%/15% to 550% FPL; High Medical Cost charity for insured patients under 551% FPL only if medical expenses exceed 10% of income (hurdle). Medi-Cal and Medicare patients may get help for denied days and non-covered services, but not the Medi-Cal share of cost. Separate uninsured discounts referenced but not described. Physician charges not covered. Exhibit tier text partly inconsistent (5% vs 10%)."
+}

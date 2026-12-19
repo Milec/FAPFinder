@@ -1,0 +1,64 @@
+{
+  "docId": "p-31cc793b96828c26",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay patients will automatically be billed at a discounted amount for facility related charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 09/01/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients are eligible for these discounts without submitting an Application."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care will be made available to patients whose family income is at or below 400% of FPL."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Charity Care Discount Payment FPL % 400% 450% 500% 550% 600% Uninsured 100% 95% 90% 85% 85%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured 100% 90% 80% 70% 60%"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient's social determinant of health, such as housing status, qualifies the patient for presumptive eligibility, then the patient will be deemed eligible for Charity Care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured means patients who have health insurance but need assistance to meet their share of costs due to high premiums or Out-of-Pocket Costs."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Policy only applies to services provided by the Organization and by: faculty physicians in their capacity as faculty, CSMCF and Huntington Health physicians"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments are not more than 10% of the patient's monthly family income",
+        "Payment Plans are interest free."
+      ]
+    }
+  }
+}

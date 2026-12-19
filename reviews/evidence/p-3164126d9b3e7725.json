@@ -1,0 +1,59 @@
+{
+  "docId": "p-3164126d9b3e7725",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hospital services will be made available to the patient on a sliding fee scale"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 08/01/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200 % of the FPLG qualify for a 100% reduction in financial responsibility."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income exceed 200% of the FPLG but are no more than 300% of the FPLG qualify to receive a 80% discount Medicare's expected reimbursement.",
+        "Patients whose family income exceeds 400% of the FPLG qualify to receive a 40% discount of Medicare's expected reimbursement."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with insurance coverage leaving the patient with financial obligations that are beyond their ability to pay can also qualify for financial assistance."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be provided is a one-hundred percent (100%) write off of the account balance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible with exhausted benefits or coverage limits exceeded"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance coverage leaving the patient with financial obligations that are beyond their ability to pay can also qualify for financial assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "as well as to the services provided at the hospital facility by those providers listed in Exhibit"
+      ]
+    }
+  }
+}

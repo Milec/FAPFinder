@@ -1,0 +1,44 @@
+{
+  "docId": "p-34f4c2c8e0430e49",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who are uninsured or underinsured and have a household income between 101% and 200% of Federal Poverty Guidelines may receive discounted care based on a sliding scale."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 06-21-04"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a household income at 100% of Federal Poverty Guidelines or below may qualify for 100% discount based on a sliding scale."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income between 101% and 200% of Federal Poverty Guidelines may receive discounted care based on a sliding scale.",
+        "Percentage of Poverty Guidelines 100% 120% 140% 160% 175% 180% 200% Charity Care Award 100% 80% 60% 40% 25% 25% 25%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income between 101% and 200% of Federal Poverty Guidelines may receive discounted care based on a sliding scale."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care is intended to assist those low-income, underinsured, and/or uninsured individuals who do not otherwise have the ability to pay full charges"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "docId": "p-35c9c6b396931298",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "it is the policy of JRMC to provide services without charge or at a reduced rate to eligible patients who cannot afford to pay for care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last updated: April 3, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "% of Federal Poverty Level 150% or less 151% to 175% 176% to 200% 201% to 250% 251% to 300% Over 300% % of Financial Assistance 100% 80% 60% 40% 20% 0%"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "% of Federal Poverty Level 150% or less 151% to 175% 176% to 200% 201% to 250% 251% to 300% Over 300% % of Financial Assistance 100% 80% 60% 40% 20% 0%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients whose coverage is inadequate to cover a catastrophic situation and who meet certain income guidelines."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient has an out-of-pocket financial obligation resulting from medical services provided by JRMC for a specific visit or course of treatment are in excess of 25% of the family's gross annual income."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "JRMC will also consider any type of Medicaid eligibility as qualification for 100% financial assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services otherwise covered by government programs, commercial insurance or other third-party payers had the patient followed the requirements of their policy and/or procedural regulations"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Attachment B lists providers that are employed by JRMC and/or work in JRMCowned practices. If you receive services from any of these providers, the JRMC Financial Assistance policy will apply."
+      ]
+    }
+  }
+}
