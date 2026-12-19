@@ -1,0 +1,79 @@
+{
+  "docId": "p-d2ab63b9a1e02b9a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.053Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Such discounts are at the discretion of the organization and will not be counted as charity care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 02/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income does not exceed 250% of the current Federal Poverty Guidelines may be granted 100% forgiveness of their charges for emergent or medically necessary care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income is greater than 250% of the Federal Poverty Guidelines may be granted up to 90% forgiveness of their charges for emergent or medically necessary care based on a sliding scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income does not exceed 250% of the current Federal Poverty Guidelines may be granted 100% forgiveness"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Patients/guarantors who are insured all year are determined under-insured if their out-of-pocket costs, excluding premiums, over the prior 12 months are equal to 10 percent (10%) or more of household income."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient determined to have presumptive financial assistance will be provided 100% financial assistance"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured and under-insured patients whose income/family income does not exceed 250% of the current Federal Poverty Guidelines may be granted 100% forgiveness"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Avera may evaluate and require documented proof of any assets that are categorized as liquid assets and unnecessary for the patient's essential daily living expenses."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Such discounts are at the discretion of the organization and will not be counted as charity care. For reductions that may not be considered charity based on family size and income refer to the Avera Discount Policy."
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}
