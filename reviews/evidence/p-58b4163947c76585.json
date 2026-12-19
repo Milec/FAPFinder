@@ -1,0 +1,35 @@
+{
+  "docId": "p-58b4163947c76585",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:46.283Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self Pay Billing and Collection Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED/REVISED: 7-29-01, 05/03,10/04,02/10,3/12,11/12,4/13"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients identified as having insurance coverage after final bill will have the 60% discount reversed prior to billing."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "If patients are qualified for one of the Tanner Assistance Programs, the 60% adjustment will be reversed and the full balance considered for that program."
+      ],
+      "page": 2
+    }
+  }
+}
