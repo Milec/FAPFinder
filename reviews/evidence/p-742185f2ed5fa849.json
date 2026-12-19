@@ -47,7 +47,7 @@
     },
     "explicit_medicaid_noncovered_los": {
       "quotes": [
-        "Medicaid or other indigent care program denials; - Charges related to days exceeding a length of stay limit"
+        "Charges related to days exceeding a length of stay limit"
       ],
       "page": 4
     },
