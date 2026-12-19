@@ -1,0 +1,59 @@
+{
+  "docId": "p-224adc8fc053747a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:03:13.651Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "URMC will provide free care and discounted financial assistance in keeping with the Policy described below."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE OF LAST REVISION: 02/23/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Less than or equal to 125% of Federal Poverty Guidelines 0% of Gross Charges"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "In excess of 125% but less than or equal to 300% of Federal Poverty Guidelines AGB"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient that qualifies for financial assistance under this Policy is eligible for discounts to co -payments, coinsurance and deductibles."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Bankruptcies, deceased with no estate, Medicaid co-pays and Medicaid in states which URMC does not participate, and any State or Federal programs where funding has been exhausted , accounts will be FAP approved without an application with a 100% discount"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with out -of-network"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial assistance may also be available for the professional fee portion of hospital services, which includes charges from physicians and other licensed providers who deliver care and consultations within the hospital setting."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

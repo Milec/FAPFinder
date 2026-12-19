@@ -1,0 +1,65 @@
+{
+  "docId": "p-1f8e7619069d867a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:20.351Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance is available to individuals who have received or are going to receive emergency or medically necessary care at Rome Health"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISION DATE: 9/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 200 percent of poverty will receive a full 100 percent discount for health care services."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 300 percent of the pove rty guidelines but at or below 400 percent, will be charged a nominal fee of 20% of the NYS Medicaid rate."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any patient who is left with coinsurance, co-pays, or deductibles by his or her insurance company and is not eligible for Medicaid. These patients are considered to be underinsured."
+      ],
+      "page": 1
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This also includes any Medicaid eligible patient who received care for a non -covered service."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "where patients choose not to have their insurance company billed"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The providers at Boonville Family Care, Camden Family Care, and Rome Health Pediatrics formerly Delt a Medical are affiliated with and employed by Rome Health and therefore included in this Financial Assistance Policy."
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients accepted into the Financial Assistance Program must make regular monthly payments on the balance due, not to exceed 5% of their gross monthly income."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

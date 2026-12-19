@@ -1,0 +1,51 @@
+{
+  "docId": "p-20ad7d5cc3820570",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:45.586Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive free care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient whose family income is over 100% and below 150% of the FPL would be eligible for up to a 50% discount."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Community Hospital shall determine whether or not patients are eligible to receive charity for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

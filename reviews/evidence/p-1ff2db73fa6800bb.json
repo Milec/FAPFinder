@@ -1,0 +1,65 @@
+{
+  "docId": "p-1ff2db73fa6800bb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:20.369Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Madison Regional Health System is committed to providing essential healthcare services to those who are uninsured, underinsured, ineligible for private or government insurance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 7/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose household income does not exceed 150% of the Federal Poverty Guidelines may be eligible for 100% of their emergent or medical necessary bills to be written off as charity care."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose household income is greater than 150% but less than 400% of Federal Poverty Guidelines may be eligible for financial assistance based on a sliding scale."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy is specifically targeted to identify those eligible individuals who are identified as low- income, uninsured and underinsured."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The facility may presumptively determine that an individual is eligible for the most generous assistance available under its FAP"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy is not intended to be applied to those individuals who are insured or self-insured who have the means to meet their financial responsibility of their incurred charges"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all professional fees for providers that are billed by Madison Regional Health System."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "may be eligible for a cash discount at the discretion of the CEO and/or CFO based on case-by-case circumstances. These discounts will not be considered charity care."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
