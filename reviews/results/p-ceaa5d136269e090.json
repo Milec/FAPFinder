@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ceaa5d136269e090.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "08/2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "73.38%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "uninsured max 20% of family income per 12 months"
+    }
+  },
+  "summary": "Riverside Medical Center (IL) Charity and Financial Assistance Policy, last revised 08/2024. Automatic 73.38% self-pay discount off gross charges for uninsured, no application, plus free care at or below 200% FPL and an unquantified FPL sliding scale tied to the Illinois Uninsured Patient Discount Act; 20% of family income cap for uninsured. Underinsured eligible. Catastrophic/medical indigence is case-by-case only. Special-priced services excluded. Provider participation varies."
+}

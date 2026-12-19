@@ -1,0 +1,59 @@
+{
+  "docId": "p-c8d0f5936c833f6e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:07:47.015Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (Formerly \"Charity Care\")"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "2/01/16, 11/09/17, 08/26/19, 12/20"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Their annual family income does not exceed 200% of the current Federal Poverty Guidelines to qualify for full financial assistance"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "600% of the current Federal Poverty Guidelines for partial financial assistance"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients who incur high out of pocket expenses (deductibles, co-insurance, etc.) may be eligible for financial assistance"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients experiencing a financial hardship (medical debt incurred over the course of the previous 12 months that constitutes more than 25% of the family's income)"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Adventist Healthcare makes available financial assistance to patients based upon their \"assumed eligibility\""
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured Patients who incur high out of pocket expenses (deductibles, co-insurance, etc.) may be eligible for financial assistance"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

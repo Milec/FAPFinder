@@ -1,0 +1,64 @@
+{
+  "file_name": "p-cc1d701eac245acd.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-06-09",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–25% reduction"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "assets >$10,000/person or $15,000/couple"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Pottsville/Mountains Health (PA) standalone Financial Assistance Policy; latest revision in the list is 6/9/26. Appendix A scale: 100% reduction at or below 200% FPL, 75% at 250%, 50% at 300%, 25% at 350%, 0% at 400%+. Uninsured get an automatic AGB 'Self-Pay Discount' that is explicitly not charity/FAP (so uninsured_discount_in_fap is No, type Combined). Insured liabilities (deductible, coinsurance, copay) covered; Medicare bad debt scoring is separate from charity; assets over $10,000/$15,000 disqualify above 200% FPL. Catastrophic exceptions are executive discretion only."
+}

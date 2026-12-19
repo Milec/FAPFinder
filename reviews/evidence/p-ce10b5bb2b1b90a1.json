@@ -1,0 +1,69 @@
+{
+  "docId": "p-ce10b5bb2b1b90a1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:25.750Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Individuals without health insurance coverage will receive a self -pay discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 10/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Individuals without health insurance coverage will receive a self -pay discount but are required to pay for services in advance or at the time of service where appropriate."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Persons whose income is less than 200% of the guidelines will be considered for complete forgiveness of their outstanding bills."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Persons whose income is greater than 200%, but not more than 400% of the guidelines, shall be eligible for a Community Care discount as shown in Attachment"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals eligible for a presumptive eligibility discount will not be"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "E. The individual who received services not covered by Medicaid;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "ALL BLACK RIVER HEALTH EMPLOYED PROVIDERS ARE COVERED UNDER THIS FINANCIAL ASSISTANCE POLICY AND THE RELATED GUIDELINES."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the amount of patient responsibility will not exceed 25% of annual household income"
+      ],
+      "page": 1
+    }
+  }
+}

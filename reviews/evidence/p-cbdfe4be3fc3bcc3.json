@@ -1,0 +1,83 @@
+{
+  "docId": "p-cbdfe4be3fc3bcc3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:11:02.605Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Marshall provides Discounted Payment and Charity Care to Financially Qualified Patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 01.01.25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured/Self Pay individuals with a household/family income of less than 450% of the FPL will qualify for an Uninsured Discount, reducing patient liability to no more than one hundred (100) % percent of the AGB."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care 149% FPL and below patient has zero liability"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Level 2 Discounted Payment Insured and Uninsured 150% - 249% FPL responsible for 25% of AGB Level 3 Discounted Payment Insured and Uninsured 250% - 349% FPL responsible for 50% of AGB"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients are eligible for discounts to their liability, including copayment, coinsurance, deductible amounts, and other liabilities for Medically Necessary hospital services."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "For patients who are not Uninsured/Self Pay, High Medical Costs."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "an automatic Discounted Payment or Charity Care determination of 100% assistance is applied in the following situations provided other eligibility criteria are met:"
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length -of-stay limit."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who had coverage through a H ealth Maintenance Organization (HMO) will not be eligible for Charity Care when not electing to adhere to the guidance or care protocols of said insurer."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Only (1) Medically Necessary hospital and professional services provided by Marshall Medical Foundation providers"
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Marshall shall create a reasonable payment plan where monthly payments are not more than 10% of the patient's monthly family income"
+      ],
+      "page": 11
+    }
+  }
+}

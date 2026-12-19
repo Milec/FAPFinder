@@ -1,0 +1,64 @@
+{
+  "file_name": "p-cc860bc96dc3ae88.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2025-12-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket >10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income"
+    }
+  },
+  "summary": "UC San Diego Health standalone Uninsured and Underinsured Patient Discount policy (UCSDHP 750.5), revised Dec 23, 2025. Uninsured patients get a 45% discount (Attachment A, as of July 2017); patients wanting more are referred to the separate Financial Assistance/Charity Care policy, and the document does not say the discount is part of the FAP, so uninsured_discount_in_fap is No. Insured 'High Medical Cost' patients at or below 400% FPL qualify only if out-of-pocket costs exceed 10% of income. Includes UCSD physician services and a reasonable payment plan (10% of income)."
+}
