@@ -1,0 +1,65 @@
+{
+  "docId": "p-4bc7b21dc70edb05",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.338Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Sturdy Memorial Hospital, Inc. Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised and Approved September 28, 2018 September 16, 2019 October 21, 2021 September 28, 2022 September 20, 2023 September 26, 2024 September 29, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "free or partially free care for Health Safety Net eligible services"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "above 150% and up to 300% of the FPL may be subject to an annual deductible"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household Income or Medical Hardship Family Countable Income"
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The hospital may also assist patients with enrolling in the Health Safety Net using a presumptive determination process"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household Income or Medical Hardship Family Countable Income"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Non-Massachusetts residents, including foreign visitors, who have applied for assistance through their state's program or via the hospital's out of state application and qualify"
+      ],
+      "page": 9
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "docId": "p-4be87e69788e06b9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.340Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy",
+      "All non-insured patients will be given a 65% discount, which is the Medicare discount rate."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 03/2026 Effective 03/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All non-insured patients will be given a 65% discount, which is the Medicare discount rate."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The Hospital will provide services at no charge for patients with incomes below 125 percent of the federal poverty level who are determined eligible for Financial Assistance."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "incomes between 125 percent and 200 percent of the federal poverty level. The total account balance will be reduced by 20%."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "for Patients who are under-i n sured or have no insurance."
+      ],
+      "page": 12
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance may be applied based on third-party information or a prior financial assistance determination."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "for Patients who are under-i n sured or have no insurance."
+      ],
+      "page": 12
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

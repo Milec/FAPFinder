@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4de6f7c553b8dc09.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-08-26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: pay Medicare amount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, liability >$75,000 (guideline)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income; ≤12 months"
+    }
+  },
+  "summary": "Salinas Valley Health Medical Center charity care and discount payment policy, effective 8/26/2025. Free care at or below 200% FPL; at 201-400% FPL uninsured patients pay no more than the Medicare amount, and insured patients pay the gap between insurance and Medicare. Medicaid non-covered and length-of-stay charges are charity care, but Medi-Cal share of cost is excluded (red flag). Above 400% FPL, a catastrophic event may be considered, with a $75,000 liability guideline but case-by-case discretion. Payment plans capped at 10% of family income. Physicians are excluded."
+}
