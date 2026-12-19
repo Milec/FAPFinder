@@ -1,0 +1,71 @@
+{
+  "docId": "p-6158f21cd268a6c0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.986Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Hospital also provides financial assistance to patients whose income demonstrates an inability to pay for all or a portion of services provided."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 9/2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For patients qualifying for financial assistance, the Hospital will reduce the charges by 55%, the current AGB discount percentage."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "low-income patients receiving services at the Hospital may be eligible for financial assistance, including free or partially free care for Health Safety Net eligible services"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between 150.1% and 300% of the FPL may be subject to an annual deductible"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income"
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The hospital may also assist patients with enrolling in the Health Safety Net using a presumptive determination process"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured and have a household income at or below 300% of the Federal Poverty Guidelines (FPG) may receive financial assistance."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the hospital financial assistance policy covers those Emergent, Urgent, and Primary care services provided by the following departments and/or providers within the hospital locations listed above"
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "docId": "p-61a364946ffb1401",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.986Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The amount billed to a patient with no insurance represents each hospital's respective AGB - Amounts Generally Billed to those covered by insurance.",
+      "An AGB adjustment is applied regardless of the guarantor's ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 03/2002 Revised: 08/2010; 03/2019; 01/2022 Reviewed: 01/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The amount billed to a patient with no insurance represents each hospital's respective AGB - Amounts Generally Billed to those covered by insurance."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "provide consistency as a guarantor's financial position moves from 100% debt forgiveness through relaxed payment arrangements"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Includes all forms of financial help for payment/resolution of patient liable balances including full or graduated reductions in liable balance"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For patients that have insurance coverage, the financial assistance is limited to defined patient liabilities (deductible, coinsurance, co-pay) and non-covered services."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This adjustment does not apply to patient liabilities identified through a claim adjudication process or for when the patient elects not to use insurance coverage that is valid at the time of service."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

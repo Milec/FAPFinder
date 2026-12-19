@@ -1,0 +1,59 @@
+{
+  "docId": "p-62d4e0f763209179",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.987Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who are uninsured, underinsured, ineligible for government assistance programs, or unable to pay based on their individual financial situation are eligible for Financial Assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 1/29/2021 Last Approved: 1/29/2021 Last Revised: 1/29/2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who can demonstrate their family income is at or below 200% of the federal poverty level may still be eligible for a 100% discount."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "MHMC provides assistance for deductibles, co-insurance, or co-payments in the form of free services."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic consideration can be made on claims greater than 25% of their gross income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The data returned from this electronic screen will constitute adequate documentation of financial need under the MHMC policy."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may be deemed ineligible for services performed out of network."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "and or professional/physician services delivered by a MHMC employed provider."
+      ],
+      "page": 2
+    }
+  }
+}

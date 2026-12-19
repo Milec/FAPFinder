@@ -1,0 +1,59 @@
+{
+  "docId": "p-62f15ead0eace05f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.987Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PRMC will provide free or discounted emergency and medically necessary healthcare to qualifying low income, uninsured and under-insured patients who satisfy certain requirements defined within this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective on: 08/24/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "provides financial assistance either at a discounted rate or free of charge"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial Assistance discounts are determined based on a sliding fee scale and are subject to income and assets."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients are those who have received emergency and medically necessary services, and are indigent, medically indigent, uninsured, or underinsured."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is 100% adjustment of the account balance"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement, or non-covered services."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "free or discounted emergency and medically necessary healthcare to qualifying low income, uninsured and under-insured patients"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

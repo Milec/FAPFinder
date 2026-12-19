@@ -1,0 +1,67 @@
+{
+  "docId": "p-6222456954afae6e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.986Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Southwest Health System, Inc. (SHS) is committed to providing financial assistance to persons who have healthcare needs and are uninsured, underinsured, medically indigent or otherwise unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approval Date: 09/24/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "may be eligible for up to 100% discount of outstanding balances"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are self-pay, or who have an outstanding bill after all insurance payments have been received, may qualify for financial assistance."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A catastrophic financial burden is one which results in a financial burden of 25% or greater of annual household income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A presumptive eligibility determination may be obtained in unusual or extenuating circumstances when a patient is unable to submit a complete application."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who are enrolled in Medicaid, in which SHS is not enrolled, and have costs associated with SHS-provided health care services are eligible for financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are self-pay, or who have an outstanding bill after all insurance payments have been received, may qualify for financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Factors not included in eligibility for discounts include assets, insurance status"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "SHS may offer payment discounts or other discounts outside of FAP and may charge discounted amounts greater than AGB."
+      ],
+      "page": 3
+    }
+  }
+}
