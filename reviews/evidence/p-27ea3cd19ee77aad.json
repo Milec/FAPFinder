@@ -1,0 +1,59 @@
+{
+  "docId": "p-27ea3cd19ee77aad",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:55.686Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Moab Regional Hospital and Providers Clinic (\"The Hospital\"), as articulated in Exhibit A, will provide \"Financial Aid\" to patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 02/14/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "All Responsible Parties with household income equal to or below the federal poverty standard that are also not covered by private or public third-party coverage shall be determined to be Indigent Persons qualifying for Financial Aid"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Reasonable Parties with household income between one hundred and three hundred percent of the Federal Poverty standard, adjusted for household size, shall be determined to be Indigent Persons qualifying for discounts"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "is otherwise not sufficiently able to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payor"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The hospital/clinic may offer Financial Aid discounts on the basis of individual life circumstances without requiring the patient to complete a financial assistance application (presumptive eligibility)."
+      ],
+      "page": 14
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "is otherwise not sufficiently able to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payor"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Any provider who is not listed and has assigned billing rights to Moab Regional Hospital, Moab Regional Health Clinic, and Moab Regional Recovery Center will also be covered in the Financial Aid Policy."
+      ],
+      "page": 7
+    }
+  }
+}

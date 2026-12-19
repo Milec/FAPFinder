@@ -1,0 +1,53 @@
+{
+  "docId": "p-280709655a241dc6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:30.723Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy serves to establish a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Updated 01.23.2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Anyone applying for financial assistance with a household income at or below 220% of the federal poverty guidelines will qualify for a 100% discount"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "VGH shall determine whether or not patients are eligible to receive financial assistance for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "VGH shall determine whether or not patients are eligible to receive financial assistance for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All VGH employed medical providers rendering care at VGH are covered under this policy."
+      ],
+      "page": 2
+    }
+  }
+}

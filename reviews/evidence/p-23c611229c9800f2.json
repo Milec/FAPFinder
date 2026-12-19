@@ -1,0 +1,59 @@
+{
+  "docId": "p-23c611229c9800f2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:55.157Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Faith Health seeks to further its charitable purpose by providing financially disadvantaged and other qualified patients living within its service area an avenue to apply for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 7/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the patient will receive a Discount as forth set forth in Appendix A"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient whose Yearly Household Income is less than or equal to four hundred percent (400%) of the FPL and who is Uninsured or Underinsured"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "the patient will be responsible for their medical bills up to 35% of Household Income. Any remaining amount will be considered financial assistance under this policy."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Faith Health may grant assistance without an application in specific circumstances such as homelessness, death without an estate"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient whose Yearly Household Income is less than or equal to four hundred percent (400%) of the FPL and who is Uninsured or Underinsured"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to care provided by Faith Health and Faith Health-employed practitioners only."
+      ],
+      "page": 3
+    }
+  }
+}

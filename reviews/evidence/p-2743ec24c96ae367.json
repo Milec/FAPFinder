@@ -1,0 +1,67 @@
+{
+  "docId": "p-2743ec24c96ae367",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:30.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Community Care Program of Burnett Medical Center shall be considered for those individuals who are uninsured, underinsured, and unable to pay for their care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 04/14/17, 11/2/18, 11/22/19, 05/10/22, 7/6/23, 7/10/23, 2/12/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Community Care is a complete write -off of Burnett Medical Center's gross hospital and clinic charges for eligible services.",
+        "Whose gross income is at or below 100% FPL."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Whose gross income is 101% - 150% FPL will receive a 90% discount.",
+        "Whose gross income is 201% - 250% FPL will receive a 50% discount."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You are uninsured and/or underinsured."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients will be granted presumptive eligibility for assistance based on individual life circumstances."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You are uninsured and/or underinsured."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "List of Medical Providers Covered Under BMC Community Care Program"
+      ],
+      "page": 6
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "shall not consider race, color, ethnicity, national origin, religion, creed, gender, sex, age, social or immigration status, residency, disability"
+      ],
+      "page": 1
+    }
+  }
+}

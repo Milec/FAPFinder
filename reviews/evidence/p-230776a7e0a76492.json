@@ -1,0 +1,60 @@
+{
+  "docId": "p-230776a7e0a76492",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:17.916Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of MMH to provide Financial Assistance based on indigence or excessive Medical Debt"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED/REVIEWED: 03/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the patient's income is under 200% of the Federal Poverty Guidelines (FPG) (Exhibit D) the patient will be approved for financial assistance at 100%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Level 2 (250%) eligibility is approved where the total household income is between 201% and 249% of FPG",
+        "Inpatient 100.00% 71% 42%"
+      ],
+      "page": 12
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient presents at the registration area with or without insurance and states that he/she cannot afford to pay the medical expenses"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may be able to get financial assistance if you are not insured, underinsured, not eligible for a government program"
+      ],
+      "page": 12
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following providers deliver emergency or other medically necessary care at Mizell Memorial Hospital and/or Groups and ARE COVERED under the Financial Assistance Policy"
+      ],
+      "page": 11
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "They can however be offered a one-time discount for payment in full according to the hospital's patient discount policy."
+      ],
+      "page": 6
+    }
+  }
+}

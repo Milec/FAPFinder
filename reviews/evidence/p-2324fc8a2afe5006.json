@@ -1,0 +1,72 @@
+{
+  "docId": "p-2324fc8a2afe5006",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:17.934Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CCH administers the State of Illinois Hospital Uninsured Patient Discount Act Program known as \"HUPDA\""
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/Revised: Nov 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The charges are discounted to a maximum of 135% of cost by applying the Cost of Charge Ratio from most recently filed Medicare Cost Report."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured individuals with an annual income equal to or less than 250% of the Federal Poverty guidelines as established in the federal register annually are eligible for a 100% discount of total charges."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "are eligible for a 50% discount of total charges",
+        "are eligible for a 25% discount of total charges"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may apply for Carelink and receive a discount on the out-of-pocket costs associated with these plans, including deductibles and co-insurance"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals demonstrating one or more of the criteria will be deemed presumptively eligible for 100% charity care"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligibility, but not on date of service or for non-covered service"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "excluding co-pays, which are not covered by the individual's private insurance (e.g., annual deductible or co-insurance)"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "no more than 20% of patient's family gross income per year if a payment plan is necessary"
+      ],
+      "page": 3
+    }
+  }
+}

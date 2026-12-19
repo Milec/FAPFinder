@@ -1,0 +1,49 @@
+{
+  "docId": "p-283c963aba532ca4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:55.721Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program for Uninsured and Underinsured Hospital Patients"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "of 250% HHS Poverty Income Guidelines: of 280% HHS Poverty Income Guidelines:",
+        "100% FreeCare 85% FreeCare 75% FreeCare 50% FreeCare 35% FreeCare 30% FreeCare"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "100% FreeCare 85% FreeCare 75% FreeCare 50% FreeCare 35% FreeCare 30% FreeCare"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance Program for Uninsured and Underinsured Hospital Patients"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance Program for Uninsured and Underinsured Hospital Patients"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A list of physician providers or provider groups whose services are covered"
+      ],
+      "page": 1
+    }
+  }
+}

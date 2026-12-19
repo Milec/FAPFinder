@@ -1,0 +1,67 @@
+{
+  "docId": "p-23f9caae1770231e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:55.175Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the only discount available to the uninsured is the uninsured mandated cap and if applicable the Oaklawn 50/50"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 3/28/2025 Effective 4/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the uninsured mandated cap and if applicable the Oaklawn 50/50",
+        "have insurance are only eligible for the mandated cap (115% of Medicare reimbursement applied to gross charges)"
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients at 200% of FPL or below will receive a full write-off of the amount owed."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients at 201% to 250% of FPL will have the amount owed reduced by 75%. Patients at 251% to 300% of FPL will have the amount owed reduced by 50%."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy applies to the insured, underinsured, and the uninsured. All patient balances including coinsurance, deductible or other non-covered services may be considered for discounts"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive assistance is assumed for patients that are deceased if a copy of the death certificate (preferred) or obituary is obtained."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "have insurance are only eligible for the mandated cap (115% of Medicare reimbursement applied to gross charges)",
+        "Failure of insurance to pay because pre-certification rules, COB questionnaires or other requirements were not followed by the patient."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers services provided by Oaklawn Hospital and those locations listed in Appendix A for Oaklawn Medical Group."
+      ],
+      "page": 1
+    }
+  }
+}
