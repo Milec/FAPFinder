@@ -1,0 +1,65 @@
+{
+  "docId": "p-3ee99dad6743bc13",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:38.288Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Bay Area Hospital offers a discount of 25% from Gross Charges to uninsured patients not eligible for AGB or 'Hospital Bill Reduction (HBR) under this FAP."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval/Reviewed Date: 7/6/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patients not eligible for AGB or FA under this policy receive a 25% discount from Gross Charges."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "$0 - 200% FPL ≤ 200% 100% waiver"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% FPL 201-300% 75% waiver 301% - 350% FPL 301-350% 50% waiver 351% - 400% FPL 351-400% 25% waiver"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Bay Area Hospital is committed to providing charity care to Oregon residents who have healthcare needs and are uninsured, under-insured, ineligible for a government program"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "all uninsured patients, those enrolled in state medical assistance programs, or patients who may owe more than $500 are screened for presumptive eligibility using a third-party vendor before receiving a bill."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Bay Area Hospital is committed to providing charity care to Oregon residents who have healthcare needs and are uninsured, under-insured, ineligible for a government program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "\"Financial Assistance\" does not include bad debt, contractual allowances or discounts for quick payment."
+      ],
+      "page": 3
+    }
+  }
+}

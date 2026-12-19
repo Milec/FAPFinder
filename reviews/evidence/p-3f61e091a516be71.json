@@ -1,0 +1,49 @@
+{
+  "docId": "p-3f61e091a516be71",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:54.163Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "INTEGRIS COMMUNITY HOSPITAL provides financial assistance to patients of INTEGRIS COMMUNITY HOSPITAL who qualify for financial assistance pursuant to this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED/REVISED 02/19, 02/20,03/21, 07/22"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Outstanding balances that are owed by a patient as a result of a deductible, coinsurance or where the insurance benefits have been exhausted may qualify for financial assistance support if the patient meets the eligibility requirements."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients may qualify for financial assistance based on an Ability to Pay Score or other presumptive methodology when a patient does not provide a Financial Assistance Application or supporting documentation."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Outstanding balances that are owed by a patient as a result of a deductible, coinsurance or where the insurance benefits have been exhausted may qualify for financial assistance support if the patient meets the eligibility requirements."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare charity will be written off using the Medicare Bad Debt Policy and Procedures currently in place at INTEGRIS COMMUNITY HOSPITAL."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers Covered by INTEGRIS COMMUNITY HOSPITAL Financial Assistance Policy that are Providing Emergency or other Medical Necessary Care in the INTEGRIS COMMUNITY HOSPITAL Facilities"
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "docId": "p-3a545d900728a1ec",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:40.848Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Mountrail County Medical Center, Indigent Care, Uninsured, and Underinsured Guideline (Mountrail County Medical Center Financial Assistance Program)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved Date: March 27, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An individual with AGI below this threshold qualifies for 100% financial assistance."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient qualifying for financial assistance is a person who is uninsured or underinsured and receives care from Mountrail County Medical Center"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "may presumptively determine an individual's eligibility for charity care under this policy without a completed application"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care is generally secondary to all other financial resources available to the patient, including group or individual medical plans"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

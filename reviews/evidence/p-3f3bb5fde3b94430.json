@@ -1,0 +1,37 @@
+{
+  "docId": "p-3f3bb5fde3b94430",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:54.162Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Northern Maine Medical Center's Financial Assistance Program helps eligible patients reduce or eliminate the cost of medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income must be at or below 200% of the current Federal Poverty Level."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Provides a $0 copay for eligible patients"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

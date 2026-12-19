@@ -1,0 +1,53 @@
+{
+  "docId": "p-3c7cddf9e4bd3434",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:10.677Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Bitterroot Health is committed to provide free or discounted care to uninsured and underinsured individuals who need emergency or other medically necessary treatments."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "11/10/2022, 8/30/2023, 6/19/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If an individual's total income is less than or equal to 150% of the FPG, the individual will qualify for 100% financial assistance."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "= < 150% = < 175% = < 200% = < 250% 100% 75% 50% 25%"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Bitterroot Health is committed to provide free or discounted care to uninsured and underinsured individuals who need emergency or other medically necessary treatments."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptively Eligible: A completed Financial Assistance Application has not been submitted, but is eligible for financial assistance due to one or more of the following criteria:"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Bitterroot Health is committed to provide free or discounted care to uninsured and underinsured individuals who need emergency or other medically necessary treatments."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
