@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c1135a629ac8b95f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "12/2010",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "50%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤350% FPG"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "40% prompt pay (60% if insured opts out)"
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "4% of monthly household income; forgiven after 36 payments"
+    }
+  },
+  "summary": "Boulder Community Health FAP covering the Qualified Charity Care Program (to 250% FPL), WeCare (250-350% FPL) and Colorado HB21-1198 Hospital Discounted Care. Copay table and FPL addenda are blank (table not readable) so percentages are null. Date given literally as 'Effective Date: 12/2010 / Last Review 06/2025'; a 2025 date appears only in the URL. Uninsured accounts automatically get a 50% self-pay rate, reversed if FAP applies; prompt-pay discounts (40%/60%) cannot be combined with FAP. Insured eligible if health-plan guidelines are followed. WeCare covers non-U.S. residents for emergency services."
+}
