@@ -1,0 +1,71 @@
+{
+  "docId": "p-4fb937d0237f899d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.401Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Reviewed/ Revised: 03/25/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% adjustment of the self-pay balance for applicants with household income of equal to or less than 200% of the federal poverty guidelines"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "50% adjustment of the self-pay balance for applicants with household income of up to 250% of the federal poverty guidelines"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy serves to establish and ensure a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are presumed to be eligible for financial assistance based on individual life circumstances including but not limited to:"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients are not eligible for financial assistance if the applicable health insurance lists McKenzie Health as out-of-network or if the patient's health insurance covers services on a non- contracted basis"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All McKenzie Health employed medical providers rendering care at McKenzie Health are covered under this policy."
+      ],
+      "page": 3
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "citizen of another country engaged in full-time studies in the United States on a student visa"
+      ],
+      "page": 4
+    }
+  }
+}

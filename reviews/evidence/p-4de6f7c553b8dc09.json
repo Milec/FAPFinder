@@ -1,0 +1,73 @@
+{
+  "docId": "p-4de6f7c553b8dc09",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.358Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE POLICY: CHARITY CARE & DISCOUNT PAYMENTS"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date 8/26/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the patient's adjusted gross family income is 200% or less of the established poverty income level, based upon current FPL Guidelines, and the patient meets all other Financial Assistance Program qualification requirements, the entire (100%) patient liability portion of the bill for services will be written off."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the patient's payment obligation will be the gross amount the Medicare program would have paid for the service if the patient were a Medicare beneficiary."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who are unable to pay patient liabilities after their insurance has paid based on income may also be eligible for financial assistance."
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "any account with a patient liability for services rendered that exceeds $75,000 may be considered for eligibility as a catastrophic medical event"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A completed Financial Assistance Application is not required if SVHMC determines it has sufficient patient financial information from public sources"
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "charges related to days exceeding length-of-stay limits"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Such Full Charity Care or Discount Payment does not apply to financial responsibility imposed by the Medicaid/Medi-Cal program for Medicaid/Medi-Cal eligible beneficiaries, including \"share of cost\" or other cost sharing."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "which is not reimbursed by Medicare as a bad debt, may be classified as Full Charity Care"
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments do not exceed 10% of a patient's family income for one month excluding deductions for essential living expenses"
+      ],
+      "page": 10
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "docId": "p-4ebde10c72f8edda",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.381Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Marshall Medical Centers Department: Patient Financial Services Section: Hospital Wide Title: Financial Assistance Policy",
+      "Uninsured patients will be offered a private pay discount of 50% of charges if payment is made prior to reaching bad debt write-off at approximately 120 days."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates April, 2004 July, 2006 December, 2015 November, 2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will be offered a private pay discount of 50% of charges if payment is made prior to reaching bad debt write-off at approximately 120 days."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those persons at or below 200% of the FPG will be given a 100% discount of charges."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Persons earning between 200%-300% of the FPG will receive a discount of charges based on the income schedule in Exhibit D and offered a payment arrangement."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Subject to the terms and conditions set forth below, uninsured or underinsured patients who do not have the means to pay for services provided at MMC's facilities may request to be considered for awards of financial assistance"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "uninsured or underinsured patients who do not have the means to pay for services provided at MMC's facilities may request to be considered for awards of financial assistance"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Policy is not applicable to any professional fees, unless such fees are for services performed by physicians in our Emergency Department and other providers listed on Exhibit C."
+      ],
+      "page": 3
+    }
+  }
+}

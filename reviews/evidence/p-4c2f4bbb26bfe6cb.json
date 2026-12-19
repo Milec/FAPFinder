@@ -1,0 +1,27 @@
+{
+  "docId": "p-4c2f4bbb26bfe6cb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:01.247Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "TITLE: Billing and Collection Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: March 2018"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

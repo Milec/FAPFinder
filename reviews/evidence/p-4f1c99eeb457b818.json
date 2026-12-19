@@ -1,0 +1,52 @@
+{
+  "docId": "p-4f1c99eeb457b818",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:01.248Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Number: PFS.038"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 08/01/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients will be considered as eligible for financial assistance up to 250% of the federal poverty level (FPL).",
+        "Patients who are eligible for financial assistance will pay the lesser of AGB or the co -payment amount per the HDC guidelines."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are assumed to be eligible for financial assistance in the following situations"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Applicant is eligible for CICP, CHP, or Medicaid but incurs a non - covered service;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "this policy overrides application of the relevant Self-Pay Discounts Policy with respect to such patient"
+      ],
+      "page": 2
+    }
+  }
+}
