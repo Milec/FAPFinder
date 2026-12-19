@@ -1,0 +1,12 @@
+{"id":"p-80b105b3eea6bf65","type":"FAP","date":"2024-05-08",
+"ptq":["The purpose of this Financial Assistance Policy (the \"Policy\") at City of Hope (COH) is to promote and facilitate access to high quality healthcare"],
+"dq":["Effective 5/8/2024"],
+"c":{
+"uninsured_100pct_charity_care":["Yes","600% FPG",["An individual will be considered for financial assistance if their Income (or family's Income) is less than 600% of FPL","Self pay services where a patient has no insurance that covers the services at issue"],3],
+"insured_charity_care":["Yes","600% FPG",["Insured patients who are unable to pay patient liabilities e.g., deductibles, co- insurance, or copays, as required by third party coverage, including Medicare deductible or coinsurance and Medi-Cal Share of Cost."],2],
+"presumptive_eligibility":["Yes",null,["COH may utilize an automated, predictive scoring tool to qualify patients for Financial Assistance"],10],
+"insured_opt_out_red_flag":["No",null,["Insured patients where the patient has limited or has fully exhausted their medical benefits, and"],2],
+"medicare_bad_debt_asset_carveout":["No",null,["Insured patients who are unable to pay patient liabilities e.g., deductibles, co- insurance, or copays, as required by third party coverage, including Medicare deductible or coinsurance and Medi-Cal Share of Cost."],2],
+"covers_physician_services":["Yes",null,["City of Hope Medical Group physicians (when services are provided at COH*)"],12]
+},
+"summary":"City of Hope Financial Assistance Policy, effective 5/8/2024. Free care (no sliding scale) for patients with a primary diagnosis of cancer, diabetes, HIV/AIDS or hematologic disease and income under 600% FPG; covers self-pay, benefit-exhausted and insured patients' deductibles/coinsurance/copays (including Medicare and Medi-Cal share of cost). Assets considered with listed exemptions (not the 413.89 wording). Presumptive scoring tool. 'International Patients' are excluded. Committee exceptions are discretionary (no catastrophic trigger)."}

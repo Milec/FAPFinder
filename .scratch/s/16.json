@@ -1,0 +1,12 @@
+{"id":"p-83d083b32954dabd","type":"FAP","date":"2023-02-15",
+"ptq":["To identify and provide financial assistance to patients that are financially or medically indigent and can demonstrate an inability to pay for the services provided to them or their families."],
+"dq":["REVISION DATE(S): February 22, 2021, July 20, 2022, February 15, 2023"],
+"c":{
+"uninsured_100pct_charity_care":["Yes","200% FPG",["To be eligible for a 100% reduction from charges (i.e., full write off) the patient's household income must be at or below 200% of the current Federal Poverty Guidelines."],2],
+"insured_charity_care":["Yes","bills >30% of gross income (medically needy)",["whose patient responsibility payments specific to medical care, even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."],7],
+"catastrophic_tier_above_fpg":["Yes","above financially-needy limit, bills >30% of gross income",["A patient who does not qualify as financially needy, but whose patient responsibility payments specific to medical care, even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."],7],
+"presumptive_eligibility":["Yes","100%",["Once determined, due to the inherent nature of the presumptive circumstances, a 100% write off of the account balance will be administered."],3],
+"insured_opt_out_red_flag":["No",null,["even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."],7],
+"covers_physician_services":["Yes",null,["Any provider that is not listed here is eligible for financial assistance under this policy."],10]
+},
+"summary":"Cedar County Memorial Hospital (MO) Financial Assistance Policy, effective 11/15/2020, last revised 2/15/2023. 100% write-off at or below 200% FPG; no income-tiered partial scale is stated (only a vague 'percent reduction'). 'Medically needy' patients with medical bills over 30% of gross income after third-party payment get case-by-case review (catastrophic trigger, insured included). Presumptive 100% write-off categories. Providers not billed by the hospital are excluded; all others eligible."}

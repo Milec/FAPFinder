@@ -1,0 +1,14 @@
+{"id":"p-8802a895c4a463b9","type":"Combined","date":"2025-09-01",
+"ptq":["An uninsured discount will be applied to gross charges for all uninsured patients regardless of financial assistance eligibility for hospital claims and professional claims."],
+"dq":["LAST REVISION MADE ON: 09/01/25"],
+"c":{
+"uninsured_discount_in_fap":["Yes",null,["An uninsured discount will be applied to gross charges for all uninsured patients regardless of financial assistance eligibility for hospital claims and professional claims."],5],
+"uninsured_100pct_charity_care":["Yes","225% FPG",["<=225% of Federal Poverty Guidelines 226-250% of Federal Poverty Guidelines 251-275% of Federal Poverty Guidelines 276-300% of Federal Poverty Guidelines AGB Reduction AGB Reduction AGB Reduction AGB Reduction Eligible for 100% Reduction based on FPL 75% Additional Reduction"],5],
+"uninsured_sliding_scale":["Yes","226–300% FPG: 75%–25% additional reduction",["Holland Hospital will use a sliding scale up to 300% of the current Federal Poverty Level Guidelines as the eligibility criteria for financial assistance."],5],
+"insured_charity_care":["Yes","300% FPG",["Holland Hospital's Patient Financial Advocates will complete a financial assessment when it is determined that a patient is uninsured or underinsured"],2],
+"catastrophic_tier_above_fpg":["Yes",">300% FPG, self-pay capped at 25% of income",["This program is for medically necessary services for households with an annual income exceeding 300% of the Federal Poverty level and excessive medical debt related to services incurred at Holland Hospital only. Patient's required self- pay responsibility will not exceed 25% of the annual household income."],4],
+"presumptive_eligibility":["Yes","100%",["Patients who meet any of the foregoing criteria for presumptive eligibility will be deemed to be eligible for 100% discount and will not be asked or required to submit a Financial Assistance Application."],5],
+"insured_opt_out_red_flag":["No",null,["Holland Hospital's Patient Financial Advocates will complete a financial assessment when it is determined that a patient is uninsured or underinsured"],2],
+"covers_physician_services":["Yes",null,["APPENDIX A Holland Hospital Holland Hospital Hospitalists Holland Hospital Urgent Care Holland Hospital Medical Group"],7]
+},
+"summary":"Holland Hospital (MI) Financial Assistance Policy 29.2.3.10, revised 9/1/2025. Uninsured discount for all uninsured patients regardless of FA eligibility (rate not stated), plus AGB base with 100% reduction at or below 225% FPG and 75/50/25% additional reductions to 300% FPG, for uninsured and underinsured. Catastrophic program above 300% FPG caps self-pay at 25% of income. Presumptive 100% categories. Service-area residents only; participating physician groups listed in Appendix A."}

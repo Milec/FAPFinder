@@ -1,0 +1,73 @@
+{
+  "docId": "p-844d22e0b6da87bd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:13.056Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients who are not eligible for financial assistance will be provided an 90% discount.",
+      "although they are not need-based and are not intended to be subject to 501(r)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "SETON MEDICAL CENTER HARKER HEIGHTS FINANCIAL ASSISTANCE POLICY January 1, 2027"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% charity care on that portion of the charges for services for which the Patient is responsible following payment by an insurer, if any"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients between 251% FPL and 300%2FPL will receive 97% assistance",
+        "Patients between 351% FPL and 400% FPL will receive 95% assistance"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "following payment by an insurer, if any"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "if the Patient has excessive total medical debt, which includes medical debt to Seton Medical Center Harker Heights and any other health care provider, for emergency and other medically necessary care, that is equal to or greater than such Patient's household's gross income"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "use of presumptive scoring for a Patient with a sufficient unpaid balance within the first 240 days after the Patient's first discharge bill to determine eligibility for 100% charity care"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For a Patient that participates in certain insurance plans that deem the Organization to be \"out-of-network,\" the Organization may reduce or deny the financial assistance that would otherwise be available to Patient"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all emergency and other medically necessary care provided by the Organization, including employed physician services and behavioral health."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Uninsured and insured Patients who are not eligible for financial assistance may receive a prompt pay discount."
+      ],
+      "page": 4
+    }
+  }
+}

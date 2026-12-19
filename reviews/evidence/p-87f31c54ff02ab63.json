@@ -1,0 +1,59 @@
+{
+  "docId": "p-87f31c54ff02ab63",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:01:52.756Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to define the eligibility criteria for charity care assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date of Origin: 11/2017"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPG Percentage Adjustment Percentage <150% 100% 150-175% 80% 175-200% 75% 200-225% 50% 225-250% 25% >250% 0%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FPG Percentage Adjustment Percentage <150% 100% 150-175% 80% 175-200% 75% 200-225% 50% 225-250% 25% >250% 0%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "the schedule of discounts will define a financially qualified uninsured/underinsured patient as being eligible for up to a 100% discount with income up to 250% of federal poverty guidelines."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "including the use of a Third-Party Financial Assistance Screening Tool), this information could provide sufficient evidence to provide the patient up to 100% charity care assistance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "financially qualified uninsured/underinsured patient as being eligible for up to a 100% discount"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Charity is applicable to all emergency care and \"medically necessary\" health care services provided by CHCS and its employed providers."
+      ],
+      "page": 3
+    }
+  }
+}

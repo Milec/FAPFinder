@@ -1,0 +1,61 @@
+{
+  "docId": "p-7ee65bdc234a3db8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:51.296Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "will be eligible for a 60% uninsured discount on gross charge amounts",
+      "This discount will be given regardless of income or Kentucky residency."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 8/15/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "UKHC offers an uninsured discount as well as a financial assistance program for patients who receive emergency or medically necessary services"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Assistance is a benefit where 100% of the self-pay balance will be adjusted",
+        "Applicants whose household assets/income/liabilities are less than or equal to 300% of the current Federal Poverty Guidelines for the family size may be eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient balance is the amount for which there is no third-party coverage or other funding available."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Such individuals will be eligible, even if they are unable to provide all of the documentation required for the application."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "UKHC will not provide financial assistance for those services if the patient chooses to use a facility or provider that is not in-network."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all patient billing and collections activity for the University of Kentucky Hospitals, Kentucky Medical Services Foundation (KMSF), and the UK College of Dentistry (CoD)"
+      ],
+      "page": 1
+    }
+  }
+}

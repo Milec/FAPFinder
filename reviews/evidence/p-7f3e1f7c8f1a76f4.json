@@ -1,0 +1,60 @@
+{
+  "docId": "p-7f3e1f7c8f1a76f4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:59.027Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "KVH will consider patients for financial assistance and charity care under this policy, when third-party coverage, if any, has been exhausted"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of patient or guarantor responsibility for hospital charges will be determined to be charity care for a patient or their guarantor whose income is at or below 200% of the current federal poverty level"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Seventy-five percent of patient or guarantor responsibility for hospital charges will be determined to be charity care for a patient or their guarantor whose income is between 201% and 250% of the current federal poverty level",
+        "Fifty percent of uncovered hospital charges will be determined to be charity care"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "KVH will consider patients for financial assistance and charity care under this policy, when third-party coverage, if any, has been exhausted"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the District will grant charity care based solely on this initial determination. In these cases, the District is not required to complete full verification or documentation."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "when third-party coverage, if any, has been exhausted"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers at KVH are covered by the District's financial Assistance Policy."
+      ],
+      "page": 2
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "docId": "p-8221c35fb06f0a54",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:02.455Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "If you don't qualify for financial assistance, you may still be eligible for self- pay/uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved Date: 7/22/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "30% discount from total charges"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "we offer emergency and other medically necessary services in our hospitals free of charge if you are a resident of Ohio and either (1) you are currently an eligible recipient of the General Assistance or the Disability Assistance Programs or (2) your income is at or below 100% of the Federal Poverty Guidelines"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Charity (175% of FPL) Charity (250% of FPL) Charity (300% of FPL) 100% Discount 66% Discount 61% Discount 56% Discount"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility: The process by which Magruder Hospital may use previous eligibility determinations and/or information from sources other than the individual to determine eligibility for the Financial Assistance Program."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy includes Magruder Medical Group physicians (labeled Exhibit B)."
+      ],
+      "page": 1
+    }
+  }
+}

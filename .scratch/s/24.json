@@ -1,0 +1,12 @@
+{"id":"p-87f31c54ff02ab63","type":"FAP","date":"11/2017",
+"ptq":["The purpose of this policy is to define the eligibility criteria for charity care assistance"],
+"dq":["Date of Origin: 11/2017"],
+"c":{
+"uninsured_100pct_charity_care":["Yes","149% FPG (<150%: 100%)",["FPG Percentage Adjustment Percentage <150% 100% 150-175% 80% 175-200% 75% 200-225% 50% 225-250% 25% >250% 0%"],5],
+"uninsured_sliding_scale":["Yes","150–250% FPG: 80%–25%",["FPG Percentage Adjustment Percentage <150% 100% 150-175% 80% 175-200% 75% 200-225% 50% 225-250% 25% >250% 0%"],5],
+"insured_charity_care":["Yes","250% FPG",["the schedule of discounts will define a financially qualified uninsured/underinsured patient as being eligible for up to a 100% discount with income up to 250% of federal poverty guidelines."],3],
+"presumptive_eligibility":["Yes","up to 100%",["including the use of a Third-Party Financial Assistance Screening Tool), this information could provide sufficient evidence to provide the patient up to 100% charity care assistance."],5],
+"insured_opt_out_red_flag":["No",null,["financially qualified uninsured/underinsured patient as being eligible for up to a 100% discount"],3],
+"covers_physician_services":["Yes",null,["Charity is applicable to all emergency care and \"medically necessary\" health care services provided by CHCS and its employed providers."],3]
+},
+"summary":"Community HealthCare System (KS) Financial Assistance/Poverty Guidelines policy; only an origin date (11/2017) is stated, although the table is for 2026. 100% charity below 150% FPG, then 80/75/50/25% up to 250% FPG for uninsured and underinsured. Presumptive eligibility via third-party screening tool. Administered alongside a separate Uninsured Discount Program with no terms given (so FAP, not Combined). Employed providers covered."}
