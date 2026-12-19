@@ -1,0 +1,75 @@
+{
+  "docId": "p-cfe2bb16af4962fc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of St. Rose Hospital to provide charity care, consistent with this policy, in the form of free Medically Necessary Care to eligible:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 11/2025 Last Revised 11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient is eligible for a complete (100%) write-off of St. Rose Hospital's gross/ undiscounted charges for Medically Necessary Care if the patient completes the necessary applications and is: 1. A Self-Pay Patient; and 2. A Financially Qualified Patient."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "will be eligible for a complete (100%) write-off of the balance due to St. Rose Hospital, including cost sharing amounts, for Medically Necessary Care after application of any payments by third-party sources"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs incurred by the individual at St. Rose Hospital that exceed the lesser of 10% of the patient's current family income or family income in the prior 12 months."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility for Charity Care or High Medical Costs Charity Care may be determined on the basis of individual life circumstances that may include:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who does not have third-party coverage from a health insurer, health care service plan, Medicare, or Medicaid (Medi-Cal)",
+        "the patient or the patient's guarantor must verify that he or she is not aware of any right to insurance or government program benefits"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "St. Rose Hospital may consider the patient's monetary assets to the extent required for the hospital to be reimbursed under the Medicare program for Medicare bad debt",
+        "Monetary assets include only assets that are convertible to cash"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}
