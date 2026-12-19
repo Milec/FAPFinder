@@ -1,0 +1,39 @@
+{
+  "docId": "p-4ddd45af1c6505e2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:19.331Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CHARITY CARE 2023 FEDERAL POVERTY INCOME GUIDEL INES EXHIBIT A"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "2023 FEDERAL POVERTY INCOME GUIDEL INES"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If Income is below 200 % (shown bel o w) of FPIG, eligible for full charity care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If Income is above 350 % but bel o w 4 0 0 % (shown belo w ) of FPIG, eligible for partial charity care. Expected Pay m ent = 15% of Gros s Billed Charges"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
