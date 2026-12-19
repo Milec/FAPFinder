@@ -1,0 +1,52 @@
+{
+  "docId": "p-6731cc289e7e79fa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "There are two methods in which an account may be discounted: The Illinois Uninsured Discount and Charity."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Activated on 3/30/2026, 11:11AM EDT"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Billed charges will be discounted to 135% of the hospital's cost to charge ratio from the most recently filed Medicare Cost Report."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The discount will apply to co-insurance, co-pays, deductible, and non covered charges for accounts with insurance."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A person qualifying for assistance under the presumptive eligibility will not need to complete an application before receiving assistance."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Are you Medicaid eligible but not for this date of service? Or, is the service non-covered?"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The discount will apply to co-insurance, co-pays, deductible, and non covered charges for accounts with insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

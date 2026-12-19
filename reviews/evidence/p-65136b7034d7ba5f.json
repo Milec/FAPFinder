@@ -1,0 +1,66 @@
+{
+  "docId": "p-65136b7034d7ba5f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance/Charity",
+      "SARH will provide, without"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval: Finance Committee: 2/05, 5/06, 2/09, 9/10, 3/11, 2/12, 2/13, 8/25, 10/25, 12/25, 1/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Families with income up to 300% of the Federal Poverty Guideline (FPG) receive hospital services at no cost to the patient."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with income between 301% and 400% of FPG qualify for discounted care based on a sliding scale."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A statement that indicates that if the patient lacks, or has inadequate insurance, and meets certain low and moderate income requirements, the patient may qualify for discounted payment or charity care."
+      ],
+      "page": 11
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Examples of circumstances not requiring a financial assistance application include, but are not limited to:"
+      ],
+      "page": 9
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and /or denied services provided to Medi-Cal eligible patients."
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient's balance results from withholding from the Hospital an insurance payment."
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The patient's monthly payment shall not exceed 10% of the"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

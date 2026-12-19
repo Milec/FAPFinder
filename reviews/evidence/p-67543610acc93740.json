@@ -1,0 +1,53 @@
+{
+  "docId": "p-67543610acc93740",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Subject: Charity Care and Financial Assistance Policy",
+      "Uninsured patients are not required to apply for the self-pay discount as it is automatically applied to the patient accounts."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved Date: 10/18/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A self-pay discount of 30% will be applied to the accounts of all eligible uninsured patients."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are insured or underinsured may be eligible to receive Charity consideration for deductibles, co-insurance, or copayment responsibilities as long as the requirements in this Policy are met."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "GRMC may utilize a third-party to conduct an electronic review of patient information to assess financial need."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges provided to patients who are eligible for Medicaid and other indigent healthcare programs and are not covered by those programs will be written off as presumptive charity"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are insured or underinsured may be eligible to receive Charity consideration for deductibles, co-insurance, or copayment responsibilities"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

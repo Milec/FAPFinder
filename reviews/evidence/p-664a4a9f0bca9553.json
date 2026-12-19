@@ -1,0 +1,33 @@
+{
+  "docId": "p-664a4a9f0bca9553",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Employed List of Providers Covered By CSH Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Covered By CSH Financial Assistance Policy 9/30/2025"
+    ]
+  },
+  "criteria": {
+    "covers_physician_services": {
+      "quotes": [
+        "Employed List of Providers Covered By CSH Financial Assistance Policy"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
