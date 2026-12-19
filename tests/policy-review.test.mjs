@@ -139,6 +139,8 @@ test('codebook v2: opt-out Yes needs a type; older-version reviews are stale but
   assert.match(checkEvidence(r, ev, md).join('\n'), /needs percentage = one of/);
   r.criteria.insured_opt_out_red_flag.percentage = 'excludes all insured';
   assert.deepEqual(checkEvidence(r, ev, md), []);
+  r.criteria.insured_opt_out_red_flag.percentage = 'excludes insured from charity care only';
+  assert.deepEqual(checkEvidence(r, ev, md), []);
   assert.deepEqual(checkEvidence(review({}, { insured_opt_out_red_flag: null }), { ...ev, codebook_version: 1 }, md), []);
 
   const root = mkdtempSync(join(tmpdir(), 'fapx-rev-'));

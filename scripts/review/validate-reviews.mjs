@@ -29,7 +29,7 @@ export const CRITERIA = [
 export const RED_FLAGS = ['insured_opt_out_red_flag', 'medicare_bad_debt_asset_carveout'];
 const POLICY_TYPES = ['FAP', 'Uninsured Discount', 'Combined', 'Other'];
 /** Allowed `percentage` labels for a Yes on insured_opt_out_red_flag (CRITERIA.md v2). */
-export const OPT_OUT_TYPES = ['excludes all insured', 'excludes insured cost-sharing', 'out-of-network / plan rules only'];
+export const OPT_OUT_TYPES = ['excludes all insured', 'excludes insured from charity care only', 'excludes insured cost-sharing', 'out-of-network / plan rules only'];
 
 /** Current codebook version, read from the "Codebook version: N" line of reviews/CRITERIA.md. */
 export function codebookVersion(root = REV) {

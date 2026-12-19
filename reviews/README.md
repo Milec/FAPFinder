@@ -39,7 +39,7 @@ Each document is reviewed once, and the result is rolled up to every hospital th
   - Old reviews for documents no hospital uses any more are still validated, but they reach no hospital.
 - **Versioned codebook.** `CRITERIA.md` carries a version number, and each evidence file records the version it followed.
   - A review made under an older version is **stale**. It stays published, but `make-batches` requeues it, so a codebook change re-checks old reviews without discarding them.
-- **Calibrated codebook.** v2 came out of the pilot wave: 86 documents in 4 Sonnet batches, all valid, about $8.60. The opt-out flag now records its type: `excludes all insured`, `excludes insured cost-sharing` or `out-of-network / plan rules only`. The codebook was first tested on a pilot document (`p-174bfaef7b79efbc`, CommonSpirit G-003, used by 78 hospitals). That run found four ambiguous rules, which were fixed before rollout.
+- **Calibrated codebook.** v2 came out of the pilot wave: 86 documents in 4 Sonnet batches, all valid, about $8.60. The opt-out flag now records its type: `excludes all insured`, `excludes insured from charity care only` (added mid-run, when insured patients are barred from free care but keep a discount path), `excludes insured cost-sharing` or `out-of-network / plan rules only`. The codebook was first tested on a pilot document (`p-174bfaef7b79efbc`, CommonSpirit G-003, used by 78 hospitals). That run found four ambiguous rules, which were fixed before rollout.
 
 ## Site columns
 
