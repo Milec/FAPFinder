@@ -1,0 +1,72 @@
+{
+  "docId": "p-b55a17f415d933c9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:24.508Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will receive a discount of 50% for Augusta Health services and a 35% discount for Augusta Medical Group services on the gross charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: August 26, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will receive a discount of 50% for Augusta Health services and a 35% discount for Augusta Medical Group services on the gross charges for medically necessary services"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "may receive a full 100% adjustment of any remaining account balance after the Uninsured Discount has been applied"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "from 201% up to 400% of the current Federal Poverty Level as published on www.HealthCare.gov at the time of application approval, have available liquid assets of no more than $25,000, and meeting all other defined policy criteria may qualify for a reduction of 60% of any remaining account balance"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured applicants who have an estimated gross annual household income at or below 200% of the current Federal Poverty Level"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Applicants whose estimated gross annual household income exceeds 400% of the federal poverty guidelines, and/or have a catastrophic illness resulting in expenses that are greater than one-fourth (1/4) of their estimated gross annual household income, may be eligible for a Catastrophic Discount"
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Applicants may be screened for presumptive financial assistance eligibility outside of the application process."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Applicants with Out-of-Network insurance coverage are not eligible for Financial Assistance.",
+        "Applicants and their spouses who decline Group Health Insurance (GHI) coverage available to them through either of their employers are not eligible for financial assistance"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Augusta Health and Augusta Medical Group are committed to providing free or discounted services under this Augusta Health Financial Assistance Policy"
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b6e0603830b1117c.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "08/2021",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 12 months interest free; up to 36 months nominal interest"
+    }
+  },
+  "summary": "Woodlawn Hospital Self Pay Elective Procedure Policy (08/2021): a standalone scheduling/financial-options policy for uninsured patients seeking elective services. Offers a 25% self-pay discount for the uninsured, a separate Compassionate Care Program (referred to another policy, no terms here) and HELP Financial patient financing. The discount is not stated to be part of the FAP, so scored No. A 50% deposit is required for those not qualifying or opting out."
+}

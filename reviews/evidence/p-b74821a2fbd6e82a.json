@@ -1,0 +1,31 @@
+{
+  "docId": "p-b74821a2fbd6e82a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:48.883Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy applies to all Uninsured Patients receiving emergent and/or medically necessary care rendered at an OrthoIndy Hospital (OIH) facility."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment arrangements may be made for all uninsured balances at a maximum term of 24 months."
+      ],
+      "page": 1
+    }
+  }
+}

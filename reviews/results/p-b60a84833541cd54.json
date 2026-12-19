@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b60a84833541cd54.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-09-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "20% of family income per 12 months"
+    }
+  },
+  "summary": "Pana Community Hospital FAP, effective 09/01/2024. Free care at or below 200% FPG and a 75% discount up to 300% FPG, with a household-asset limit; open to uninsured and underinsured, and insured patients may request screening. Maximum collectible amount is 20% of family income per 12 months. Broad presumptive eligibility list. Exhibit B lists providers not covered (physicians), so physician services are not scored as covered. Out-of-state non-participating Medicaid is a presumptive ground but not stated as non-covered services, scored No."
+}
