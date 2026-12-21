@@ -56,3 +56,11 @@ On the site:
 - The directory shows the 16 columns behind a **Show policy review columns** switch.
 - The columns sort, and the Policy Status filter gains **Policy reviewed** and **Review red flag**.
 - CSV export adds the `review.*` columns.
+
+## Review rollout handoff
+
+Batches 001–057 are complete under codebook v2. The validator accepted 1,380 of 1,485 queued documents, with zero stale or invalid reviews and 105 missing. This includes 82 documents recorded as unreadable. The regenerated site data has review rows for 3,031 hospitals.
+
+1. Resume with the existing batch files 058–062. Batches 058–061 contain 25 documents each and batch 062 contains five. The earlier attempts at 058–061 had no commits beyond the parent branch at handoff. Batch 059 reported a provider quota failure. Keep the fixed batch files for this rollout.
+2. Re-read the 50 policies in [the opt-out recheck list](opt-out-recheck.txt). This combines the earlier flags based on descriptive wording with a fresh scan for reviews that code “excludes all insured” while recording an insured assistance path. Update the result and evidence together wherever the source warrants a change. The queue is a starting point for source review. In particular, earlier “No” answers may still warrant the charity-care-only label when a separate discount path remains open.
+3. Run the validator on each batch, then run the full validator and confirm zero missing, stale or invalid reviews. Run `node scripts/review/validate-reviews.mjs --write` to regenerate both site datasets, followed by `npm test` and `npm run validate`.
