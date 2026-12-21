@@ -11,20 +11,30 @@
   <link rel="stylesheet" href="assets/styles.css">
   <script type="module" src="assets/app.js"></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#directory">Skip to directory</a>
 
   <header class="site-header">
-    <div class="wrap">
-      <p class="eyebrow">U.S. Hospital Financial Assistance Policy Audit</p>
-      <h1>FAPFinder <span class="h1-sub">National Hospital Directory</span></h1>
-      <p class="lede">Every U.S. hospital potentially eligible to file Worksheet S-10 of the Medicare cost report — where it is, who owns it, how it is funded, and the status of its Financial Assistance, Charity Care, and Uninsured Discount policies.</p>
+    <div class="masthead">
+      <div class="wrap">
+        <a class="brand" href="#top">FAPFinder</a>
+        <nav aria-label="Main">
+          <a href="#directory">Directory</a>
+          <a href="#methodology">Methodology</a>
+          <a href="#roadmap">Roadmap</a>
+        </nav>
+      </div>
+    </div>
+    <div class="wrap intro">
+      <h1>National Hospital Directory</h1>
+      <p class="lede">Compare financial assistance policies, charity care and uninsured discounts at U.S. hospitals potentially eligible to file Worksheet S-10 of the Medicare cost report.</p>
       <p class="updated" id="updated" aria-live="polite"></p>
     </div>
   </header>
 
   <main>
-    <section class="wrap kpis" aria-label="Summary statistics">
+    <details class="wrap kpis">
+      <summary>Directory statistics</summary>
       <p class="kpi-scope" id="kpi-scope" aria-live="polite" hidden></p>
       <dl class="kpi-grid" id="kpis">
         <div class="kpi"><dt>Total Hospitals</dt><dd data-kpi="total">—</dd></div>
@@ -42,15 +52,15 @@
         <div class="kpi"><dt>Missing All</dt><dd data-kpi="policy-missing">—</dd></div>
         <div class="kpi"><dt>Link Errors</dt><dd data-kpi="policy-link-errors">—</dd></div>
       </dl>
-    </section>
+    </details>
 
     <section class="wrap" id="directory" aria-labelledby="directory-title">
-      <h2 id="directory-title" class="section-title">Directory</h2>
+      <h2 id="directory-title" class="section-title">Find a hospital</h2>
 
       <form class="controls" id="controls" role="search" aria-label="Search and filter hospitals">
         <div class="field field-search">
-          <label for="q">Search</label>
-          <input id="q" name="q" type="search" placeholder="Name, CCN, city, state, ZIP, website or system" autocomplete="off" spellcheck="false">
+          <label for="q">Search by hospital name, city, state, ZIP, health system, website or CMS Certification Number (CCN)</label>
+          <input id="q" name="q" type="search" placeholder="Enter a name, location, website or CCN" autocomplete="off" spellcheck="false">
         </div>
         <div class="field">
           <label for="state">State</label>
@@ -97,6 +107,10 @@
             <option value="link_errors">Link Errors</option>
           </select>
         </div>
+        <details id="review-filters" hidden>
+          <summary>Policy review filters<span id="filter-count"></span></summary>
+          <div id="review-fields"></div>
+        </details>
         <div class="field field-actions">
           <button type="reset" class="btn btn-secondary" id="reset">Reset</button>
           <button type="button" class="btn btn-primary" id="export" disabled>Export CSV</button>
@@ -104,7 +118,7 @@
       </form>
 
       <div class="results-bar">
-        <p id="status" class="status" role="status" aria-live="polite">Loading hospital directory…</p>
+        <p tabindex="-1" id="status" class="status" role="status" aria-live="polite">Loading hospital directory…</p>
         <label class="review-toggle" id="review-toggle-wrap" hidden>
           <input type="checkbox" id="show-review"> Show policy review columns
         </label>
@@ -118,7 +132,16 @@
         </div>
       </div>
 
-      <div class="table-wrap" id="table-wrap">
+      <div class="table-tools">
+        <span>Select a column to sort results</span>
+        <a href="#pager" id="skip-rows" hidden>Jump to pagination ↓</a>
+      </div>
+      <div id="scroll-tools" hidden>
+        <label for="column-scroll">Scroll columns</label>
+        <input type="range" min="0" value="0" id="column-scroll" aria-controls="table-wrap">
+        <button type="button" class="btn btn-secondary btn-sm" id="jump-review" hidden>Review columns →</button>
+      </div>
+      <div class="table-wrap" id="table-wrap" tabindex="0" role="region" aria-label="Hospital results">
         <table class="directory" id="table" aria-describedby="status">
           <caption class="sr-only">U.S. hospitals. Column headers are buttons that sort the table.</caption>
           <thead>
@@ -140,13 +163,14 @@
         </table>
       </div>
 
-      <nav class="pager" id="pager" aria-label="Table pagination" hidden>
+      <nav class="pager" id="pager" tabindex="-1" aria-label="Table pagination" hidden>
         <button type="button" class="btn btn-secondary" data-page="first" aria-label="First page">«</button>
         <button type="button" class="btn btn-secondary" data-page="prev">‹ Prev</button>
         <span id="page-info" aria-live="polite"></span>
         <button type="button" class="btn btn-secondary" data-page="next">Next ›</button>
         <button type="button" class="btn btn-secondary" data-page="last" aria-label="Last page">»</button>
       </nav>
+      <p class="back"><a href="#q">↑ Back to search</a></p>
     </section>
 
     <section class="wrap prose" id="methodology" aria-labelledby="methodology-title">
@@ -193,6 +217,7 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <a href="#top">↑ Back to top</a>
       <p>FAPFinder is an independent civic-data project. Data is compiled from public sources and may contain errors — always confirm details with the hospital.</p>
       <p><a href="data/hospitals.json">Download full dataset (JSON)</a> · <a href="data/meta.json">Dataset metadata</a></p>
     </div>

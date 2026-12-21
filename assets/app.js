@@ -23,6 +23,7 @@ import {
   REVIEW_SORT_PREFIX,
   attachReviews,
   reviewValue,
+  reviewFilterValue,
 } from './directory-logic.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -330,7 +331,7 @@ function renderPoliciesCell(r) {
 function renderRow(r) {
   const site = r.website
     ? el('a', { href: r.website, target: '_blank', rel: 'noopener noreferrer', title: r.website },
-        hostnameOf(r.website), el('span', { class: 'sr-only' }, ' (opens in new tab)'))
+        hostnameOf(r.website), el('span', { class: 'sr-only' }, ' for ' + r.name + ' (opens in new tab)'))
     : el('span', { class: 'muted' }, 'Not listed');
   return el('tr', {},
     el('th', { scope: 'row', class: 'col-name' },
@@ -375,10 +376,75 @@ function bindSortHeader(th) {
   });
 }
 
+const tableWrap = $('#table-wrap');
+const slider = $('#column-scroll');
+
+function syncScroll() {
+  const max = Math.max(0, tableWrap.scrollWidth - tableWrap.clientWidth);
+  $('#scroll-tools').hidden = max <= 0;
+  slider.max = max;
+  slider.value = tableWrap.scrollLeft;
+  slider.setAttribute('aria-valuetext', Math.round(100 * slider.value / (max || 1)) + '%');
+  $('#jump-review').hidden = !els.reviewToggle.checked || !state.filtered.length;
+}
+
+slider.addEventListener('input', () => { tableWrap.scrollLeft = Number(slider.value); });
+tableWrap.addEventListener('scroll', syncScroll);
+const observer = new ResizeObserver(syncScroll);
+observer.observe(tableWrap);
+observer.observe(els.table);
+$('#jump-review').addEventListener('click', () => {
+  const first = els.headRow.querySelector('.col-review');
+  tableWrap.scrollLeft += first.getBoundingClientRect().left - els.headRow.firstElementChild.getBoundingClientRect().right;
+  first.querySelector('button').focus({ preventScroll: true });
+});
+
+function addReviewFilter(col) {
+  const name = REVIEW_SORT_PREFIX + col.key;
+  const year = col.key === 'effective_or_approval_date';
+  const select = el('select', { id: name, name }, el('option', { value: 'all' }, 'Any'));
+  let values = ['yes', 'no'];
+  if (year || col.key === 'policy_type') {
+    values = [...new Set(state.records.map(r => reviewFilterValue(r, col.key)))].filter(v => v !== 'none').sort();
+    if (year) values.reverse();
+  }
+  const labels = { yes: 'Yes', no: 'No', none: 'No data', undated: 'Year unclear' };
+  for (const value of [...values, 'none']) select.append(el('option', { value }, labels[value] || value));
+  $('#review-fields').append(el('div', { class: 'field' },
+    el('label', { for: name }, year ? 'Policy effective / approval year' : col.label), select));
+  select.addEventListener('change', () => {
+    if (select.value === 'all') delete state.filters[name];
+    else state.filters[name] = select.value;
+    syncReviewFilters();
+    update();
+  });
+}
+
+function syncReviewFilters() {
+  let count = 0;
+  for (const { key } of REVIEW_COLUMNS) {
+    const name = REVIEW_SORT_PREFIX + key;
+    const select = document.getElementById(name);
+    if (select) select.value = state.filters[name] || 'all';
+    if (!select || !select.value) {
+      delete state.filters[name];
+      if (select) select.value = 'all';
+    } else if (select.value !== 'all') count++;
+  }
+  $('#filter-count').textContent = count ? ' (' + count + ' active)' : '';
+  if (count) {
+    $('#review-filters').open = true;
+    els.reviewToggle.checked = true;
+    els.table.classList.add('show-review');
+  }
+}
+
 /** Add the review column headers, filter options and the show/hide switch once review data is loaded. */
 function setupReviewColumns(count) {
   state.hasReviews = true;
+  $('#review-filters').hidden = false;
   for (const c of REVIEW_COLUMNS) {
+    addReviewFilter(c);
     const th = el('th', { scope: 'col', class: `col-review${c.redFlag ? ' col-review-flag' : ''}`, 'data-sort': `${REVIEW_SORT_PREFIX}${c.key}`, title: c.label },
       el('button', { type: 'button' }, c.short));
     els.headRow.append(th);
@@ -391,12 +457,14 @@ function setupReviewColumns(count) {
   );
   if (els.reviewToggleWrap) {
     els.reviewToggleWrap.hidden = false;
-    const on = state.sort.key.startsWith(REVIEW_SORT_PREFIX) || localStorage.getItem(REVIEW_PREF_KEY) === '1';
+    let on = state.sort.key.startsWith(REVIEW_SORT_PREFIX);
+    try { on ||= localStorage.getItem(REVIEW_PREF_KEY) === '1'; } catch { /* private mode */ }
     els.reviewToggle.checked = on;
     els.table.classList.toggle('show-review', on);
     els.reviewToggle.addEventListener('change', () => {
       const show = els.reviewToggle.checked;
       els.table.classList.toggle('show-review', show);
+      syncScroll();
       try { localStorage.setItem(REVIEW_PREF_KEY, show ? '1' : '0'); } catch { /* private mode */ }
     });
   }
@@ -469,6 +537,7 @@ function addUnknownOptions(stats) {
 }
 
 function syncControls() {
+  syncReviewFilters();
   const f = state.filters;
   els.q.value = f.q;
   for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
@@ -511,11 +580,14 @@ function renderTable() {
     ? `Showing ${fmt.format(p.start)}–${fmt.format(p.end)} of ${fmt.format(p.total)} hospitals${suffix}`
     : `0 of ${fmt.format(all)} hospitals match`;
   els.pager.hidden = p.totalPages <= 1;
+  $('#skip-rows').hidden = els.pager.hidden;
   els.pageInfo.textContent = `Page ${fmt.format(p.page)} of ${fmt.format(p.totalPages)}`;
   const [first, prev, next, last] = els.pager.querySelectorAll('button');
   first.disabled = prev.disabled = p.page <= 1;
   next.disabled = last.disabled = p.page >= p.totalPages;
   els.exportBtn.disabled = !p.total;
+  tableWrap.scrollTop = 0;
+  syncScroll();
   renderHeaders();
 }
 
@@ -588,7 +660,8 @@ els.pager.addEventListener('click', (e) => {
   const target = { first: 1, prev: state.page - 1, next: state.page + 1, last: total }[btn.dataset.page];
   state.page = target;
   renderTable();
-  document.getElementById('directory').scrollIntoView({ block: 'start' });
+  els.status.focus({ preventScroll: true });
+  els.status.scrollIntoView({ block: 'start' });
 });
 
 for (const th of els.heads) bindSortHeader(th);

@@ -1193,3 +1193,18 @@ describe('policies schema, PDF files, and coverage', () => {
     assert.equal(classifyWafDomainSolution({ count: 1, rateLimit429: 0, states: ['TX'] }).solution, 'manual_single_ingest');
   });
 });
+
+test('review filters combine across columns and round trip through URLs', () => {
+  const rows = ['August 2026', '2026-04-01', '09/2017', null].map((date, i) => ({
+    review: { policy_type: 'Uninsured Discount', effective_or_approval_date: date,
+      criteria: { insured_charity_care: { yes_no: i ? 'No' : 'Yes' } } },
+  }));
+  rows.push({});
+  const filters = { 'review.policy_type': 'Uninsured Discount', 'review.effective_or_approval_date': '2026',
+    'review.insured_charity_care': 'no' };
+  const parsed = logic.parseQueryParams(logic.buildQueryString(filters));
+  assert.deepEqual(parsed, { ...logic.DEFAULT_FILTERS, ...filters });
+  assert.deepEqual(logic.filterRecords(rows, parsed), [rows[1]]);
+  assert.deepEqual(logic.filterRecords(rows, { 'review.insured_charity_care': 'none' }), [rows[4]]);
+  assert.deepEqual(logic.parseQueryParams('?review.bad=yes&review.insured_charity_care=maybe'), logic.DEFAULT_FILTERS);
+});
