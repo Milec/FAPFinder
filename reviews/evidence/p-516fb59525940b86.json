@@ -1,0 +1,64 @@
+{
+  "docId": "p-516fb59525940b86",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:27.702Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A patient qualifying for financial assistance is a person who is uninsured or underinsured, receives care and unable to pay their bill."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Final Approval Date: 09/11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To be eligible for assistance under the financial assistance guidelines, a person's income shall be at or below 200% of the Federal Poverty Level (FPL)",
+        "The Financial Assistance Program only allows for full assistance based on eligibility criteria set forth in this policy."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with balances after insurance (e.g. deductibles, co-pays, and co-insurance amounts) may be eligible for Financial Assistance if the eligibility requirements are met."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient in any of the following circumstances will be automatically deemed eligible for financial or economic assistance (presumptively eligible)."
+      ],
+      "page": 10
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Accounts for any patient who qualifies for Medicaid but whose coverage does not include services within the past ninety (90) days will be presumptively eligible for a charity adjustment."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Co-payment amounts determined by your insurance company.",
+        "Services not paid by your insurance due to being out -of-network.",
+        "but declined coverage, the patient is not eligible for Reid's financial assistance policy regardless of the open enrollment period."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Household liquid assets in excess of $5,000 will be considered income in determining a patient's income for Financial Assistance eligibility."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Eligible services provided by Reid Health and Reid Health Physician Associates are covered by the FA Policy."
+      ],
+      "page": 4
+    }
+  }
+}

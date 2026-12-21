@@ -1,0 +1,53 @@
+{
+  "docId": "p-cc860bc96dc3ae88",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:01.404Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured and Underinsured Patient Discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised Date: December 23, 2025"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "High Medical Cost patient with third-party coverage who are below 400% of the FPL"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Their annual out of-pocket hospital or medical costs (with documentation) are more than 10% of their current or prior-year family income"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "High Medical Cost patient with third-party coverage who are below 400% of the FPL"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Uninsured Patient Discount shall automatically be applied to medically necessary hospital and qualifying physician services provided at and by UC San Diego Health physicians."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "\"Reasonable Payment Plan\" - Monthly payments that are not more than 10 percent of a Patient's Family income for a month"
+      ],
+      "page": 7
+    }
+  }
+}

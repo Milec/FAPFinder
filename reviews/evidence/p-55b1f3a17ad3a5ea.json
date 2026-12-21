@@ -1,0 +1,74 @@
+{
+  "docId": "p-55b1f3a17ad3a5ea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:37.501Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The first statement sent to an uninsured patient will reflect the expected payment that is in line with those offered to insurance companies.",
+      "This policy establishes the framework pursuant to which Weiser Memorial identifies patients that may qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE: 07/31/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The first statement sent to an uninsured patient will reflect the expected payment that is in line with those offered to insurance companies."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% write off up to 150% federal poverty level"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% up to 150-175% FPL 50% up to 175-199% FPL 25% up to 200-400 FPL"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with health insurance may q ualify for assistance on their remaining balance (coinsurance/deductibles) after insurance pays."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligi bility may be determined based on individual life circumstances that may include:"
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance ranges between 25% - 100% and is available to all patients regardless of whether they have health insurance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Weiser Memorial Hospital does not require patients who are below 200% of Federal Poverty Guidelines to report or validate assets."
+      ],
+      "page": 9
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Currently covered providers Ankarberg, Ryan K"
+      ],
+      "page": 10
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly installments up to 12 months"
+      ],
+      "page": 4
+    }
+  }
+}

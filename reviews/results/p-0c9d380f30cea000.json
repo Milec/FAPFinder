@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0c9d380f30cea000.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2022-01-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–400% FPG: 70%–10% waived"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "high income, liability >$100,000 (guideline, discretionary)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "≤10% of monthly family income; ≥12 monthly payments"
+    }
+  },
+  "summary": "Eisenhower Medical Center (CA) Patient Financial Assistance policy; header 'Updated 12/14/2021', update list ends 01/20/2022 (used). Full charity at or below 100% FPL, sliding waiver 70%/50%/10% for 101-400% FPL (table text garbled but legible), insured cost-sharing covered up to Medicare-based amount. Catastrophic: high-income patients case-by-case with a $100,000 liability guideline (scored Yes, ambiguous). Medicaid TAR denials and non-covered services are charity care; Medicare patients need an asset analysis. Payment plans capped at 10% of monthly income."
+}

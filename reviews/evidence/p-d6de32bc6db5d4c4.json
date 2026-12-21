@@ -1,0 +1,56 @@
+{
+  "docId": "p-d6de32bc6db5d4c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:04.411Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Allina Health will grant charity care to all patients who meet the guidelines set forth in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Policy Updated: October 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "they will be deemed eligible for Allina Partners Care.",
+        " Allina Health will write off the remaining balance for non-elective, medically necessary charges."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Allina Senior Partners Care: For Medicare recipients who meet Allina Partners Care qualifications and need assistance."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Allina Health may utilize third-party presumptive eligibility software to approve or deny patients for Allina Partners Care without the patient completing a full application."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Allina Senior Partners Care: For Medicare recipients who meet Allina Partners Care qualifications and need assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Allina Health will take into consideration other factors such as asset information provided by the patient"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Allina Health will provide a list of providers at each hospital that are covered under this financial assistance policy."
+      ],
+      "page": 2
+    }
+  }
+}

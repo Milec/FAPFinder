@@ -1,0 +1,64 @@
+{
+  "file_name": "h-4822fef1bc52e3cd.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Web page for Memorial Hospital of Converse County stating eligibility: uninsured or under-insured legal residents under 350% FPG may have part or all of their bill discounted; FAP-eligible patients are not charged more than amounts generally billed. No tier breakdown is given, so sliding scale and free-care thresholds are No. 'Legal residents' wording is a residency rule, not an international-patient provision."
+}

@@ -1,0 +1,73 @@
+{
+  "docId": "p-6a0883beee0dadd0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Assistance Policy",
+      "Uninsured patients who are not eligible for financial assistance will be provided a discount based on at least the amount of the discount provided to the highest- paying payor for USA Health."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 04/2025 Last Revised 05/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who are not eligible for financial assistance will be provided a discount based on at least the amount of the discount provided to the highest- paying payor for USA Health."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "up to 200% 100% FAP adjustment applied"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200-300% 85% FAP adjustment applied 300-400% 75% FAP adjustment applied"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "provide a fair and consistent method for uninsured and/or under-insured patients to apply and be considered for financial assistance"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient with income greater than 400 % of the FPL may be eligible for financial assistance under a \"Means Test.\"",
+        "excessive total medical debt, which includes medical debt to USA Health, for emergency and other medically necessary care, that is equal to or greater than such patient's household's gross income"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Eligibility for financial assistance may be determined at any point in the revenue cycle via presumptive scoring for a patient with a sufficient unpaid balance & no FAP application."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "USA Health may reduce or deny the financial assistance that would otherwise be available to the patient based upon a review of patient's insurance information"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "does not apply to physician or other professional fees outside of USA Health Physician Groups billed separately from the hospital fees"
+      ],
+      "page": 7
+    }
+  }
+}

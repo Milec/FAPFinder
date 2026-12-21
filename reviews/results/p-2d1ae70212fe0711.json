@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2d1ae70212fe0711.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "July 2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 95%–67%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, medical debt ≥ household gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "prompt pay discount (outside FAP)"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Henry Ford Genesys FAP, July 2024. Free care at or below 250% FPL; sliding scale 95%–67% for 251–400% FPL; above 400% FPL a 'Means Test' when total medical debt reaches household gross income. Applies after insurer payment. Presumptive scoring. Uninsured discount (highest-payor based) and prompt-pay discount are stated as not need-based and outside 501(r), so Combined with uninsured_discount_in_fap No. Assistance may be reduced for out-of-network plans. Employed physician services covered. Asset test generic."
+}

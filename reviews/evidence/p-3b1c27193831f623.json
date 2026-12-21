@@ -1,0 +1,48 @@
+{
+  "docId": "p-3b1c27193831f623",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:07.952Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the following criteria for the provisions of Charity Care, consistent with the requirements of Washington Administrative Code (WAC) 246-453, are established."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 11/2026 Effective 11/2026 Last Revised 11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "These patients shall receive a 100% adjustment on their patient balance."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% of patient or guarantor responsibility for charges will be determined to be charity care for a patient or their guarantor whose income is between 201% and 250% of the current federal poverty level",
+        "50% of patient or guarantor responsibility for charges will be determined to be charity care for a patient or their guarantor whose income is between 251% and 300% of the current federal poverty level"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care is generally secondary to all other financial resources available to the patient, including group or individual medical plans"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care is generally secondary to all other financial resources available to the patient, including group or individual medical plans"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

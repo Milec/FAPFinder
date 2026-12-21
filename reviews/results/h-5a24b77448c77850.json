@@ -1,0 +1,64 @@
+{
+  "file_name": "h-5a24b77448c77850.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Presbyterian Healthcare Services (NM) \"Covering Your Care & Financial Assistance\" web page, which links to the actual FAP, application and billing policies. States a 30% discount for uninsured patients on all services, but not as part of the FAP, so scored No. FAP uses FPG for \"free or reduced cost\" care with no thresholds given. Sliding scale exists in certain rural clinics (uninsured/underinsured, based on income and dependents). Indigent patients are not pursued for collections. Approval lasts to Dec 31 of the year."
+}

@@ -1,0 +1,27 @@
+{
+  "docId": "p-cbd0b92911d1939a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:04.410Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Uninsured and Self-Pay Discount Policy (\"Policy\") establishes the policy to be followed"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Review/Revision Effective Date: April 15, 2024"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

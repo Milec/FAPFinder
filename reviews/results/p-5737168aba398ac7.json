@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5737168aba398ac7.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "02/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351-450% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare (St. Joseph Medical Center, Kansas City MO) Patient Financial Assistance Policy, last revised 02/2025. Charity Care (100% write-off) for self-pay patients up to 350% FPL; a Discount Payment Program for uninsured, inadequately insured and insured patients up to 450% FPL, capped at AGB, with an interest-free plan. Insured patients are barred from Charity Care (coded excludes all insured) but can get the discount program. Broad presumptive eligibility incl. Medicaid non-covered services and length-of-stay days. Non-employed physicians not covered."
+}

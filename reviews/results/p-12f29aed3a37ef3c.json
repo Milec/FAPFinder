@@ -1,0 +1,64 @@
+{
+  "file_name": "p-12f29aed3a37ef3c.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "03/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "35%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: sliding scale (schedule in separate attachment; Self-Pay Balance capped at 20% of income)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, balance >$75,000: capped at 20% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Logan Health FAP (A503), effective 03/2026. Combined: automatic 35% discount for uninsured patients, plus 100% free care below 200% FPG and a sliding scale from 200% to 400% FPG (schedule is a separate attachment, so percentages are not in the text), with the Self-Pay Balance capped at 20% of income; insured copays/deductibles qualify. Catastrophic: balances over $75,000 are capped at 20% of income. Presumptive eligibility gives 100%. The uninsured discount is denied to patients who choose not to use insurance."
+}

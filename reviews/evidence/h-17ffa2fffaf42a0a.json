@@ -1,0 +1,36 @@
+{
+  "docId": "h-17ffa2fffaf42a0a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.997Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "River Hospital offers the River Care Program to anyone that meets certain guidelines as outlined by current year Federal Poverty level guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "River Care is offered to anyone whom has a household income up to 400% of the Federal Poverty Level Guidelines",
+        "We are pleased to offer a sliding fee schedule based upon income and Hardship contracts to those in need regardless of income."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Financing allows patients to establish affordable payment plans spanning 12 months to 60 months to satisfy patient responsibilities."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

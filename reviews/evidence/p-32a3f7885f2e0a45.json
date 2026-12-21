@@ -1,0 +1,33 @@
+{
+  "docId": "p-32a3f7885f2e0a45",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance discounts (refer to our full financial assistance policy)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 11/2019"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance discounts may not be considered for guarantor balances if the patient's insurance is out of network with the health system and the patient had the option to seek care or transfer to a facility within their insurance's network but chose not to."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "It is our policy that balances be paid in full within 12 months of the date of the first statement."
+      ]
+    }
+  }
+}

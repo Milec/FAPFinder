@@ -1,0 +1,78 @@
+{
+  "docId": "p-653b0e095531bf26",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:21.865Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Policy is to set forth the process for providing financial assistance for services provided by MemorialCare Health System (MHS) hospitals to patients who have limited or no means to pay the full billed charges for their care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE: 4/6/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "(1) The patient is a Self-Pay Patient or a patient with High Medical Costs; and (2) The patient's household income is less than or equal to 250% of the current FPL guidelines."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "(2) The patient's household income is less than or equal to 400% of the current FPL guidelines; and (3) The patient does not qualify for Full Financial Assistance."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket medical expenses that exceed the lesser of 10% of the patient's current family income or family income in the prior 12 months"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MHS will assign a patient's current balance to presumptive eligibility without a Financial Assistance Program application if MHS can reasonably determine that (i) the patient's estimated household income is less than or equal to 250% of the current FPL guidelines"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services provided to Medicaid- eligible beneficiaries are considered a form of charity care.",
+        "(5) Charges related to days exceeding a length-of-stay limit."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Attachment A, which may be updated from time to time, lists the third-party providers at each MHS hospital obligated to comply with this Policy."
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the MHS hospital will create a reasonable payment plan in which monthly payments do not exceed 10% of the patient's family income in a month, less essential living expenses."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

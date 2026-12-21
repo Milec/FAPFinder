@@ -1,0 +1,68 @@
+{
+  "docId": "p-c52e7d3f711fc31b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:55.775Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program is comprised of Charity Care (free care) and Discounted Care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The effective date of this policy on Financial Assistance Program for Sierra View Medical Center (Charity Care) is January 1, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A full write-off of all balances due from a patient, whether the patient is insured, underinsured or self-pay, shall be granted to those financially qualified patients whose family income is up to 200% of the Federal Poverty Guidelines."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted Care will be granted to financially qualified patients earning between 201% and 400% of the Federal Poverty Level",
+        "expected payment for services will be limited to the amount SVMC would have received from Medicare."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "whether the patient is insured, underinsured or self-pay"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "SVMC presumes qualified for charity care any patient who can provide proof that they are eligible for or in a public benefits program"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Specifically included as Charity Care are charges related to denied stays, denied days of care, and non-covered services."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "whether the patient is insured, underinsured or self-pay"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The portion of Medicare patient accounts (a) for which the patient is financially responsible (coinsurance and deductible amounts), (b) which is not covered by insurance or any other payer including Medi-Cal/Medicaid, and (c) which is not reimbursed by Medicare as a bad debt, may be classified as charity care"
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments will not be more than 10 percent of a patient's household income for a month, excluding deductions for essential living expenses."
+      ],
+      "page": 6
+    }
+  }
+}

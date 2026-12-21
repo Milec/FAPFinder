@@ -1,0 +1,71 @@
+{
+  "docId": "p-b927e5e4ff840777",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:40.800Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BMCHS Hospitals offer financial assistance through a Self-Pay Discount to all Uninsured patients regardless of their ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/ Revised: 4/2020, 11/2020, 6/2022, 3/2023, 2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "BMCHS Hospitals offer financial assistance through a Self-Pay Discount to all Uninsured patients regardless of their ability to pay."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "BMCHS Hospitals will provide for 100% charitable care coverage of these invoices for services rendered prior to the 10-day period"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients determined eligible for the Charity Care Program will qualify for a discount, applied to gross charges that may cover all or some portion of their unpaid medical bills."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients determined eligible for the Charity Care Program qualify for a discount applied to account balances after insurance processing."
+      ],
+      "page": 9
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income that he or she is unable to pay for health services."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "on the basis of the patient's self-attestation of financial information, will determine that patient meets the state's definition of Low-Income Patient and therefore will qualify patient for coverage under MassHealth or HSN."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients must agree to pay account balances after insurance processing, not eligible for discounts under the FAP, such as copays, coinsurances, and deductibles."
+      ],
+      "page": 12
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Boston University Medical Group, (BUMG), and Boston Medical Center Affiliated Physicians, (BMCAP), as a collaborative partners of the Hospitals, agree to adhere to the established guidelines set forth in the Hospitals' Financial Assistance Policy."
+      ],
+      "page": 1
+    }
+  }
+}

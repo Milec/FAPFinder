@@ -1,0 +1,64 @@
+{
+  "file_name": "p-27a56945bbcb9cee.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket >10% of income: up to 100% off the excess"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "CHRISTUS system FAP, effective 07/01/2026 (revised 1/27/2026). Free care at or below 300% FPL; partial discount to AGB at 301–400% FPL; hardship discount for any income when out-of-pocket exceeds 10% of income. Applies to uninsured balances and balance after insurance. Section O gives all uninsured an automatic discount to roughly commercial rates but labels it not need-based and outside 501(r), so typed Combined with uninsured_discount_in_fap No. Presumptive list includes Medicaid non-covered services. Insured must stay in-network. Physician coverage unclear: Attachment B says CHRISTUS employees are covered but hospitals do not employ physicians."
+}

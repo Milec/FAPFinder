@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3993daeb7b9b0431.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2016-06-08",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "30% off Medicare rate"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$750 deposit, one year"
+    }
+  },
+  "summary": "Wills Eye Hospital policy 9.1.5, a standalone prompt-pay discount for uninsured/self-pay patients and non-contracted insurers. Self-pay patients not meeting charity criteria get 30% off the Medicare hospital rate if paying in full before care; payment-plan patients pay 125% of Medicare with a $750 deposit over one year. It is outside the charity program, so not scored as an uninsured discount in the FAP. Insured patients are only addressed as non-contracted payers."
+}

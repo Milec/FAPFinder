@@ -1,0 +1,80 @@
+{
+  "docId": "p-e61e960da6367d8b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:03:11.553Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Texas Health Financial Assistance Policy - The policy implemented by Texas Health to provide financial assistance to patients who qualify as Financially Indigent, Medically Indigent, or Catastrophically Indigent."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 11/03/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient/guarantor with estimated Annual Income between 0 percent and 250 percent of the federal poverty guidelines shall be approved for financial assistance"
+      ],
+      "page": 12
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent - An uninsured or underinsured patient whose Annual Income is less than or equal to 250 percent of the applicable federal poverty guidelines."
+      ],
+      "page": 10
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Medical Indigent patient is one whose annual income is 251% or greater than the FPIL and whose outstanding Current Patient Balance Due after payments by all third parties, exceeds 100% of the patient's total reported Annual Income"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Texas Health routinely screens uninsured patients using independent third -party sources for financial assistance eligibility."
+      ],
+      "page": 12
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "whose outstanding Current Patient Balance Due after payments by all third parties, exceeds 100% of the patient's total reported Annual Income"
+      ],
+      "page": 13
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all hospital departments, THPG clinics, and urgent care."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

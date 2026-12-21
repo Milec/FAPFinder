@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6def8a4309d942ea.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2021-03-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "25%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Wayne HealthCare (OH) Hospital Care Assurance & Financial Assistance Policy CC005, approved 03/15/2021. Free care at or below 100% FPG; sliding-scale discount to 200% FPG (Appendix B table not readable); uninsured patients not eligible for free care get 25% off gross charges. Uninsured or underinsured eligible. Medicaid-covered patients do not qualify (flagged as insured exclusion). Catastrophic hardship is discretionary with no defined trigger. Ohio residents only; provider list separate."
+}

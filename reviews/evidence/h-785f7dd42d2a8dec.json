@@ -1,0 +1,41 @@
+{
+  "docId": "h-785f7dd42d2a8dec",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Seneca Healthcare District adopted the following options to assist patients who cannot otherwise afford health care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Receive a 20% discount at time of service for payment in full."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding fee schedule based on the HHS Poverty Guidelines will be used to determine the qualifying income level(s) for the discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care is available to all patients who either are uninsured or underinsured"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care is available to all patients who either are uninsured or underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

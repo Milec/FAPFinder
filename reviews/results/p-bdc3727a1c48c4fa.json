@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bdc3727a1c48c4fa.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% to <600% FPG, out-of-pocket >20% of household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly household income, interest free"
+    }
+  },
+  "summary": "Northwestern Medical Center (VT) Patient Financial Assistance Program; stated effective 07/01/2024 although the file is a 2026 upload. Free care at or below 250% FPG, discounted care 251-400% (grid not readable, no percentages). Income and liquid-asset tests apply. Outlier catastrophic care for 400-600% FPG when out-of-pocket exceeds 20% of income. Payments capped at 5% of monthly income, interest free. Medicaid balances up to 12 months pre-coverage get 100%. Participating providers listed."
+}

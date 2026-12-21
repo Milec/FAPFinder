@@ -1,0 +1,62 @@
+{
+  "docId": "h-13164be7ba467479",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:03.779Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Upfront Cash Price of 55% of gross charges",
+      "HFA eligibility is based upon expanded income levels of up to 400% of FPG for uninsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "provides, without charge to the individual, basic, medically necessary hospital-level services to individuals who are residents of Ohio, are not Medicaid recipients, and whose income is at or below the federal poverty line"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "HFA eligibility is based upon expanded income levels of up to 400% of FPG for uninsured patients and is prorated on a sliding scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For insured patients, HFA eligibility is based upon expanded income levels of up to 200% of FPG and is prorated on a sliding scale."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "incurred medical expenses that result in patient responsible debts of greater than 25% of the gross annual family income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients who are deceased with no estate, and patients who have documented homelessness, may fall into this application exception and qualify as presumptive eligibility"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "There is a list of providers, other than the Western Reserve Hospital, delivering such care in Western Reserve Hospital facilities, that specifies which providers are covered by this HFA policy and which are not covered"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The Self-Pay Upfront Cash Price does not apply to patients who qualify for financial assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

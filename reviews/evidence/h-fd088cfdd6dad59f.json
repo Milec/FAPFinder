@@ -1,0 +1,31 @@
+{
+  "docId": "h-fd088cfdd6dad59f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance program provides assistance to uninsured patients for medically necessary emergent health care services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Financial Assistance program provides assistance to uninsured patients for medically necessary emergent health care services."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All physicians in the following specialties are required to participate in the Hospital’s Financial Assistance Program for professional services provided in the Hospital:"
+      ]
+    }
+  }
+}

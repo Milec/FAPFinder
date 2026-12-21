@@ -1,0 +1,74 @@
+{
+  "docId": "p-24f77e3385d57bb1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:48.098Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Prime Healthcare provides Charity Care and self-pay discounts adhering to the requirements of state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Governing Board Approval Date: 03/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A self-pay patient qualifies for the Discount Payment Program if the patient's Family Income does not exceed 450% of the Federal Poverty Level."
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the patient's Family Income does not exceed 400% of the Federal Poverty Level",
+        "shall be reduced to a sum equal to zero dollars ($0) with the remaining balance eliminated and classified as Charity Care"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "will not exceed the Amounts Generally Billed (AGB)"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income"
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Participation in Women, Infants and Children programs (WIC)",
+        "Food stamp eligibility"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit",
+        "Medicaid or other indigent care program denials"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the hospital does not qualify for Charity Care"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

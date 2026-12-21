@@ -1,0 +1,47 @@
+{
+  "docId": "p-4ce1b99ba70d6afc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:10:25.657Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Version Effective Date 5/7/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients who are current residents of the state of Georgia"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Georgia residents may also be presumed to be eligible"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Healthcare services provided to uninsured persons who meet PHC's criteria for financial assistance"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all Piedmont Healthcare hospitals and employed physicians."
+      ],
+      "page": 2
+    }
+  }
+}

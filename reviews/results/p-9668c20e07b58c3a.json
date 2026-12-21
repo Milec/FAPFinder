@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9668c20e07b58c3a.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "05/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": ">125–400% FPG: up to 90% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hendricks Community Hospital FAP, revised 05/2022. Free care to 125% FPG, up to 90% discount above that to 400% FPG, for uninsured and underinsured patients with asset consideration; billed at no more than the Medicare rate. Above 400% FPG, discretionary and prompt-pay discounts are expressly not charity care, so uninsured_discount_in_fap is No and the type is Combined. \"Indigent by design\" (declined employer coverage) is excluded from charity care. Medically indigent has no defined trigger. Appendix A lists covered providers."
+}

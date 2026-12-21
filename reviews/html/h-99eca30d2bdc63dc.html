@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+<meta charset="UTF-8" />
+<meta http-equiv="Content-Security-Policy"
+      content="script-src 'unsafe-inline' 'unsafe-eval' https: http: 'self' https://*.googleapis.com *.google.com https://*.gstatic.com data: blob: https://www.googletagmanager.com https://kit.fontawesome.com;">
+<meta name="algolia-site-verification" content="AF066EE9AB898695" />
+<title>Strong Memorial Hospital/URMFG Financial Assistance | Financial Assistance | Pay a Bill | URochester Medicine</title>
+<meta content="" name="description">
+    <meta name="og:image" content="https://www.urmc.rochester.edu:443/getmedia/7e81687d-233f-4bbd-9b62-a8c582f0d156/URochesterMedicine-logo-blue.svg" />
+    <meta name="og:title" content="Strong Memorial Hospital/URMFG Financial Assistance | Financial Assistance | Pay a Bill | URochester Medicine" />
+    <meta name="og:description" content="" />
+    <meta name="og:url" content="https://www.urmc.rochester.edu/pay-a-bill/financial-assistance/strong-memorial-hospital-financial-assistance" />
+    <meta name="og:site_name" content="University of Rochester Medicine" />
+</head>
+<body x-data>
+<a href="#main-content"
+      >Skip
+    to content</a>
+    <div x-cloak x-show="$store.overlay.show"
+        x-transition:enter="transition duration-250" x-transition:enter-start="opacity-0"
+        x-transition:enter-end="opacity-100" x-transition:leave="" x-transition:leave-start="opacity-0"
+        x-transition:leave-end="opacity-0"></div>
+<nav id="primaryNavigation" x-data="nav"
+     :class="searchOpen || menuOpen ? 'z-50' : 'z-40'">
+    <div id="navHeader">
+        <div>
+            <div>
+                <div>
+                    <div>
+                        <div>
+                            <a href="/">
+                                <img src="/getmedia/7e81687d-233f-4bbd-9b62-a8c582f0d156/URochesterMedicine-logo-blue.svg?maxsidesize=400&amp;resizemode=force" alt="University of Rochester Medicine" title="University of Rochester Medicine" loading="lazy" />
+                            </a>
+                        </div>
+                        <div>
+                            <button @click="toggleSearch" aria-label="Search"
+                               >
+                            </button>
+                            <button @click="toggleMenu, $focus.within($refs.mobileMenu)" aria-label="Menu" title="Menu"
+                               >
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div x-trap.noscroll="searchOpen" id="searchPanel"
+                     x-cloak @click.away="searchOpen = false" @keyup.escape="searchOpen = false" x-show="searchOpen">
+                    <div data-app-global-search-box>
+                    </div>
+                    <div>
+                        <div>
+                            <p>Common Searches</p>
+                            <ul>
+                                <li><a
+                                           href="https://mychart.urmc.rochester.edu/mychart/home.asp">MyChart Login</a>
+                                </li>
+                                <li><a
+                                           href="/get-care-now/video-visits">On-Demand Video Visits</a></li>
+                                    <li><a
+                                               href="/for-employees">Remote Access</a></li>
+                                        <li><a
+                                                   href="/careers">Jobs</a></li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <p>Quick Links</p>
+                                        <ul>
+                                            <li><a
+                                                   href="/people">Find
+                                                a Provider</a></li>
+                                                <li><a
+                                                       href="/pay-a-bill/cost-estimates-pricing">Cost
+                                                    Estimator</a></li>
+                                                    <li><a
+                                                           href="https://www.urmc.rochester.edu/research/health-research.aspx">Clinical
+                                                        Trials</a></li>
+                                                        <li><a
+                                                                   href="/healthcare-professionals">Refer a Patient</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                                <div
+                                                   >
+                                                    <ul
+                                                       >
+                                                                <li>
+                                                                    <a href="https://mychart.urmc.rochester.edu/mychart">
+                                                                        <span>MyChart</span>
+                                                                    </a>
+                                                                </li>
+                                                                <li><a
+                                                                           href="/pay-a-bill">Pay a Bill</a></li>
+                                                                <li><a
+                                                                           href="/pay-a-bill/cost-estimates-pricing">Cost Estimates &amp; Pricing</a></li>
+                                                                <li><a
+                                                                           href="/jobs">Careers</a></li>
+                                                                <li><a
+                                                                           href="/give">Giving</a></li>
+                                                                <li><a
+                                                                           href="https://www.urmc.rochester.edu/research.aspx">Research</a></li>
+                                                                <li><a
+                                                                           href="https://www.urmc.rochester.edu/education.aspx">Education</a></li>
+                                                                <li><a
+                                                                           href="/community-connection">Community Health</a></li>
+                                                        </ul>
+                                                    </div>
+                                                <div x-cloak x-ref="mobileMenu" id="menuPanel"
+                                                    @click.away="menuOpen = false" @keyup.escape="menuOpen = false" x-show="menuOpen">
+                                                    <div x-trap.noscroll="menuOpen"
+                                                        >
+                                                        <div>
+                                                                <ul
+                                                                   >
+                                                                        <li><a
+                                                                                   href="/people">Find a Provider</a></li>
+                                                                        <li><a
+                                                                                   href="/locations">Locations</a></li>
+                                                                        <li><a
+                                                                                   href="/conditions-and-treatments">Conditions &amp; Treatments</a></li>
+                                                                        <li><a
+                                                                                   href="/get-care-now">Get Care Now</a></li>
+                                                                    </ul>
+                                                                <button @click="toggleSearch"
+                                                                    :class="!searchOpen ? '' : 'bg-gray-200'">
+                                                                </button>
+                                                            </div>
+                                                                <ul>
+                                                                            <li>
+                                                                                <a href="https://mychart.urmc.rochester.edu/mychart"
+                                                                                      >
+                                                                                    <span>MyChart</span>
+                                                                                </a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="/pay-a-bill">Pay a Bill</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="/pay-a-bill/cost-estimates-pricing">Cost Estimates &amp; Pricing</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="/jobs">Careers</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="/give">Giving</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="https://www.urmc.rochester.edu/research.aspx">Research</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="https://www.urmc.rochester.edu/education.aspx">Education</a>
+                                                                            </li>
+                                                                            <li>
+                                                                                <a
+                                                                                   href="/community-connection">Community Health</a>
+                                                                            </li>
+                                                                </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </nav>
+    <main id="main-content">
+<div>
+<div x-data="{ showMenu: false, height: 0 }">
+    <button id="mobileMenuBtn" x-ref="mobileMenuBtn"
+        @click="showMenu = ! showMenu, height = window.innerHeight - $refs.mobileMenuBtn.getBoundingClientRect().bottom"
+           >
+        <span>Menu</span>
+    </button>
+    <nav x-cloak x-show="showMenu" x-trap.noscroll="showMenu" @keyup.escape="showMenu = false"
+         :style="'height: ' + height + 'px;'">
+        <ul>
+                <li>
+                    <a href="/pay-a-bill/online-bill-pay">Online Bill Pay</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/your-billing-statement">Your Billing Statement</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/financial-assistance">Financial Assistance</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/cost-estimates-pricing">Cost Estimates &amp; Pricing</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/questions-about-healthcare-costs">Questions About Healthcare Costs</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/facility-fee-notification">Facility Fee Notification</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/insurance-information">Insurance Information</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/contact-us">Contact Us</a>
+                </li>
+        </ul>
+    </nav>
+</div>
+<nav>
+    <ul>
+            <li>
+                <a href="/pay-a-bill/online-bill-pay"> Online Bill Pay</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/your-billing-statement"> Your Billing Statement</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/financial-assistance"> Financial Assistance</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/cost-estimates-pricing"> Cost Estimates &amp; Pricing</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/questions-about-healthcare-costs"> Questions About Healthcare Costs</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/facility-fee-notification"> Facility Fee Notification</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/insurance-information"> Insurance Information</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/contact-us"> Contact Us</a>
+            </li>
+    </ul>
+</nav>
+</div>
+<div>
+    <section>
+        <div>
+<div id="breadcrumbs">
+    <div
+       >
+            <a href="/"
+               >Home</a>
+            <a href="/pay-a-bill"
+               >Pay a Bill</a>
+            <a href="/pay-a-bill/financial-assistance"
+               >Financial Assistance</a>
+        <a href="/pay-a-bill/financial-assistance"
+           ><span>
+            </span>Financial Assistance</a>
+        <span>Strong Memorial Hospital/URMFG Financial Assistance</span>
+    </div>
+</div>
+        </div>
+        <div>
+            <div 
+            id="basic-content-data-attribute-div"
+                >
+                <div>
+<div id="breadcrumbs">
+    <div
+       >
+            <a href="/"
+               >Home</a>
+            <a href="/pay-a-bill"
+               >Pay a Bill</a>
+            <a href="/pay-a-bill/financial-assistance"
+               >Financial Assistance</a>
+        <a href="/pay-a-bill/financial-assistance"
+           ><span>
+            </span>Financial Assistance</a>
+        <span>Strong Memorial Hospital/URMFG Financial Assistance</span>
+    </div>
+</div>
+                </div>
+                <h1>Strong Memorial Hospital/URMFG Financial Assistance</h1>
+            </div>
+        </div>
+    </section>
+</div>
+<div>
+    <div>
+        <div>
+<div x-data="{ showMenu: false, height: 0 }">
+    <button id="mobileMenuBtn" x-ref="mobileMenuBtn"
+        @click="showMenu = ! showMenu, height = window.innerHeight - $refs.mobileMenuBtn.getBoundingClientRect().bottom"
+           >
+        <span>Menu</span>
+    </button>
+    <nav x-cloak x-show="showMenu" x-trap.noscroll="showMenu" @keyup.escape="showMenu = false"
+         :style="'height: ' + height + 'px;'">
+        <ul>
+                <li>
+                    <a href="/pay-a-bill/online-bill-pay">Online Bill Pay</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/your-billing-statement">Your Billing Statement</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/financial-assistance">Financial Assistance</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/cost-estimates-pricing">Cost Estimates &amp; Pricing</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/questions-about-healthcare-costs">Questions About Healthcare Costs</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/facility-fee-notification">Facility Fee Notification</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/insurance-information">Insurance Information</a>
+                </li>
+                <li>
+                    <a href="/pay-a-bill/contact-us">Contact Us</a>
+                </li>
+        </ul>
+    </nav>
+</div>
+<nav>
+    <ul>
+            <li>
+                <a href="/pay-a-bill/online-bill-pay"> Online Bill Pay</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/your-billing-statement"> Your Billing Statement</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/financial-assistance"> Financial Assistance</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/cost-estimates-pricing"> Cost Estimates &amp; Pricing</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/questions-about-healthcare-costs"> Questions About Healthcare Costs</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/facility-fee-notification"> Facility Fee Notification</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/insurance-information"> Insurance Information</a>
+            </li>
+            <li>
+                <a href="/pay-a-bill/contact-us"> Contact Us</a>
+            </li>
+    </ul>
+</nav>
+        </div>
+        <section>
+    <div>
+        <p><strong id="isPasted">Please Note:&nbsp;</strong>The following information is specific to Strong Memorial Hospital. If financial assistance information is needed for a different hospital, please visit their <a href="/pay-a-bill/financial-assistance">financial assistance</a> page.</p><p>Strong Memorial Hospital provides financial assistance to patients receiving emergency and/or medically necessary care who qualify for assistance pursuant to our <a href="/getmedia/11260ed4-918d-49d9-aa4d-9d3473d7e880/financial-assistance-policy-smh.docx">Financial Assistance Policy</a> (<a href="/getmedia/bbeacb59-8927-4f10-ab61-6a0c5d79a258/financial-assistance-policy-smh-spanish.docx">Política Española</a>).</p><p>Financial assistance is available to the insured and uninsured based on income and personal circumstances. For more details, please see our <a href="/getmedia/d37a9e20-a2d4-4041-8985-7cee604076bd/financial-assistance-summary.docx">Financial Assistance Summary</a> (<a href="/getmedia/e6e06523-4d41-4355-b42a-f361892abe9f/financial-assistance-summary-spanish.docx">Resumen en Español</a>).</p><p>Assistance is also available in person by calling (585) 276-3281 to schedule an appointment or by visiting our Financial Assistance Officer at Strong Memorial Hospital’s Care Management Office, Room 1-2315, Monday – Friday from 9 a.m. to 3 p.m.</p><h2>Apply for Financial Assistance</h2><ul><li><a href="/getmedia/0e0739e8-b2c2-4d36-9f5b-dc43108f50bf/uniform-financial-assistance-application.docx">English</a></li><li><a href="/getmedia/1ab4742e-1d6d-48ea-b20f-1a728479027e/uniform-financial-assistance-application-espanol.docx">Español</a></li><li><a href="/getmedia/cb7d11f5-0b29-4c00-98c3-d995415d1395/uniform-financial-assistance-application-arabic.docx">Arabic</a></li><li><a href="/getmedia/692e35a3-f63c-4622-bb06-57b8db81477b/uniform-financial-assistance-application-burmese.docx">Burmese</a></li><li><a href="/getmedia/51877fcd-734f-4b60-b1b6-93a459950e85/uniform-financial-assistance-application-chinese.docx">Chinese</a></li><li><a href="/getmedia/4e249d3c-344c-47e2-bfcb-9ec3806918fb/uniform-financial-assistance-application-karen.docx">Karen</a></li><li><a href="/getmedia/2c2c9cfe-b783-4752-a0c4-0f12dbd298af/uniform-financial-assistance-application-nepali.docx">Nepali</a></li><li><a href="/getmedia/31c95c82-9f6b-4c2d-b273-9d82e5a6bafc/uniform-financial-assistance-application-russian.docx">Russian</a></li><li><a href="/getmedia/3827d6c2-2760-48fd-93d5-33a04f2367ca/uniform-financial-assistance-application-somali.docx">Somali</a></li><li><a href="/getmedia/84061986-387d-417b-bfeb-e72fb721e331/uniform-financial-assistance-application-vietnamese.docx">Vietnamese</a></li></ul><h2>Guidance to Help Patients Avoid Surprises in Their Medical Bills</h2><ul><li>Learn about the "<a href="/getmedia/5557fef4-b851-4066-90e9-b48cdd7f4e86/no-surprises-act.docx">No Surprises Act</a>," federal legislation that addresses billing when patients get emergency care or get treated by an out-of-network provider at an in-network hospital or ambulatory surgical center.</li><li>Federal law requires all providers to provide a <a href="/getmedia/086f3591-0632-42f7-85b9-ac65ec2e339d/pay-bill-good-faith-estimate.pdf">good faith estimate</a> to uninsured individuals or individuals who choose not to have their insurance billed for all medical items and services.</li></ul><h2>Cashier's Office</h2><p>You can pay your hospital bill in person at the Cashier’s Office located on the first floor of Strong Memorial Hospital across from the Director’s Office and the Care Management Office. The Cashier’s Office is available at <strong>(585) 275-4681</strong>, Monday through Friday, from 8:30 a.m. to 5:00 p.m.</p><h2>National Health Service Corps (NHSC) Sites Financial Assistance Program</h2><p>We offer a separate sliding fee discount program based on income and family size for services provided at the Hospital’s National Health Service Corp (NHSC) Locations. To apply, see our <a href="/pay-a-bill/financial-assistance/nhsc-locations">list of the currently approved, pending, and proposed NHSC locations</a>.</p><h2>Financial Assistance &amp; Medicaid Frequently Asked Questions</h2>
+    </div>
+<div id="widgetba5844a0-8056-4d9a-9466-d66f2eeaa096" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>When can I apply for assistance and how long is it effective?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>You can apply before you have an appointment, when you come to the hospital to get care, when the bill comes in the mail or afterwards. Financial Assistance approvals are either on an account by account basis or a specific period of time.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetc5a56e61-0f8d-40be-ad7a-d29e77ed2e50" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>How is eligibility determined?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p id="isPasted">Applicants for Financial Assistance may be screened for Medicaid eligibility either by a Strong Memorial Hospital Patient Financial Counselor or our Financial Assistance Officer(s). Financial Assistance applications must be completed and submitted with wage/income statements for the past 90 days and a copy of the Medicaid denial if applicable. While not required, the previous year's income tax return may be submitted.</p><p>Eligibility is determined by measuring the household income against current poverty income guidelines established by the Federal Government.</p>
+            </div>
+        </div>
+</div>
+<div id="widgeta78194a1-1c32-45de-b9df-ce6c18faf9d7" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>What providers are covered under the program?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Strong Memorial Hospital, URMFG Medical Faculty Group for physician services, and Highland Hospital share the submitted Financial Assistance information in regards to eligibility for their Financial Assistance programs.</p>
+            </div>
+        </div>
+</div>
+<div id="widget34b84a24-fe9d-47e8-8421-89fa4720bfaf" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>Are there limits to eligibility based on residency?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>New York State residents (citizens and aliens) who need emergency services may receive care and get a discount if they meet the financial requirements and complete the financial assistance application process. Individuals who reside in the hospital's primary service area (Genesee, Livingston, Monroe, Ontario, Orleans, Schuyler, Seneca, Steuben, Wayne and Yates counties) may get a discount on non-emergency, medically necessary services, if they meet the financial requirements and complete the financial assistance application process. Requests for discounts by non-residents are considered on a case by case basis. For non-emergency services, they generally must be approved in advance.</p>
+            </div>
+        </div>
+</div>
+<div id="widget8cd85b1d-19d3-46ce-ae0f-16a9fb984233" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>What happens after I apply?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p id="isPasted">A determination will be based on information provided. You will be notified in writing of the determination:</p><ul><li>100% approval.</li><li>Partial Approval: Those who have been accepted and who have income between 101% and 400% of federal income poverty guidelines will receive a partial discount based on the Medicare reimbursement rate or total charges, whichever is less.</li><li>Denial: Denials are based on information provided by the patient and will be specific as to what financial eligibility criteria the patient did not meet. Denials related to missing information or incomplete information will be reconsidered once the information is provided.</li></ul>
+            </div>
+        </div>
+</div>
+<div id="widgeta4c3d36d-d14c-4db2-bdfc-da456e46098b" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>What if I receive a bill while I'm waiting to hear if I am approved?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>You cannot be required to pay a hospital bill while your application for a discount is being considered. If your application is turned down, the hospital must tell you why in writing and must provide you with a way to appeal this decision to a higher level within the hospital. You may also contact our Financial Assistance Officer directly at <strong id="isPasted">(585) 784-8889</strong> or <strong>(800) 257-7049</strong>.</p>
+            </div>
+        </div>
+</div>
+<div id="widget2001e1c1-b296-476c-9db0-c4e98a8d0e23" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>If I have health insurance may I still qualify for any type of discount?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <div id="isPasted"><div><p>Yes, if approval is made any discount awarded would be applied to balances after the insurance payment has been received.</p></div></div>
+            </div>
+        </div>
+</div>
+<div id="widget84ea3271-df94-429d-993a-b4dc575ddcf7" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>If I am responsible for a balance, may I make payment arrangements?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Strong Memorial Hospital accepts payment arrangements. A Strong Memorial Hospital representative will assist you in determining the payment arrangements based on your income and the balance of your bills.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetf23db902-fac8-4b76-900a-6d91ea7e8fef" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>What services are covered under this program?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>All medically necessary services provided in Strong Memorial Hospital are covered by this program. This includes outpatient services, emergency care, and inpatient admissions.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetfbc91311-b4f2-445b-bfe2-9812568dd0b6" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>Are there other providers that are not covered under this program?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Services provided by Eastman Dental Center and the Strong Memorial Outpatient Pharmacies are not participating with the Financial Assistance Program.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetf8fb44f6-3c1a-45a5-bbe8-440324db7933" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>Are translator services available?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Yes, translator services are available to assist with the application process. To request interpreter assistance, please call <strong id="isPasted">(585) 275-4778</strong>.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetd3e8d679-937f-49c8-9977-9268780c7b7d" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>How can I get help paying for medical care?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Medical Assistance (Medicaid) is a program to help New Yorkers who cannot pay for their medical care. There are several ways you can be eligible for Medicaid. Eligibility depends on your age, income, health, sometimes your resources and other requirements.</p>
+            </div>
+        </div>
+</div>
+<div id="widget4a019c0e-55ce-43af-bdc0-f8329561c7ba" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>If I get Temporary Assistance or SSI, can I get Medicaid?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Yes, you can get Medicaid and cash assistance. You can also get Medicaid without cash assistance. Citizens and aliens with satisfactory immigration status can get Medicaid.</p>
+            </div>
+        </div>
+</div>
+<div id="widget24b6dd19-c29a-462b-acde-772a5a1d043e" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>If I stop getting cash assistance because I am working and earn too much money, can I continue to get Medicaid?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Yes, if you have a child(ren) and a job, you might be eligible for 12 months of Medicaid when your income goes up. This program is called Transitional Medicaid.</p>
+            </div>
+        </div>
+</div>
+<div id="widgetc763108d-f008-4bcd-84bb-86113a0ec329" x-data="{ expanded: false }"
+    >
+    <button @click="expanded = ! expanded">
+        <h3 class='flex-1 mr-3.5'><span class='accordion-hover'>If my income and/or resources are too high to get cash assistance, can I still get Medicaid?</span></h3>
+    </button>
+        <div x-show="expanded" x-collapse>
+            <div>
+                <p>Yes, if you live with a child(ren), are age 65 or older, or are certified blind or certified disabled, you may be eligible for Medicaid. If you have too much income and/or resources, you may be eligible after you incur medical bills at least equal to your excess income and/or excess resources. If you are not eligible for Medicaid, you may be eligible for an Essential Plan or other health insurance plans offered via NY State of Health.</p>
+            </div>
+        </div>
+</div>
+        </section>
+    </div>
+</div>
+    </main>
+<footer id="footerNavigation">
+    <div>
+        <div>
+            <div>
+                <h2>About URochester Medicine</h2>
+                <ul>
+                            <li>
+            <a
+               href="https://www.urmc.rochester.edu/news">Newsroom</a>
+        </li>
+        <li>
+            <a
+               href="/contact-us">Contact Us</a>
+        </li>
+        <li>
+            <a
+               href="/privacy">Notice of Privacy Practices</a>
+        </li>
+                </ul>
+            </div>
+            <div>
+                <h2>Patient &amp; Visitor Resources</h2>
+                <ul>
+                            <li>
+            <a
+               href="/clinical-research">Clinical Trials</a>
+        </li>
+        <li>
+            <a
+               href="/closings-cancellations">Closings &amp; Cancellations</a>
+        </li>
+        <li>
+            <a
+               href="https://www.urmc.rochester.edu/events">Events</a>
+        </li>
+        <li>
+            <a
+               href="https://www.urmc.rochester.edu/encyclopedia.aspx">Health Encyclopedia</a>
+        </li>
+        <li>
+            <a
+               href="/medical-records">Medical Records</a>
+        </li>
+        <li>
+            <a
+               href="/pay-a-bill/cost-estimates-pricing#transparency">Price Transparency</a>
+        </li>
+                </ul>
+            </div>
+            <ul>
+                        <li>
+            <a href="/healthcare-professionals">For Medical Professionals</a>
+        </li>
+        <li>
+            <a href="/for-employees">For Employees</a>
+        </li>
+        <li>
+            <a href="https://www.rochester.edu/policies/policy/discrimination-harassment">Notice of Non-Discrimination Policy</a>
+        </li>
+        <li>
+            <a href="/policies">Policies</a>
+        </li>
+            </ul>
+            <div>
+                <a href="https://www.urmc.rochester.edu/centennial"
+                       aria-label="University of Rochester Centennial">
+                </a>
+            </div>
+            <div>
+                <div>
+    <span>Follow Us:</span>
+    <div>
+        <a href="https://twitter.com/ur_med"
+               alt="URochester Medicine on X" title="URochester Medicine on X">
+            <div>
+            </div>
+        </a>
+        <a href="https://www.facebook.com/UniversityofRochesterMedicine"
+               alt="URochester Medicine on Facebook" title="URochester Medicine on Facebook">
+            <div>
+            </div>
+        </a>
+        <a href="https://www.youtube.com/user/urmcpr"
+               alt="URochester Medicine on YouTube" title="URochester Medicine on YouTube">
+            <div>
+            </div>
+        </a>
+        <a href="https://www.instagram.com/urochestermedicine/"
+               alt="URochester Medicine on Instagram" title="URochester Medicine on Instagram">
+            <div>
+            </div>
+        </a>
+        <a href="https://www.linkedin.com/company/universityofrochestermedicine"
+               alt="URochester Medicine on LinkedIn"
+               title="URochester Medicine on LinkedIn">
+            <div>
+            </div>
+        </a>
+    </div>
+</div>
+            </div>
+        </div>
+        <div>
+            <div>
+            </div>
+            <p>&copy;2026 &nbsp;University of Rochester Medical Center</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>

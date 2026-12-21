@@ -1,0 +1,79 @@
+{
+  "docId": "p-af0addd79529e1da",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:22.754Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy (FAP) for uninsured and underinsured individuals."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE 10.20.24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For eligible individuals with incomes up to 200% of the FPL: Charges waived, no nominal payments due."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For eligible individuals with incomes between 201% and 250% of the FPL, all covered services will be billed at 5% of the amount that the Hospital would have been reimbursed by Medicaid",
+        "For eligible individuals with incomes between 351% and 400% of the FPL, all covered services will be billed at 20% of the amount"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured individual: An underinsured individual, as defined by this policy, possesses health insurance with out-of-pocket medical costs accumulated in the past 12 months that amount to more than 10% of the individual's gross income."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "\"Underinsured\" is defined as patients whose medical expenses have exceeded 10% of their income in the last 12 months."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Eligibility for presumptive financial assistance may then be determined and applied to designated accounts if, or when, current income can be reliably established for the patient utilizing third-party means"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "the Hospital may consider patients insured by Medicaid with \"non- covered services\" charges, and Other Indigent Care patients with \"non-covered services\" charges as Charity Care",
+        "Medicaid inpatient length of stay or outpatient visit limitation charges above the State Medicaid threshold as Charity Care"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "JHMC offers the opportunity to apply for financial assistance to all uninsured, and underinsured, patients for medically-necessary and emergency hospital services"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following Physician Services are eligible for reduction under the Hospital FAP for all emergency and medically necessary services."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the Hospital will limit monthly installment plan payment arrangements to no more than 5% of the applicant's gross monthly income"
+      ],
+      "page": 9
+    }
+  }
+}

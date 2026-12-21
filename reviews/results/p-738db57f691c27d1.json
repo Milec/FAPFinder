@@ -1,0 +1,64 @@
+{
+  "file_name": "p-738db57f691c27d1.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "401–450% FPG: sliding scale (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">450% FPG, bills >=50% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "10% prompt pay discount"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum, 36 months"
+    }
+  },
+  "summary": "Owensboro Health (KY) FAP 100-317, effective 1/6/26. 100% assistance at or below 400% FPL and a sliding scale up to 450% FPL (Exhibit D table not in extracted text, table not readable), for uninsured and after-insurance balances. Medically indigent path above FAP limits when bills are at least 50% of income (patient pays 25% of income). Medicaid denials of covered services are written off. Out-of-network claims are not eligible. Interest-free plans at $25/month minimum over 36 months. Package pricing for Plain People is excluded."
+}

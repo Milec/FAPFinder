@@ -1,0 +1,83 @@
+{
+  "docId": "p-8511f414bd023631",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:10:54.416Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Atrium Health, Aurora Health Care, Advocate Health Care and affiliates (collectively Advocate Health) are committed to caring for the health and well-being of all patients regardless of their ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance Policy Revised: 12/10/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients meeting all the above criteria with a household income between 0% and 300% of the Federal Poverty Guidelines (FPG) are eligible for 100% financial assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Atrium Health patients: uninsured patients meeting all the above criteria with a household income between 301% and 400% of the Federal Poverty Guidelines (FPG) are eligible for a 75% financial assistance discount off of gross total charges."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients meeting all the above criteria with a household income between 0% and 300% of the Federal Poverty Guidelines (FPG) will receive 100% financial assistance on the self-pay balance under review."
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who qualify under certain federal and state assistance programs or other income-based and non-income-based criteria may be considered presumptively eligible for a 100% financial assistance adjustment and no application is necessary."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligibility, but not eligible on date of service or for non-covered service (IL patients only)."
+      ],
+      "page": 12
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients who are in-network 1 based on the patient's third-party insurer benefit plan at an Advocate Health facility"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "An Illinois Advocate Health employed medical professional or an Illinois Participating Provider."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

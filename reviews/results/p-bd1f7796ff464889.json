@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bd1f7796ff464889.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-12-09",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "55%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–450% FPG: $100 copay to Medicare fee schedule"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of gross annual income in medical expenses"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income, interest free"
+    }
+  },
+  "summary": "Enloe Health (CA) Financial Assistance, Charity Care and Discount Policy, effective 12/09/2024. Uninsured at or below 450% FPL: free under 150%, $100 copay at 151-300%, Medicare fee schedule or 55% self-pay discount at 300-400%, 150% of Medicare at 401-450% with out-of-pocket over $15,000. Insured patients qualify only if expenses exceed 10% of annual income (hurdle). A separate 55% self-pay discount goes to all uninsured not qualifying, so Combined. Medicaid non-covered services and days over length-of-stay are charity. Discounts not routinely applied to government-program cost-sharing (soft exclusion). Plans capped at 10% of family income."
+}

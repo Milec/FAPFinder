@@ -1,0 +1,64 @@
+{
+  "file_name": "p-053eb9595d243578.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-06-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG: reduced to Medicare-expected payment (California)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG (California)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly household income (California)"
+    }
+  },
+  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (eff. 6/17/22). Uninsured patients below 200% FPG get 100% charity; those not qualifying are considered for partial Compact or Cash Pay Rate discounts, which the policy counts as Financial Assistance (Combined). California addendum adds insured and uninsured patients up to 400% FPG with billing capped at Medicare-expected payment, high-medical-cost insured path (OOP over 10% of income), and 10% monthly payment cap. Main body is uninsured-only by design (opt-out No). Presumptive list includes Medicaid exhausted days/benefits."
+}

@@ -1,0 +1,75 @@
+{
+  "docId": "p-9ce27002800cf17b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:03:45.936Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay Guarantors automatically receive a discount on total billed charges at time of billing."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay Guarantors automatically receive a discount on total billed charges at time of billing."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients approved for Financial Assistance with an annual Family Income of 250% of FPL guidelines or less will receive a 100% discount on gross charges for care covered by this policy."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients approved for Financial Assistance with an annual Family Income between 251% and 400% of FPL guidelines will receive a discount on gross charges as outlined in Appendix"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The Patient is Uninsured or Under-insured; and"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The Patient's outstanding single account balance due after all insurance or third-party payments and/or discounts"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients granted Presumptive Eligibility for Financial Assistance will receive a 100% discount on gross charges for care covered by this policy."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Patient is Uninsured or Under-insured; and"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "UCHealth has elected to discount professional services at the highest/best AGB-calculated discount"
+      ],
+      "page": 10
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Health care services related to a transplant procedure, self-pay package, single case agreement, grants & research"
+      ],
+      "page": 2
+    }
+  }
+}

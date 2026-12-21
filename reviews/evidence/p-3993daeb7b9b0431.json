@@ -1,0 +1,39 @@
+{
+  "docId": "p-3993daeb7b9b0431",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:14.850Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Wills Eye Hospital will also discount the billing to an uninsured patient not qualifying for a Charity discount upon the prompt payment at the time of service."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 6/8/2016"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Prompt pay discounts will be considered for patients who are paying prior to or at the time of service who do not meet the criteria for charity care."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans will require a $750.00 deposit and can be paid over one year."
+      ],
+      "page": 1
+    }
+  }
+}

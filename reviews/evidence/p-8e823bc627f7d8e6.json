@@ -1,0 +1,25 @@
+{
+  "docId": "p-8e823bc627f7d8e6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:12.380Z",
+  "codebook_version": 2,
+  "unreadable": true,
+  "policy_type": {
+    "quotes": [
+      "Patient Financial Bill Of Rights Summa Health believes all patients should have a clear understanding of the cost of their care; how and why they are billed."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

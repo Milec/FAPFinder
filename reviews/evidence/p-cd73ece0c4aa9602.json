@@ -1,0 +1,31 @@
+{
+  "docId": "p-cd73ece0c4aa9602",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:46.724Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Full List of Financial Assistance Policy Providers"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Full List of Financial Assistance Policy Providers"
+      ],
+      "page": 1
+    }
+  }
+}

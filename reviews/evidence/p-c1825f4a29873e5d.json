@@ -1,0 +1,53 @@
+{
+  "docId": "p-c1825f4a29873e5d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:07:46.656Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy of Emanuel Medical Center serves to provide financial assistance to uninsured or underinsured patients based on the Federal Poverty Guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination Date: 08/2020 Revised Date: 10/2022 Reviewed & Approved Date: 09/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "patients whose income is below 125% of the Federal Poverty Guidelines may qualify to have all debt incurred forgiven"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those patients with income >125% but not exceeding 250% of the Federal Poverty Guidelines may qualify for a reduction of their debt based on a sliding scale"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to uninsured or underinsured patients based on the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to uninsured or underinsured patients based on the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "With the exception of emergency services, patients who are not considered to be a U.S. citizen"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

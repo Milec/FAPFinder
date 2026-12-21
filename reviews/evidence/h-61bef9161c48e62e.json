@@ -1,0 +1,29 @@
+{
+  "docId": "h-61bef9161c48e62e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The sliding fee discount program calculates your discount based on your household income and family size. The lower your income, the higher the discount you will receive on your medical bills.",
+        "Households with incomes up to 250% of the Federal Poverty Level (FPL) qualify for hospital discounts"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

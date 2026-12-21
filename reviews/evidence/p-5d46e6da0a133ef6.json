@@ -1,0 +1,72 @@
+{
+  "docId": "p-5d46e6da0a133ef6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:58Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (consisting of Charity Care, High Medical Cost Charity Care, and Partial Discounts), Self-Pay Discounts, and Payment Plans",
+      "Self-Pay Discount - Patients who qualify for a Self-Pay Discount, including Self-Pay Patients with Family Income exceeding 500% of the FPL"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will owe no more than the applicable private pay inpatient or outpatient discounted reimbursement rate, or the stated co-pay amount, whichever is less"
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "with a verified Family Income at or below 200% of the most recent FPL will receive free care, consisting of a full write -off of all charges (for"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "At least 75% for those above 200% and up to 300% of the FPL; At least 60% for those above 300% and up to 400% of the FPL; and At least 40% for those above 400% and up to 500% of the FPL."
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A Patient may qualify for Financial Assistance regardless of whether the Patient is uninsured or insured. For insured Patients, Financial Assistance applies to the Patient's Out -of-Pocket Costs."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility for Charity Care may be determined on the basis of individual life circumstances, which may include"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid prior authorization denials, Medicaid non-covered services, and untimely Medicaid billing write-offs will be recorded with their respective adjustment codes."
+      ],
+      "page": 11
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A Patient may qualify for Financial Assistance regardless of whether the Patient is uninsured or insured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "For Medicare and Medicaid adjustments, the portion not claimed as Medicare bad debt reimbursement will be reclassified as Charity Care."
+      ],
+      "page": 12
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments may not exceed three percent (3%) of the Patient's monthly household income"
+      ],
+      "page": 14
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8a9df7c66dc1169a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2020-02-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<70% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "70–200% FPG: 95%–25% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Russell Regional Hospital (KS) Financial Assistance policy approved 02/10/2020. Sliding fee scale on 2019 FPL: 100% discount below 70% FPL, then 95%, 80%, 60%, 40%, 25% at 100–200% FPL, plus an AGB (37%) discount for all applicants, insured or not; assets are not considered. Employed/contracted physicians and APPs on a named list are covered; outside labs, radiology and renters are not. Presumptive-type paths are discretionary (prior application, verbal info, death with no estate). Immigration status is not a bar but non-U.S. residents are not addressed. Payment plans have no stated cap."
+}

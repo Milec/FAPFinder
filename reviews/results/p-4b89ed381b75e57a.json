@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4b89ed381b75e57a.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-06-11",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Medicaid rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: up to Medicaid-rate amount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, cost share >10% of gross income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income"
+    }
+  },
+  "summary": "One Brooklyn Health Financial Assistance Program (effective 3/8/22; latest revision 6/11/25). Uninsured patients get an automatic Medicaid-rate 'charity adjustment', then free care at or below 200% FPG and sliding fees to 400% FPG; cost-share above 10% of income also qualifies. Co-pays and deductibles are covered, yet one clause limits 'additional' assistance to uninsured patients; scored as a red flag. Medicaid non-covered services are addressed. Installments capped at 5% of gross monthly income."
+}

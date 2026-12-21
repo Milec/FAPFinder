@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8ab816fd7b15400c.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "06/2018",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Physicians Care Surgical Hospital (PA) Financial Assistance Policy, effective/revised 06/2018. Only one tier: 100% free care for uninsured and underinsured patients with income at or below 200% FPG, who must live in PA, NJ or DE and must apply for other public programs. Medical indigence for catastrophic bills is a CEO discretionary recommendation with no defined trigger, so catastrophic is No. Appendix A lists outside providers (EmCare, anesthesia, radiology, labs); it is read as a list of providers not covered, so physician coverage is No. Non-qualifying patients are referred to a separate self-pay discount policy."
+}

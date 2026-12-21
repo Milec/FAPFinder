@@ -1,0 +1,25 @@
+{
+  "docId": "h-d4386e830a78bf90",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:10:47.532Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "**DISCOUNTING POLICY FOR UNINSURED:** UT Health East Texas provides a discount off the total bill"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

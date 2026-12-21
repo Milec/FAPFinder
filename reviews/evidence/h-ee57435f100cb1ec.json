@@ -1,0 +1,32 @@
+{
+  "docId": "h-ee57435f100cb1ec",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance may be available in certain situations, including when:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Your insurance does not cover hospice or palliative care",
+        "Your medical coverage is limited"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Your medical coverage is limited"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

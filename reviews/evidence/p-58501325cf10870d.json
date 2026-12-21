@@ -1,0 +1,64 @@
+{
+  "docId": "p-58501325cf10870d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program Policy and Procedure Centralus Health System"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Payment Below 200% FPL Waive all charges"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: Sliding scale up to 10% of the amount that would have been paid for the services(s) by Medicaid.",
+        "Uninsured patients: Sliding scale up to 20% of the amount that would have been paid for the services(s) by Medicaid."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is available for uninsured and underinsured patients who reside in New York State"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "A patient is considered underinsured if they have health insurance but whose paid medical expenses (excluding insurance premiums) have exceeded 10% of their income in the last 12 months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Hospital may make inquiries to, and obtain reports, from third parties such as credit agencies, on certain patients to determine whether they may be presumptively eligible"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available for uninsured and underinsured patients who reside in New York State"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment payments will be capped at 5% of gross monthly income of the patient's defined household."
+      ],
+      "page": 5
+    }
+  }
+}

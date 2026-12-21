@@ -1,0 +1,77 @@
+{
+  "docId": "p-d51df470da4669e9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.054Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Guidelines for the provision of financial assistance for patients receiving care from South Peninsula Hospital."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE: 12/30/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income Poverty Income Level ≤ 200% Income Poverty Income Level ≤ 201% - 250% Income Poverty Income Level ≤ 251% - 350% 100% Assistance 80% Assistance 60% Assistance"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Financial Assistance: Patients whose income level is between 100 and 350% of the Alaska Federal Poverty guidelines may receive a partial medical bill waiver on a sliding scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Free or discounted health services may be provided to persons who cannot afford to pay, including those who are uninsured or under-insured"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical Hardship - Evaluate additional circumstances a) Medical bills combined are greater than 20% of annual gross income."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial Assistance determinations made based on Medicaid eligibility are an exception to requiring an application"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "including those who are uninsured or under-insured and/or eligible for any private or public health care program"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Financial Assistance Program at SPH covers multiple providers and honors the FAP determination.",
+        "South Peninsula Hospital Physicians/Advanced Practice Professional (APP) including Emergency"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

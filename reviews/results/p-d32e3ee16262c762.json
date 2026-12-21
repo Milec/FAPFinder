@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d32e3ee16262c762.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-08-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: pay 25% of charges; 301%+ FPG: pay 40%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly income"
+    }
+  },
+  "summary": "Community Memorial Healthcare (Ventura/Ojai) FAP HS-FIN303, dated Aug. 10, 2026 in the page header. Charity write-off at or below 200% FPG; patients pay 25% of charges (or Medicare DRG) at 201–300% FPG and 40% at 301–700%+. Insured patients can get help with coinsurance and deductibles. It says only that uninsured patients 'may receive an uninsured discount' with no terms, so scored No. Hospital physicians and clinics are excluded. Predictive-model presumptive eligibility; payment plans capped at 10% of monthly income."
+}

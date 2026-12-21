@@ -1,0 +1,64 @@
+{
+  "file_name": "p-48a35e5621954b5d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-12-12",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "401–649% FPG: 70%–25% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "649% FPG (with out-of-pocket hurdle)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "annual out-of-pocket costs > 10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "monthly payments ≤10% of family income; interest-free"
+    }
+  },
+  "summary": "County of Santa Clara Health System Healthcare Access Program policy #715.0, last updated December 12, 2024. County residents who are self-pay or high-medical-cost patients: free care at or below 400% FPL, then 70% (401-449%), 50% (450-549%), 25% (550-649%) discounts. Insured patients qualify only as 'High Medical Cost' (out-of-pocket above 10% of income). Assets not considered. Presumptive enrollment via homelessness, WIC, SNAP, housing. Separately billed physician fees excluded. Payment plans capped at 10% of monthly income."
+}

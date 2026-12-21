@@ -1,0 +1,31 @@
+{
+  "docId": "h-3ca1e81e4f3b6774",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:04:28.246Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Ashe Memorial Hospital offers uninsured patients an automatic 20% discount for hospital services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Ashe Memorial Hospital offers uninsured patients an automatic 20% discount for hospital services not covered under any other pre-arranged discount"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This discount only applies if there is no other source of payment, such as health insurer or a third party who is or may be liable for your medical expenses."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

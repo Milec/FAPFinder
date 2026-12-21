@@ -1,0 +1,51 @@
+{
+  "docId": "p-941b77c3a40d2d08",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.328Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SMH will provide any uninsured patient an \"uninsured discount\" for medically necessary or emergency services. The amount of the discount will be 30%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 03/2025 Effective 03/2025 Last Revised 03/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "SMH will provide any uninsured patient an \"uninsured discount\" for medically necessary or emergency services. The amount of the discount will be 30%."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The Sliding Fee Scale is designed to help categorically needy or medically indigent patients by offering free or discounted care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients total household income must not exceed 300% of the National Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All financial assistance programs are available to patients of all SMH providers."
+      ],
+      "page": 2
+    }
+  }
+}

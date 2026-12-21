@@ -1,0 +1,77 @@
+{
+  "docId": "p-58ef87def5c0f085",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:24.072Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discounts: Insight will apply a standard self-pay discount off of charges for all registered self-pay pa=ents that do not qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved by: Chief Financial Officer, 1.2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For Uninsured and underinsured Pa=ents whose Family Income is between 201% and 600% of the Federal Poverty Level Guidelines, a discount off of charges equal to the greater of"
+      ],
+      "page": 12
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A 100% discount for all charges will be provided for uninsured and underinsured Pa=ents whose Family's Income is at or below 200% of the most recent Federal Poverty Level Guidelines."
+      ],
+      "page": 12
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income between 201% and 600% of the Federal Poverty Level Guidelines:"
+      ],
+      "page": 12
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Pa=ents with Family Income up to and including 200% of the Federal Poverty Level Guidelines will be eligible for Financial Support for co-pay, deduc =ble, and co-insurance amounts"
+      ],
+      "page": 12
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If an insured pa=ent claims catastrophic circumstances and applies for financial assistance, medical expenses for an episode of care that exceed 20% of Income will qualify the insured pa=ent's co-pays and deduc=bles for catastrophic charity care assistance."
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Examples of presump=ve cases include: a. Deceased pa=ents with no known estate b. Homeless pa=ents"
+      ],
+      "page": 9
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insight may exclude services that are covered by an insurance program at another provider loca=on but are not covered at Insight"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The prompt pay discount is to be offered at the =me of service and recorded as a contractual adjustment and cannot be recorded as charity care on the financial statements."
+      ],
+      "page": 19
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Insight will provide Financial Support to pa=ents iden=fied as needing service by physician foreign mission programs conducted by ac=ve medical staff for which prior approval has been obtained"
+      ],
+      "page": 8
+    }
+  }
+}

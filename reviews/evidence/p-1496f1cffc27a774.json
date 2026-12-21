@@ -1,0 +1,69 @@
+{
+  "docId": "p-1496f1cffc27a774",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.230Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The uninsured discount rate of 7 6% is applied to all uninsured patient accounts."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The uninsured discount rate of 7 6% is applied to all uninsured patient accounts."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with income less than or equal to 2 00% of the Federal Poverty Level (\"FPL\"), may be eligible for 100% charity care write off"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with incomes above 2 00% of the FPL but not exceeding 400% of the FPL, may receive a sliding scale discount"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "on th e portion of the charges fo r services provided the Patient is responsible following payment by an insurer, if any."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Financial Assistance may also be provided at the 100% charity care level in the following situations:"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "on th e portion of the charges fo r services provided the Patient is responsible following payment by an insurer, if any."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "including employed physician services , behavioral health and joint ventures"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Accounts with approved payment arrangements are expected to be paid in full within a 24 month period."
+      ],
+      "page": 5
+    }
+  }
+}

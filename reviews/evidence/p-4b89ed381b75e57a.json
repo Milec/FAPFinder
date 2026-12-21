@@ -1,0 +1,90 @@
+{
+  "docId": "p-4b89ed381b75e57a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.319Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE PROGRAM",
+      "Patients who do not have any insurance coverage will be eligible for an automatic discount reduction."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATES 9/27/24, 10/15/24, 6/11/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients who do not have any insurance coverage will be eligible for an automatic discount reduction."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For individuals whose incomes are at or below 200% FPG, OBH shall waive all charges"
+      ],
+      "page": 13
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For individuals with incomes between 201% and 300% FPG, OBH collects no more than a proportional sliding fee schedule"
+      ],
+      "page": 13
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Co-pays and deductibles are covered under this Policy."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Eligibility for medical cost share is based on either at or below 400% of FPL or medical cost share exceeding 10% of gross income in the past 12 months"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured and underinsured patients with incomes below 400% of the Federal Poverty Guideline (FPG) are presumptively eligible for additional financial assistance."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "For Medicaid patients who receive Medicaid non-covered services, financial assistance recipients will be billed at a percentage of OBH charges"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "a patient must be uninsured or have exhausted their health insurance benefits"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "AGB for services provided by physicians employed by One Brooklyn Health at One Brooklyn Health Hospital Facilities and Clinics is calculated"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "No further discounting will be made available to patients in these categories. A prompt pay discount at the request of the patient can be applied on a case-by-case basis with administrative approval, which will be identified as an administrative allowance."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment payments may not exceed 5% of the applicant's gross monthly income."
+      ],
+      "page": 6
+    }
+  }
+}

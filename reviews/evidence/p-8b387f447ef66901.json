@@ -1,0 +1,47 @@
+{
+  "docId": "p-8b387f447ef66901",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:22.589Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The hospital will provide charity consideration to individuals on a sliding scale basis under the Madison Health Financial Assistance (MH-FAP) program up to 400% of the Federal Income Poverty Guidelines"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVED BY: Dana E. Engle, CEO DATE: 02/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "you will have no financial responsibility for the care given by Madison Health."
+      ],
+      "page": 13
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If you fall between 200% and 400% of the federal poverty guidelines and are a within Madison Health's primary service area, you may get discounted rates for the care given by Madison Health."
+      ],
+      "page": 13
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient has some level of insurance or third party assistance but still has out-of-pocket expenses that exceed his/her financial abilities."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients must not be a recipient of Medicaid or any other state public assistance program."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

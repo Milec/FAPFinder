@@ -1,0 +1,67 @@
+{
+  "docId": "p-82ceec1c74096672",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:31.085Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "An individual is eligible for financial assistance (free or discounted care) at CoH if the individual meets all the following conditions"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 09/2/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "uninsured patients with Gross Family Income between 201-600% of FPL will qualify for a specific discount, which is calculated based on the cost to charge ratio"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income less than or equal to 200% of the Federal Poverty Level (FPL) who are approved for financial assistance qualify for a 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The uninsured discount factor means and is calculated as 1.0 less the product of a hospital's cost to charge ratio multiplied by 1.35."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with Gross Family Income less than or equal to 200% of the FPL, who have limited medical benefits or have fully exhausted their medical benefits, and who are approved for financial assistance, qualify for a 100% discount to amounts due after insurance coverage has been applied."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients demonstrating one of the following criteria will be deemed presumptively eligible for a 100% assistance and no application will be required: homelessness, deceased with no estate"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "New patients who are insured and seek care at CoH when CoH is out of network, and who do not have out of network benefits, are not eligible for financial assistance under this policy."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "who are unable to pay patient liabilities (e.g., deductibles, co- insurance, or copays), as required by third party coverage, including Medicare deductible or coinsurance and Medicaid Share of Cost."
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers Covered Under the Financial Assistance Policy:"
+      ],
+      "page": 12
+    }
+  }
+}

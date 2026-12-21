@@ -1,0 +1,92 @@
+{
+  "docId": "p-de8f2a9a21a48074",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:18.809Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "to establish guidelines for Financial Assistance (Charity Care) available at Sutter hospital facilities"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The effective date of this Policy on Financial Assistance for Sutter Hospitals (Charity Care) is January 1, 2025."
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient is an Uninsured Patient with a family income (as defined below) at or below 400% of the most recent FPL."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient is an Insured Patient with a family income (as defined below) at or below 400% of the most recent FPL; and"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Out-of-Pocket Medical expenses for themselves or their family (incurred at the hospital or paid to other providers in the past twelve (12) months) that exceed 10% of the patient's family income."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Is Line A divided by Line B greater than .30 (30%)?",
+        "If yes, multiply Line B by 30 % to identify the patient liability amount"
+      ],
+      "page": 24
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient does not submit an application or documentation of income, a hospital may presumptively determine that a patient is eligible for charity care or discounted payment"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medi-Cal/Medicaid patients are eligible for charity care write-offs related to denied charges and non -covered services."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient is an Insured Patient with a family income (as defined below) at or below 400% of the most recent FPL; and"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Hospitals shall not consider patients' monetary assets when determining eligibility for Financial Assistance."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Some medical professionals who care for you in the hospital are covered by the Policy on Financial Assistance for Sutter Hospitals (Charity Care)."
+      ],
+      "page": 19
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments are not more than 10% of the patient's monthl y income, excluding deductions for essential living expenses"
+      ],
+      "page": 12
+    }
+  }
+}

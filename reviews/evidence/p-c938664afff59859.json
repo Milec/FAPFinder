@@ -1,0 +1,27 @@
+{
+  "docId": "p-c938664afff59859",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:07.676Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BSMH will not engage in any extraordinary collection actions"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 3/1/2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

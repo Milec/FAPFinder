@@ -1,0 +1,80 @@
+{
+  "docId": "p-5a1cca1fa383f1f8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:30.557Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance: Uninsured Discount",
+      "Financial Assistance: Charity Care Discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 01/01/2025 2025-04-14"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Santa Rosa Medical Center offers a discount of 77% from inpatient gross charges for all Uninsured patients eligible for the Uninsured Discount under this Policy."
+      ],
+      "page": 20
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligible patients with an adjusted individual or family gross income of 101%-200% of the FPL may receive a balance adjustment of the entire bill"
+      ],
+      "page": 13
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligible Patients with an adjusted individual or family gross income of 201%-300% of the FPL may receive a balance adjustment of 85% of their bill"
+      ],
+      "page": 13
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients with an adjusted individual or family gross income of 201%-400% of the FPL will receive a balance adjustment of 20% of the Balance Due on the patient's account that is greater than $1,500."
+      ],
+      "page": 14
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "a patient is deemed eligible for a Charity Care Discount applied to the Balance Due that exceeds $1,500 after Facility evaluation of the FAP Application"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients for whom the Balance Due on the patient's account exceeds 25% of the patient's annual gross income (after payment by third party payors) may receive a balance adjustment of 80% of the Balance Due."
+      ],
+      "page": 14
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Facilities may provide presumptive eligibility screening services for Uninsured patients screened for potential Medicaid eligibility"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who are eligible for Medicaid coverage but have medically necessary services that are excluded from coverage due to \"spell of illness\" or other Medicaid benefit limitations will be eligible for charity"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For Insured patients, a patient is deemed eligible for a Charity Care Discount applied to the Balance Due that exceeds $1,500 after Facility evaluation of the FAP Application if the patient, (1) Received Emergency Services;"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients eligible for Medicare must complete and submit a Financial Assistance Application and an Asset Test in order to qualify for a Charity Care Discount for benefits not covered by Medicare."
+      ],
+      "page": 5
+    }
+  }
+}

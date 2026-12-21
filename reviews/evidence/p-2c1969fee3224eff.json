@@ -1,0 +1,63 @@
+{
+  "docId": "p-2c1969fee3224eff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:51.942Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All private pay patients not covered by any type of insurance are el igible for discounts that can reduce the amount due from the patient regardless of income level."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All private pay patients not covered by any type of insurance are el igible for discounts that can reduce the amount due from the patient regardless of income level."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care = Free Care. Patients whose family income is above 100 percent but not more than 300 percent of the FPL"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is above 300 percent of the FPL and who meet the qualifications for \"a partial financial discount\" are eligible to have their charges discounted to the amount generally billed (AGB)"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient is under-insured. A determination is made that the person is effectively uninsured even though they may have insurance."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In some cases, financial assistance may be approved without an application for"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to FAP -eligible patients eligible for Medicaid or other indigent care programs (including charges for days exceeding a length of stay limit) can be included in Jane Todd Crawford Hospital's total charity care calculation."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient is under-insured. A determination is made that the person is effectively uninsured even though they may have insurance."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "docId": "p-bf22ede70a218c86",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:06.534Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Includes eligibility criteria for financial assistance - free and discounted (partial charity) care;"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 9/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0%-180% 181%-200% 201%-220% 221%-300% Discount Percentage 100% 90% 80% 70%"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "0%-180% 181%-200% 201%-220% 221%-300% Discount Percentage 100% 90% 80% 70%"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for individuals that are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "For patients who exceed federal poverty guidelines, NRHS may reduce the patient responsibility portion of the bill to no more than twenty percent (20%) of the patient's gross annual income."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a one hundred percent (100%) write off of the account balance for dates of service as determined by the presumptive score."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medicaid copays will be collected from patients and will not be part of the charitable adjustment.",
+        "Medicaid non-covered, that is patient responsibility, will not qualify for financial assistance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "the account may be adjusted to Bad Debt uncollectible or Medicare Bad Debt, if the patient has Medicare."
+      ],
+      "page": 7
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "those for which a self-pay package price is established and patient has agreed to accept."
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "docId": "p-b6e0603830b1117c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:02.675Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "25% Self-Pay discount available, only available for those without insurance coverage."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 08/2021 Effective 08/2021 Last Revised 08/2021"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "25% Self-Pay discount available, only available for those without insurance coverage."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "HELP Financial offers affordable patient financing up to 12 months interest free and up to 36 months for a nominal interest rate."
+      ],
+      "page": 2
+    }
+  }
+}

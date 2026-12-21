@@ -1,0 +1,65 @@
+{
+  "docId": "p-6c0f5c3220b6766e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 06/29/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "cannot exceed 200% for full reduction or up to 350% FPG for a sliding scale reduction"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "cannot exceed 200% for full reduction or up to 350% FPG for a sliding scale reduction"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to provide Financial Assistance to uninsured and underinsured patients receiving care at Riverview Health"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic consideration may be reviewed for Financial Assistance based on total patient balance due that exceeds 10% of the Guarantor's annualized Gross Income"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Riverview Health will deem Guarantors Presumptively Eligible for Financial Assistance if they or a dependent, are found to be eligible for one of the following programs"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who opt out of billing their existing health insurance or third-party liability coverage for specific services will not be eligible for Financial Assistance for those services."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "We can only guarantee that the providers listed below accept Riverview Health FAP. i. Riverview Health ii. Riverview Health Physician Group iii. Hamilton Emergency Physicians, LLC"
+      ],
+      "page": 5
+    }
+  }
+}

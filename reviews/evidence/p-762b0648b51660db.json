@@ -1,0 +1,71 @@
+{
+  "docId": "p-762b0648b51660db",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:50.364Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "is eligible for financial assistance under either the Charity Care Program or the Discount Payment Program, as applicable"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised [03/27/2026 Rev. 0], [12/07/2026 Rev. 1], [12/07/2026 Rev. 2]"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For patients at or below 400 percent of the FPL, SBHCD will limit the expected payment to no more than the amount SBHCD would expect in good faith to receive from Medicare or Medi-Cal, whichever is greater."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The Charity Care Program may provide a discount of up to 100 percent of the patient's eligible balance."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For patients at or below 400 percent of the FPL, SBHCD will limit the expected payment to no more than the amount SBHCD would expect in good faith to receive from Medicare or Medi-Cal, whichever is greater."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care may apply to eligible patient balances, including qualifying amounts remaining after third-party coverage"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "An uninsured patient or a patient with high medical costs whose family income is at or below 400 percent of the federal poverty level (FPL) is eligible for financial assistance"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "SBHCD may grant presumptive charity care when information available to SBHCD indicates that the patient may qualify, even if the patient has not submitted a completed application."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "SBHCD will not classify a service or balance as ineligible merely because a patient has a deductible, copayment, coinsurance, or other patient responsibility."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "It applies to hospital services and hospital-based physician services billed by SBHCD"
+      ],
+      "page": 2
+    }
+  }
+}

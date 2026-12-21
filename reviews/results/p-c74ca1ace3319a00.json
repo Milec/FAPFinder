@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c74ca1ace3319a00.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "April 2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical debt >=25% of Family Income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Northeast Hospital Corporation (Beverly/Addison Gilbert/BayRidge, MA) Financial Assistance Policy, revised April 2024 (appendices updated 2026 but those are provision-level). 100% charity at or below 400% FPL for uninsured and underinsured; Medical Hardship 100% when bills are >=25% of family income; 40% discount for uninsured not otherwise qualifying. Out-of-network cost-sharing and voluntary self-pay excluded. Eligible regardless of residency status. Providers listed in Appendix 5 covered."
+}

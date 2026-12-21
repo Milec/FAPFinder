@@ -1,0 +1,72 @@
+{
+  "docId": "p-b888af56fe0087ab",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:06:07.616Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "UTMC applies a discount based on the Amounts Generally Billed to Uninsured Patients for most Hospital services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: December 2, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Appendix A January, 2025 Uninsured Discount 75%",
+        "UTMC applies a discount based on the Amounts Generally Billed to Uninsured Patients for most Hospital services."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligible Patients with Family Income for Family Size not more than 200% of the Federal Poverty Income Guidelines are provided a discount of 100% of Hospital Gross Charges"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "more than 200% but not more than 300% of the Federal Poverty Income Guidelines are provided a discount of 80% of Hospital Gross Charges"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient: A Patient who is covered under a health insurance policy or is a beneficiary under a private health insurance plan, health benefit or other health program"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "will be presumed eligible for financial assistance without further examination by UTMC."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible but did not have Medicaid on the date of service (or the service was not covered by Medicaid)"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Generally, applicants who have elected to decline available health insurance will not be considered for Financial Assistance Discounts."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Eligible discounts will apply to all providers that are under the direct employment of University Health Systems, Inc."
+      ],
+      "page": 4
+    }
+  }
+}

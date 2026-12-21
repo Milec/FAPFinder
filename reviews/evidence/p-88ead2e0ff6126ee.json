@@ -1,0 +1,66 @@
+{
+  "docId": "p-88ead2e0ff6126ee",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:03:56.049Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "TITLE: FINANCIAL ASSISTANCE PLAN FOR UNINSURED AND UNDERINSURED PATIENTS (CHARITY CARE/FINANCIAL ASSISTANCE POLICY)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 07/08/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income less than or equal to 200% of the FPL is awarded 100% discount."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household income between 201% - 300% of the FPL is awarded a 90% discount.",
+        "Household income between 301% - 400% of the FPL is awarded an 80% discount."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured: patients whose paid medical expenses have exceeded 10% of their income in the last 12 months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Those screened \"Yes\" and who do not have active insurance are awarded 100% presumptive financial assistance solely for the existing episode of care."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Financial assistance discounts may be awarded for non-covered medically necessary services provided to patients eligible for Medicaid or other indigent care programs"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

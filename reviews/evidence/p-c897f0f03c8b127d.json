@@ -1,0 +1,70 @@
+{
+  "docId": "p-c897f0f03c8b127d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:13.746Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "individuals with limited financial resources shall be eligible for free or discounted health care services based on established criteria."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: June 09, 2026 Reviewed Date: June 09, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To be eligible for full financial assistance the household income must be at or below 200 percent of the current Federal Poverty Guidelines"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "To be eligible for partial financial assistance (75 percent reduction of the patient portion of billed charges) a financially indigent patient's household income must be at or below 300 percent but more than 200 percent the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Total HCH Hospital Bills D.__________________ (After all 3rd Party Payments, excluding financial assistance adjustment)"
+      ],
+      "page": 13
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Income Factor B. x 25% Income Threshold C.__________________ ( A x B )",
+        "but the patient's medical expenses also exceed his or her income"
+      ],
+      "page": 13
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Financial Assistance may also be considered and granted without completion of a Financial Assistance Application."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy will also apply to services provided by all hospital employed physicians, if the place of service is Harrison County Hospital."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Applicants denied financial assistance may qualify for an extended interest free payment plan approved by the Patient Accounts Manager, not to exceed 18 months."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-02f13b24688ff042.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "48%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "to 350% FPG: 100%–0% (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "resolved within one year"
+    }
+  },
+  "summary": "Ozark Health, Inc. (AR) Financial Assistance Policy, effective 01/01/04 and revised through 2024 (exhibit dated July 2024). Uninsured patients get an automatic 48% allowance; income-based sliding scale (Exhibit B garbled: allowances 100% to 0% across about 225-350% FPG, table not readable so 100% tier and threshold unconfirmed). Presumptive 100% write-off (Medicaid, homeless, no estate, incapacitated). Medically indigent/catastrophic is case-by-case with no trigger. Dual-eligible non-covered drugs mentioned. Outside physicians excluded. Payment plans expected within one year."
+}

@@ -1,0 +1,59 @@
+{
+  "docId": "p-581a79c284ced5b2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:33.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy - 501 (r)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 12/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients with annualized family incomes not in excess of 100% of the Federal Poverty Guidelines will be eligible for fully discounted care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "176-250% federal poverty level will receive Discounted care equivalent to the AGB"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "requests for financial assistance by patients and guarantors who have other private or public healthcare coverage will be evaluated on a case by case basis"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Outstanding out-of-pocket debt incurred during a 12 month period at CFVH that exceeds $10,000 and 25% of the patient's annual family income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance does not apply to routine co-payments which are part of a coverage design."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

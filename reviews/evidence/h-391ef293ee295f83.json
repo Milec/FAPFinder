@@ -1,0 +1,45 @@
+{
+  "docId": "h-391ef293ee295f83",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:02:55.625Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Or, your care may be free if you cannot afford to pay."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "It’s for people with household incomes up to 5 times the federal poverty level who cannot pay for their medical care.",
+        "We can lower our hospital and doctor fees."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "We can also help if you can’t afford to pay the part of your bill your insurance doesn’t cover."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "We can also help if you can’t afford to pay the part of your bill your insurance doesn’t cover."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "We may pay the balance of your MSK hospital and doctor bills, after you pay what you can afford."
+      ]
+    }
+  }
+}

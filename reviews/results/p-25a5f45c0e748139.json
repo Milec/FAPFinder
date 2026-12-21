@@ -1,0 +1,64 @@
+{
+  "file_name": "p-25a5f45c0e748139.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-05-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 33%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPL: sliding scale (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Valley Hospital (NJ) FAP, revised 5/6/2024. NJ Charity Care: free care at or below 200% FPL, sliding scale to 300% (Exhibit A, not in text, table not readable), with asset limits. Also a NJ Uninsured Patient Discount (115% of Medicare or AGB, to 500% FPL, NJ residents) and a Financial Assistance Discount (AGB 33%) for uninsured or underinsured to 500% FPL regardless of residence. Presumptive grounds listed. Valley Medical Group and Valley Emergency Associates covered; several specialty groups excluded."
+}

@@ -1,0 +1,33 @@
+{
+  "docId": "p-6ea528e41e51bdfb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:38.206Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Catastrophic financial assistance may be granted if household income does not meet federal poverty guidelines, but the patient financial responsibility exceeds 40% of household income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "PAPER REVISIONS: 11/08/2010; 12/01/2010; 3/23/2012; 11/15/2016; 4/01/2017; 3/1/2018; 12/2023"
+    ]
+  },
+  "criteria": {
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic financial assistance may be granted if household income does not meet federal poverty guidelines, but the patient financial responsibility exceeds 40% of household income."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

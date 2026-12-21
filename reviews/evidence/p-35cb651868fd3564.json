@@ -1,0 +1,53 @@
+{
+  "docId": "p-35cb651868fd3564",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "any uninsured patient with household income under $125,000"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVIEWED/REVISED: 07/29/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "any uninsured patient with household income under $125,000. The AGB Cap is applied automatically by PFS - no separate patient form is required."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "≤ 200% FPL 100% (full charity) Write off balance"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% FPL 75% of remaining balance Apply discount 251-300% FPL 50% of remaining balance Apply discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "(including insured patients enrolled in high- deductible plans, once FAP eligibility is determined)"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Apply a 100% FAP discount without a completed application when the patient presents current documentation of any of the following:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "(including insured patients enrolled in high- deductible plans, once FAP eligibility is determined)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

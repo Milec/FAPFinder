@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5d892d2d5dd8a617.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-05-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Discount Payment Program up to 450% FPG"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–450% FPG: reduced to Discounted Payment Maximum (Medicare/Medicaid rate)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG with hurdle"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of Family Income out-of-pocket"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare (Monroe Hospital, Indiana) Patient Financial Assistance Policy with addenda, board-approved 5/1/2024 (formulated and revised 03/29/2024). Free Charity Care for patients without third-party coverage at or below 350% FPG; self-pay Discount Payment Program up to 450% FPG, payment capped at the Medicare/Medicaid-based Discounted Payment Maximum. Insured patients are excluded from Charity Care and get the discount program only if out-of-pocket costs exceed 10% of income. Non-employed physicians are not covered."
+}

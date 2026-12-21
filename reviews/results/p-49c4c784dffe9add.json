@@ -1,0 +1,64 @@
+{
+  "file_name": "p-49c4c784dffe9add.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–400% FPG: 65%–15% off AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, charges >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Salem Regional Medical Center FAP. Revised dates run through 2/24, but the physician exhibits carry an effective date of July 1, 2026 (used as the latest date). Sliding scale off AGB: 100% under 150% FPG, then 65/40/25/15% up to 400% FPG, for uninsured and underinsured. Above 400% FPG, assistance if charges exceed 25% of income. Uninsured patients also get an automatic uninsured discount. Medicaid non-covered charges are written off. 'Underinsured' excludes high-deductible plans, but insured residual balances can qualify; scored as No for the red flag."
+}

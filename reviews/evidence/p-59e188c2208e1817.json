@@ -1,0 +1,35 @@
+{
+  "docId": "p-59e188c2208e1817",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:46.283Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Health Care Assurance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 8/97; 8/00; 5/01; 3/04; 01/07, 10/17/07, 08/15, 07/22, 01/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "will provide basic, medically necessary, hospital-level services without charge to any Ohio resident whose income is at or below the federal poverty line"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient must not be enrolled in any Medicaid program."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

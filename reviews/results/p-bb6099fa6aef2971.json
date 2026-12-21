@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bb6099fa6aef2971.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-08-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >20% of household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Gifford Health Care / Gifford Medical Center FAP FS-107, effective 2024-08-23. Sliding fee scale on FPG with free care and a 40% discount tier; the attachment's column-to-tier mapping is garbled (7 income columns, 4 discount entries), so percentages are null (table not readable). Uninsured and underinsured eligible; insured get the discount on copays and deductibles. Catastrophic: bills over 20% of household income reduced to 20% of income, no ceiling. All employed/contracted providers covered. Assets not assessed."
+}

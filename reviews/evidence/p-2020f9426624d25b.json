@@ -1,0 +1,48 @@
+{
+  "docId": "p-2020f9426624d25b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:38.281Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy outlines the criteria for determining eligibility for financial assistance under our Financial Assistance Program (FAP)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed: 07/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients at or below 100% of the Federal Poverty Level shall be granted 100% Community Free Care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount % Allowed 100% 75% 50% 35% 25% 15% 10% 5%"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility is granted on past balances for a current full benefit Medicaid enrollee"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Excluded charges include, but may not be limited to:",
+        "Copayments required at the time of service"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

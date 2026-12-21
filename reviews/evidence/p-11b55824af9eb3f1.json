@@ -1,0 +1,64 @@
+{
+  "docId": "p-11b55824af9eb3f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy outlines the circumstances under which DRH Health will provide discounted care to patients who are unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date 02/20/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family income less than or equal to 200 percent of the Federal Poverty Level (FPL) will receive a 100 percent discount."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family income ranging from 201to 400 percent of FPL are eligible for a sliding scale discount.",
+        "201-250% of FPL 75%",
+        "351-400% of FPL 50 %"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Amount of Discount for Uninsured/Underinsured"
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured may be considered eligible for the most generous financial assistance in the absence of a completed Financial Assistance Application (FAA) if:"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Amount of Discount for Uninsured/Underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If the payer is Medicare, the account is reviewed and adjusted off to the appropriate adjustment code (AMCRBD)."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

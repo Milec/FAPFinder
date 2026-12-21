@@ -1,0 +1,31 @@
+{
+  "docId": "h-6e0958fc3287a9b3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Income guidelines determine the amount that a person is eligible to receive in charity care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "For under and uninsured individuals. Income guidelines determine the amount that a person is eligible to receive in charity care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "provides life-saving care and services to the residents of our region regardless of health insurance coverage or ability to pay"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

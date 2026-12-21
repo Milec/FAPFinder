@@ -1,0 +1,72 @@
+{
+  "docId": "h-aaeda274da5f4e67",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:04:26.903Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Our Financial Assistance Program provides charity care to those with incomes less than 250% of the current year’s federal poverty level."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "effective July 1, 2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients that do not qualify for assistance or"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Our Financial Assistance Program provides charity care to those with incomes less than 250% of the current year’s federal poverty level."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": []
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": []
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The minimum monthly payment is $25 per month."
+      ],
+      "page": 1
+    }
+  }
+}

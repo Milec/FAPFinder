@@ -1,0 +1,59 @@
+{
+  "docId": "p-af3cf4529e86e9ea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:01.202Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Stormont Vail Health has established a financial assistance program (FAP) for patients who are financially unable to pay for emergency and other medically necessary care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original: April 1, 2014 Revised: 6/12/15, 9/20/16, 1/30/18, 10/1/21, 3/22/22, 1/22/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "discounts from balances due involves free and discounted care based on household income, and non-retirement liquid assets and any health insurance coverage."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "discounts from balances due involves free and discounted care based on household income, and non-retirement liquid assets and any health insurance coverage."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "discounts from balances due involves free and discounted care based on household income, and non-retirement liquid assets and any health insurance coverage."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Stormont Vail Health may utilize a third-party vendor's propensity to pay software to obtain number in household, estimated annual income, estimated net worth and other financial information to determine eligibility"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "discounts from balances due involves free and discounted care based on household income, and non-retirement liquid assets and any health insurance coverage."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Stormont Vail Health employed medical providers are covered under this policy."
+      ],
+      "page": 3
+    }
+  }
+}

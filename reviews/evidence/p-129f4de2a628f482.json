@@ -1,0 +1,68 @@
+{
+  "docId": "p-129f4de2a628f482",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "has adopted, & updated, this Financial Assistance Policy to comply with the 501(r) IRS regulations"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/revised: 1/99, 9/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-125% of Poverty Guidelines 100% Discount"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "126-150% of Poverty Guidelines 75% Discount",
+        "176-200% of Poverty Guidelines 35% Discount"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient who's medical or hospital bills, after payment by third-party payers, exceed the financial resources available to the patient."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "If presumptive financial assistance is provided, it will be made as a full write-off (free care)"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "after payment by third-party payers, exceed the financial resources available to the patient"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "assets (only those convertible to cash, and unnecessary for the patient's daily living)"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers at DCMH are covered under this policy unless specifically listed below."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "docId": "p-c131c2b6e4aad37d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:06:39.985Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "MMH provides a 75% discount to uninsured patients who do not otherwise qualify for third-party coverage of or government assistance for their healthcare bills and who do not qualify for Charity Care or CMD under this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Version: 11 Approved: Marie Castro (CFO Vice President) Date: 11/06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "MMH provides a 75% discount to uninsured patients who do not otherwise qualify for third-party coverage of or government assistance for their healthcare bills"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Approved patients with an FPIL of 0% to 150% receive a 100% write-off of their patient's account balance."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Approved patients with an FPIL of 151% to 200% will receive an 85% write-off of their patient account balance."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "insured patient's deductible or co-pay amount that the patient does not have the resources to pay"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "MMH offers a Catastrophic Medical Discount (CMD) to patients who are covered by medical insurance, have a household yearly income equal to or below 400% of the FPIL, whose cost shares exceed 10% of their household yearly income"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Due to the inherent nature of these presumptive circumstances, the only discount that can be granted is a 100% write-off of the account balance."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid beneficiaries whose coverage is denied for exceeding length-of-stay limits, non-covered services, or out-of-states services"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "insured patient's deductible or co-pay amount that the patient does not have the resources to pay"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician practices at MMH will provide discount percentages in the same amount as approved by this policy."
+      ],
+      "page": 6
+    }
+  }
+}

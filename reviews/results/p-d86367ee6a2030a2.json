@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d86367ee6a2030a2.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-01-21",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB (up to 450% FPG)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "401–450% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured from charity care only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare / West Anaheim Medical Center (CA) Patient Financial Assistance Policy, last revised 01/21/2024. Charity Care (free) for self-pay patients up to 400% FPL; Discount Payment Program up to 450% FPL limits payment to AGB. Insured patients are barred from Charity Care but can use the Discount Payment Program only if out-of-pocket costs exceed 10% of income. Presumptive eligibility and Medicaid non-covered / length-of-stay charges listed. Both programs are income-limited, so typed FAP rather than Combined. Non-employed physicians not covered."
+}

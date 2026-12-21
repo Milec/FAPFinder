@@ -1,0 +1,67 @@
+{
+  "docId": "p-7b14ccbb44e12e86",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:45.639Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To establish guidelines for when Premier Health Hospitals and Premier Physician Network may provide its patients with discounted or free care under its Financial Assistance Program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "APPENDIX A % of Poverty Level Uninsured *Insured 0% - 100% 100% 100% 100% - 200% 100% 100%"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% - 300% 80%/AGB 80%/AGB"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "*Insured percentages apply to non-covered charges determined by insurance as patient responsibility. Examples include cost sharing insurance determined copays, deductibles, and co-insurance percentages."
+      ],
+      "page": 9
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The Catastrophic Assistance Program is for patients who make above 300% of the FPG, whom Premier Health, in its discretion, has determined are unable to pay a portion of their medical bills because their medical bills exceed 10% of their family's net annual income and assets"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that include but may not be limited to:"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "*Insured percentages apply to non-covered charges determined by insurance as patient responsibility."
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Premier Health Hospitals shall comply with federal, state, and local laws, rules, and regulations through its reporting of bad debts, charity care, and courtesy allowances according to 42 CFR § 413.89"
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "PPN follows all guidelines and criteria set forth by Premier Health Hospitals for Financial Assistance Program eligibility requirements."
+      ],
+      "page": 4
+    }
+  }
+}

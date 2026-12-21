@@ -1,0 +1,72 @@
+{
+  "docId": "p-00e7638e8a547607",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 04/30/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with no third-party coverage whose family income is less than or equal to 200% of the FPL may qualify for free care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with no third-party coverage with family incomes between 201% and 400% of FPL are eligible for a discounted payment.",
+        "201-300 percent of the FPL 75% Discounted Payment 301-400 percent of the FPL 50% 25% Underinsured"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "High Medical Cost patients with third party coverage whose family incomes are between 201% and 400% of the Federal Poverty Level (FPL) are eligible for a discounted payment."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homelessness is considered a \"presumptive eligibility\" factor, meaning that the patient experiencing homelessness may automatically qualify for charity care without having to go through the application process."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medi-Cal patients are eligible for charity care write-offs related to denied stays, denied days of care, and non-covered services."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with high medical costs"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Monetary assets are not considered when determining eligibility."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Emergency physicians that provide emergency medical services in a hospital that provides emergency care will provide discounts to uninsured patients or patients with high medical costs who are at or below 400 percent of the federal poverty level."
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The monthly payment limit shall be an amount that is not more than 10% of the patient's family income for the month, excluding deductions for \"essential living expenses\"."
+      ],
+      "page": 6
+    }
+  }
+}

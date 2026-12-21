@@ -1,0 +1,58 @@
+{
+  "docId": "p-350aa088e70f037f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Full charity care shall be provided to patients to cover any outstanding balances"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 04/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "household financial income is 200 percent or less of the Federal Poverty Guideline (FPG)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount Current Year Federal Poverty Guidelines for Family Size 100% Family income is less than or equal to 200% of FPG 75% Family income is 201% to 300% of FPG 50% Family income is 301% to 400% of FPG"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Full charity care shall be provided to patients to cover any outstanding balances, for which the patient is responsible, after all other forms of reimbursement have been received"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who qualify and are receiving benefits from the following programs may be presumed eligible for 100 percent financial assistance:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Full charity care shall be provided to patients to cover any outstanding balances, for which the patient is responsible, after all other forms of reimbursement have been received"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A listing of Clinicians who are included in this Financial Assistance Policy and those who are not included in this policy is available by contacting the Patient Accounting Department"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payments not to exceed 5% of total monthly household income."
+      ]
+    }
+  }
+}

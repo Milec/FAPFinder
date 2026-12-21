@@ -1,0 +1,72 @@
+{
+  "docId": "p-248c95e4db28a90a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:24.097Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CVHS' s Financial Assistance Policy (FAP) is designed to assist uninsured and underinsured patients who are United States residents and financially unable to pay for healthcare services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Reviewed: 02/23/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients that have an FPL up to 300% will have their balances adjusted at 100%.",
+        "All patients and qualified family members that are approved through the application process will be approved for 100% discount."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "is designed to assist uninsured and underinsured patients who are United States residents and financially unable to pay for healthcare services"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "for any North Carolina residents with incomes at or below 350% FPL or for whom total debt exceeds 5% of annual income"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are deemed Presumptively Eligible (PE) for Financial Assistance based on certain non-income-based criteria."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid non-covered self-administered drugs."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have out-of-network insurance coverage for elective (non-emergent) services."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Applicability: þ CVMC þ CVMG"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "other payment plans in place will be capped at 36 months with no change to monthly payment amount"
+      ],
+      "page": 4
+    }
+  }
+}

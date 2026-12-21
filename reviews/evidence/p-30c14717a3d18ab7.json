@@ -1,0 +1,57 @@
+{
+  "docId": "p-30c14717a3d18ab7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Individuals who are uninsured and do not qualify for financial assistance based on national poverty income guidelines may be eligible for a 40% discount of billed charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discount - Available to uninsured or insured patients with non-covered charges. This program offers a 40% discount on total charges."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals whose household income and assets are at or below 300% of the FPL are eligible to receive free care with qualified FAP."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured individuals are eligible to obtain financial assistance; if qualified, for deductible, co-pay and/or co-insurance responsibility within the Catastrophic Charity."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Charity - Available to uninsured and underinsured patients. This program limits your out-of-pocket costs when medical debts exceed 25% of your family adjusted gross income."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity covers 100% of total charges."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals who opt out of available insurance coverage;"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "including retirement funds such as pensions/annuities and IRA's/401K's as required by Medicare for Medicare beneficiaries apply for financial assistance"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to Meadville Medical Center and providers employed by Meadville Medical Center listed on Addendum A."
+      ]
+    }
+  }
+}

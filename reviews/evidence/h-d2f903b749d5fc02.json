@@ -1,0 +1,28 @@
+{
+  "docId": "h-d2f903b749d5fc02",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:16.878Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Charges from certain physicians on Parkview Health facilities’ medical staff are eligible for consideration under Parkview’s financial assistance policy."
+      ]
+    }
+  }
+}

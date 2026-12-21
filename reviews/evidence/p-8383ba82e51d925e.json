@@ -1,0 +1,42 @@
+{
+  "docId": "p-8383ba82e51d925e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:13.543Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Baton Rouge General to provide Financial Assistance to patients in need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 02/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients must be uninsured and must have family income at or below 275% of Federal Poverty Level.",
+        "Qualifying patients will be eligible for a full discount of their remaining hospital balance on the approved account."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A third-party review may be performed on uninsured patient accounts to check for patients who are eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances for patients with insurance coverage are not covered under this Financial Assistance Policy"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "docId": "p-784a94c5d7978527",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:10.704Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who are not eligible for Financial Assistances are eligible for a 40% self-pay discount off of the hospital gross charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who are not eligible for Financial Assistances are eligible for a 40% self-pay discount off of the hospital gross charges."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Applicants with income levels below 200% of the poverty level (defined below) will be approved and related accounts adjusted off at 100% as charity care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%-220% 10% 90% 221%-240% 15% 85% 241%-260% 20% 80% 261%-280% 25% 75% 281% - 300% 30% 70%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "In these cases, patient copays and deductibles may also be included in this discount."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Catastrophic costs occur when a patient's medical expenses for an episode exceed 25% of their annual income."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Discounts are also available for patients who are facing catastrophic costs associated with their medical care."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "will be considered presumptively eligible for assistance under this policy for certain lab and radiology services only"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have insurance, unless patient is deemed medically indigent",
+        "the account will not be eligible for Financial Assistance"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This program would only apply to services rendered at Beaufort Memorial Hospital and Beaufort Memorial Physician Partners Medical Practices"
+      ],
+      "page": 1
+    }
+  }
+}

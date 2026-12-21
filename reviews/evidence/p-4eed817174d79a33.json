@@ -1,0 +1,68 @@
+{
+  "docId": "p-4eed817174d79a33",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.382Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (Hospital/Specialty) & Sliding Fee Schedule (Clinics/RHC)",
+      "Self-pay patients over the 250 percent FPG, will receive a 62 percent self-pay discount based on LRHS' Amount Generally Billed (AGB)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 2/9/2026 Last Revised 2/9/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay patients over the 250 percent FPG, will receive a 62 percent self-pay discount based on LRHS' Amount Generally Billed (AGB)."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients at or under 250 percent FPG, will receive 100 percent adjustment."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Self-pay patients as well as self-pay after insurance are eligible to apply for FA."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical expense is defined as patient responsibility exceeding 20% of annual income and financial resources available to the patient and/or guarantor."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may Include:"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "LRHS may limit financial assistance to patients who decline insurance coverage including government assistance plans."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "assets (identified as those convertible to cash and not necessary for the patient's daily living expense)"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to services provided by LRHS and/or LRPG."
+      ],
+      "page": 1
+    }
+  }
+}

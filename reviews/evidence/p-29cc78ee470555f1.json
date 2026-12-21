@@ -1,0 +1,59 @@
+{
+  "docId": "p-29cc78ee470555f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:30.319Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To establish guidelines for processing and approving requests for financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED:1/07, 7/11, 06/13, 1/14, 9/16, 2/17, 7/18, 5/19, 6/19, 7/20, 11/21, 7/22, 11/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Is at 200% or below the FPL, they are entitled to a 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Is between 201-300% of the FPL, responsibility will be 10% of Medicaid rate."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: A patient who does have health insurance coverage with cost share, such as co-pays, coinsurance and deductibles."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "whether the patient's medical cost share exceeds 10% of their gross income in the past 12 months"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured: A patient who does have health insurance coverage with cost share, such as co-pays, coinsurance and deductibles."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Not to exceed a monthly amount of 5% of their gross income."
+      ],
+      "page": 4
+    }
+  }
+}

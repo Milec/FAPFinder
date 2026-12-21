@@ -1,0 +1,55 @@
+{
+  "docId": "p-1cce6f922c93d87e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:14.748Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients, who do not quality for financial assistance under this policy, will receive an uninsured discount in the amount specified in Attachment A.",
+      "Exeter Hospital extends a 67.36% discount off gross charges to self-pay patients who are uninsured."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "POLICY EFFECTIVE DATE: 12/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Exeter Hospital extends a 67.36% discount off gross charges to self-pay patients who are uninsured."
+      ],
+      "page": 9
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "you will be able to receive 100% financial assistance, with a copayment, subject to any other conditions set forth in this policy."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "you will be able to to receive 100% financial assistance after insurance has paid its share"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If you have insurance, financial assistance does not apply to non-covered services or out of pocket expenses.",
+        "If a patient is covered by insurance and chooses to receive services out of network that are not medically necessary, any denied balance or out of pocket expense will not be eligible for financial assistance"
+      ],
+      "page": 7
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This discount cannot be combined with financial assistance."
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

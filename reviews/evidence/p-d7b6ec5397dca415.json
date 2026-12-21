@@ -1,0 +1,77 @@
+{
+  "docId": "p-d7b6ec5397dca415",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:29.416Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients/Anabaptist Christian Group Patients who are not eligible for Financial Assistance will not be charged individually more than AGB"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/ Revised Date: 07/15/2024, 10/12/2025, 06/09/2025, 03/31/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patients/Anabaptist Christian Group Patients who are not eligible for Financial Assistance will not be charged individually more than AGB"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For all Patients at or below 200% of the Federal Poverty Level, a 100% discount is provided."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured Patients will receive a sliding scale discount (Exhibit A)"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patients must have accrued a medical cost share of more than 10% of their gross annual income in the previous 12 months."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured Patients must have accrued a medical cost share of more than 10% of their gross annual income in the previous 12 months."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless Patients are automatically eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who opt out of available insurance coverage will not be eligibility for Financial Assistance, absent cultural prohibition."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "including employed physician services and behavioral health"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In no event will the monthly installments exceed 5% of the eligible Patient's gross monthly income"
+      ],
+      "page": 6
+    }
+  }
+}

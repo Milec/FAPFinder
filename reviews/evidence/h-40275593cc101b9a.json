@@ -1,0 +1,31 @@
+{
+  "docId": "h-40275593cc101b9a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.869Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Cochran Memorial Hospital and Morton Rural Health Clinic offer reduced or no-charge services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Cochran Memorial Hospital offers a sliding scale payment plan based on income"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Not have any other source of payment or income such as insurance, governmental assistance, or savings."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

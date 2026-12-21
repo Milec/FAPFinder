@@ -1,0 +1,72 @@
+{
+  "docId": "p-5d1539e7d3ecac37",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.702Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "offers a financial assistance program for those patients who meet the eligibility tests described in this policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Reviewed: April 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A self-pay patient qualifies for the Discount Payment Program if the patient's Family Income does not exceed 450% of the Federal Poverty Level."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the patient's Family Income does not exceed 400% of the Federal Poverty Level"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "will not exceed the Amounts Generally Billed (AGB)"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Food stamp eligibility",
+        "Participation in Women, Infants and Children programs (WIC)"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "does not qualify for the Charity Care Program, but may qualify for the Discount Payment Program if certain conditions are met"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

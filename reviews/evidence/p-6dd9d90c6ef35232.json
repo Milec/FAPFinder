@@ -1,0 +1,66 @@
+{
+  "docId": "p-6dd9d90c6ef35232",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance is available for: Uninsured",
+      "We automatically initiate Financial Assistance procedures in the form of Self-pay adjustment to the Medicare rates if you are Self-pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 11/2022 Supersedes: 10/2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "We automatically initiate Financial Assistance procedures in the form of Self-pay adjustment to the Medicare rates if you are Self-pay."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "when income falls to 250% or less than the federal poverty level, a 100% discount is applied against the patient responsibility"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient discounts begin at 25% and increase by 25% increments as the household income goes down. The discounts begin at the 400% of income poverty level"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For patients with insurance, the patient completes a Charity Care Application."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital may initiate financial assistance based on presumptive eligibility."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For patients with insurance, the patient completes a Charity Care Application."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the Financial Assistance Policy covers only Hospital employed Physicians"
+      ],
+      "page": 2
+    }
+  }
+}

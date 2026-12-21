@@ -1,0 +1,55 @@
+{
+  "docId": "p-f6a29f19e0315452",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:02.836Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CHARITY CARE FINANCIAL ASSISTANCE POLICY AND APPLICATION GUIDELINES"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 10/01/2024 08/01/2025 02/01/2026 05/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose gross family income is at or below 200% (between 0% and 200%) of the FPL are eligible to receive free (charity)."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Services eligible under this Policy will be made available to the patient on a sliding fee scale, in accordance with financial need"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients may apply for financial assistance when the balance is such that"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined in the basis of individual life circumstances and may include such information as: state funded prescription programs; homeless"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient has any third-party insurance coverage. A discretionary exception may be made for insured patients is the provision for the medically under-insured."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "consider the patient's available assets and all other financial resources available to the patient"
+      ],
+      "page": 6
+    }
+  }
+}

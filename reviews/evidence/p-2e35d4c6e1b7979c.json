@@ -1,0 +1,71 @@
+{
+  "docId": "p-2e35d4c6e1b7979c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:54.355Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy establishes a single, consistent standard for evaluating and granting financial assistance to eligible patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: 11/12,03/13,08/14,06/23,07/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 200% FPL 100% (Full Financial Assistance)"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 250% FPL 75% 251% - 300% FPL 50%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance is available to patients who meet the eligibility criteria below, regardless of insurance status"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility determinations will apply the 100% discount tier described in Section VII."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Current enrollment in Medicaid (for a service not covered by Medicaid), SNAP, TANF, WIC, or a similar means-tested program."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available to patients who meet the eligibility criteria below, regardless of insurance status"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "medically necessary professional services billed by a covered MMG provider"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "an out -of-state or international patient who received emergency or other medically necessary care while temporarily present in Ohio"
+      ],
+      "page": 4
+    }
+  }
+}

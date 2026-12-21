@@ -1,0 +1,54 @@
+{
+  "docId": "p-84326e53beedeaa4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:24.753Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Skagit Regional Health Financial Assistance/Sliding Fee Scale"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An eligible applicant found to have an adjusted family income equal to or less than 200% of the then current federal poverty level will be granted Financial Assistance equal to the full amount of hospital charges"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The following Financial Assistance Discount Table shall be used to determine the patient responsibility amount for patients with income levels 201% up to 500% of the current federal poverty level."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to the extent that the person is unable to pay for the care, or to pay deductible or coinsurance amounts required by a third-party"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Skagit Regional Health may grant Financial Assistance based solely on the initial determination."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to the extent that the person is unable to pay for the care, or to pay deductible or coinsurance amounts required by a third-party"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional fees incurred as part of an appropriate hospital-based medical service"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "docId": "p-600eb588d9a0119a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.704Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care/Financial Assistance will be available for patients receiving appropriate hospital-based medical services as defined in WAC 246-453-010(7)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: 09/05, 01/07, 11/19, 10/23, & 7/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Responsible Parties whose income is between 251 and 400 percent of the FPL, adjusted for family size, shall be entitled to a sixty percent (60%) discount"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Responsible Parties that fall within 0-250% of the FPL are eligible for a 100% discount."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Responsible Parties that fall within 251%-400% of the FPL are eligible for a 60% charity discount."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "free and reduced price care) to insured and uninsured persons meeting the specified income requirements"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Such information may be used to determine whether an individual is presumptively eligible for Charity Care/Financial Assistance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "free and reduced price care) to insured and uninsured persons meeting the specified income requirements"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "In regard to Medicare beneficiaries, the beneficiary's total resources may be considered, including assets convertible to cash"
+      ],
+      "page": 5
+    }
+  }
+}

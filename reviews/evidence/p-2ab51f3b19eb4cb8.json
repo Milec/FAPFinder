@@ -1,0 +1,71 @@
+{
+  "docId": "p-2ab51f3b19eb4cb8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:27.411Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "it is the policy of RRH to offer financial assistance to patients who are unable to pay their hospital bills due to difficult financial situations"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "1 V5 2026 May Financial Assistance Program Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An individual or family whose yearly gross income is 200% of the federal poverty level or less qualifies for free charity care (i.e., 100% financial assistance)."
+      ],
+      "page": 11
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200.1% - 250% 80% discount 20% 250.1% - 300% 60% discount 40%"
+      ],
+      "page": 11
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with High Medical Costs and incomes at or below 400% of the federal poverty level."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out of pocket costs incurred by the individual at the hospital that exceed the lesser of 10% of the (a) patient's current family income or (b) patient's family income in the prior 12 months."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the highest discount of full free care, Charity Care, will be granted for eligible services for retrospective dates of service only"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with High Medical Costs and incomes at or below 400% of the federal poverty level."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional services provided by Hospitalists and Certified Registered Nurse Anesthetist, are covered by the FAP Policy"
+      ],
+      "page": 11
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the payment shall not exceed 10% of the patient's family income for a month, excluding deductions for essential living expenses"
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "docId": "p-9b8bbb80294095a7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:46.098Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HCAP/FINANCIAL ASSISTANCE PROGRAM (FAP) APPLICATION Form 332 01/2026"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "HCAP/FINANCIAL ASSISTANCE PROGRAM (FAP) APPLICATION Form 332 01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Size Free Care 50% Discount* 40% Discount* 30% Discount* 20% Discount* 10% Discount*"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Size Free Care 50% Discount* 40% Discount* 30% Discount* 20% Discount* 10% Discount*",
+        "Notwithstanding the sliding scale discounts, the amount due for eligible patients under Mercer Health FAP will not be more than the amount Mercer Health generally bills"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

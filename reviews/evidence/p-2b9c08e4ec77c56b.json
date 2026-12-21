@@ -1,0 +1,67 @@
+{
+  "docId": "p-2b9c08e4ec77c56b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:32.808Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes a framework pursuant to which Healthcare Systems of America will properly identify patients that may qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "09/24/2025 New HSA policy released by Corporate"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient applications that show that family income at or below 200% of the current year Federal Poverty Guidelines (FPL) will be approved for no -cost to the patient."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient applications that show that family income between 201% and 400% FPL will be granted a charity care discount , the lessor of the Amounts General Billed (AGB) or discounts as outlined below."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to limit expected payment from eligible patients that are uninsured or who have high medical costs with income at or below 400% of the federal poverty level."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Insured and uninsured patients who demonstrate ability to pay part but not all of their liability. For example, those who have an out of pocket that exceeds 10% of their annual net family income in the prior twelve months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility charity maybe determined on the basis of individual life circumstances that may include but are not limited to"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who have Medicaid Emergency coverage (and no share of cost) and whose services are not covered for a particular episode or partial episode of care."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients whose coverage is inadequate to cover a catastrophic situation;"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Consider individual or family net worth including all liquid and non -liquid assets owned, less liabilities and claims against assets."
+      ],
+      "page": 3
+    }
+  }
+}

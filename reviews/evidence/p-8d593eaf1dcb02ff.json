@@ -1,0 +1,29 @@
+{
+  "docId": "p-8d593eaf1dcb02ff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:00.030Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Pioneer Medical Center (PMC) offers a 20% self-pay discount to any patients who pay their bill in full within 30 days from when the self-pay balance is determined."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 12/1/2021 Original Date: 4/13/2021 Approval Date: 12/1/2021"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy applies to uninsured patients, and patients with a self-pay balance after insurance has paid their claim."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

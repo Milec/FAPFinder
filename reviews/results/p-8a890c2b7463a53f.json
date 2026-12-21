@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8a890c2b7463a53f.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-01-12",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: 51%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Highland District Hospital (OH) HCAP and Financial Assistance Program, effective January 12, 2024. Free care at or below 100% FPG (Ohio HCAP) and a 51% discount off gross charges at 101–200% FPG, for uninsured and underinsured (insured with income at or below 200% FPG) patients; charges capped at AGB. Red flag: Medicaid-covered patients do not qualify. HCAP covers hospital services only (professional services excluded), but oncology, pain management and nephrology providers are covered and hospitalists, anesthesia, radiology and pathology are not. Ohio residency is required; no international rule."
+}

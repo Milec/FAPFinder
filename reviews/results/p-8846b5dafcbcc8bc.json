@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8846b5dafcbcc8bc.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "01/2017",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "100–200% FPG: 80%–20% (Schedule A)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Franciscan Healthcare (Nebraska) FAP, policy 910.005, issued 01/2017 (only date; the 2026 poverty table is a schedule, not a policy date). Free care under 100% FPG; Schedule A gives 80/60/40/20% discounts from 100% to 200% FPG, capped at AGB. Uninsured and underinsured patients are eligible. Presumptive eligibility covers homeless, deceased with no estate, and Medicaid-eligible patients. Case-by-case 'catastrophic illness' relief has no defined trigger, so scored No."
+}

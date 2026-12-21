@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d194746528d4b639.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-07-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income, no interest"
+    }
+  },
+  "summary": "Rochester Regional Health (NY) Financial Assistance Program for Rochester General Hospital and employed physicians, last revised 7/14/2026. Uninsured NY residents at or below 400% FPG get a 100% discount; insured patients get 100% off patient liability to 200% FPG, then 90% (201–250%), 80–90% to 400%. Presumptive eligibility is allowed. Payment plans capped at 5% of gross monthly income. Non-NYS residents and \"catastrophic\" cases are discretionary only, so no catastrophic tier and no international rule (residency rule noted). Employed physicians covered, non-employed excluded."
+}

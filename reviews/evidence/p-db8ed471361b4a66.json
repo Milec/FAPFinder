@@ -1,0 +1,57 @@
+{
+  "docId": "p-db8ed471361b4a66",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:55.581Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This is a plain language summary of our financial assistance policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "You could get free care (pay $0) if your household income is below 250% of the Federal Poverty Level (FPL)."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If your household income is below 400% of the Federal Poverty Level (FPL), you may qualify for a 76% discount."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "We also offer assistance to people who have insurance with out-of- pocket costs that they can't afford."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "This type of assistance is available to patients whose balance is greater than 20% of their annual household income."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "We also offer assistance to people who have insurance with out-of- pocket costs that they can't afford."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "International patient care unless service is provided in an emergency room setting; defined as visitors not residents"
+      ],
+      "page": 2
+    }
+  }
+}

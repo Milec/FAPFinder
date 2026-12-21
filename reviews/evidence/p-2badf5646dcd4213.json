@@ -1,0 +1,65 @@
+{
+  "docId": "p-2badf5646dcd4213",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:42.686Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SSM Health's Financial Assistance Policy (\"FAP\") identifies opportunities for financial assistance to patients who are financially or medically indigent"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Effective Date: 10/31/2012 Revision Dates: 10/7/2013, 06/15/2015, 08/01/2016, 1/10/2017, 12/04/2019, 12/04/2020, 06/10/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal Poverty Guidelines Financial Assistance Discount 0% - 200% 100% 201% - 250% 80%"
+      ],
+      "page": 11
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 250% 80% 251% - 300% 60% 301% - 350% 50% of amount over $2,000 351% - 400% 20% of amount over $2,000"
+      ],
+      "page": 11
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The discount is applied to the patient's remaining liability after insurance for insured patients"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Financial Assistance may be granted to patients without the necessary documentation"
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Any non-covered or denied service provided to a Medicaid eligible patient is considered a Financial Assistance discount."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that seek non-emergent services at SSM Health hospitals, out of network of their insurance plan, are not eligible for Financial Assistance"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Financial Assistance will not be available to International/Traveling patients. Exceptions may be made for emergent occurrences"
+      ],
+      "page": 8
+    }
+  }
+}

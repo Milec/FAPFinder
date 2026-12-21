@@ -1,0 +1,64 @@
+{
+  "file_name": "p-61d36dc9a749f6b4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-06-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "0–200% FPG: 100%"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–20% of amount over $2,000"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "SSM Health system FAP, latest revision 06/10/2025. Free care at 0-200% FPG; sliding scale 201-400% FPG (80% down to 20% of amount over $2,000); applies to uninsured and underinsured (insured balances after insurance). Presumptive eligibility via PARO score, homelessness, etc. Medicaid non-covered/denied services count as FA. Non-emergent out-of-network care excluded. Internationals excluded except emergent/no-other-provider cases. 'Medical indigence' is case-by-case (generally liability capped at 25% of income) so treated as no defined trigger; an 'uninsured discount' is mentioned but never defined."
+}

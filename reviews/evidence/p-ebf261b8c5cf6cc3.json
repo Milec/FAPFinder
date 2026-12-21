@@ -1,0 +1,53 @@
+{
+  "docId": "p-ebf261b8c5cf6cc3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:12.265Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance - North Carolina Hospitals (Provider-based clinics)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "01/026 (New version, NHNHRMC and NH PeMC removed), 07/01/2026 (NHNHRMC, Pender added)"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients meeting the requirements above and any uninsured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a 100% adjustment"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients meeting the requirements above and any insured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a discount on the applicable patient responsibility"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be extended based on certain non-income-based criteria as follows: homelessness"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients meeting the requirements above and any insured patients presumed to be eligible to receive Financial Assistance under this Policy will obtain a discount on the applicable patient responsibility"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a payment plan is available, with no interest charged, with a term of no more than thirty-six (36) months and payments no greater than five percent (5%) of monthly household income"
+      ],
+      "page": 2
+    }
+  }
+}

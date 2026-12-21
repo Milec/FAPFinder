@@ -1,0 +1,25 @@
+{
+  "docId": "p-266bd694a3e56890",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.118Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "I certify that the above information is true and accurate and that this application is made to enable Capital Health to judge my eligibility for reduced out-of-pocket medical expenses."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

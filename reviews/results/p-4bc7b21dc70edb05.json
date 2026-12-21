@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4bc7b21dc70edb05.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-09-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "0–300% FPL: free or partially free; no deductible ≤150% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150–300% FPL: annual deductible"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, expenses >10%–40% of countable income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Sturdy Memorial Hospital (MA) FAP, last approved September 29, 2025. Assistance runs through the Massachusetts Health Safety Net: free or partially free care for uninsured (Primary) and insured (Secondary) residents at 0-300% FPL, with an annual deductible above 150% FPL, plus Medical Hardship at any income when expenses exceed 10-40% of income. Presumptive determinations are allowed. Foreign visitors qualify through the hospital program. Free-care threshold is implied (no deductible at or below 150%), not stated outright. Physician coverage is only implied, so No."
+}

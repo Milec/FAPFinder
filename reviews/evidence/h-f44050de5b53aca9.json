@@ -1,0 +1,41 @@
+{
+  "docId": "h-f44050de5b53aca9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We offer **financial assistance**, **discounts**, and **payment options** to eligible patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Sliding-Scale Discounts** for uninsured or underinsured patients based on income and family size"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Sliding-Scale Discounts** for uninsured or underinsured patients based on income and family size"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Sliding-Scale Discounts** for uninsured or underinsured patients based on income and family size"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "includes services provided at WCMH and affiliated clinics"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "docId": "h-7dea9ca7613a690c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.382Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your family income is less than or equal to 200% of the FPG, you may qualify for free hospital or hospital clinic care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If your family income is between 201% and 400% of the FPG, you may qualify for partial financial assistance."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "or if you have health insurance with high out-of-pocket costs that you are not able to pay (underinsured)"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician services rendered by providers employed by the hospital are also covered by this policy."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "or if you have health insurance with high out-of-pocket costs that you are not able to pay (underinsured)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

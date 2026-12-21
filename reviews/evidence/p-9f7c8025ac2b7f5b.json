@@ -1,0 +1,60 @@
+{
+  "docId": "p-9f7c8025ac2b7f5b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:08Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY: PATIENT ACCOUNTS Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 10/23/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household Size FPL 200% 250% 300% 350% 400% Discount* 100% ** 100% 90% 70% 50% 30%"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household Size FPL 200% 250% 300% 350% 400% Discount* 100% ** 100% 90% 70% 50% 30%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The DCMH Financial Assistance Program discount will apply to the residual patient balance after all other payments from sources such as Medicare, insurance companies"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Certain identified patient populations are presumptively eligible for the DCMH Financial Assistance Program."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients obtaining non-emergent out-of-network care, including out-of-state Medicaid that would be paid by the patient's insurance company elsewhere, will not be eligible for the DCMH Financial Assistance Program"
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all DCMH hospital facilities, clinics, and employed physicians."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "audits by hospital's Audit firm may occur on an annual, as needed basis in associated with Medicare Bad Debts claimed on the hospital Cost Report"
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bf22ede70a218c86.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-09-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "180% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "181–300% FPG: 90%–70%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">FPG, patient responsibility reduced to 20% of gross annual income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Norman Regional Health System charity care FAP OP9100-435, effective 9/1/2026. Sliding scale in Exhibit A: 100% at 0-180% FPG, 90% at 181-200%, 80% at 201-220%, 70% at 221-300%. Uninsured and underinsured eligible, but Medicaid copays are collected and Medicaid non-covered patient responsibility does not qualify (payer-specific insured exclusion). Presumptive scoring (100% write-off) and automatic approval for SSI, food stamps, dual eligibles. Over-FPG patients may be reduced to 20% of gross income. Medicare Bad Debt mentioned for deceased patients. Self-pay package prices are excluded."
+}

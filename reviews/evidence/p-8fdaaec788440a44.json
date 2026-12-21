@@ -1,0 +1,53 @@
+{
+  "docId": "p-8fdaaec788440a44",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.322Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients shall be granted an automatic \"Uninsured Patient Discount\" under Beloit Health System's Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "4/19/18 Beloit Health System Charity Care Benefit"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients shall be granted an automatic \"Uninsured Patient Discount\" under Beloit Health System's Financial Assistance Policy which means that such patients are not charged more than the amounts generally billed to insured patients"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligibility for charity care shall be extended to those persons whose family income does not exceed 200% of the current Federal Poverty Guidelines."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Persons whose income is not more than 400% of the Guidelines may be eligible for charity care on a reduced charge basis."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have chosen not to enroll in an available group health plan may be denied Charity Care benefits."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Only Providers employed by Beloit Health System provide services that are eligible for Charity Care."
+      ],
+      "page": 1
+    }
+  }
+}

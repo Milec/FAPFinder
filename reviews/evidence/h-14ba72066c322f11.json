@@ -1,0 +1,25 @@
+{
+  "docId": "h-14ba72066c322f11",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:03.780Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "If you need medical care but have limited income, limited health insurance coverage, or no health insurance coverage, the Financial Counseling Department at Broadlawns Medical Center is here to help."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

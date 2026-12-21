@@ -1,0 +1,59 @@
+{
+  "docId": "p-0b8c2d8ce3cecb4c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:21.099Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HGH offers financial assistance to those who have established a need to receive medically necessary or emergent services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: 05/10/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPL Discount 0-250% 100% 251-300% 75%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301-350% 50% 351-400% 25%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient - an individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses for medical services provided by HGH."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients eligible for the following programs/services are deemed medically indigent and may not be required to complete a Financial Assistance Application in order to be considered for the program:"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals who did not follow their insurance policies. (i.e. using a non- participating provider, failure to obtain a referral)."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional fees (physician fees) other than HGH physicians are generally not eligible for financial assistance."
+      ],
+      "page": 9
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-f45628249ccb981a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to further the charitable mission of Memorial Health Care Systems by providing financially disadvantaged and other qualified patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "MEMORIAL HOSPITAL FINANCIAL ASSISTANCE POLICY EFFECTIVE 10/1/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discount 100% 90% 80% 70% 60% 50% 40% 30% 20% 10%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who qualify for financial assistance as Financially Indigent are eligible for financial assistance based upon the following sliding fee scale:"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "\"Underinsured\": A patient who (i) has limited health insurance coverage that does not provide coverage for hospital services or other medically necessary services provided by the Hospital, (ii) has exceeded the maximum liability under his/her insurance coverage, or (iii) has a copay or deductible assessed under the patient's insurance contract."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "To qualify as Medically Indigent, the patient must have current unpaid medical bills for services rendered within the past six (6) months from the date of the application from any source in excess of 30 percent of the patient's Household Income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital reserves the right to provide financial assistance even though an application has not been submitted"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "(iii) has a copay or deductible assessed under the patient's insurance contract."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Care provided within Memorial Hospital and care provided within Memorial Hospital by Hospital-employed physicians and practitioners and contracted emergency room physicians are covered by this policy"
+      ],
+      "page": 2
+    }
+  }
+}

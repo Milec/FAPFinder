@@ -1,0 +1,28 @@
+{
+  "docId": "h-7eb4340a3fdeee2d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.382Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment arrangements can be made to pay your bill in full within 6 to 10 months."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

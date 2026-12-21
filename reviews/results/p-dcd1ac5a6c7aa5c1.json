@@ -1,0 +1,64 @@
+{
+  "file_name": "p-dcd1ac5a6c7aa5c1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–25% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Cape Fear Valley Health System financial assistance policy, effective 1/1/2025. All self-pay patients get an automatic 40% discount off the fee schedule; FAP adds free care at or below 200% FPG and a 75%–25% sliding scale for 201–400% FPG (500% tier 0%). Underinsured patients may qualify for the remaining balance after insurance. Presumptive charity under 250% FPG, Medicaid-pending accounts and deceased with no estate. Covers hospital and professional services (appendix lists not readable). No Medicare, international or payment-plan terms."
+}

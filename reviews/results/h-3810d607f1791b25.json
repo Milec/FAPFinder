@@ -1,0 +1,64 @@
+{
+  "file_name": "h-3810d607f1791b25.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "reduced to estimated Medicare reimbursement (<300% FPG)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "<300% FPG: reduced to estimated Medicare reimbursement"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100% write-off"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Jackson County Memorial Hospital (Oklahoma) charity care policy, undated (links a 2014 PDF). Covers uninsured and underinsured patients, with eligibility set by FPG but no tier table. The Oklahoma self-pay discount (income under 300% FPG, no insurance) reduces the bill to estimated Medicare reimbursement. Presumptive eligibility (Medicaid, WIC, SNAP, homelessness, deceased with no probate) gives a 100% write-off. 'Medically indigent' is defined (bills over 100% of income) but no benefit is attached, so catastrophic is No. Free-care threshold not stated."
+}

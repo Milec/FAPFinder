@@ -1,0 +1,65 @@
+{
+  "docId": "p-c9c50881a4bf4809",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:53.255Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "a discount equal to 50% of Hospital Gross Charges will apply"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 3/26/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients with a Household Income at or below 300% of the then-current Federal Poverty Guidelines are eligible for a full, 100% write-off"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured Patients and Self-Pay Patients with a Household Income above 300%, but at or below 400%, of the then- current Federal Poverty Guidelines qualify for a discount of 80% off Covered Entity Gross Charges"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients with a Household Income at or below 300% of the then-current Federal Poverty Guidelines are eligible for a full, 100% write-off of any remaining patient responsibility balance after insurance has paid"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "In such circumstances when the patient responsibility amount due on Covered Services exceeds 100% of Household Income the Covered Entity will adjust the patient responsibility balance to 25% of the applicant's Household Income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient is deemed presumptively eligible for financial assistance under this policy; and 100% of the patient's remaining balance for Covered Services will be written off"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is not available for patients who fail to reasonably comply with applicable payor requirements, including, but not limited to, obtaining authorizations, referrals, or responding to health insurer inquiries"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "cash only priced services, and all services in which there is a Third-Party Liability Claim"
+      ],
+      "page": 2
+    }
+  }
+}

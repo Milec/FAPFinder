@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6e38016b2eb07094.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2017-01-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 80%–20%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >20% of income: 15%–50%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income/yr; $25/month minimum"
+    }
+  },
+  "summary": "Franciscan Alliance Charity Care and Uninsured Patient Discount Policy 301.01, last revised 1/18/2017 (old). Automatic uninsured discount at average private-payer/Medicare allowed rates (a contractual discount, not charity). Charity care: 100% at ≤200% FPG, then 80%/60%/40%/20% through 400% FPG, for uninsured and underinsured. Medical financial hardship adjustment (15%–50%) when bills exceed 20% of income. Presumptive categories. Payment plans limited to 10% of income. Employed/network physicians covered. Treating the uninsured discount as FAP-part is a judgement call."
+}

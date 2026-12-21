@@ -1,0 +1,59 @@
+{
+  "docId": "p-5b8100d864da3458",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:10.930Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A 42% discount to uninsured patients who are either ineligible for other financial assistance programs or who elect to opt out of the screening process."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE(S): 01/2016; 04/2016: 01/2019; 11/2019; 5/2020; 02/2025; 10/2025, 01/2026, 8/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This discount is available to all uninsured patients, regardless of income or household size."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FHW Charity 251-300% 60% discount FHW Charity 301-350% 55% discount FHW Charity 351-400% 50% discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for FHW financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for government health care benefit programs"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for FHW financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for government health care benefit programs"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Attachment B Physician (Provider) Services Covered by the FHW policy: Applies to only services performed at Family Health West."
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "$251-$4999 No more than 12 months >$5000 No more than 18 months"
+      ],
+      "page": 5
+    }
+  }
+}

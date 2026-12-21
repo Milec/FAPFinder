@@ -1,0 +1,77 @@
+{
+  "docId": "p-caef00c327ba8e1c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:19.913Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Hospital provides Charity Care and a Discount Payment Program as a benefit to the communities we serve."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 09/04/2025 10/15/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "any discount will be applied against the gross charges for hospital services provided"
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient balances for those patients who qualify for Charity Care shall be reduced to zero dollars ($0)"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the patient's Family Income does not exceed 600% of the current Federal Poverty Level"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance, as determined and documented by the Hospital, qualifies for the Discount Payment Program if"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the patient has out-of- pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital's Presumptive Eligibility Policy will deem a patient presumptively eligible for hospital financial assistance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "the patient does not have third party coverage from a health insurer, health care service plan, union trust plan, Medicare, or Medicaid, as determined and documented by the Hospital"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the patient's payment obligations to the Hospital in any 12-month period will not exceed 20% of the patient's Family Income"
+      ],
+      "page": 4
+    }
+  }
+}

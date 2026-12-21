@@ -1,0 +1,50 @@
+{
+  "docId": "p-96926a3e7f339889",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured for the relevant, medically necessary service, who are ineligible for governmental or other insurance coverage, and who have family incomes not in excess of 100% of the Federal Poverty Guidelines will be able to receive Community Care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Size of FPG** 1.2 x FPG 1.4 x FPG 1.6 x FPG 1.8 x FPG 2 x FPG 2.2 x FPG 2.4 x FPG 2.6 x FPG 2.8 x FPG Family 100% 90% 80% 70% 60% 50% 40% 30% 20% 10% Community Care Discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Community Care is available for all patients.",
+        "Patient Access staff will offer Community Care to all patients insured or not insured."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "some community care cases may be determined based on available resources:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Presumptive will be used on non-covered services for Medicaid and Expansion Plans by insurance company or deemed not medically necessary"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured or underinsured for the relevant medically necessary service"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

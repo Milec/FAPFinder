@@ -1,0 +1,73 @@
+{
+  "docId": "p-6d0618718cadc49f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:19.179Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients and insured patients with high medical costs whose family income is at or below 400% FPL are eligible for discounted payment."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective date: Month/Year: 1/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family income at or below 300% FPL may qualify for a 100% discount on the eligible amount they owe for covered services."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For patients from 301% through 400% FPL, Community Hospital limits the expected payment for covered services to the amount it would expect, in good faith, to receive from Medicare or Medi- Cal, whichever is greater."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured patients and insured patients with high medical costs whose family income is at or below 400% FPL are eligible for discounted payment."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "For an insured patient, annual out-of-pocket costs incurred at Community Hospital that exceed the lesser of 10% of the patient's current family income or 10% of the patient's family income during the prior 12 months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Community Hospital may approve financial assistance without a completed application when reliable information supports eligibility or hardship."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient is uninsured, or the patient is insured and has high medical costs or another eligible patient responsibility amount."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Financial assistance may apply to patient amounts not reimbursed by insurance or another health coverage program, including Medicare copayments or Medi-Cal cost sharing, when allowed by law."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to emergency and medically necessary services provided and billed by Community Hospital and to services of participating hospital-based providers identified by Community Hospital."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the monthly payment will not exceed 10% of the patient's monthly family income after essential living expenses"
+      ],
+      "page": 6
+    }
+  }
+}

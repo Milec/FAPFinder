@@ -1,0 +1,73 @@
+{
+  "docId": "p-7e2b8aff08b7fbd5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:04.294Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Insured Discount Uninsured Discount 0%-200% 100% of patient responsibility 35%",
+      "Uninsured Discount 35% 35% 35% 35% 35% 35% 35%"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Trinity Health West Region FAP (08/2024)"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discount 35% 35% 35% 35% 35% 35% 35%"
+      ],
+      "page": 22
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0%-200% 100% of patient responsibility 35%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% - 300% 75% of patient responsibility 35% 300% - 350% 50% of patient responsibility 35% 350% - 400% 25% of patient responsibility 35%"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Nexwesen bimekiri yen ku dahata malbata wan %400 ji FPL kemtir e",
+        "Family Income as a % of FPL % Insured Discount Uninsured Discount"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "ji sedi %20 e zedetir dahata malbate"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Tenduristiya Trinity modelek pesbinker bikar tine da ku mafe nexwesan ji bo alikariya Diravi destnisan bike."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Nexwesen bimekiri yen ku dahata malbata wan %400 ji FPL kemtir e"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers and Clinics listed below are currently employed by Saint Alphonsus and covered by the hospital Financial Assistance Policy."
+      ],
+      "page": 20
+    }
+  }
+}

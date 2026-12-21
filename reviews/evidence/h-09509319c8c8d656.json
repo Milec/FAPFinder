@@ -1,0 +1,47 @@
+{
+  "docId": "h-09509319c8c8d656",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For uninsured patients, we will apply an automatic discount to the patient’s total charges of 40%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For uninsured patients, we will apply an automatic discount to the patient’s total charges of 40%."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The hospital bill may be discounted up to 100% if the qualified patient's income does not exceed 225% of the FPG (family unit adjusted)."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The reduction is based on a sliding fee scale."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless;",
+        "The patient is deceased with no known estate;"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services that would have been covered by government programs, commercial insurance, or other third-party payers had the patient followed the requirements of their policy and/or procedural regulations,"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

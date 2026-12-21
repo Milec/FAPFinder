@@ -1,0 +1,78 @@
+{
+  "docId": "p-66f80374d0b9898b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patient Discount 1.Patient is an Uninsured Patient 50% discount off professional Charges 60% discount off hospital Charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approval Date: March 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patient Discount 1.Patient is an Uninsured Patient 50% discount off professional Charges 60% discount off hospital Charges"
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients and Patients with High Medical Costs with annualized Family Incomes not in excess of 400% of the Federal Poverty Guidelines may be eligible for Charity Care."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care for Patients with High Medical Costs 1. Insured Patient with (i) a Family Income that is at or below 400% of the most recent Federal Poverty Guidelines; and (ii) high medical costs."
+      ],
+      "page": 9
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of- pocket costs incurred by the individual at SHC- TV that exceed the lesser of 10 percent of the patient's current Family Income or Family Income in the prior 12 months"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 16
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "may consider the Patient's monetary assets to the extent required for"
+      ],
+      "page": 14
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "and to Medically Necessary professional/physician services, delivered by a Covered Provider."
+      ],
+      "page": 11
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services that are part of SHC-TV's special cash- pay or special discounted pricing programs are not eligible for Financial Assistance."
+      ],
+      "page": 11
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the default Payment Plan shall be monthly payments that are not more than 10 percent (10%) of a Patient's Family Income for a month"
+      ],
+      "page": 18
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that have third party coverage, but does not seek to have a claim for services submitted to their third party coverage, instead opting to pay out-of-pocket."
+      ]
+    }
+  }
+}

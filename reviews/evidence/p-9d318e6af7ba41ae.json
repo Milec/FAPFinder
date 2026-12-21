@@ -1,0 +1,68 @@
+{
+  "docId": "p-9d318e6af7ba41ae",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:01Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed: 10/17 Revised: 04/18 Reviewed: 04/21 Revised: 01/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose annual household income is at or below 200% of the FPG are eligible for financial assistance care and will not be charged"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose household income is above 200% but not more than 400% of the FPG are eligible for financial assistance and will receive services at a discounted rate."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be applied to the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance",
+        "Food stamp eligibility"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services provided to Medicaid eligible beneficiaries may be considered a form of financial assistance.",
+        "Charges related to days exceeding a length-of-stay limit"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "except for the Medicaid (called \"Medi-Cal\" in California) Share of Cost (SOC) amounts",
+        "Insured individuals who fail to reasonably comply with insurance requirements, such as coordination of benefits, completing accident details, or obtaining authorizations, are excluded from this FAP."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Discounts under this policy do not apply to YRMC cash based services or services where other discounts have already been applied to total billed charges"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-aeff5b3e40eddec7.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-03-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 95%–75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "15% of annual gross income per account"
+    }
+  },
+  "summary": "Froedtert ThedaCare Health FAP, last revised 03/17/2026 (originated 2006). Sliding scale to 400% FPG: 100% discount through 250% FPG, then 95%–75%. Insured patients qualify for deductibles and copays. Out-of-pocket per account capped at 15% of gross income. Presumptive eligibility for uninsured patients. Out-of-network services are excluded (with exceptions). Packaged-pricing services are excluded from the FAP. Residency limited by service-area zip codes; international patients not mentioned. Listed physician groups are covered."
+}

@@ -1,0 +1,77 @@
+{
+  "docId": "p-af5e149380bb8edc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:43.700Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Inova has established this Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "6/ 26/2025 , 6/ 25/2026 Approved By Signature Below"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A 100% financial assistance discount (free care) is available for uninsured patients with FAP-eligible income at or below 400% of the current Federal Poverty Guidelines (FPG)."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A 100% financial assistance discount (free care) is also available for insured individuals with FAP-eligible Incomes at or below 400% of the current FPG who have partial coverage"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic financial assistance is available for patients with FAP-eligible Incomes over 400% of FPL"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Inova may deem individuals presumptively eligible if they demonstrate the following conditions or eligibility in the following means-tested programs"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients qualifying for Medicaid will be eligible for assistance associated with emergency or medically necessary services not covered by the Medicaid program;"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Inova is unable to waive deductibles, coinsurance and/or other patient obligations for individuals that hold insurance plans under which Inova is not a participating provider."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Covered Providers: The subset of Inova-affiliated physicians and other providers to which this Financial Assistance Policy applies."
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients receiving pre-negotiated discounts (package pricing) for services will not be eligible for financial assistance."
+      ],
+      "page": 5
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Both non-citizens and permanent residents are eligible to receive financial assistance, however patients in the United States on a tourist visa will only be considered for emergency care admissions."
+      ],
+      "page": 4
+    }
+  }
+}

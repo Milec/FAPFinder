@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9333f68f87634121.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "11/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: patient pays up to 10%–20% of Medicaid amount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of income out-of-pocket"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "River Hospital (NY) River Care Sliding Fee Discount Program, revised 11/2025; filed as an uninsured discount but it is an income-based free/discounted care program for uninsured and underinsured patients under 400% FPL. 100% discount below 200% FPL; 200-300% FPL patients pay up to 10% of the Medicaid rate (uninsured) or insurance cost sharing (underinsured), up to 20% at 301-400%. Underinsured patients qualify only if out-of-pocket medical spending exceeds 10% of income. States eligibility regardless of immigration status but does not name non-U.S. residents."
+}

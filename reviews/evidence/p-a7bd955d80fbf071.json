@@ -1,0 +1,65 @@
+{
+  "docId": "p-a7bd955d80fbf071",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:50.720Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes a consistent process for determining eligibility for the Financial Assistance Program (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 2/12/2026 Effective 2/12/2026 Last Revised 2/12/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured/Underinsured patients whose family income meets the following criteria will be eligible for a discount on gross charges as follows: Family Income Discount on Gross Charges Up to 249% FPL 100%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "250-400% FPL 75%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible uninsured or underinsured patients may receive:"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients experiencing catastrophic medical events may qualify for up to a 75% discount if: a. Medical expenses over the past 240 days plus anticipated 90-day expenses equal or greater than 30% of income"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MHC may grant financial assistance based on presumptive eligibility."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "MHC is committed to supporting patients who are uninsured, underinsured, or otherwise unable to pay for medically necessary care."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Addendum A lists physician practices that provide emergency or other medically necessary care at a MHC facility and indicates which practices are covered under this Financial Assistance policy."
+      ],
+      "page": 3
+    }
+  }
+}

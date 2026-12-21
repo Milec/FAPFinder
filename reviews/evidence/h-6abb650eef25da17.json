@@ -1,0 +1,37 @@
+{
+  "docId": "h-6abb650eef25da17",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Summary of Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "March 28, 2016July 22, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "you will receive a 100% financial assistance write-off on the portion of the charges for which you are responsible"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers covered by our financial assistance policy are listed"
+      ]
+    }
+  }
+}

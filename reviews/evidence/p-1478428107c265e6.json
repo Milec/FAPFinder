@@ -1,0 +1,68 @@
+{
+  "docId": "p-1478428107c265e6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will receive a 1 0% discount on all services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will receive a 1 0% discount on all services."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Families with a FPG of 150% will receive a 100% discount."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those families with annual income at or below 250% of the Federal Poverty Guidelines (FPG) will qualify for a discount."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients are expected to make monthly payments on their account with the balance being paid in full within 18 months."
+      ],
+      "page": 2
+    }
+  }
+}

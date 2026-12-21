@@ -1,0 +1,51 @@
+{
+  "docId": "p-03aa5fe46cd91fdd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "effective January 1, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discounts 100% 90% 80% 70% 60%"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts 100% 90% 80% 70% 60%"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The patient may be deemed presumptively eligible for financial assistance based on certain non-income-based criteria."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy applies to owned physician practices to the extent of Covered Services provided by owned physician practices physicians within the Hospital Facility."
+      ],
+      "page": 6
+    }
+  }
+}

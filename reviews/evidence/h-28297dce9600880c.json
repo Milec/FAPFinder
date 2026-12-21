@@ -1,0 +1,28 @@
+{
+  "docId": "h-28297dce9600880c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:03:44.387Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "are covered under the GAHHS financial assistance policy."
+      ]
+    }
+  }
+}

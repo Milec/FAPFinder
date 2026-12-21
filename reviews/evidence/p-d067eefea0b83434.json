@@ -1,0 +1,81 @@
+{
+  "docId": "p-d067eefea0b83434",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "1.Patient is an Uninsured Patient 50% discount off professional Charges 60% discount off hospital Charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approval Date: March 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "1.Patient is an Uninsured Patient 50% discount off professional Charges 60% discount off hospital Charges"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients and Patients with High Medical Costs with annualized Family Incomes not in excess of 400% of the Federal Poverty Guidelines may be eligible for Charity Care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A Patient with High Medical Costs is an Insured Patient with (i) a Family Income that is at or below 400% of the most recent Federal Poverty Guidelines; and (ii) high medical costs"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual out-of-pocket costs incurred by the individual at SHC that exceed the lesser of 10 percent of the patient's current Family Income or Family Income in the prior 12 months"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity may be determined on the basis of individual life circumstances that may include:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that have third party coverage, but does not seek to have a claim for services submitted to their third party coverage, instead opting to pay out-of-pocket."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "SHC may consider the Patient's monetary assets to the extent required for SHC to be reimbursed under the Medicare program for Medicare bad debt"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Healthcare Services: Medically Necessary hospital and professional services that a hospital is licensed to provide, including emergency and other Medically Necessary care."
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services that are part of SHC's special cash-pay or special discounted pricing programs are not eligible for Financial Assistance."
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the default Payment Plan shall be monthly payments that are not more than 10 percent (10%) of a Patient's Family Income for a month"
+      ]
+    }
+  }
+}

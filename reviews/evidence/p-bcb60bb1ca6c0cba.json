@@ -1,0 +1,59 @@
+{
+  "docId": "p-bcb60bb1ca6c0cba",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:44.109Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Upon adoption by the Board of Directors, this policy represents the official financial assistance policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised/Approved: 05/11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals whose income is between 100% - 125% of the FPG are eligible for a 100% Charity Care Discount."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals whose income is between 126% - 150% of the FPG are eligible for a 80% Charity Care Discount."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent ~ a patient who is uninsured or underinsured and whose bill will result in no obligation or a discounted obligation to pay for the services rendered."
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient's liability for services received, for the timeframe in which the patient is applying for financial assistance, exceeds 25% of their family income, resulting in excessive hardship."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are deemed to be presumptively eligible for financial assistance will receive a financial adjustment to their final statement balance based on the patient's individual scoring criteria."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient must not be enrolled in any traditional Medicaid or Medicaid Managed Care Program."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

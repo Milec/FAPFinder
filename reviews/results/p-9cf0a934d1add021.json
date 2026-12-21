@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9cf0a934d1add021.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-07-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "30%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–450% FPG: reduced to Medicare/Medicaid rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of Family Income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare / North Vista Hospital (NV) Financial Assistance Policy, board-approved 07/24/2024. Charity Care (free) for uninsured self-pay patients up to 350% FPL; Discount Payment Program to 450% FPL (capped at the Medicare/Medicaid expected payment), plus an automatic 30% discount for all uninsured under NRS 439B.260. Insured patients are barred from Charity Care but may use the Discount Payment Program only with out-of-pocket costs above 10% of income (hurdle), so the red flag is scored for the free-care tier. Covers Medicaid non-covered services and length-of-stay days. Non-employed physicians excluded."
+}

@@ -1,0 +1,67 @@
+{
+  "docId": "p-3ac1f7bd8e95ab1a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:49.196Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Program is designed to identify individuals who are uninsured or under insured and in need of free or discounted medical care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 08/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "GROSS INCOME AS PERCENT OF FPL PERCENT OF ASSISTANCE/DISCOUNT 0-200% 100% 201-225% 75% 226-250% 50% 251-275% 25% 276-300% 15%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "GROSS INCOME AS PERCENT OF FPL PERCENT OF ASSISTANCE/DISCOUNT 0-200% 100% 201-225% 75% 226-250% 50% 251-275% 25% 276-300% 15%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with out-of-pocket expenses due to coinsurance, deductible, and copay"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There are situations when a patient is presumed to be eligible for financial assistance but there is no financial assistance application or documentation to support eligibility."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients whose charges are not covered for days exceeding length of stay limits covered by Medicaid or other indigent care programs"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with out-of-pocket expenses due to coinsurance, deductible, and copay"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Deductible and coinsurance amounts claimed as Medicare bad debt are exempt from this policy"
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All services, departments, & providers at Southeast Iowa Regional Medical Center are covered by this financial assistance policy except for the following."
+      ],
+      "page": 6
+    }
+  }
+}

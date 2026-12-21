@@ -1,0 +1,51 @@
+{
+  "docId": "p-ab6653dfece37af6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:46.134Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Policy is to outline the requirements for a patient/guarantor to qualify for financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/Revised Date: 06/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient/guarantor with a household income of 250% or less of the Federal Poverty Level (FPL) is eligible for full financial assistance."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A patient/guarantor with a household income between 251% and 400% of the FPL is eligible for partial financial assistance on a sliding scale based on the AGB amount."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A third-party vendor is used to conduct an electronic review of patient information to assess financial need."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "financial assistance is available for any emergency medical care and/or medically necessary services billed by Altru for facility and physician services."
+      ],
+      "page": 3
+    }
+  }
+}

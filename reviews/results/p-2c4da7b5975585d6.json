@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2c4da7b5975585d6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-04-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "≤300% FPG: sliding fee scale co-pays (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "up to 4x FPG (family of 4), balance >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Jackson Health System (Miami-Dade) FAP RCM 750, revised 4/29/2024. Two programs: Jackson Prime (county residents, ≤300% FPG, sliding fee scale of co-pays whose amounts are in an external fee schedule) and Jackson Financial Assistance Program for the uninsured: 100% discount at ≤300% FPG, plus catastrophic balances >25% of income when income is under 4x FPG for a family of 4. JFAP excludes cost-share balances after insurance. Financial assistance is unavailable if the patient elects the prepay self-pay package rate. Covers JHS-employed physicians."
+}

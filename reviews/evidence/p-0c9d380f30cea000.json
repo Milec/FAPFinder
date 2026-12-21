@@ -1,0 +1,76 @@
+{
+  "docId": "p-0c9d380f30cea000",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:07:08.255Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy outlines the EMC Financial Assistance Program, along with its criteria, systems, and methods."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "11/10/2016 5/21/2018 12/14/2021 01/20/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient's family income must not exceed 100% of the current federal poverty guidelines in order to qualify."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101 - 19 9 % 70% 20 0 - 29 9 % 50% 300 - 40 0 % 10%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the services are covered by a third-party payer so that the patient is responsible for only a portion of the billed charges (i.e., a deductible or co-payment)"
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "As a general guideline, any account with a patient liability for services rendered that exceeds $100,000 may be considered for eligibility as a catastrophic medical event."
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances that may include:",
+        "If the patient is determined to be homeless, he/she will be deemed eligible for financial assistance. No application is required."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "All Treatment Authorization Request (TAR) denials, lack of payment for non-covered services provided to MediCal/Medicaid and other patients covered by qualifying low-income programs, and other denials (e.g. restricted coverage) are to be classified as Charity Care."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Patient: An individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses for medical services provided by EMC."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any evaluation for financial assistance relating to patients covered by the Medicare Program must include a financial assistance application which will show a reasonable analysis of all patient assets, liabilities, income and expenses",
+        "(c) which is not reimbursed by Medicare as a bad debt, may be classified as charity care if:"
+      ],
+      "page": 10
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "EMC will offer the patient a reasonable extended payment plan that does not exceed 10% of the patient's family income for one month",
+        "Payment plans will be for a term of no less than 12 monthly payments."
+      ],
+      "page": 8
+    }
+  }
+}

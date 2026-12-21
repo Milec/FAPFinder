@@ -1,0 +1,41 @@
+{
+  "docId": "h-3b03ba457c286f41",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:04:28.245Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who do not qualify for insurance or financial assistance will qualify for our automatic self-pay discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This reduces hospital and physician charges by 45% for residents of New Mexico"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "It can also help people with Medicare and/or private insurance coverage who have bills to pay at UNM Hospital and UNM Medical Group."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Self-pay discount and financial assistance are available only to uninsured patients with no other funding source."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This reduces hospital and physician charges by 45% for residents of New Mexico"
+      ]
+    }
+  }
+}

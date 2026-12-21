@@ -1,0 +1,64 @@
+{
+  "file_name": "p-dbafc6cb355a0680.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "03/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–250% FPG: 75%–50% discount, then ~115% of Medicare CAH rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "McKenzie Health System (MI) Financial Assistance Program (Charity Care) A-4.5.6; policy dates: effective 07/2008, last revised 08/2022, board approval 03/2025 (used). 100% discount to 100% FPG, 75% and 50% tiers to 175%, and about 115% of Medicare CAH reimbursement to 250% FPG; income over 250% is ineligible. Applicants must meet a cash-asset cap ($3,000 plus $1,500 per person), generic and not Medicare-linked. Uninsured and underinsured eligible. Professional charges eligible, but a provider list marks some as not covered."
+}

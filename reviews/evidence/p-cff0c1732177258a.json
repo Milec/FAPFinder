@@ -1,0 +1,65 @@
+{
+  "docId": "p-cff0c1732177258a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:28.008Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to define the CH Healthcare Assistance Program (HAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 3/25/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with verified incomes of 200% of the Federal Poverty Level (FPL) or lower will receive a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with verified incomes between 201% and 300% of the FPL will receive a discount of 90%. c. Patients with verified incomes between 301% and 400% of the FPL will receive a discount of 80%."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "CH extends discounts to uninsured and underinsured patients who receive medically necessary services."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "CH uses third-party vendor eligibility tools to assist in determining a patient's qualification for a presumptive discount under the HAP."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "CH extends discounts to uninsured and underinsured patients who receive medically necessary services."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Only services performed by CH employed providers are covered by the CH HAP."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Installment payments will be capped at 5% of gross monthly income of the patient's defined household"
+      ],
+      "page": 2
+    }
+  }
+}

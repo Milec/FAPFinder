@@ -1,0 +1,54 @@
+{
+  "docId": "p-05f8fbf3be6c619c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Health First asserts sole discretion over determining applicant approval in the Financial Assistance Program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised Date: 02/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with household incomes at or below 200% or whose hospital-related expenses exceed 25% of the household income will be entitled to a 100% write off charges."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "eligible individuals who are uninsured, underinsured, ineligible for a government program"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "or whose hospital-related expenses exceed 25% of the household income will be entitled to a 100% write off charges"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient who are eligible for Medicaid will not be required to complete a full Financial Assistance application.",
+        "Deceased patients with no estate will be eligible for Financial Assistance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "eligible individuals who are uninsured, underinsured, ineligible for a government program"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-5a5dcef4dfe930c7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:45.754Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "EMERGENCY CARE, CHARITY CARE, FINANCIAL ASSISTANCE AND UNINSURED DISCOUNT POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISION: October 30, 2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "TUH shall charge an Uninsured Patient the full amount listed on the Uninsured Fee Schedule for Emergency Care and other medically necessary care."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If a patient qualifies for Charity Care, TUH shall not charge the patient for Emergency Care or other medically necessary care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If a patient qualifies for Financial Assistance, TUH shall not charge the patient more than the Amounts Generally Billed for Emergency Care or other medically necessary care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "An Insured Patient may seek assistance for contractual out of pocket liabilities and balances due after insurance payment."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "the patient will automatically qualify for charity care for the non-covered/non-reimbursable service."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "An Insured Patient may seek assistance for contractual out of pocket liabilities and balances due after insurance payment."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all emergency or other medically necessary care administered by any provider at TUH facilities."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall pay a minimum of 50% of the total fees due in advance of service and shall sign a Financial Agreement to pay the balance in monthly installments"
+      ],
+      "page": 5
+    }
+  }
+}

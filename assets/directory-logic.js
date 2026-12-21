@@ -4,7 +4,73 @@
 export const OWNERSHIP_VALUES = ['community', 'federal', 'state'];
 export const FUNDING_VALUES = ['non-profit', 'profit'];
 export const WEBSITE_VALUES = ['all', 'has', 'missing'];
-export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated', 'link_errors'];
+export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_discount', 'undated_outdated', 'link_errors', 'reviewed', 'review_red_flag'];
+
+/**
+ * Policy-review columns (data/hospital-reviews.json, built by scripts/review/validate-reviews.mjs --write).
+ * Criterion meanings: reviews/CRITERIA.md. `redFlag` columns highlight a Yes as a problem.
+ */
+export const REVIEW_COLUMNS = Object.freeze([
+  { key: 'policy_type', label: 'Policy type', short: 'Type' },
+  { key: 'effective_or_approval_date', label: 'Policy effective / approval date', short: 'Policy date' },
+  { key: 'uninsured_discount_in_fap', label: 'Uninsured discount in FAP', short: 'Uninsured discount' },
+  { key: 'uninsured_100pct_charity_care', label: 'Free (100%) charity care for uninsured', short: '100% charity' },
+  { key: 'uninsured_sliding_scale', label: 'Income-tiered partial discount (sliding scale)', short: 'Sliding scale' },
+  { key: 'insured_charity_care', label: 'Charity care for insured patients', short: 'Insured charity' },
+  { key: 'insured_high_medical_cost_hurdle', label: 'Insured patients must exceed a medical-cost hurdle', short: 'Insured cost hurdle' },
+  { key: 'catastrophic_tier_above_fpg', label: 'Catastrophic / medical-indigence tier above the FPG ceiling', short: 'Catastrophic tier' },
+  { key: 'presumptive_eligibility', label: 'Presumptive eligibility', short: 'Presumptive' },
+  { key: 'explicit_medicaid_noncovered_los', label: 'Explicitly covers Medicaid non-covered services / length-of-stay days', short: 'Medicaid non-covered / LOS' },
+  { key: 'insured_opt_out_red_flag', label: 'Red flag: insured patients excluded / opt-out', short: 'Insured opt-out ⚑', redFlag: true },
+  { key: 'medicare_bad_debt_asset_carveout', label: 'Red flag: Medicare bad-debt asset-test carve-out (42 CFR 413.89)', short: 'Medicare asset carve-out ⚑', redFlag: true },
+  { key: 'covers_physician_services', label: 'Covers physician / professional services', short: 'Physicians' },
+  { key: 'excludes_cash_pay_special_pricing', label: 'Cash-pay / prompt-pay pricing kept separate from FAP', short: 'Cash-pay excluded' },
+  { key: 'includes_international_patients', label: 'International (non-U.S.) patients eligible', short: 'International' },
+  { key: 'default_payment_plan_cap', label: 'Payment-plan cap or standard terms', short: 'Payment-plan cap' },
+]);
+const REVIEW_KEYS = new Set(REVIEW_COLUMNS.map((c) => c.key));
+export const REVIEW_SORT_PREFIX = 'review.';
+
+/** Attach per-hospital review rows ({ hospitals: { [id]: row } }) as `record.review`. Returns how many matched. */
+export function attachReviews(records, data) {
+  const rows = data?.hospitals || {};
+  const keys = Array.isArray(data?.criteria) ? data.criteria : [];
+  let n = 0;
+  for (const r of records) {
+    r.review = expandReviewRow(rows[r.id], keys);
+    if (r.review) n++;
+  }
+  return n;
+}
+
+/** One review cell: { state: 'yes' | 'no' | 'text' | 'none', text, detail }. */
+export function reviewValue(record, key) {
+  const rv = record?.review;
+  if (!rv) return { state: 'none', text: '', detail: '' };
+  if (key === 'policy_type' || key === 'effective_or_approval_date') {
+    const v = rv[key];
+    return v ? { state: 'text', text: String(v), detail: '' } : { state: 'none', text: '', detail: '' };
+  }
+  const a = rv.criteria?.[key];
+  if (!a) return { state: 'none', text: '', detail: '' };
+  return a.yes_no === 'Yes' ? { state: 'yes', text: 'Yes', detail: a.percentage || '' } : { state: 'no', text: 'No', detail: '' };
+}
+
+/** Expand a compact row ({ t, d, c: ["Y:pct" | "Y" | "N"], docs }) into { policy_type, effective_or_approval_date, criteria, docs }. */
+export function expandReviewRow(row, keys) {
+  if (!row) return null;
+  if (!Array.isArray(row.c)) return row; // already expanded
+  const criteria = {};
+  keys.forEach((k, i) => {
+    const v = String(row.c[i] ?? 'N');
+    criteria[k] = v.startsWith('Y') ? { yes_no: 'Yes', percentage: v.length > 2 ? v.slice(2) : null } : { yes_no: 'No', percentage: null };
+  });
+  return { policy_type: row.t ?? null, effective_or_approval_date: row.d ?? null, criteria, docs: row.docs || [] };
+}
+
+export function hasReviewRedFlag(record) {
+  return REVIEW_COLUMNS.some((c) => c.redFlag && reviewValue(record, c.key).state === 'yes');
+}
 export const POLICY_FILTER_VALUES = POLICY_VALUES;
 export const PAGE_SIZES = [50, 100, 250];
 export const SORT_KEYS = ['name', 'cmsId', 'city', 'state', 'ownership', 'funding', 'system', 'website', 'policies'];
@@ -146,6 +212,10 @@ export function matchesPolicyFilter(record, policyFilter, referenceDate = new Da
         return !entry.lastUpdated || isPolicyDateOutdated(entry.lastUpdated, referenceDate);
       });
     }
+    case 'reviewed':
+      return Boolean(record.review);
+    case 'review_red_flag':
+      return hasReviewRedFlag(record);
     case 'link_errors': {
       if (pol.fetchStrategy === 'waf_manual') return false;
       const entries = [pol.fap, pol.charityCare, pol.uninsuredDiscount];
@@ -299,6 +369,10 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
 const collator = new Intl.Collator('en', { sensitivity: 'base', numeric: true });
 
 function sortValue(r, key) {
+  if (key.startsWith(REVIEW_SORT_PREFIX)) {
+    const v = reviewValue(r, key.slice(REVIEW_SORT_PREFIX.length));
+    return v.state === 'yes' ? `0 ${v.detail}` : v.state === 'no' ? '1' : v.text; // Yes first (asc), unreviewed last
+  }
   if (key === 'system') return r.system || '';
   if (key === 'website') return r.website ? hostnameOf(r.website) : '';
   if (key === 'policies') {
@@ -313,7 +387,7 @@ function sortValue(r, key) {
  * Empty values (e.g. missing website) always sort last regardless of direction.
  */
 export function sortRecords(records, key = 'name', dir = 'asc') {
-  const k = SORT_KEYS.includes(key) ? key : 'name';
+  const k = SORT_KEYS.includes(key) || (typeof key === 'string' && key.startsWith(REVIEW_SORT_PREFIX) && REVIEW_KEYS.has(key.slice(REVIEW_SORT_PREFIX.length))) ? key : 'name';
   const mult = dir === 'desc' ? -1 : 1;
   const tiebreak = ['state', 'city', 'name'];
   return records
@@ -406,9 +480,18 @@ export function csvEscape(value) {
   return /[",\r\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 }
 
+/** CSV columns for the policy review (`review.<key>`); a criterion cell reads "Yes", "Yes (200% FPG)", "No", or empty when unreviewed. */
+export const REVIEW_CSV_COLUMNS = REVIEW_COLUMNS.map((c) => `${REVIEW_SORT_PREFIX}${c.key}`);
+
+function csvValue(r, c) {
+  if (!c.startsWith(REVIEW_SORT_PREFIX)) return r[c];
+  const v = reviewValue(r, c.slice(REVIEW_SORT_PREFIX.length));
+  return v.state === 'none' ? '' : v.detail ? `${v.text} (${v.detail})` : v.text;
+}
+
 export function toCSV(records, columns = CSV_COLUMNS) {
   const lines = [columns.join(',')];
-  for (const r of records) lines.push(columns.map((c) => csvEscape(r[c])).join(','));
+  for (const r of records) lines.push(columns.map((c) => csvEscape(csvValue(r, c))).join(','));
   return lines.join('\r\n') + '\r\n';
 }
 

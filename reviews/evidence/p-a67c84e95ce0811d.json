@@ -1,0 +1,71 @@
+{
+  "docId": "p-a67c84e95ce0811d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:14.561Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All self-pay patients receive a 60% discount on their hospital services, regardless of financial assistance eligibility."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "1/26, 7/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All self-pay patients receive a 60% discount on their hospital services, regardless of financial assistance eligibility."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 250% FPG 250% - 350% FPG Patient Discount 100%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured: additional 60% of discounted rate, Insured: additional 60% of patient liability balance Patient Pays 0% 40%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a gross income of 250-350 percent of the Federal Poverty Guidelines may qualify to receive a financial assistance adjustment."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "In the case of a catastrophic medical event, patients who may not ordinarily qualify for financial assistance are granted assistance."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance is approved for verified destitute patients (i.e., homeless and deceased patients with no estate)."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a gross income of 250-350 percent of the Federal Poverty Guidelines may qualify"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Table 3: Providers Covered by Tanner Medical Center, Inc. Financial Assistance Policy Covered Not Covered Tanner Medical Group"
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "docId": "p-45269475f9f78f51",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "EvergreenHealth Policy Charity Care Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "This policy applies to all EvergreenHealth (EH) hospitals and to all emergent and medically necessary services provided by EH hospitals on or after July 1, 2022."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "shall be deemed charity care patients for the full amount of the patient responsibility portion of their hospital charges"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "entitled to a 75 percent discount for the full amount of the patient responsibility portion of their hospital charges",
+        "entitled to a 50 percent discount for the full amount of the patient responsibility portion of their hospital charges"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to the extent that the persons are unable to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payer"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "EH may approve a patient for a charity adjustment to their account balance by means other than completing an application."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "unable to pay for the care or to pay deductibles or coinsurance amounts required by a third-party payer"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

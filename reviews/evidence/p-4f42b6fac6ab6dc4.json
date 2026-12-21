@@ -1,0 +1,79 @@
+{
+  "docId": "p-4f42b6fac6ab6dc4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients/guarantors may qualify for other discounts such as presumptive charity, catastrophic charity, or uninsured, see financial matrix below.",
+      "will be assessed for the uninsured discount (see the Uninsured (Self -Pay) Discount policy for the current discount rate)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date : April 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will be assessed for the uninsured discount (see the Uninsured (Self -Pay) Discount policy for the current discount rate)"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% Income as a Percentage of Federal Poverty Level 100%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-300% Income as a Percentage of Federal Poverty Level 75%",
+        "301-400% Income as a Percentage of Federal Poverty Level Greater of 50% or AGB"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If the patient has insurance, all insurance benefits, including co-op community programs, should be exhausted and only the patient liability is eligible to receive discounts or adjustments."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If a patient's medical expenses exceed 20% of gross family income, the hospital will waive the excess billing."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Salem Health will screen any patient/guarantor that resides in Oregon without public or private health insurance coverage"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Circumstances where a patient has declined enrollment in an insurance program requiring premiums will not be a basis for denying financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial assistance determination will be applied to any balance(s) owed to Salem Health or employed providers of the Salem Health Medical Group."
+      ],
+      "page": 5
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Self-pay package pricing is also not eligible for Financial Assistance."
+      ],
+      "page": 2
+    }
+  }
+}

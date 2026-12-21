@@ -1,0 +1,66 @@
+{
+  "docId": "p-a47e59a90a89846b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:46.887Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All self-pay patients receive a 40% discount off of full charges, regardless of status of financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All self-pay patients receive a 40% discount off of full charges, regardless of status of financial assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive a 100% discount."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is at 101% to 250% of the FPL are eligible to receive an 80% discount off of gross charges"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If eligible for charity, insured individuals may receive a discount on co-insurance and deductible amounts."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 60% write off of the billed charges."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to patients eligible for Medicaid or other indigent care programs.",
+        "Charges for patients that have exceeded the length of stay for Medicaid or other indigent care programs."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Co-pay amounts are not discounted."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Any Medicare deductible or coinsurance amount claimed as Medicare bad debt will be excluded from the reporting of charity care."
+      ],
+      "page": 5
+    }
+  }
+}

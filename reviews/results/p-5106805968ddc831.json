@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5106805968ddc831.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2020-09-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "137% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "138–300% FPG: 80%–60% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >30% of income or assets"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Citizens Medical Center (Colby, KS) Financial Assistance Policy #82.1, latest approval 09/30/2020, with addenda. Uninsured and underinsured patients under 300% FPG get a sliding scale; per the plain-language summary 100% discount at or below 137% FPG and 60%–80% at 138–300% FPG. Medically indigent patients (bills over 30% of income or assets) are an alternative path above 300%. Presumptive eligibility list; Addendum A lists covered physician groups. The Addendum C table is blank in extraction, so tier numbers come from the summary."
+}

@@ -1,0 +1,60 @@
+{
+  "docId": "p-1ab47657d43dd2a0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:50.724Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Courtesy Discount will be offered to patients with no insurance coverage, who do not qualify or choose not to apply for a Charity Care Discount.",
+      "Courtesy Discount - Also referred to as the Uninsured Discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Thomas Albanesi, Chief Financial Officer - 09/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Courtesy Discount will be offered to patients with no insurance coverage, who do not qualify or choose not to apply for a Charity Care Discount.",
+        "This discount is based on the Internal Revenue Service (IRS) Section 501(r) Final Regulations under the guidelines and methodologies for Limitation of Charges."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients will receive charity care in a range of 100% with income less than 250% of the Federal Poverty Guidelines"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "or 75% with income greater than 250% but less than 350% of the Federal Poverty Guidelines"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may be eligible to receive financial assistance under this policy regardless of whether they are uninsured, underinsured, or insured."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility for Charity Care will be considered in instances when a patient may appear eligible for Charity Care Discounts."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "may be eligible to receive financial assistance under this policy regardless of whether they are uninsured, underinsured, or insured."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Latrobe Hospital Westmoreland Hospital Butler Medical Providers Excela Health Medical Group"
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c4013b120ef956db.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "05/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "601–800% FPG: lower discounts (rates not stated)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income, no interest"
+    }
+  },
+  "summary": "NYU Langone Hospitals Charity Care and Financial Assistance Policy, reissued/reviewed 05/2026 (originally 06/2006). 100% discount up to 600% FPG and lower, unspecified discounts up to 800% FPG; assets are not considered. Insured patients are covered (deductibles and coinsurance appear in the state reporting section; an 'underinsured' definition mentions 10% of income, but eligibility is said to rest solely on income and family size, so no hurdle). Non-New York residents qualify for emergency services only. Installments are interest-free and capped at 5% of gross monthly income. Separately billing physicians are excluded."
+}

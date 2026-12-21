@@ -1,0 +1,65 @@
+{
+  "docId": "p-2c1ced21bc62252d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:02.488Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "will qualify for an Uninsured Discount that will adjust their patient liability to no more than 115% of Medicare reimbursement."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 05/07/2020, 6/13/23, 2/16/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "An uninsured patient will be charged the lesser of AGB or 115% of Medicare for all services received."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care program which covers patients with a family income less than 300% of the federal poverty level"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "to verify their income is 400% of the federal poverty level or less to be eligible"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If secondary it will cover amounts related to an insured patient's liability (i.e., coinsurance, co-pay, deductible amount)."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "AtlantiCare may use information obtained from sources other than the patient, including estimates of an individual's ability to pay"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "will determine and treat patients insured by Medicaid with \"non- covered service' charges and Other Indigent Care (patients) with \"non-covered services\" charges as Charity Care"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care can be primary coverage or secondary to insurance."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

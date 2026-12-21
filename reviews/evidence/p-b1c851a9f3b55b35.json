@@ -1,0 +1,61 @@
+{
+  "docId": "p-b1c851a9f3b55b35",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:56.449Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The National Jewish Health Financial Assistance Program (NJFAP) is available for uninsured or underinsured patients who need help paying their hospital bills."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2025 Approval Date: 11/17/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percent of FPL Z 0 - 40% and Homeless N 0 - 40%",
+        "Ambulatory Surgery (HB) $0 $15 $65"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "is offered to patients with income up to 400% of the federal poverty level."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The NJFAP is available to assist patients with co-insurance, deductibles, exhausted benefits"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "required by Medicaid, HDC, or other need-based programs or co-pays resulting from a physician service",
+        "Patients with insurance plans that deny access to our facility are not eligible."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "For NJH Physician services provided at a non -NJH facility, NJH may honor the financial assistance established by that facility."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "National Jewish Health will offer interest-free payment plans for up to 36 months to all patients regardless of income"
+      ],
+      "page": 4
+    }
+  }
+}

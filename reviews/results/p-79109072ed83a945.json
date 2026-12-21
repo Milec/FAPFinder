@@ -1,0 +1,64 @@
+{
+  "file_name": "p-79109072ed83a945.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "capped at Medicaid FFS rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of gross income in paid out-of-pocket expenses over 12 months"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income, interest-free"
+    }
+  },
+  "summary": "Westchester Medical Center Health Network FAP (RI-18A), revised 2/2025. Uninsured patients at or below 400% FPL owe 0% (capped at Medicaid FFS rate); underinsured patients owe 0%/10%/20% cost sharing at 200/300/400% FPL, but only if paid out-of-pocket expenses reach 10% of income (otherwise 100%; a definition elsewhere says 1%, conflicting). Typed Combined because uninsured patients' responsibility is capped at the Medicaid rate regardless of tier (ambiguous). Installment plans capped at 5% of income, interest-free. ER physicians and other groups excluded; non-NY residents case by case."
+}

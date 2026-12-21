@@ -1,0 +1,66 @@
+{
+  "docId": "p-60ecfa22588bf4c8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:21.616Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The self-pay discount is not means-tested, and therefore is not subject to the section 501(r) AGB requirement",
+      "The patient's individual or family, if applicable, income is at or below 200% of the current Federal Poverty Income Guidelines for a 100% CCP discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Issued: 07/26/2017 Revised / Edited: 07/01/2026 Expiration Date: 07/10/2027"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "income is at or below 200% of the current Federal Poverty Income Guidelines for a 100% CCP discount"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "income is 201%-400% of the current Federal Poverty Income Guidelines for a 67% CCP discount"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You cannot be a recipient of Medicaid"
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "These services are covered: necessary health care, including physician fees provided by Adena-employed physicians."
+      ],
+      "page": 7
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "is not reported by Adena as financial assistance on form 990, Schedule H"
+      ],
+      "page": 4
+    }
+  }
+}

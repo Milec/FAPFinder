@@ -1,0 +1,53 @@
+{
+  "docId": "p-b4167c856a48f218",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:20.284Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Pikeville Medical Center (\"PMC\") to provide financial assistance to patients as described in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance Policy Provider List 5/8/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free $23,475 $31,725 $39,975 $48,225 $56,475 $64,725 $72,975 $81,225 150%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "150% 50% of AGB $41,942 $56,682 $71,422 $86,162 $100,902 $115,642 $130,382 $145,122 268% AGB $62,600 $84,600 $106,600 $128,600 $150,600 $172,600 $194,600 $216,600 400%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For patients with insurance or governmental health benefit program coverage, the discount applies to the amount of remaining patient responsibility"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "the discount applies to the amount of remaining patient responsibility (e.g. deductibles, co-insurance, co-pays, and other amounts not covered by the patient's plan)"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "those providers designated as being covered by this policy on PMC's Financial Assistance Policy Provider List attached to this policy as Appendix A"
+      ],
+      "page": 1
+    }
+  }
+}

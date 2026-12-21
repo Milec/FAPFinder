@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9310fd0beffb933d.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-12-19",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "34% prompt-pay"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "0–400% FPG: 40%, 60%, 100% reductions"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "generally ≤36 months; min $50–$300/month by balance"
+    }
+  },
+  "summary": "Grande Ronde Hospital (OR) Financial Assistance Policy v6, approved 12/19/2024. Sliding scale of 40%, 60% and 100% reductions up to 400% FPG (the scale document itself is not in the text); 100% for several presumptive groups and incomes of 200% FPG or less. Uninsured patients may also get a 34% prompt-pay discount, which is in the policy but not income-based; called Combined and Yes on uninsured discount, though it could be read as a cash-pay discount outside the FAP. Payment plans generally up to 36 months with a minimum-payment table."
+}

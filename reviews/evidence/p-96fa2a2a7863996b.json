@@ -1,0 +1,66 @@
+{
+  "docId": "p-96fa2a2a7863996b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:29.677Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients or their guarantors who earn >351% of the Federal Poverty Guidelines",
+      "are eligible for the standard self-pay discount as defined in the PH Self Pay Discount Procedure."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "[02/08/2021 Rev. 6]"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "are eligible for the standard self-pay discount as defined in the PH Self Pay Discount Procedure."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients or their guarantors who earn 250% or less of the Federal Poverty Guidelines (based on the date of discharge of the most recent admission being considered) are eligible for Charity Care: a write-off of 100% of charges."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "are eligible for Discounted Care. The billed charges for these patients will be reduced to the highest government payers (Medi-Cal, Medicare or Healthy Families) rates."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured patients, as well as insured patients for the portion of their bill not covered by insurance, may be eligible."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient may qualify for a discount to the highest government payer amount if their health costs exceed 10% of their annual income and they earn between 351% - 500% FPL."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient maintains current eligibility with local and state health programs (e.g. CMS, Medi-Cal, etc), then the patient will be determined as eligible"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured patients, as well as insured patients for the portion of their bill not covered by insurance, may be eligible."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

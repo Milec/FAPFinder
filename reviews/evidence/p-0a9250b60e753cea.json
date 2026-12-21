@@ -1,0 +1,57 @@
+{
+  "docId": "p-0a9250b60e753cea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:47.503Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Mid Valley Hospital's HAP offers free or discounted care to individuals who meet the established criteria."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 08/2026 Last Revised 08/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient or his/her guarantor up to 200% FPG shall be deemed Charity Care eligible for the full amount of the patient's responsibility, and written off at 100%."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The patient or his/her guarantor from 201% to 250% FPG will have a 75% discount",
+        "The patient or his/her guarantor from 251% to 300% FPG will have a 50% discount"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The policy applies to all patients, regardless of whether the patient is insured or uninsured."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient who exceeds 300% FPG but has medical debt in excess of 25% of annual income will be considered \"Catastrophic Charity Care\"."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The policy applies to all patients, regardless of whether the patient is insured or uninsured."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Unpaid Medicare deductible and coinsurance amounts owed by a patient approved for Charity Care/Financial Assistance under this HAP Policy are written off as an indigent Medicare bad debt",
+        "analysis of assets (limited to those convertible to cash and not necessary for the patient's daily living)"
+      ],
+      "page": 7
+    }
+  }
+}

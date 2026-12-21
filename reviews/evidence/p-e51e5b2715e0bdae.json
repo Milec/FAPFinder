@@ -1,0 +1,66 @@
+{
+  "docId": "p-e51e5b2715e0bdae",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:52.541Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients not qualifying for one of the above Financial Assistance programs will be granted an uninsured patient discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 01/2025 Effective 01/2025 Last Revised 01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients not qualifying for one of the above Financial Assistance programs will be granted an uninsured patient discount.",
+        "The Uninsured Discount shall be calculated using the following formula: [1 - (1.35 x hospital ratio of cost to charges)] x charges."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients who are otherwise qualified and have a gross family household income equal to or less than 250% of the federal poverty guidelines, patient liability will be reduced by 100%."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "gross family household income ranging from 251% to 350% of the federal poverty guidelines, patient liability will be determined on a sliding fee scale."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A discount may only be used to cover deductibles, coinsurances, and copays for balances exceeding $300.00 if permitted by law and the hospital's reimbursement contracts."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Mercyhealth may categorize an account as Presumptive Charity Care and reduce amounts up to 100%"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is currently eligible for Medicaid for other dates of service or services deemed non-covered by Medicaid"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A discount may only be used to cover deductibles, coinsurances, and copays for balances exceeding $300.00 if permitted by law and the hospital's reimbursement contracts."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

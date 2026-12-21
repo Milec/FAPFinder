@@ -1,0 +1,64 @@
+{
+  "file_name": "p-12172669e02115ef.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-12-23",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "20%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "126–400% FPG: 75%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG: 50%, liability >$20,000"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum, 60 months max"
+    }
+  },
+  "summary": "Mary Rutan Hospital integrated financial assistance, patient discount, payment plan and collections policy approved 12/23/2025. Charity 100% at ≤125% FPL, 75% at 126–225%, 50% at 226–325%, 25% at 326–400%; a 20% uninsured self-pay discount; catastrophic discount for liability over $20,000 at any income (90%/75%/50%). Applies to patient liability after insurance. Patients who decline to bill available coverage are ineligible for charity (red flag). Ohio residency required (not an international rule)."
+}

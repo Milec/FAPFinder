@@ -1,0 +1,33 @@
+{
+  "docId": "p-97c951ca12a1545d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:46.099Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "At or below 200 percent of the current federal poverty level, shall be adjusted in full"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Between 201 and 250 percent of the federal poverty level, shall be adjust at 75 percent of the patient responsibility"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

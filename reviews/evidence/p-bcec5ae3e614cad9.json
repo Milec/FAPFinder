@@ -1,0 +1,65 @@
+{
+  "docId": "p-bcec5ae3e614cad9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:24.984Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY NAME: FINANCIAL ASSISTANCE PROGRAM"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVIEWED: APRIL, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured and whose family income is at or below 100% of the FPG are eligible to receive care at a fully discounted rate."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Between 101% and 125% 80% Between 126% and 150% 60% Between 151% and 175% 40% Between 176% and 200% 20% Over 200% 0%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients having insurance may also be eligible based on their gross monthly or annual household income and their family size for the portion of"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement, or non-covered services"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients having insurance may also be eligible based on their gross monthly or annual household income and their family size for the portion of"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Neosho Memorial Regional Medical Center, its employed physicians, owned clinics, home health, hospice, ambulance and ancillary services, (hereinafter referred to as NMRMC)"
+      ],
+      "page": 1
+    }
+  }
+}

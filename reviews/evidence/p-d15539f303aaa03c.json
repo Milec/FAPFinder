@@ -1,0 +1,74 @@
+{
+  "docId": "p-d15539f303aaa03c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.053Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who are uninsured or underinsured are ineligible for any government health care benefit program and unable to pay for their health care services may be eligible for financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date: 06/30/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients who are at or below 250% of the Federal Poverty Guidelines (FPG) are eligible for Hospital Discounted Care.",
+        "Hospital Discounted care limits the amounts that low-income patients can be billed for health care services at hospitals and emergency rooms."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Coinsurance, deductibles, co-payment, and non-covered charge amounts related to insured patient balances after insurance benefits have been applied may be considered for financial assistance"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": []
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Coinsurance, deductibles, co-payment, and non-covered charge amounts related to insured patient balances after insurance benefits have been applied may be considered for financial assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Assets shall not be considered"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "It also limits amounts billed from providers who work at hospitals and emergency rooms."
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans for patients who qualify cannot be more than four (4) % of the patient's gross monthly income for bills from the hospital."
+      ]
+    }
+  }
+}

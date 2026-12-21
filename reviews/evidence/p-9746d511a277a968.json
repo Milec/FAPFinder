@@ -1,0 +1,74 @@
+{
+  "docId": "p-9746d511a277a968",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:02:09.639Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Lee Health offers financial assistance chiefly in two forms: (1) financial assistance based on the patient's income, and (2) discounts available to uninsured patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Policy Administrator: Anne Rose, Vice President, Revenue Cycle Date: 12/7/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If a patient is uninsured and does not qualify for income-based financial assistance, Lee Health offers a discount of 80% of the total charge for hospital-based facility services"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "At or below 200 percent of the federal poverty guidelines The patient is eligible for 100 percent financial assistance"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Between 201 and 400 percent of the federal poverty guidelines The patient is eligible for an 80 percent reduction in gross charges"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "including balances after insurance unless prohibited by law."
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient's responsibility for hospital charges exceeds 25 percent of the household income but household income does not exceed four times the federal poverty level for a family of four."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are known to have exhausted Medicaid benefits and/or to be homeless may be presumed eligible for financial assistance."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients are eligible for financial assistance under the FAP only if they satisfy an applicable income threshold and: a) Are uninsured;",
+        "d) People who opt out of insurance coverage"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare deductible or coinsurance amounts eligible for FA will not be claimed as Medicare Bad Debt."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "includes services provided by Lee Physician Group physicians to hospital inpatients or hospital emergency room patients."
+      ],
+      "page": 2
+    }
+  }
+}

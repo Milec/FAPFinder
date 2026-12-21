@@ -1,0 +1,27 @@
+{
+  "docId": "p-38d13c6cec5e5d8f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:45.365Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy describes the procedure, requirements, and limitations related to AH's internal and external collection efforts"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Created: 08/30/13 Approved Version: 07/14/26 Revised: 07/14/26"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

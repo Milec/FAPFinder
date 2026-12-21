@@ -1,0 +1,65 @@
+{
+  "docId": "p-6bde4c69e79851cf",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to establish Chinese Hospital's guidelines regarding Discount Payment and Charity Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 003/22, 03/24, 11/24, 08/25, 02/26, 09/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An Eligible Patient is eligible for Charity Care if he/she/they is a Self-Pay Patient and have a Patient Family Income that is 200% or less of the Federal Poverty Level."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Self-Pay Patients with Patient Family Income Patient Liability >200% to 300% of the Federal Poverty Level 50% of Medicare Allowed Amount >300% to 400% of the Federal Poverty Level 75% of Medicare Allowed Amount"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "b. A patient with high medical costs who are at or below 400 percent of the federal poverty level;"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Chinese Hospital shall utilize a Presumptive Eligibility Determination process to provide Charity Care or Discount Payment for patients who do not submit an application or documentation of income."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length-of-stay limit"
+      ],
+      "page": 11
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "If the hospital and the patient cannot agree on the standard payment plan of 12 months, no interest, the hospital shall create a reasonable payment plan, where monthly payments are not more than 10% of the patient's monthly family income"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "c. An insured patient with non-covered charges."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Monetary assets may no longer be considered in determining eligibility for charity care or discount payment."
+      ]
+    }
+  }
+}

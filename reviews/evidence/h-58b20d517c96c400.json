@@ -1,0 +1,51 @@
+{
+  "docId": "h-58b20d517c96c400",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.192Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The total charges that are not part of a package plan, fee schedule, or elective are eligible for a 25% discount on total professional fees and 50% discount on facility fees."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Generally, a patient qualifies for the category of Financially Indigent (100% discount) if the patient is uninsured or underinsured, and their annual household income is at or below 400% of the FPG."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care discounts can also be allowed for coinsurance and deductible amounts."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient qualifies for the category of Medically Indigent (partial discount) if the patient’s balance exceeds the patient’s annual household gross income by 100%",
+        "If the percentage of patient balance to income is 151% or greater: 20% income owed toward patient balance"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the patient's outstanding UT Southwestern balance for both facility and professional fees as a percentage of the applicant’s household income"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care discounts can also be allowed for coinsurance and deductible amounts."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "UT Southwestern considers the patient’s ability to pay without liquidating assets critical to living or earning a living (such as home, car, personal belongings, etc.)"
+      ]
+    }
+  }
+}

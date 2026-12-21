@@ -1,0 +1,81 @@
+{
+  "docId": "p-d2140f521aaee8ea",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.053Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Bills to the uninsured reflect significant self-pay discounts that equate to contracted government-sponsored plan rates (or less)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 7/1/2026 Last Revised 7/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Bills to the uninsured reflect significant self-pay discounts that equate to contracted government-sponsored plan rates (or less)"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient applications that show that family income at or below 100% of Federal Poverty Guidelines (FPL) will be approved for no-cost to the patient."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient applications that show that family income between 101 % and 400% FPL will be granted the lessor of the self-pay rate or discounts as outlined below."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured and uninsured patients who demonstrate ability to pay part but not all of their liability."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "those who have an out of pocket that exceeds 10% of their annual net family income in the prior twelve months"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility (application not mandatory) for charity may be determined on the basis of individual life circumstances"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who have Restricted Medi-Cal Emergency and Pregnancy Services coverage (and no share of cost) and whose services are not covered for a particular episode or partial episode of care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured and uninsured patients who demonstrate ability to pay part but not all of their liability."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Monetary assets shall not include retirement or deferred-compensation plans."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "\"Reasonable payment plan\" means monthly payments that are not more than 10 percent of a patient's family income for a month"
+      ]
+    }
+  }
+}

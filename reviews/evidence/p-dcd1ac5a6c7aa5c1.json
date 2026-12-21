@@ -1,0 +1,59 @@
+{
+  "docId": "p-dcd1ac5a6c7aa5c1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:21.959Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All self-pay patients are afforded a 40% discount off the current hospital fee schedule.",
+      "Should an applicant apply for financial assistance and found eligible a sliding fee that results in full or partial assistance will also be applied"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Current Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All self-pay patients are afforded a 40% discount off the current hospital fee schedule."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity (Indigent) means household income that is equal to or less than 200% of the Federal Poverty Guidelines. (Qualifying applicants will receive 100% assistance with their hospital obligation.)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount means a sliding scale reduction in patient balances when household income is between 201% and 400% of the federal poverty guidelines. The discount will be between 25% and 75%."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured or Medically Indigent means having inadequate insurance coverage and may qualify for Charity, Limited Means or a Discount as listed above."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Any guarantor falling under 250% of the Federal Poverty Level is deemed Presumptive Charity and the account is reclassed."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured or Medically Indigent means having inadequate insurance coverage and may qualify for Charity, Limited Means or a Discount as listed above."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to charges for hospital services and professional services provided by"
+      ]
+    }
+  }
+}

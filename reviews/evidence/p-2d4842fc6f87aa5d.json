@@ -1,0 +1,54 @@
+{
+  "docId": "p-2d4842fc6f87aa5d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:54.336Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide guidance for offering patients financial assistance in the form of Charity Care",
+      "The total charge for uninsured treatment shall not be more than MHC would be reimbursed from its most favored insurer."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVISED: 02/11/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The total charge for uninsured treatment shall not be more than MHC would be reimbursed from its most favored insurer."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with incomes at or below 100% of the United States Department of Health and Human Services Poverty Guidelines will receive 100% reduction of their payment responsibility"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income on Poverty Guidelines Discount Percent 101-200% FPG 75% 201-300% FPG 50% 301-400% FPG 25%"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care is defined as those services rendered to an uninsured/underinsured patient who has proven to fall below Federal Poverty Guidelines."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care is defined as those services rendered to an uninsured/underinsured patient who has proven to fall below Federal Poverty Guidelines."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

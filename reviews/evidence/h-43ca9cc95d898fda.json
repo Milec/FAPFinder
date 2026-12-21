@@ -1,0 +1,35 @@
+{
+  "docId": "h-43ca9cc95d898fda",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.870Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "there is a discounted/sliding fee schedule available based on family size and income"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "there is a discounted/sliding fee schedule available based on family size and income"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Clarinda Regional Health Center is committed to helping our underinsured and uninsured patients."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-12c8b35d5bb0ec9f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-01-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Medicare fee schedule"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "50% in advance, balance in monthly installments"
+    }
+  },
+  "summary": "Temple Health – Chestnut Hill Hospital policy T-CHH-FIN 302 (effective Jan 1, 2023; last revised Jan 14, 2024). Charity Care (free) and Financial Assistance (discount, AGB) with FPG thresholds in Exhibit A that is not in the extracted text (table not readable). All uninsured patients are charged the Uninsured Fee Schedule (Medicare rate). Insured patients may seek help with out-of-pocket balances. Medicaid non-covered services automatically qualify. Policy applies to any provider at the hospital."
+}

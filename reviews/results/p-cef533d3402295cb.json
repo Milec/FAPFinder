@@ -1,0 +1,64 @@
+{
+  "file_name": "p-cef533d3402295cb.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2016-09-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "average discount to other payors (Schedule A)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$100.01–$500: 5 months, $50/month min; interest-free"
+    }
+  },
+  "summary": "Decatur County Hospital (IA) Financial Assistance/Collection Policy, approved 9/15/2016 (revised 8/16). Uninsured patients automatically get a discount equal to the average payor discount (Schedule A), plus prompt-pay. Free care at or below 200% FPL; 200-300% FPL discounts are in Schedule B, which is not in the text (table not readable). Above 300% only case-by-case. Underinsured eligible. Installment plans have set terms and minimums. Service-area residency required."
+}

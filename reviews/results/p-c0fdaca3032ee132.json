@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c0fdaca3032ee132.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2016-08-05",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 30 months, interest free"
+    }
+  },
+  "summary": "Appalachian Regional Healthcare FAP E-III-10A, revised 08/05/16. Applies only to uninsured patients: sliding fee scale (up to free care) whose Appendix table is blank (table not readable), plus an automatic Self-Pay Discount of up to 40% for all uninsured, so Combined. Insured patients have no path: eligibility requires being uninsured, and out-of-network HMO/PPO patients are denied. Presumptive 100% for homeless, WIC, SNAP, deceased no estate. Payment plans up to 30 months, interest free. Provider list is only referenced."
+}

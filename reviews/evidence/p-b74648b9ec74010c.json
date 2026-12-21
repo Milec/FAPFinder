@@ -1,0 +1,59 @@
+{
+  "docId": "p-b74648b9ec74010c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:13.298Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to determine when financial assistance will be offered to a patient"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2019 Review/Revision Dates: 7/93, 6/96, 4/99"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% j. 100%"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "k. 201-250% l. 80% m. 251-300% n. 60%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients may receive assistance for deductibles, co-insurance, and co-payment when financial need Is demonstrated."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Calvert Health System may grant presumptive eligibility resulting in 100% write-off based on reliable indicators such as:"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients may receive assistance for deductibles, co-insurance, and co-payment when financial need Is demonstrated."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Hospital-employed providers, providers employed by a single member LLC in which the hospital maintains membership interest, and provider employed by a legal entity established as a partnership which CHS maintains a capital or profit interest shall adhere to this policy."
+      ],
+      "page": 2
+    }
+  }
+}

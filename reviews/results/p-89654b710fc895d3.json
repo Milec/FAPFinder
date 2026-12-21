@@ -1,0 +1,64 @@
+{
+  "file_name": "p-89654b710fc895d3.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-01-25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "75%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "300–400% FPG: 94%–75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Baptist Health financial assistance policy, current through the 1/25/2024 FPL revision (effective 11/15/2012). Free care below 300% FPG and a sliding scale of 94%–75% discounts from 300% to 400% FPG, subject to an asset test ($8,000 individual / $12,000 household). Patients without insurance automatically get 75% off gross charges, so the document is Combined. Insured access is shown only through Medicaid benefit-limit and out-of-pocket balances; the policy is otherwise silent on insured patients. Presumptive eligibility includes a predictive (PARO) model. Outside radiology and pathology groups are not covered."
+}

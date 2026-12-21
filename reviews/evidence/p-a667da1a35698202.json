@@ -1,0 +1,27 @@
+{
+  "docId": "p-a667da1a35698202",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:57.617Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PUBLIC NOTICE In compliance with section 311.046 of the Texas Health & Safety Code"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 05/1/2026"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

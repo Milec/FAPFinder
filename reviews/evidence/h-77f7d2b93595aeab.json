@@ -1,0 +1,33 @@
+{
+  "docId": "h-77f7d2b93595aeab",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:20.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Any patient or guarantor meeting the above definition of an uninsured patient may be offered a 20% discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE**: 10/23/2019"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Does not have any health insurance coverage including Medicare or high deductible commercial plans"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "All balances must be paid within 30 days of the first statement date to receive this discount."
+      ]
+    }
+  }
+}

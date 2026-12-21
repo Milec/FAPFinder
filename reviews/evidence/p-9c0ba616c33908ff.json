@@ -1,0 +1,57 @@
+{
+  "docId": "p-9c0ba616c33908ff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.777Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "GBMC Financial Assistance Policy 1 Rev. 10/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients with family income at or below 300% of the FPL, GBMC will provide 100% financial assistance for Eligible Services."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For patients with family income between 301%-500% of the FPL, GBMC will provide 50% financial assistance"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "GBMC is committed to providing financial assistance to persons who have health care needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients enrolled in the following means -tested programs are deemed eligible for free care on a specific date of service."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have insurance and elect self-pay for Eligible Services.",
+        "by intentionally going out of their health insurance network, as specified by their insurance ca rrier, are not eligible for consideration."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all hospital facility services and services provided by GBMC physician practices/practice groups delivering emergent or medically necessary care."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments under income-based payment plans shall not exceed 5% of the patient's adjusted gross monthly household income."
+      ]
+    }
+  }
+}

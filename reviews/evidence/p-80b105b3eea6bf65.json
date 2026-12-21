@@ -1,0 +1,56 @@
+{
+  "docId": "p-80b105b3eea6bf65",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:41.777Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this Financial Assistance Policy (the \"Policy\") at City of Hope (COH) is to promote and facilitate access to high quality healthcare"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 5/8/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An individual will be considered for financial assistance if their Income (or family's Income) is less than 600% of FPL",
+        "Self pay services where a patient has no insurance that covers the services at issue"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who are unable to pay patient liabilities e.g., deductibles, co- insurance, or copays, as required by third party coverage, including Medicare deductible or coinsurance and Medi-Cal Share of Cost."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "COH may utilize an automated, predictive scoring tool to qualify patients for Financial Assistance"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients where the patient has limited or has fully exhausted their medical benefits, and"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Insured patients who are unable to pay patient liabilities e.g., deductibles, co- insurance, or copays, as required by third party coverage, including Medicare deductible or coinsurance and Medi-Cal Share of Cost."
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "City of Hope Medical Group physicians (when services are provided at COH*)"
+      ],
+      "page": 12
+    }
+  }
+}

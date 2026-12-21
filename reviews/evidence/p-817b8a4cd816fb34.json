@@ -1,0 +1,77 @@
+{
+  "docId": "p-817b8a4cd816fb34",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:31.115Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "MH will automatically provide an Uninsured Patient Discount from its charges to all, regardless of income or cooperation for all emergency or Medically Necessary Hospital Services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVIEWED: 08/23/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "MH will provide a discount from its charges to all Uninsured patients, regardless of income or cooperation for all emergency or Medically Necessary Hospital Services."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An Uninsured patient is eligible for 100% fnancial assistance with Income up to 300% of federal poverty guidelines."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "An Uninsured patient who has Income greater than 301% of federal poverty guidelines will be eligible for partial fnancial assistance if what is owed is more than the maximum patient out-of-pocket responsibility as identifed in the Schedule of Income Guidelines."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients may qualify for fnancial assistance if the patient has Income below 300% of federal poverty guidelines"
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The maximum amount that may be collected in a 12-month period for Medically Necessary Health Care Services provided by MH from a patient is 20% of the patient's family income"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients shall be deemed presumptively eligible for hospital fnancial assistance if the patient demonstrates one or more of the following:"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Current Medicaid eligibility, but not on date of service or for non-covered service"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any procedure not covered by a Payer, despite being deemed to be medically necessary, due to the patient's failure to follow Payer guidelines and procedures."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "will not be judged on the basis of any particular race, color, gender, gender identity, religion, national origin, ancestry, creed, sex, age, marital status, physical or mental disability, sexual orientation, immigration status or residency."
+      ],
+      "page": 1
+    }
+  }
+}

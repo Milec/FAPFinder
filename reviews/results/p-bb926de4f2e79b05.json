@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bb926de4f2e79b05.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-03-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: sliding scale (table not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income: charges >30% of gross family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Benefis Health System FAP; effective and revised 3/1/2024 (file name says 2026 update). 100% discount at or below 200% FPG, sliding scale to 400% FPG (Exhibit 1A percentages are blank, table not readable). Uninsured patients get the greater of a 40% Self-Pay Discount or the FAP discount, but only once FAP-eligible, so typed FAP. Medically indigent: charges above 30% of family income written off. Footnote denies assistance to insured patients who choose not to use coverage. Requires proof of US citizenship or legal residency. Assets limited to $50,000/$100,000."
+}

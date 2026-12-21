@@ -1,0 +1,53 @@
+{
+  "docId": "p-09da7a84c5a2f16f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.122Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: October 14, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Residents 100%: Patients whose income is equal to or less than 125% of the Poverty Income Guidelines are eligible for a 100% adjustment of charges."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Residents 80%: Patients whose income is between 125% and 150% the Poverty Income Guidelines are eligible for an 80% adjustment of charges."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay, for medically necessary care"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "HMC will consider patients that are homeless or that may have received care from a homeless clinic, approved by the court for bankruptcy estate and patients receiving Supplemental Nutrition Assistance Program (SNAP) as eligible for financial aid assistance without providing complete documentation"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances due from an insurance denial as a result of a patient's failure to comply with the terms of their plan may not be considered for assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Certain professional fees may be covered by the Financial Assistance Policy if billed by Hamilton Medical Center."
+      ]
+    }
+  }
+}

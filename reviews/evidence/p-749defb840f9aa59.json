@@ -1,0 +1,53 @@
+{
+  "docId": "p-749defb840f9aa59",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:55.200Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Winneshiek Medical Center Organization Patient Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: June 2014 Revised/Reviewed: May 2015 May 2016"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The minimum criteria for full (100 percent) write-off will be 100 percent of the most recent Federal Poverty Income Guidelines."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Minimum criteria for partial write offs will be to grant patients earning between 101 and 300 percent of the Federal Poverty Income Guidelines a discount based on a sliding scale (see Attachment B)."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible individuals include patients who do not have insurance and patients who have insurance, but are underinsured."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Emergency room patients who cannot pay their bills may be classified as \"charity\" if they do not have a job, mailing address, residence, or insurance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligible individuals include patients who do not have insurance and patients who have insurance, but are underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

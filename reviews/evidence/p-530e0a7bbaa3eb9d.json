@@ -1,0 +1,85 @@
+{
+  "docId": "p-530e0a7bbaa3eb9d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:56.090Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hospital Self-Pay Rate: 125% of the applicable AGB for a Covered Service. 2. BLMC Provider Self-Pay Rate: 70% of the applicable Gross Charge for a Covered Service."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 12/17/2025, Last Review/Revision Date: 12/17/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "BLMC Provider Self-Pay Rate: 70% of the applicable Gross Charge for a Covered Service."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "< 200% of FPL 100% discount off AGB 100% discount off BAI"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200% - 300% FPL 75% discount off AGB 75% discount off BAI > 300% - 400% FPL 50% discount off AGB 50% discount off BAI"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured Patients and Underinsured Patients will qualify for financial assistance based on household income if: (1) their household income is 400% of the FPL or less"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Uninsured Patients with a household income higher than 400% of the FPL will initially be charged the Self-Pay Rate for Covered Services. BH will provide Uninsured Patients who qualify as a member of a Medically Indigent Household with a 75% discount off the applicable Self-Pay Rate",
+        "where the portion for which the household is responsible exceeds 50% of the household's total income for that year"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient/Guarantor is not required to fill out an application and the discounts in Section III.C.1 will be automatically applied to the account"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "The patient enrolls in Medicaid at the time the Covered Service is provided but Medicaid funding is not available to pay for the Covered Service or Medicaid denies coverage for the Covered Service."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "BH is not authorized to provide financial assistance to fund or waive this amount.",
+        "Out of Network patients and patients whose claims have been denied by their private insurance company will be initially charged the applicable Self-Pay Rate for all Covered Services."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "BLMC Provider physicians who provide Emergent Services at the Hospital will provide discounts to Patients with High Medical Costs and Uninsured Patients who are at or below 400% of the FPL"
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments under such reasonable payment plans will not be more than 10% of the patient's remaining monthly Family Income after monthly Essential Living Expenses are subtracted."
+      ],
+      "page": 7
+    }
+  }
+}

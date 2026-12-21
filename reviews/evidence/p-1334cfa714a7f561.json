@@ -1,0 +1,77 @@
+{
+  "docId": "p-1334cfa714a7f561",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:35.836Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Individuals who do not qualify for Indigent, charity or catastrophic and have no health insurance will be eligible for an uninsured discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Current Review Date 07/17/2025 09/28/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Individuals who do not qualify for Indigent, charity or catastrophic and have no health insurance will be eligible for an uninsured discount."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Indigent - Patients whose annual household income is below 125% of the FPL, the applicable accounts will be adjusted to zero balances."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "An adjustment of 85% of gross charges for emergency or other medically necessary care for patients whose annual household income is between 125% and 150% of FPL.",
+        "An adjustment of 62% of gross charges for emergency or other medically necessary care for whose annual household income is between 175% and 200% of FPL."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are insured or have a third -party liability claim are only eligible to apply for financial assistance in the event they have a remaining balance after all payment resources are exhausted."
+      ],
+      "page": 7
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients whose annual household income is greater than 200% FPL may qualify for charity adjustment"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to patients eligible for Medicaid or other indigent care programs."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who choose not to utilize current benefits they are eligible for, i.e. Veterans benefits, Medicare, Medicaid, and commercial insurance will not be considered for the FAP Program."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

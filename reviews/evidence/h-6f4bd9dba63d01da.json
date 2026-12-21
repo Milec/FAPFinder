@@ -1,0 +1,33 @@
+{
+  "docId": "h-6f4bd9dba63d01da",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:04:54.159Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "individuals who are uninsured or underinsured and do not have the resources to pay for necessary care"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "List of individual doctors that are providing emergency or medically necessary care at a Holy Cross Health hospital by the name used either to contract with the hospital or to bill patients for care provided covered under this Financial Assistance Policy."
+      ]
+    }
+  }
+}

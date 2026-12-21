@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2428e36dc84d24c5.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": "2016-03-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free, 1–24 months"
+    }
+  },
+  "summary": "Cabinet Peaks Medical Center PBO-203 Self-Pay Collections policy (revised 3-30-16), filed as an uninsured discount. It is a billing and collections policy, so typed Other: it states no FAP eligibility thresholds or discounts and refers to separate Financial Assistance Policies (PBO-204). It offers a prompt-pay discount on self-pay balances over $10 that does not apply to accounts receiving a SharePay adjustment, and interest-free installment plans over 1–24 months."
+}

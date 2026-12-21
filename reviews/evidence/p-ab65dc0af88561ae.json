@@ -1,0 +1,53 @@
+{
+  "docId": "p-ab65dc0af88561ae",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:38.431Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Harris Regional Hospital has developed this policy to outline the circumstances under which Harris Regional Hospital and Swain Community Hospital will provide free or discounted care to uninsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 08/2025 Last Revised 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family size Poverty Level 0-200% 201-250% 251-300% Discounts 100% 75% 50%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family size Poverty Level 0-200% 201-250% 251-300% Discounts 100% 75% 50%"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The patient may be deemed presumptively eligible for financial assistance based on certain non-income-based criteria."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "will provide free or discounted care to uninsured"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy applies to owned physician practices to the extent of Covered Services provided by owned physician practices physicians within the Hospital Facility."
+      ],
+      "page": 5
+    }
+  }
+}

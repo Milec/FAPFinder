@@ -1,0 +1,39 @@
+{
+  "docId": "h-c9de8710fcf48dee",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "We will apply a discount against all charges if you have no insurance."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "you may qualify for discounts of 25-100% off the cost of your medically necessary and preventative care"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is provided to people who are uninsured, under-insured, or otherwise unable to pay based on their financial situation"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is provided to people who are uninsured, under-insured, or otherwise unable to pay based on their financial situation"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "docId": "p-ca6371f83b89deb0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:33.736Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "patients who have no health insurance and are not eligible for Mass Health will only be billed at the AGB discounted rate of emergency and other medically necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date 07/18/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "patients who have no health insurance and are not eligible for Mass Health will only be billed at the AGB discounted rate of emergency and other medically necessary care"
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To be eligible for FULL coverage under the Health Safety Net the patient's gross family income, before taxes, must be at, or below the levels in Column I",
+        "A Massachusetts resident whose family income is documented as equal or less than 150% of the Federal Poverty Income Guidelines"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "persons are eligible for financial assistance, using a sliding scale, when their family income is at or below 300% of the Federal Government's Federal Poverty Guidelines (FPG)"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Has no health coverage or has coverage that pays only for part of the bill"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Heywood Hospital will utilize the Mass Health eligibility guidelines to determine presumptive eligibility."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Has no health coverage or has coverage that pays only for part of the bill"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "inclusive of care provided by Heywood Hospital employed physicians who provide services at the hospital or in a hospital-licensed clinic"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "arrange a payment plan of up to 12 months"
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "docId": "p-8e28c6eb7e259082",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:36.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Financial Assistance Policy for Uninsured and Underinsured Patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 03/01/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will have their patient balance capped at the lesser of the amount calculated under 9)A. or 9)B. above, or the amount calculated pursuant to the uninsured discount model."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with more than a $1,500 patient liability that fall within 0-200% of the FPL will have the entire patient balance processed as charity write-off."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% - balances capped at 3% of annual household income",
+        "301% - 400% - balances capped at 4% of annual household income"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "an underinsured patient is one with some form of third party payer coverage for health care services, but such coverage is insufficient to pay the current bill such that the patient retains a patient liability that they are unable to pay."
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "(b) have an out-of-pocket patient responsibility of $1,500 or more for an individual account."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient/responsible party presents with Medicaid, and Medicaid does not pay."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "the patient/responsible party presents with Medicaid, and Medicaid does not pay."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "an underinsured patient is one with some form of third party payer coverage for health care services, but such coverage is insufficient to pay the current bill"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare requires independent income and resource verification for a charity care determination with respect to Med icare beneficiaries (PRM -I § 312)."
+      ],
+      "page": 2
+    }
+  }
+}

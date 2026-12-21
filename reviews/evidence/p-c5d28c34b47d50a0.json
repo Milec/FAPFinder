@@ -1,0 +1,80 @@
+{
+  "docId": "p-c5d28c34b47d50a0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:08.862Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Health Ministries will apply a standard self-pay discount off of charges for all registered self-pay patients, that are uninsured and do not qualify for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: April 6, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Health Ministries will apply a standard self-pay discount off of charges for all registered self-pay patients, that are uninsured and do not qualify for financial assistance"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A 100% discount for all charges will be provided for Uninsured Patients whose Family's Income is at or below 200% of the most recent Federal Poverty Level Guidelines."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A discount off of total charges equal to the Health Ministry's average acute care contractual adjustment for Medicare will be provided for uninsured acute care patients whose Family Income is between 201% and 400% of the Federal Poverty Level Guidelines."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with Family Income up to and including 200% of the Federal Poverty Level Guidelines will be eligible for Financial Support for co-pay, deductible, and co-insurance amounts"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "medical expenses for an episode of care that exceed 20% of Income will qualify the insured patient's co-pays, co-insurances, and deductibles for catastrophic charity care assistance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient is deemed eligible for Medicaid, that will qualify as verification of eligibility for Financial Assistance"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to patients eligible for Medicaid or other indigent care programs.",
+        "Charges for patients that have exceeded the length of stay for Medicaid or other indigent care programs."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Health Ministries may exclude services that are covered by an insurance program at another provider location but are not covered at Trinity Health Ministry hospitals"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Health Ministries will not utilize Patient Assets in consideration of patient Financial Assistance."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "provides Health Ministries with the Trinity Health requirements for financial assistance for physician, acute care and post-acute health care services"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The pre-pay discount is to be offered at the time of service and recorded as a contractual adjustment and cannot be recorded as charity care on the financial statements."
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Health Ministries will provide Financial Support to patients identified as needing service by physician foreign mission programs conducted by active medical staff for which prior approval has been obtained"
+      ]
+    }
+  }
+}

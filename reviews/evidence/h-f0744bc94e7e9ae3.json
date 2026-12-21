@@ -1,0 +1,25 @@
+{
+  "docId": "h-f0744bc94e7e9ae3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.117Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Our financial assistance program helps low-income, uninsured or underinsured patients who need help paying for all or part of their medically necessary care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

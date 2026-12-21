@@ -1,0 +1,67 @@
+{
+  "docId": "p-804ead702305c10f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:17.687Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of ARMC to provide patients with understandable written information regarding its Discount Payment program and to provide Financial Assistance to qualified patients for medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The effective date of this policy is January 1, 2025."
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the maximum amount that an Eligible Patient owes for services under this policy is limited to the amount of payment that ARMC would expect, in good faith, to receive for providing services from Medicare."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who meet the FPL requirement and have Medicare as primary coverage may qualify for the Discount Payment program, but the discount will be limited to a portion of the patient's copayments, coinsurance, deductible, and share of cost amounts"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Annual Out-of-Pocket Costs that exceed 10% of the patient's Family income, if the patient provides documentation"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligible services may also include non-covered medically necessary care provided to patients where the patient would bear responsibility for the charges, such as charges for days beyond a length of stay limit or in circumstances where the patient's benefits have been exhausted."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out-Of-Pocket Costs: Means any expense for medical care that are not reimbursed by insurance or a health coverage program, such as Medicare copays, co- insurance, deductible, or Medi-Cal Share of Costs."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "and which is not reimbursed by Medicare as a bad debt"
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "professional services provided by providers contracted with ARMC"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments that are not more than 10% of the patient's Family income for a month after deductions for Essential Living Expenses"
+      ],
+      "page": 8
+    }
+  }
+}

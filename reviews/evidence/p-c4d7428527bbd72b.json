@@ -1,0 +1,66 @@
+{
+  "docId": "p-c4d7428527bbd72b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:42.728Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BCHC is committed to providing financial assistance to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 04-01-1999 Dates Reviewed: 02-20-2013, 7-28-2015, 01-26-2016, 03-22-2022, 06-26-2024, 03- 25-2026 Dates Revised: 08-26-2014, 7-28-2015, 01-26-2016, 03-22-2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPIG Amount Financial Assistance Limits* 0-100% 100% 101-140% 90%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101-140% 90% 141-160% 80% 161-180% 75% 181-200% 65% 201-240% 50% 241-260% 40% 261-280% 30% 281-300% 20%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government healthcare benefit program"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government healthcare benefit program"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Prompt payment discounts may not be combined with financial assistance discounts."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The minimum monthly payment must exceed $25, but in any case, will not exceed 10% of the patient's gross monthly income.",
+        "There is no interest charged on intermediate-term installment plans."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

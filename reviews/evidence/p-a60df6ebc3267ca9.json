@@ -1,0 +1,74 @@
+{
+  "docId": "p-a60df6ebc3267ca9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.075Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All Uninsured Patients will automatically receive an Uninsured Discount",
+      "The Caring Hearts Financial Assistance Policy (\"Policy\") outlines the standards and processes for providing financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 2/15/2023 Last Approved 4/30/2026 Effective 4/30/2026 Last Revised 4/30/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The 2026 Uninsured Discount is 47% for all uninsured services."
+      ],
+      "page": 9
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care: Income is at or below 200% FPL, eligible for a 100% discount."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income is above 200% FPL but equal to or less than 300% FPL = 80% discount.",
+        "Income is above 300% FPL but equal to or less than 400% FPL = 67% discount."
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and Under-insured Guarantors may complete the Program application with required financial documentation within the Application Period."
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who do not qualify for the Caring Hearts discounted care will be eligible for a discount after they have paid the equivalent of 25% of their Annual Household Income for a period of six months."
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a Guarantor qualifies for presumptive eligibility, a 100% discount will be applied to their Self-Pay Balance after all other payment sources are exhausted."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medicaid Spend Down amounts as determined by WI state Medicaid.",
+        "Insured services that opt out of billing the carrier are subject to denial from financial assistance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician/professional charges will be discounted using the hospital AGB discount within closest proximity to the servicing location."
+      ],
+      "page": 10
+    }
+  }
+}

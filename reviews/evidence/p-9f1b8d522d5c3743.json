@@ -1,0 +1,62 @@
+{
+  "docId": "p-9f1b8d522d5c3743",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:54Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "TITLE: Collections - Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 150% of FPL 100%"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151% - 200% 90% 201% -250% 70% 251% - 300% 50%"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance will be considered in accordance with this policy to patients who are uninsured or underinsured and who have household incomes less than 300% of the federal poverty guidelines"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "To qualify as Medically Indigent, the patient must have medical bills in excess of 30% of the greater of household income (see definition)."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients are considered to be eligible for financial assistance if any of the following apply: a) Eligible for Medicaid in Nebraska or any other state Medicaid program b) Homeless c) Food Stamp or WIC Program eligible"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to medically necessary care and emergency medical treatment provided by Beatrice Community Hospital (BCH) and its employed physicians and practitioners."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for the patient who: a) Are uninsured or underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

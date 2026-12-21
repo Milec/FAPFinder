@@ -1,0 +1,69 @@
+{
+  "docId": "p-0561a5f200ae53b1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Review Dates: 04/30/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "a 100% financial assistance reduction may be provided to cover North Big Horn Hospital's charges for patients who satisfy the following conditions: a) The gross income of the Responsible Parties is up to 100% of the Federal Income Poverty Guidelines as adjusted for household size."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial financial assistance may be provided if the following conditions are met: a) The gross income of the Responsible Parties is under 400% of the Federal Income Poverty Guidelines as adjusted for household size."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Are uninsured or underinsured"
+      ],
+      "page": 11
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical debt is defined as medical debt which is more than 25% of the annual income of the patient's family. North Big Horn Hospital's debt in excess of 25% is adjusted off to financial assistance."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on qualification for one or more of the following: a. The patient is deceased with no known estate."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Are uninsured or underinsured"
+      ],
+      "page": 11
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All physicians, advanced practice providers, and other licensed healthcare professionals employed by or under direct contract with North Big Horn Hospital who provide emergency or other medically necessary care at this facility are covered by this Financial Assistance Policy."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients will first be offered an 18-month interest free payment arrangement or an extended payment arrangement through the North Big Horn Hospital loan program."
+      ],
+      "page": 4
+    }
+  }
+}

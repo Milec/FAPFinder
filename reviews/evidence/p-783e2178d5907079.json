@@ -1,0 +1,47 @@
+{
+  "docId": "p-783e2178d5907079",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:10.704Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It shall be the policy of Effingham Health System (EHS) to offer indigent/charity care (Helping Hands) to patients who meet established financial guidelines for emergencies as well as other medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revi se Date: 03/25/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Accounts will be presumptively written off after 120 days if the qualifications are met."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Medicare recipients seeking financial assistance will be required to complete an application for financial support."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Eligibility for uninsured patient accounts may also be established through a presumptive process that includes a screening by a third-party analytics service vendor."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All copays are exempt from this provision."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

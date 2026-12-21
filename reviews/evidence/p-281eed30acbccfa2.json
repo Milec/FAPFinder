@@ -1,0 +1,65 @@
+{
+  "docId": "p-281eed30acbccfa2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:58.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Policy serves to establish and ensure a fair and consistent method for the review and completion of requests for charitable medical care to our patients/Guarantors in need"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "receive free care for eligible services."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "who have a family income that is between 176% and 300% of the Federal Poverty Guidelines (FPG) will receive a discount on their healthcare bills down to the AGB level"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All Uninsured and Underinsured patients presenting for services who are determined to be eligible under this Policy will not be Charged more than the Amounts Generally Billed (AGB)."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If a patient is deceased and has no estate their outstanding debt will be written off to financial assistance."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "receives services that are approved by Medicare but aren't payable by Medicaid they will automatically be qualified for 100% financial assistance"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All Uninsured and Underinsured patients presenting for services who are determined to be eligible under this Policy will not be Charged more than the Amounts Generally Billed (AGB)."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Primary Care Services provided by a Scheurer Health Provider are COVERED SERVICES under this FA policy."
+      ],
+      "page": 10
+    }
+  }
+}

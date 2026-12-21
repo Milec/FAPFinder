@@ -1,0 +1,64 @@
+{
+  "file_name": "p-da0b54482884b7c9.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "07/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income (after essential living expenses)"
+    }
+  },
+  "summary": "El Camino Health (CA) Financial Assistance Policy effective 03/2026, latest revision 07/2026. Full charity care for uninsured patients and for patients with high medical costs, both up to 400% FPL; insured patients qualify only through the high-medical-cost path (out-of-pocket over 10% of income). No assets test. Presumptive eligibility via Experian tool; Medi-Cal denials and length-of-stay days are charity care. Contracted ED physicians have a legal duty to discount but the policy does not state its own coverage of physicians."
+}

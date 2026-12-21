@@ -1,0 +1,43 @@
+{
+  "docId": "p-357294f61afb9880",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Missouri Delta Physician Services-Rural Health Clinics will offer a Sliding Fee Discount Program to all who are uninsured or underinsured."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 01/2021, 9/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those with incomes above 100% poverty, but at or below 200% poverty, will be charged according to the attached sliding fee schedule."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Missouri Delta Physician Services-Rural Health Clinics will offer a Sliding Fee Discount Program to all who are uninsured or underinsured."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This program is designed to provide free or discounted care to those who have no or limited means to pay for their medical services (Uninsured or Underinsured)."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "to provide essential services regardless of the patient's ability to pay. This policy makes available discounted services for those in need."
+      ]
+    }
+  }
+}

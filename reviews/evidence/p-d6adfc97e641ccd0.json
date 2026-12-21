@@ -1,0 +1,72 @@
+{
+  "docId": "p-d6adfc97e641ccd0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.054Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HMH is committed to providing financial assistance to persons who have healthcare needs and are uninsured or under-insured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 09/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household incomes that exceed 100% of the FPG, but are below 200% of the FPG qualify for discounted payment based on the HMH sliding scale."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "HMH is committed to providing financial assistance to persons who have healthcare needs and are uninsured or under-insured"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance may be granted to patients who have active out-of-state Medicaid"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "HMH is committed to providing financial assistance to persons who have healthcare needs and are uninsured or under-insured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The only provider billing that will be considered for financial assistance is as follows: HPC providers, Emergency Room physician charges for services within the HMH facility"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

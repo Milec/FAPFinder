@@ -1,0 +1,48 @@
+{
+  "docId": "p-38851c189c3392e5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "whose family income is equal to or below two hundred percent (200%) of the Federal Poverty Standard"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 10/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose family income is equal to or below two hundred percent (200%) of the Federal Poverty Standard, adjusted for family size, shall be determined to Financial Assistance / Charity Care. Retrieved 10/2026."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "whose family income is between two hundred one percent (201%) and three hundred percent (300%) of the Federal Poverty Standard"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "identify patients, either uninsured or underinsured with high patient responsibility would likely qualify for financial assistance or charity treatment"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "qualification may be granted without documentation"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "identify patients, either uninsured or underinsured with high patient responsibility would likely qualify for financial assistance or charity treatment"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

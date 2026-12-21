@@ -1,0 +1,83 @@
+{
+  "docId": "p-9bd479d1f22c6e2c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:02:09.655Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discount Program - All uninsured patients who do not otherwise qualify for one of the financial assistance programs described above may qualify for a 50% discount regardless of state residency"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Patient Discount - Hospital bill and professional bill is reduced by 80%, on an episodic basis, for patients who are uninsured and whose family income is equal to or below 600% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care Program - Hospital bill and professional bill is reduced by 100%, on an episodic basis, subject to submission of all required documentation (as described below) for patients who are uninsured or insured and whose family income is equal to or below 300% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "reduced by 80%, on an episodic basis, for patients who are uninsured and whose family income is equal to or below 600% of the Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care benefit may be applied after payment by insurance to cover deductibles and coinsurance only."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic Balance Program - Hospital and professional bill is reduced up to a maximum of 20% of the household income on an episodic basis, during a rolling twelve-month period"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity Care - Hospital bill and professional bill is reduced by 100% on an episodic basis for uninsured patients only."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient is eligible for Medicaid for other dates of service or services deemed non-covered by Medicaid"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient's copayments are not eligible for financial assistance. Similarly, financial assistance is not available to patients receiving care at Rush as out of network except for emergent services."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Hospital bill and professional bill is reduced by 100%, on an episodic basis, subject to submission of all required documentation"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Further, financial assistance discounts, the uninsured patient discount and the non-covered discount may not be used in conjunction with each other."
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

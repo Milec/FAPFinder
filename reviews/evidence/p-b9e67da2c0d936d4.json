@@ -1,0 +1,47 @@
+{
+  "docId": "p-b9e67da2c0d936d4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:17.915Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients may be eligible for partial or full financial assistance for emergency care and medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "P&P FIN AD 2018.04.11"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% - 109% of Federal Poverty Guidelines 100%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "110 - 119% of Federal Poverty Guidelines 80% 120 - 129% of Federal Poverty Guidelines 60%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If a patient is uninsured, underinsured, and has attested that he/she cannot pay his/her deductible or any co-pays"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If a patient is uninsured, underinsured, and has attested that he/she cannot pay his/her deductible or any co-pays"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

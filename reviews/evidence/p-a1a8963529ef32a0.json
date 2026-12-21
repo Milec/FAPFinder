@@ -1,0 +1,68 @@
+{
+  "docId": "p-a1a8963529ef32a0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:55Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges",
+      "Prime provides a self-pay discount, charity care, and a discounted payment program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Governing Board Approval: 1/24/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges for non-elective services provided by the Hospital to self-pay patients."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family income below 300% of the current Federal Poverty Level will qualify for a 100% discount on their qualifying Hospital services;"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family income greater than 300% but less than 400% of current Federal Poverty Level will qualify for a 90% discount on their qualifying Hospital services;"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "may qualify for the discounted payment program if he or she has a Family income less than four hundred percent (400%) of the current Federal Poverty Level."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured self-pay patients may otherwise have presumptive eligibility for charity care, the discounted payment program, or other uncompensated care discounts",
+        "Food stamp eligibility;"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and",
+        "Medicaid or other indigent care program denials;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "does not qualify for charity care, but may qualify for the discounted payment program if he or she has a Family income less than four hundred percent (400%)"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-438c4acc4918fa5e.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-05-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "0–300% FPG: 100% except fixed service fees"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: Uninsured Discount + 25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "University Health (Kansas City, MO) FAP revised 05/29/2025, for Jackson County/KCMO residents. 100% assistance at 0-300% FPL except small fixed service fees ($5-$100); 301-400% FPL gets the Uninsured Discount plus 25% more. Patients above FAP limits get the charity-care Uninsured Discount (AGB). Commercial insurance and Medicare patients are excluded, with exceptions for Medicaid non-covered services (presumptive). Visitor-visa patients are not eligible. Free-care call is ambiguous because of the fixed fees."
+}

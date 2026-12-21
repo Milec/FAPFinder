@@ -1,0 +1,60 @@
+{
+  "docId": "p-bdf455f21be644f0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:53.388Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients ineligible for financial assistance will receive a 56% discount off charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 6/2/2026",
+      "Revision Date: 6/2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients ineligible for financial assistance will receive a 56% discount off charges (patient responsible for 44% of charges)."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Income Level Charity Eligibility Below 200% FPL Waive all charges"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "200-300% FPL Sliding scale up to 10% of the amount that would have been paid for the service(s) by Medicaid 301-400% FPL Sliding scale up to 20% of the amount that would have been paid for the service(s) by Medicaid"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Income Level Charity Eligibility Below 200% FPL Waive all charges"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured Income Level Charity Eligibility Below 200% FPL Waive all charges"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payment plans for patient medical bills may not exceed 5% of a patient's gross monthly income."
+      ],
+      "page": 6
+    }
+  }
+}

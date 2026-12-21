@@ -1,0 +1,53 @@
+{
+  "docId": "p-7a5ca6679650588e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:49.268Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Policy describes the Financial Assistance Program available to patients provided services at any of not - for-profit hospital and its ambulatory locations"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Date October 1, 2019 April 7, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients are eligible for \"full\" Financial Assistance when their monthly Family Income is at or below 200% of FPG."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients are eligible for \"partial\" Financial Assistance when their monthly Family Income is above 200% and less that 350% of FPG."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "are uninsured or underinsured, and have demonstrated that they are otherwise unable to pay for such care"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "are uninsured or underinsured, and have demonstrated that they are otherwise unable to pay for such care"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The FA Program does not include other discounts that DWM may offer, e.g. prompt pay discounts or employee discounts."
+      ],
+      "page": 3
+    }
+  }
+}

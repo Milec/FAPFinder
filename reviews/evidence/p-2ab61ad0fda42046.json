@@ -1,0 +1,69 @@
+{
+  "docId": "p-2ab61ad0fda42046",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:40.884Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SUBJECT: Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Provide patient with a billing statement that indicates the amount patient owes if they are not eligible for free care."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "FMDH's gross charges for inpatient and outpatient services will be discounted by the sliding scale of 200% - 300% of the Federal Poverty Guideline."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "is provided to patients who are uninsured, or underinsured, are unable to pay for their care"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible, but not on the date of service or for non-covered services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "but may include insurance co-payments, deductibles, or both"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the policy also covers the rendering of professional services by physicians and other providers employed or contracted by FMDH, as listed on Attachment #1 of this policy"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Extended Payment Plans may be given for up to 24 months."
+      ],
+      "page": 7
+    }
+  }
+}

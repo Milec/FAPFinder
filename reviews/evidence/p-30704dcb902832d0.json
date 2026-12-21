@@ -1,0 +1,43 @@
+{
+  "docId": "p-30704dcb902832d0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:03:24Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program Summary"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If you are uninsured and your household income is greater than 400 percent of the FPL, you are eligible for a standard discount of 15 percent."
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your gross household income is less than 400 percent of the federal poverty level (FPL) and you meet the corresponding household limits, then medically necessary services may be provided at no charge."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "as well as all medically necessary services provided by any ChristianaCare-employed doctor"
+      ],
+      "page": 1
+    }
+  }
+}

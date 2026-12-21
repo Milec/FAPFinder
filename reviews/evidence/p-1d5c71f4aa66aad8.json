@@ -1,0 +1,53 @@
+{
+  "docId": "p-1d5c71f4aa66aad8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:49.285Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to outline the circumstances under which CMH will provide discounted care to financially needy patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date(s): 12/18/08; 10/2013; 1/2016; 5/2017; 6/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0-200% of FPIG: 100% discount off AGB"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-222% of FPIG: 90% discount off AGB"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who qualify and are receiving benefits from the following programs may be presumed eligible for 100% financial assistance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with valid health care coverage through non- UnityPoint Health network providers are required to access their primary network before being considered for financial assistance."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Their professional services are covered under this Financial Assistance Policy."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-7522d048646bbe60",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:16.323Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not qualify for financial assistance may receive a 20% prompt pay discount for accounts paid in full."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: February 1, 2017"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not qualify for financial assistance may receive a 20% prompt pay discount for accounts paid in full."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Less than 150% 100 %"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151% to 175% 80% 176% to 200% 60% 201% to 225% 40% 226% to 250% 20%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "uninsured, underinsured, ineligible for government programs or otherwise unable to pay for medically necessary care"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "may be considered for financial assistance without completing the financial assistance application if they are unable to complete the application"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with valid health care coverage through a provider network that Floyd Valley Healthcare does not participate with may be required to access their primary network before being considered for financial assistance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "this financial assistance will apply to services provided in physician clinics, including the Floyd Valley Clinics in Le Mars, Remsen and Marcus"
+      ],
+      "page": 2
+    }
+  }
+}

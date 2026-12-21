@@ -1,0 +1,64 @@
+{
+  "file_name": "p-c4193226494b7e5a.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "May 2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–400% FPG: uninsured pay up to 10%–20% of Medicaid rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income (clinics); 10% (hospital); no interest"
+    }
+  },
+  "summary": "Niagara Falls Memorial Medical Center (NY) Financial Aid, Charity Care and Debt Collection policy, last revised 5/25 (read as May 2025), with OB-GYN and Primary Care Center sliding-fee addenda. Waives all charges below 200% FPL; 200-400% FPL sliding scale (uninsured pay up to 10%-20% of the Medicaid rate; underinsured capped share of cost-sharing). All self-pay patients get a standard adjustment regardless of eligibility (rate not stated). Eligibility ignores insurance status. Non-US residents case-by-case. Payment plans capped at 10% of income (5% at clinics)."
+}

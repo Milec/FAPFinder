@@ -1,0 +1,78 @@
+{
+  "docId": "p-8316e0d0c07c7862",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.074Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Legacy will provide uninsured hospital patients who receive Medically Necessary Services with a 35% discount from Legacy's gross charges",
+      "Financial Assistance is defined as the forgiveness of charges on an account for Medically Necessary Services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination Date: 12/94 Last Revision Date: 06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Legacy will provide uninsured hospital patients who receive Medically Necessary Services with a 35% discount from Legacy's gross charges as long as the patient has no coverage at the time of service."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance will be provided to a patient/guarantor with household income < 300% of Federal Poverty Guidelines."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "301-400 % 75%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All patients who receive Medically Necessary Services may apply for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If a patient's combined medical bills are greater than the patient's annual Household Income, the patient may be eligible for additional Financial Assistance"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Legacy may determine a patient's eligibility for Financial Assistance without a Financial Assistance Application and/or Proof of Income"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All patients who receive Medically Necessary Services may apply for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "☒ Legacy Medical Group"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Legacy will limit annual collection of the amount owing after the Financial Assistance is calculated to 20% of the patient's annualized Household Income."
+      ],
+      "page": 5
+    }
+  }
+}

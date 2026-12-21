@@ -1,0 +1,70 @@
+{
+  "docId": "p-4690263295f75efd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:18.710Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HRHS will seek payment from uninsured patients who do not qualify for Charity Care at an established Self-Pay discounted rate."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "6/0 1/2019 Russell Wagner, Executive Vice President and CFO Updated to include Attachments A , B, C, D"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "HRHS will seek payment from uninsured patients who do not qualify for Charity Care at an established Self-Pay discounted rate."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligibility for charity care discounts shall be determined using a baseline of 250% of the Federal Poverty Level Guidelines",
+        "HRHS will provide Charity Care to those uninsured patients"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding scale will be utilized to determine eligibility for partial charity care assistance."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care may include co-pays, coinsurance, deductibles and non-covered services, if the patient fully meets the financial assistance eligibility criteria."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance",
+        "Participation in Women's Infants, and Children's programs (WICs)"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care may include co-pays, coinsurance, deductibles and non-covered services, if the patient fully meets the financial assistance eligibility criteria."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Investments that could be converted to cash within 1 year will be considered when evaluating cash on hand to meet living expenses"
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "employed physicians (HRPAS) (see for Page 12 of this document for a list of providers)",
+        "Provider services from the following providers are eligible for financial assistance under Holy Redeemer's financial assistance policy."
+      ],
+      "page": 2
+    }
+  }
+}

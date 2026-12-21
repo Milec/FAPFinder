@@ -1,0 +1,60 @@
+{
+  "docId": "p-10691fe762341316",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (Charity) Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Business Office Manual 11/18"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "financial assistance may receive fully discounted care or pay a discounted fee under this policy."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "This facility will use the most current Federal Poverty Guidelines to determine eligibility under its Sliding Fee Scale financial assistance policy."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charges, as defined in this policy, are considered the amount the patient is personally responsible for paying, after all deductions, discounts and insurance reimbursements have been applied."
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals who are uninsured may be considered eligible for the most generous financial assistance in the absence of a completed Financial Assistance Application (FAA)"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charges, as defined in this policy, are considered the amount the patient is personally responsible for paying, after all deductions, discounts and insurance reimbursements have been applied."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

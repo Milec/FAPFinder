@@ -1,0 +1,48 @@
+{
+  "docId": "p-439004d634ecf973",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:41.264Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Highpoint Health - Sumner has developed this policy to outline the circumstances under which Highpoint Health - Sumner will provide free or discounted care to uninsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 04/2025 Effective 04/2025 Last Revised 04/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Amounts charged to a patient eligible for Financial Assistance under this policy will be based on the applicable discount stated in the table above multiplied by the gross charges otherwise billable to the patient."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "generally determined by measuring the patient's gross family income against the Federal Poverty Guidelines, as specified in the attached Financial Assistance Discount Guidelines (see Attachment B)."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources.",
+        "committed to providing Financial Assistance for Covered Services to uninsured patients who are unable to pay"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Covered Provider - Highpoint Health - Sumner and owned physician practices."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

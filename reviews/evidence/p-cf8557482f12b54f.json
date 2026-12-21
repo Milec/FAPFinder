@@ -1,0 +1,82 @@
+{
+  "docId": "p-cf8557482f12b54f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All Self-Pay Patients or Underinsured Patients who have ability to pay and whose income exceeds 400% FPL will receive the standard Self-Pay Discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date 1/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "a 76% discount will be applied to charges at the time of final billing"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A Free Care - Charity Care B Patient amount due reduced to 50% of Medicare Fee Schedule C Patient amount due reduced to 75% of Medicare Fee Schedule",
+        "1 A A B C D"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "D Patient amount due reduced to 100% of Medicare Fee Schedule"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is available for both uninsured and insured patients.",
+        "Insured patients can qualify for assistance to help cover the costs not covered by insurance, such as copays, deductibles, coinsurance, and non-covered amounts."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Any patient approved for Financial Assistance on a presumptive basis shall receive free care (100% discount)."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services provided to Medicaid eligible beneficiaries are considered a form of Financial Assistance.",
+        "Charges related to days exceeding a length-of-stay limit"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available for both uninsured and insured patients."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "that are not reimbursed by insurance or a health coverage program, such as Medicare copays or Medi-Cal cost sharing"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments under this formula will not exceed 10% of the patient's family income for a month, excluding deductions for Essential Living Expenses."
+      ]
+    }
+  }
+}

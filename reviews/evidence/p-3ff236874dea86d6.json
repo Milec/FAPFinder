@@ -1,0 +1,65 @@
+{
+  "docId": "p-3ff236874dea86d6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:05.261Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Faulkton Area Medical Center CHARITY CARE/FINANCIAL ASSISTANCE POLICY 03-012"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed Date: Administration : Sept 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive free care."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient whose family income is over 201% and below 250% of the FPL would be eligible for up to an 80% discount."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Faulkton Area Medical Center shall determine whether or not patients are eligible to receive charity for deductibles, co -insurance, or co-payment responsibilities"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances resulting from failure to follow an insurance carrier's requirements may be excluded from financial assistance."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy covers all professional fees for providers that are billed by Faulkton Area Medical Center."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "may be eligible for a cash discount at the discretion of the CEO and/or CFO based on case -by-case circumstances. These discounts will not be considered charity care."
+      ],
+      "page": 5
+    }
+  }
+}

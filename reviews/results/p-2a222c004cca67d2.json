@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2a222c004cca67d2.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-08-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "175% of cost"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "25% discount if >$5,000 per encounter"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical expenses > family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Regional One Health Patient Financial Assistance Policy, last revised 8/6/2026. Three tracks: income-based (100% after $25 payment at ≤300% FPG; text also says eligibility may not exceed 2.0x FPG — inconsistent, most generous used), medical-expense-based (bills exceed family income, 100% after $25), and an automatic Uninsured Discount for all uninsured (pay ≤175% of cost). Insured patients are covered only as 'medically underinsured' (>$5,000 per visit, 25% discount); the uninsured section states deductibles/copays/non-covered services are excluded from it. Presumptive eligibility via SNAP, homelessness, etc. Separate providers excluded."
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-c14496f85a09ab8f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:07:46.656Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance: Either full or partial reduction in charges to patients for emergency or Medically Necessary Health Care Services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 09/2022 Last Approved 11/2024 Effective 11/2024 Last Revised 11/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100-200% 100% 201-250% 80% 251-300% 70% 301-350% 60% 351-400% 50%"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "100-200% 100% 201-250% 80% 251-300% 70% 301-350% 60% 351-400% 50%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "but may include insurance co-payments, deductibles, or both"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the patient's financial responsibility exceeds 30% of the gross family income and the patient is otherwise unable to pay"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who meet any of the foregoing criteria for presumptive eligibility will be deemed to be eligible for a 100% discount"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible, but not on the date of service or for non-covered services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "but may include insurance co-payments, deductibles, or both"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the policy also covers the rendering of professional services by physicians and other employed or contracted providers"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

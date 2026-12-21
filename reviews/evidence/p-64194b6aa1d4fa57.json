@@ -1,0 +1,63 @@
+{
+  "docId": "p-64194b6aa1d4fa57",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Community Memorial Healthcare, Inc. to ensure the billing and collection processes for uninsured/underinsured patients reflect our commitment to serve the community"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For uninsured patients, CMH will use the lower of the responsibility calculation or Amounts Generally Billed (AGB)."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "household income levels at or below 150% of the Federal Poverty Level (FPL) with no out of pocket patient responsibility"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For households with income above 150% of FPL, out of pocket responsibility will be capped annually at 50% of household income that exceeds 150% of the FPL"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with insurance, or that are covered by government or private programs may have the private pay portion of their bill adjusted based on the Charity/Financial Assistance guidelines below."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "through their extensive asset validation, deems an account uncollectible due to lack of assets the account will be recognized as charity"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance, or that are covered by government or private programs may have the private pay portion of their bill adjusted based on the Charity/Financial Assistance guidelines below."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies only to inpatient, outpatient or emergency room services and professional services performed on the premises of CMH and only for services billed by CMH."
+      ],
+      "page": 2
+    }
+  }
+}

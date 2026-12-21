@@ -1,0 +1,81 @@
+{
+  "docId": "p-47a625b08e1929af",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:38.921Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not meet the eligibility criteria to receive Full Free Care or Discounted Care or who do not qualify for Medical Hardship will be granted a discount so that the total obligation of the patient is equal to the AGB for the care provided."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE: 11/19, 9/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will be granted a discount so that the total obligation of the patient is equal to the AGB for the care provided."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of MHS charges will be determined covered under this financial assistance policy for any uninsured or underinsured patient, or patient guarantor, whose gross family income is at or below 200% of the current federal poverty level"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family income above 200% FPL but equal to or less than 250% FPL are eligible to receive 80% discount on the patient balance due.",
+        "Family income above 350% FPL but equal to or less than 400% FPL are eligible to receive 20% discount on the patient balance due."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance will be offered to underinsured patients providing such assistance is in accordance with insurer's contractual obligations."
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, or their guarantors, are eligible for medical hardship assistance if they have incurred out-of-pocket obligations resulting from medical services provided by MHS, as well as other healthcare providers, that exceed 25% of the greater of family income or family assets."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as: 1. homelessness or receipt of care from a homeless clinic or shelter;"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is typically not available for patient co-payment or balances after insurance when a patient fails to comply reasonably with insurance requirements such as obtaining proper referrals or authorizations."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "only those assets that are reasonably available and convertible to cash, excluding assets necessary for the patient's daily living, are considered",
+        "are not routinely or automatically applied to Medicare deductibles or coinsurance amounts"
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services provided by MHS-employed health care providers delivered in MHS facilities are eligible under this financial assistance policy"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Those services that meet the eligibility criteria for the Cash Pay Rate and are rendered to a patient that meets the criteria as a Cash Pay Rate Patient and has signed the Cash-Retail Waiver of Liability."
+      ],
+      "page": 4
+    }
+  }
+}

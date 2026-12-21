@@ -1,0 +1,78 @@
+{
+  "docId": "p-8a381ac8ac9f44f6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:38.749Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount: Patients without any form of health coverage or third party payer are considered self- pay and Trinity Health will apply a 40% discount for all medially necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 11/2025 Last Revised 11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients that do not qualify for the Trinity Health Financial Assistance program, will be eligible to receive a 40% Uninsured Discount."
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household or family income must be below 275% of the Federal Poverty Income Guidelines."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured:A patient with third-party insurance who faces financial limitations or cost-sharing responsibilities"
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, or their guarantors, may be considered for Medical Hardship Assistance if they have incurred substantial out-of-pocket expenses equal to or greater than 30% of their estimated annual household income and assets"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients with active North Dakota Medicaid coverage at the time of service may be presumptively approved for Financial Assistance without completing a Financial Assistance Application."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "non-covered services provided to those eligible for Medicaid or other indigent care programs, including charges for days exceeding a length of stay limit"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Trinity Health reserves the right to deny financial assistance to individuals who decline insurance coverage even though eligible.",
+        "patients may not be eligible for financial assistance if their health insurance designates Trinity Health as out-of-network"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Trinity Health facilities covered under this guideline include(s) Trinity Hospital, Trinity-St Joseph's Hospital, Trinity Medical Group"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "financial assistance may also be extended to patients outside of this criteria in the event of an emergency medical condition requiring treatment at a Trinity Health facility"
+      ],
+      "page": 6
+    }
+  }
+}

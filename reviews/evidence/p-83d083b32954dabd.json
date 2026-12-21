@@ -1,0 +1,59 @@
+{
+  "docId": "p-83d083b32954dabd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:52.834Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To identify and provide financial assistance to patients that are financially or medically indigent and can demonstrate an inability to pay for the services provided to them or their families."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE(S): February 22, 2021, July 20, 2022, February 15, 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "To be eligible for a 100% reduction from charges (i.e., full write off) the patient's household income must be at or below 200% of the current Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "whose patient responsibility payments specific to medical care, even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."
+      ],
+      "page": 7
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient who does not qualify as financially needy, but whose patient responsibility payments specific to medical care, even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Once determined, due to the inherent nature of the presumptive circumstances, a 100% write off of the account balance will be administered."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "even after payment by third-party payers, exceed 30% of their gross income will be recognized as having a catastrophic medical expense."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Any provider that is not listed here is eligible for financial assistance under this policy."
+      ],
+      "page": 10
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "docId": "p-1a1b1af8da3c8092",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.238Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy defines the parameters of the Financial Assistance Policy (FAP)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 2/26/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financially or medically indigent patients with a household gross income of 0-150%, may be eligible for a financial assistance discount of 80% gross charges or Amounts Generally Billed (AGB).",
+        "household gross income of 225-250%, may be eligible for a financial assistance discount of 15% gross charges or AGB."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Self-pay patients or those with outstanding bills after all insurance payments have been received may qualify for assistance in one of the above tiers."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Any individual who receives medically necessary services is eligible to apply for financial assistance under this Policy regardless of ability to pay, insurance status, or other factors."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "ALLIED HEALTH STAFF- (Covered under FAP)"
+      ],
+      "page": 11
+    }
+  }
+}

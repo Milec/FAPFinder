@@ -1,0 +1,71 @@
+{
+  "docId": "p-45a5839b48a1f29f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.073Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NYC Care and H+H Options are two Financial Assistance programs offered to NYC H+H patients that provide for a reduction of fees for medical services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: January 31, 2025 Effective Date: February 10, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family incomes at or below 200% of the federal poverty level will receive a full 100% discount for health care services"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family incomes between 201-500% of the federal poverty level will be charged a higher fee according to Attachment"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "\"H+H Options\" is a NYC H+H program that provides discount services to Uninsured Patients or Underinsured Patients based on income and family size"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients who are actively enrolled in Medicaid with coverage for Emergency Services only shall be determined presumptively eligible for a fee reduction"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "patients who are actively enrolled in Medicaid with coverage for Emergency Services only shall be determined presumptively eligible for a fee reduction otherwise available under the Financial Assistance Program for non-emergent care"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You have available insurance coverage that could be utilized at an in-network provider, but chose to receive out-of-network care at NYC H+H"
+      ],
+      "page": 14
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients may apply for Financial Assistance Programs regardless of their immigration status or ability to pay."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment amounts may not be more than 5% of the gross monthly household income."
+      ],
+      "page": 8
+    }
+  }
+}

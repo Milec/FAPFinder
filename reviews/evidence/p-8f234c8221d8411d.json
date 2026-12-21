@@ -1,0 +1,59 @@
+{
+  "docId": "p-8f234c8221d8411d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:41.380Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Those who are uninsured, underinsured and do not qualify for assistance under State, Federal or local programs will be eligible for a hospital discounted rate."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: 10/6/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will result in a reduc on of gross charges to equal 75% of total gross charges"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household incomes that are at or below 200% of the FPG are eligible to receive free care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household incomes that exceed 200% of the FPG but are at or below 300% of the FPG qualify for a discounted payment based on a sliding scale."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Those who are uninsured, underinsured and do not qualify for assistance under State, Federal or local programs will be eligible for a hospital discounted rate."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Referrals from approved community agencies; (4) No estate (deceased)."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to offer free or discounted care to pa ents who have health insurance with high deduc bles or coinsurance"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "docId": "p-23f46ddd974aabc6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:45.617Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who are not eligible for financial assistance still qualify for an uninsured discount that is calculated for each facility"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 1/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who are not eligible for financial assistance still qualify for an uninsured discount that is calculated for each facility"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Ochsner Health shall provide a 100% Financial Assistance discount for eligible services to patients whose Family Income is at 200% of the FPL Guidelines or less."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance applies to patient liability only, including but not limited to, deductibles, co-payments, and co-insurances."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients may also be presumed to be eligible for Financial Assistance for charges on Technical and Professional Services based on evidence provided via use of a"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medically Necessary charges not covered by Medicaid or indigent care programs may be presumed eligible for Financial Assistance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance coverage considered out of network at Ochsner Health, identified through the application process, will be determined ineligible for Financial Assistance."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial Assistance is available for all Professional Services and Technical Services, except for the following"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Pre-paid, fixed price services;"
+      ],
+      "page": 3
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

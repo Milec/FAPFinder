@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2b23a95c7d888c37.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-12-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "≤115% of Medicare rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: reduced to AGB/Medicare reimbursement"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Shore Medical Center (NJ) Charity Care and Financial Assistance Policy, signed 12/16/2024 (original 2015, reviewed 1/14/2020). Uninsured ≤200% FPG free; 201–300% discounted to AGB/Medicare-based amounts. Separately, all uninsured/underinsured not qualifying for programs get a discounted rate of ≤115% of Medicare (NJ statute). Policy says it is not intended to give free or discounted care to insured patients with high deductibles/coinsurance unless they otherwise qualify (red flag), though 'underinsured' is named. Named physician groups excluded."
+}

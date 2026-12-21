@@ -1,0 +1,58 @@
+{
+  "docId": "h-3ed65a3cbd522ad5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:03:23.026Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "you will be eligible for self-pay discounts from your total charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "University Hospital charges are discounted by 60 percent.",
+        "University Physicians charges are discounted by 45 percent."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full assistance if annual income is less than:"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial assistance (sliding scale) if annual income is:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have no third-party liability payer",
+        "Co-pays, deductibles and co-insurance amounts are not eligible under this policy."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "University Physicians Financial Assistance"
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "If you are not a Missouri resident or not lawfully present in the US, your request for assistance"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "You may set up a payment plan and may have up to 18 months to pay your bills, interest free."
+      ]
+    }
+  }
+}

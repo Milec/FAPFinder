@@ -1,0 +1,59 @@
+{
+  "docId": "p-271ff3ea7b792ddd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:30.688Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Frio Regional Hospital is committed to providing charity care to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 09/2022 Effective 09/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose gross monthly family income is above 100% but no more than 300% of the FPL are eligible to receive free care"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "the amount owed by the patient after payment by all third-party payers must exceed ten percent (10%) of the patient's yearly gross income and the patient must be unable to pay the remaining bill"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid Program participants where coverage is denied for maximum confinement or non-covered services."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

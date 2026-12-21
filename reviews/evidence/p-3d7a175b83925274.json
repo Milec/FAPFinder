@@ -1,0 +1,39 @@
+{
+  "docId": "p-3d7a175b83925274",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:26.251Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The MCHD Charity Program is a way for Moore Coun- ty community members to get assistance with qualify- ing medical bills"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "MCHD provides financial help on a sliding scale, based upon the federal poverty level (\"FPL\") guidelines."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients can receive financial help if they meet certain household income levels that show a genuine need for charity resources and are currently uninsured."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Care must be provided at a MCHD facility, such as the hospital or emergency room, or by a physician clinic that is a part of the MCHD family."
+      ],
+      "page": 1
+    }
+  }
+}

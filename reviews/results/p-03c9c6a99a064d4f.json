@@ -1,0 +1,64 @@
+{
+  "file_name": "p-03c9c6a99a064d4f.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-02-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "reduced to highest-volume commercial payor rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: patient pays 5%–20% of AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket >10% of annual gross income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income; interest ≤2%"
+    }
+  },
+  "summary": "Northwell Health FAP (NY), approved 2/24/2026. All uninsured patients automatically get a reduction to the highest-volume commercial payor rate; free care at or below 200% FPG and 5%–20% patient responsibility at 201–400% FPG (100% at 401–500%) for uninsured and underinsured patients. Underinsured means out-of-pocket costs above 10% of income. Presumptive via soft credit inquiries. Covers Northwell-employed physicians only. Non-NY residents case-by-case (a state rule, not international); immigration status not considered. Installments capped at 5% of gross monthly income."
+}

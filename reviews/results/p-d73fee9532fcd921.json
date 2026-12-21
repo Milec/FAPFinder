@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d73fee9532fcd921.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-12-03",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Norton Healthcare (Kentucky) FAP 3549.7, effective 12/03/2025. Free care for patients with family income at or below 350% FPG and assets at or below 200% of DSH guidelines; uninsured, or an unpaid balance after insurance paid or rejected the claim. No sliding scale, catastrophic tier or presumptive eligibility. Patients who elect under the Do Not Bill Insurance Policy not to bill their insurer, or decline to insure a minor child, are ineligible (scored as opt-out; type of exclusion is a judgment call). Non-covered Medicaid services and days beyond length of stay may count as charity care. Non-emergent care limited to residents of KY, IN, TN, OH, IL."
+}

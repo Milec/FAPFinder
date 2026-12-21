@@ -1,0 +1,60 @@
+{
+  "docId": "p-bfe1f1ca4317f9b8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:59.643Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Most Recent Review: 05/21/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% assistance for applicants within 0-200% FPL, the patient has zero financial responsibility."
+      ],
+      "page": 11
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% assistance for applicants within 201-300% FPL, the patient has 25% financial responsibility.",
+        "25% assistance for applicants within 351-400% FPL, the patient has 75% financial responsibility."
+      ],
+      "page": 11
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All patients, regardless of their ability to pay, insured or uninsured, may apply for financial assistance under this policy."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "St. Charles will perform a prescreening on eligible patients to determine presumptive eligibility for financial assistance."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All patients, regardless of their ability to pay, insured or uninsured, may apply for financial assistance under this policy."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare Indigent adjustments are charity adjustments that do not qualify as charity care. These adjustments are classified as bad debt adjustments and are applied to qualified services claimed on the annual Medicare Cost Report."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The St. Charles FA Program applies solely to St. Charles hospitals, clinics, and providers."
+      ],
+      "page": 6
+    }
+  }
+}

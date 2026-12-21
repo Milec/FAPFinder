@@ -1,0 +1,53 @@
+{
+  "docId": "p-971f0859055b4a22",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:08.262Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CAMC will offer a 53 percent discount off gross charges for emergency and medically necessary health care to uninsured patients who do not qualify for the Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Publication Date June 02, 2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "CAMC will offer a 53 percent discount off gross charges for emergency and medically necessary health care to uninsured patients who do not qualify for the Financial Assistance Program"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "patients earning 200 percent of the Federal Poverty Guidelines or less will receive a full discount off the patient's balance due for emergency or medically necessary health care services"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "patients earning above 200 percent of the Federal Poverty Guidelines and up to 300 percent of the Federal Poverty Guidelines will receive a 53 percent discount off the patient's"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients may be uninsured, underinsured, or ineligible for any local, state, and federal assistance programs."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "CAMC has determined that patients receiving assistance from certain federal or state agencies presumptively qualify for Financial Assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients may not be eligible if they are covered by a commercial company that: (A) Does not have a contract with CAMC and will not pay out-of-network benefits to CAMC"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

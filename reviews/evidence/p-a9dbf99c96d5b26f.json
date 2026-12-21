@@ -1,0 +1,59 @@
+{
+  "docId": "p-a9dbf99c96d5b26f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:02.684Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance (501R Compliant)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Revised: 11/05, 10/08, 06/10, 8/11, 11/14, 3/15, 8/15, 5/18"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a demonstrated family income at or below 200% of the published Federal Poverty lines are eligible for 100% discount on any qualifying balances."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with a demonstrated family income between 201% and 300% of the federal poverty line are eligible for 50% discount on qualifying balances."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "financial assistance is available to low-income, uninsured, and underinsured patients, to ensure their health-care needs are met."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients can auto qualify for a full or partial charity care discount if the hospital's credit assessment tool or one of our collection agencies determines that the guarantor has a \"low likelihood\" of payment."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "financial assistance is available to low-income, uninsured, and underinsured patients, to ensure their health-care needs are met."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a modified payment plan, not to exceed 10% of their monthly income, as required under New York State Charity Care guidelines."
+      ],
+      "page": 2
+    }
+  }
+}

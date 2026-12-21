@@ -1,0 +1,64 @@
+{
+  "file_name": "p-561075314482b6a1.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-01-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–275% FPG: 75%–50% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "275% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Campbell County Health (WY) Financial Assistance policy, revised and approved 01-15-25. Free care at or below 200% FPG; 75% at 201–250% and 50% at 251–275% FPG (Exhibit II). Uninsured and underinsured eligible after insurance pays; residents of Campbell, Weston and Crook counties only. Presumptive list includes Medicaid-eligible for non-covered services. Catastrophic exception is CFO discretion without a defined trigger. Exhibit III lists Campbell County Medical Group as covered; discounted cash-price services excluded."
+}

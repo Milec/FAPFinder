@@ -1,0 +1,51 @@
+{
+  "docId": "p-1c0e39867b79a68b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.239Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Wayne Memorial Hospital provides a 30% discount to Uninsured Patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Wayne Memorial Hospital provides a 30% discount to Uninsured Patients."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients with Household Income at or below 200% of the then-current Federal Poverty Guidelines are eligible for a full, 100% write-off of Wayne Memorial Hospital Gross Charges related to Covered Services."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients with Household Income at or below 300% of the then-current Federal Poverty Guidelines but greater than 200% of the then-current Federal Poverty Guidelines are eligible for a 50% write-off of Wayne Memorial Hospital Gross Charges related to Covered Services."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Patients with Household Income at or below 300% of the then-current Federal Poverty Guidelines are eligible for a write-off of any WMH remaining patient responsibility balance after insurance has paid on Covered Services under this policy"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is not available for patients who fail to reasonably comply with applicable insurance payer requirements, including, but not limited to, obtaining authorizations, referrals or other requirements for claim adjudication."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

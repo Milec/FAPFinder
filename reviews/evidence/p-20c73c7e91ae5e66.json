@@ -1,0 +1,65 @@
+{
+  "docId": "p-20c73c7e91ae5e66",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:55.093Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Define the eligibility criteria and application process for financial assistance for uninsured or underinsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Last Revised: September 26, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If a patient and/or the party responsible for payment has combined income equal to or below 200 percent of the federal poverty guidelines, the patient will have no financial responsibility for the care that HUH provides."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the patient's combined income is between 200 percent and 600 percent of the current federal poverty guidelines, the patient may qualify for discounted rates for our care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All underinsured patients presenting to HUH for non-elective, medically necessary treatment who are not able to meet their financial obligation under their health plan"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients already enrolled in certain means-tested programs are deemed eligible for a 100% financial assistance adjustment on a presumptive basis."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered/non-par services provided, including charges for days exceeding a length of stay limit, provided the patient is eligible for Medicaid or other indigent care programs"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Program does not cover routine co-pays and deductibles for patients having medical coverage (unless a hardship can be documented)"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The patient must pay no less than five percent (5%) of the total balance (the balance of all outstanding accounts combined) or twenty-five dollars ($25), whichever is greater."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

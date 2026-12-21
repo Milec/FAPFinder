@@ -1,0 +1,53 @@
+{
+  "docId": "p-74beeccac7cb104b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:55.218Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance for all uninsured and under-insured individuals under this policy is based upon the following criteria:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The Board of Directors for Labette Health has approved Patient Charges and Payment Accommodations/Financial Aid policy and/or amended this policy November, 2018."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "HHS Poverty Guidelines Percentage Adjustment At or below 150% 100% Between 151% and 175% 75% Between 176% and 200% 50% Between 201% and 250% 25% Over 251% 0%"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "HHS Poverty Guidelines Percentage Adjustment At or below 150% 100% Between 151% and 175% 75% Between 176% and 200% 50% Between 201% and 250% 25% Over 251% 0%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance for all uninsured and under-insured individuals under this policy is based upon the following criteria:"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance for all uninsured and under-insured individuals under this policy is based upon the following criteria:"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Labette Health's Amount Generally Billed charges for employed and/or contracted Physicians Group service shall be reduced by the following percentages in relation to the poverty guidelines."
+      ],
+      "page": 2
+    }
+  }
+}

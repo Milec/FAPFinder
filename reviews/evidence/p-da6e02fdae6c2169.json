@@ -1,0 +1,62 @@
+{
+  "docId": "p-da6e02fdae6c2169",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:59.188Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Charity Care program provides free medically necessary services to people who meet the hospital's eligibility criteria for Charity Care as set forth in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "The effective date for this policy is January 1, 2025."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient is Uninsured, Underinsured, or is a Patient with High Medical Costs (each a \"Qualified Patient\"); and",
+        "The patient has a Family income that does not exceed 400% of the Federal Poverty Level (FPL)."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care may also include unpaid coinsurance, deductibles, share of cost, and unpaid balances for healthcare services if the patient meets the hospital's eligibility criteria."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "ARMC may presumptively determine that a patient is eligible for Charity Care as set forth in this Section of the policy."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligible Services may also include medically necessary care provided to patients where the patient would bear responsibility for the charges, such as charges for days beyond a length of stay limit"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care may also include unpaid coinsurance, deductibles, share of cost, and unpaid balances for healthcare services if the patient meets the hospital's eligibility criteria."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "the amount qualifying for Charity Care is limited to the patient's copayments, coinsurance, deductible, and share of cost amounts unreimbursed by any other payer including Medi-Cal/Medicaid, and which is not reimbursed by Medicare as a bad debt."
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "professional services provided by providers contracted with ARMC"
+      ],
+      "page": 3
+    }
+  }
+}

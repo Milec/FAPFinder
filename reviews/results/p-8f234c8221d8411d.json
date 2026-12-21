@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8f234c8221d8411d.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2023-10-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "gross charges reduced to 75%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: reduced to AGB (Medicare rate)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Salem Memorial Hospital Financial Assistance Policy, signed 10/6/2023 (last review 09/06/2023). Free care at or below 200% FPG, AGB/Medicare-rate pricing at 200–300% FPG for uninsured patients without other coverage, and a hospital discounted rate (charges reduced to 75%) for uninsured and underinsured patients. Red flag: the policy says it does not intend to give free or discounted care to insured patients with high deductibles or coinsurance unless they otherwise qualify; underinsured access is stated elsewhere, so insured access is also Yes (ambiguous). Liquid assets are added to income. Non-employed consulting physicians are excluded."
+}

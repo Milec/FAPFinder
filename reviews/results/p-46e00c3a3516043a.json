@@ -1,0 +1,64 @@
+{
+  "file_name": "p-46e00c3a3516043a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–250% FPG: 90%–75% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "Patient responsibility ≤25% of charges; schedule e.g. $1,501–$3,000 over 30 months"
+    }
+  },
+  "summary": "Jefferson Hospital (GA) BUS-03 Financial Assistance/Indigent and Charity Policy, effective 01/01/2026. Uninsured/underinsured: 100% discount to 150% FPG, then 90%/85%/80%/75% at 175/200/225/250% FPG. Above 250% FPG, medically indigent cases are evaluated individually (no defined trigger, not scored catastrophic). Excludes hospital employees who waive insurance coverage (red flag). Payment-plan schedule given. A 'prompt pay' discount up to 50% for private-pay patients is mentioned without saying it is outside the FAP. Residents of Jefferson County only."
+}

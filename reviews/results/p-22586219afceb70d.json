@@ -1,0 +1,64 @@
+{
+  "file_name": "p-22586219afceb70d.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-04-29",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "225–450% FPG: sliding scale on AGB charges"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "specialty pharmacy only: out-of-pocket >25% of monthly gross income: 100%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ballad Health FAP PFS-400-003-BH, effective April 29, 2025. 100% aid below 225% FPG if assets are under $25,000; sliding scale on AGB charges at 225–450% FPG (scale not given). Covers uninsured, underinsured and insured patients. An Uninsured Discount is listed as part of financial assistance adjustments but not quantified (typed Combined, ambiguous). Medicaid-eligible patients get 100% without paperwork. Specialty-pharmacy aid has a separate 25%-of-income medically indigent path."
+}

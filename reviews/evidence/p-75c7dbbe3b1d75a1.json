@@ -1,0 +1,65 @@
+{
+  "docId": "p-75c7dbbe3b1d75a1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:01:58.338Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured (Self-Pay) Sliding Fee Discount Uninsured patient None AGB (Exhibit C)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "02/01/2026 FPL Table Update Appendix B"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured (Self-Pay) Sliding Fee Discount Uninsured patient None AGB (Exhibit C)"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "a patient may qualify for SFAP if the patient's household income does not exceed 300% of the established FPG set forth for the current year."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and Insured Charity Care Discount Household income up to 300% of FPG"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity Scoring - Patients may qualify for financial assistance using a presumptive charity scoring when documentation to determine FPG is not readily available from the patient."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who would qualify financially for Medicaid or other insurances may qualify for a financial assistance discount related to medical necessary non-covered services, copays, deductibles, and co-insurance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured and Insured Charity Care Discount Household income up to 300% of FPG"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to emergency and medically necessary services provided by UMH Sparrow and its employed physicians, e.g. covered providers."
+      ],
+      "page": 1
+    }
+  }
+}

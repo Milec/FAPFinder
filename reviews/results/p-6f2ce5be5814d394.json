@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6f2ce5be5814d394.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "01/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–449% FPL: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Knapp Medical Center (Prime Healthcare, TX) FAP, last revised 01/2025. Charity care (100%) for uninsured patients at or below 300% FPL; Discount Payment Program (reduced to AGB / Medicare-Medicaid maximum) at 300–450% FPL or Medically Indigent, for uninsured and for insured patients. Insured patients are barred from Charity Care but can get the Discount Payment Program (including coinsurance/deductibles), so not coded as an opt-out red flag; borderline. Presumptive eligibility covers Medicaid non-covered services and days beyond LOS. Employed/contracted physicians not clearly covered."
+}

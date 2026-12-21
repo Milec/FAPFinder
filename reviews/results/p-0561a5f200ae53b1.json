@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0561a5f200ae53b1.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-04-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "up to 400% FPG: partial (percentages not stated)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, debt >25% of annual income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "up to 100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "18-month interest-free plan"
+    }
+  },
+  "summary": "North Big Horn Hospital (WY) Financial Assistance Program B.O. 100-38; issue date 3/15/2016, review date 04/30/2026 (used as the most recent date). 100% reduction up to 100% FPG, partial discounts (percentages not stated) up to 400% FPG; uninsured and underinsured. Catastrophic debt over 25% of annual income is adjusted off for those not otherwise qualifying. Presumptive eligibility up to 100% (deceased, homeless, Medicaid, public assistance). Covers employed and directly contracted physicians. 18-month interest-free payment arrangements."
+}

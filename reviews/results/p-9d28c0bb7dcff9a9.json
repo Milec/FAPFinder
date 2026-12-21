@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9d28c0bb7dcff9a9.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-15",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "0–150% FPG: 85%; 151–250%: 70%; 251–400%: 40% (facility)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "$50 in-person / $25 telehealth urgent care flat rate"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hurley Medical Center (MI) Financial Assistance & Discount Policy, updated 2026-01-15. No free-care tier: uninsured facility discounts of 85%/70%/40% at 0-150/151-250/251-400% FPL (professional 60/40/20%), underinsured facility-only 60/40/20%; full charges above 400%. Uninsured urgent care may pay a flat $50 / $25 rate and forgo assistance. Non-covered days and exhausted benefits are considered but no Medicaid is named. Non-citizens without SSN are eligible via credit-bureau income estimate, but non-U.S. residents are not addressed. CFO may grant case-by-case aid (no trigger)."
+}

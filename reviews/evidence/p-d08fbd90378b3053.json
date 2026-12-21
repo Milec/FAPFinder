@@ -1,0 +1,73 @@
+{
+  "docId": "p-d08fbd90378b3053",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.035Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "SolutionHealth will accept as payment in full an amount no greater than what is generally received for that service for patients covered by health insurance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Board Approved 12/14/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the hospital will accept as payment in full an amount no greater than what is generally received for that service for patients covered by health insurance"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial assistance is available to patients, or their guarantors, with annual family income at or below 250% of Federal Poverty Guidelines (FPG)."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients may be eligible for financial assistance due to medical hardship."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "are uninsured, underinsured; (iii) do not qualify for governmental assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Assets greater than $300,000 such as real estate, 401k, 403b, and savings will also be considered in determining eligibility on a case by case basis."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

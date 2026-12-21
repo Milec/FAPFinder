@@ -1,0 +1,88 @@
+{
+  "docId": "p-6c15b401cb8ea80d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:59.259Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Intermountain Health is committed to providing financial assistance to persons who have health care needs and are uninsured, underinsured, ineligible for a government program, or otherwise unable to pay for Medically Necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and Underinsured Patients with annualized family household incomes not in excess of 250% of the Federal Poverty Guidelines will be eligible for fully Discounted Care."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients meeting other eligibility criteria and whose annualized family incomes are in excess of 250% but less than or equal to 500% of the Federal Poverty Guidelines"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured Patient - an individual, with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient, or patient's Guarantor, meeting eligibility criteria for Medical Hardship shall have their Intermountain Health charges limited to 25% of their annual family income."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances that may include:",
+        "Participation in Women, Infants and Children (WIC) programs;"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance shall be based on financial need and shall not consider race, ethnicity, religion, creed, gender, age, social or immigration status, sexual orientation or insurance status."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all Intermountain Health hospital facilities, clinics, and employed physicians"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients ineligible for financial assistance and having no third-party coverage for Medically Necessary services provided by Intermountain Health will be considered for a discount as covered by the Intermountain Health Patient Discount Policy."
+      ],
+      "page": 6
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Trauma and emergency services provided in an emergency setting are covered regardless of residency status."
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

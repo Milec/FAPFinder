@@ -1,0 +1,64 @@
+{
+  "file_name": "p-87d43f99e708b4de.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-03-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "reduced to Medicare/Medicaid-based maximum (AGB), 301–500% FPG"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 80%–20% discount; 301–500%: reduced to Medicare-based maximum"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG (charity); 500% FPG with 10% hurdle (discount program)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Prime Healthcare (Saint Clare's, NJ) Patient Financial Assistance Policy, board-approved 3/18/2024. Charity care: 100% at or below 200% FPG, then 80/60/40/20% at 201–300% FPG (assets limits $7,500/$15,000). Discount Payment Program for 301–500% FPG uninsured, and insured patients with out-of-pocket over 10% of income, caps balance at the Medicare/Medicaid-based maximum. Insured cost-sharing covered (charity path has no hurdle). Medicaid denials and days beyond LOS are presumptive charity. Physicians not employed/contracted are not covered; interest-free plan without a numeric cap."
+}

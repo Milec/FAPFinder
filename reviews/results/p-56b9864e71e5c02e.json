@@ -1,0 +1,64 @@
+{
+  "file_name": "p-56b9864e71e5c02e.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-05",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤300% FPG (after third-party payment, excluding copays)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG or non-NC resident, medical debt >20% of household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100% at ≤200% FPG"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "36 months, ≤5% of monthly household income (200–300% FPG)"
+    }
+  },
+  "summary": "UNC Health system financial assistance and medical debt mitigation policy, effective 01/2026 (latest approval signature 1/5/2026). 40% uninsured discount regardless of income; NC residents at or below 300% FPG: 100% to 200%, 75% 201-250%, 50% 251-300%; presumptive eligibility (non-income and income-based). Catastrophic assistance for income above 300% FPG or non-NC residents when medical debt exceeds 20% of income. Assistance applies after third-party payment but not to insurance copays; OON non-emergent excluded. International (visa) patients expressly excluded. 36-month/5% plan for 200-300% FPG."
+}

@@ -1,0 +1,47 @@
+{
+  "docId": "p-5cdd0d2b8185ee5b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:10:19.447Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care and Financial Assistance Eligibility Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 5/2011; 4/1/12, 5/1/16,3/17,1/19"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the Federal Poverty Guidelines (FPL) are eligible for a complete charity write-off."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, ineligible for government assistance or who are unable to pay for their care"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Hospital Medicine, Emergency"
+      ],
+      "page": 2
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "a prompt pay discount may be available under a prompt pay discount policy"
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "docId": "p-98017dab83fc83d5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:27.776Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "a 30% uninsured discount will automatically be added at the time of final billing"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised Or Downloaded: 07/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "a 30% uninsured discount will automatically be added at the time of final billing",
+        "two-part program which is for (1) uninsured individuals who, based upon their insured status, will be given the uninsured AGB assistance"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Up to 200% FPL 100% Assistance"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 250% FPL 80% Assistance 251% - 300% FPL 60% Assistance 301% - 350% FPL 40% Assistance 351% - 400% FPL 20% Assistance"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for Financial Assistance will be considered for those individuals who are underinsured,uninsured and ineligible for any government health-care benefit program"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility for Financial assistance will be awarded to anyone that meets the following criteria"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance, but fails to comply with insurance request or guidelines in such that a denial of claim has incurred, financial assistance can be denied."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following providers will accept financial assistance applications submitted to Witham Memorial Hospital"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Special pricing test/procedures paid at time of services such as, but not limited: Heart score, Lung CT, Carotid U/S, $49 Screening Mammograms"
+      ]
+    }
+  }
+}

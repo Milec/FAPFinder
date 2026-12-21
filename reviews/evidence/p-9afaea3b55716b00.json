@@ -1,0 +1,53 @@
+{
+  "docId": "p-9afaea3b55716b00",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:46.099Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients who are not eligible for financial assistance will be provided a 20% self-pay discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "ORTHOPAEDIC HOSPITAL OF WISCONSIN FINANCIAL ASSISTANCE POLICY January 1, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with income less than or equal to 250% of the Federal Poverty Level (\"FPL\"), will be eligible for 100% charity care write off"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with incomes above 250% of the FPL but not exceeding 400% of the FPL, will receive a sliding scale discount"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and insured Patients with income greater than 400% of FPL may receive assistance based on a \"Means Test\"."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "may include the use of presumptive scoring to determine eligibility notwithstanding an"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "\"Patient\"- means those uninsured persons who receive medically necessary care at OHOW"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "although they are not need-based and are not intended to be subject to 501(r)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "docId": "p-2346793b2a9ba564",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:55.139Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Policy/Sliding Fee Discount Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date 12/23/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those with incomes at or below 100% of poverty will receive a full 100% discount for health care services."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101-150% of FPG 75% 151-300% of FPG Account reduced to Medicare Allowable"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Individuals may be considered eligible for the most generous financial assistance in the absence of a completed Financial Assistance Application (FAA) if:"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If the payer is Medicare, the account is reviewed and the Medicare Bad Debt uncollectible code should be used to adjust the account balance"
+      ],
+      "page": 3
+    }
+  }
+}

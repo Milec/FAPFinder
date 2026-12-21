@@ -1,0 +1,61 @@
+{
+  "docId": "p-7915825fa1e0582e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:29.814Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discount: A discount of 85% off of acute care gross charges and 52% off of professional gross charges (for BHC employed providers only) available to Uninsured patients.",
+      "The patient must have a total gross Family Income of less than 300% of the current Federal Poverty Guideline (FPG)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: October 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Self Pay Discount will be automatically applied to Uninsured patients."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "BHC will maintain a Financial Assistance program consisting of 100% write off of gross charges.",
+        "The patient must be either Uninsured or Underinsured."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: A patient covered by insurance but who cannot afford the out-of-pocket financial responsibility. (i.e., co-insurance, deductible)"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility may be determined on the basis of individual life circumstances that may include qualification through"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient must be either Uninsured or Underinsured."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Baptist Medical Group, LLC Participating Baptist Physician Associates, LLC Participating"
+      ],
+      "page": 7
+    }
+  }
+}

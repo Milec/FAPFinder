@@ -1,0 +1,74 @@
+{
+  "docId": "p-db2d810c52777c91",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:39.316Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured discount: Patients identified by McLeod Health as self-pay who are not covered by health insurance or another third-party source are provided with an uninsured/self-pay discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 06/2026 Effective 06/2026 Last Revised 06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured discount: Patients identified by McLeod Health as self-pay who are not covered by health insurance or another third-party source are provided with an uninsured/self-pay discount"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance: Patient whose gross family income is at or below 200% FPL will receive 100% on Uninsured or Balance After Insurance"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income >= 200% and < 225% of FPL; 10% of the amounts generally billed to (received by the hospital for) patients with insurance coverage will be due as the expected payment"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Partial Financial Assistance: Patient whose gross family income is more than 200% and at or below 300% will be expected a partial discount on uninsured balances and balance after insurance."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Any patient whose uninsured balance or balance after insurance exceeds 20% of the patient's annual gross family income will be provided with a 100% charity care discount for the balance in excess of 15% of the patient's gross family annual income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may also be determined on the basis of individual life circumstances"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is not available for charges not covered due to the patient choosing to receive services out of network.",
+        "If the applicant was eligible for group health insurance that would have covered services provided but elected not to have coverage through the employer, the account will not be eligible for financial assistance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Take into account the patient's available assets and all other financial resources available to the patient."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all McLeod Health hospital and physician services"
+      ],
+      "page": 3
+    }
+  }
+}

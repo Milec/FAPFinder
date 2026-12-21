@@ -1,0 +1,67 @@
+{
+  "docId": "p-b30572ca3e5b1848",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:01:56.426Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance will be provided to patients on a sliding scale basis"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved: 01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If family income is 138% of the FPL or less: Charity Care with free care to the patient."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If family income is 139% to 400% of the FPL: Reduced Care to the patient at 100% of the Medicare Fee Schedule and reasonable payment terms."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "or have insurance with high medical costs or out-of-pocket expenses not reimbursement by insurance or a health coverage program"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Information from the predictive model may be used to grant presumptive eligibility"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "charges related to days exceeding a length-of-stay limit"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "patients who have no health insurance to pay for medically necessary care or have insurance with high medical costs"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Monetary assets cannot be considered when determining a patient's eligibility."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments will not be more than 10% of a patient's family income for a month"
+      ],
+      "page": 4
+    }
+  }
+}

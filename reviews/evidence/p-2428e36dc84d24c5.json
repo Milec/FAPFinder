@@ -1,0 +1,39 @@
+{
+  "docId": "p-2428e36dc84d24c5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:24.062Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this collection policy is to ensure that, in connection with CPMC's efforts to bill and collect for services rendered"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: Original Effective Date: Revised Date: Patient Financial Services, Admissions, Emergency Department, Provider Based Clinics 10/30/2014 3-30-16"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Prompt pay discounts do not apply to accounts receiving a SharePay adjustment to their account or to balances due after insurance."
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "agreeing to pay their account balance interest free over a 1-24 month period, depending upon the size of the liability"
+      ],
+      "page": 3
+    }
+  }
+}

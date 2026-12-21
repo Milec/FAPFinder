@@ -1,0 +1,81 @@
+{
+  "docId": "p-425343c12cafb08e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:33.298Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care: Patients, or their Guarantors, with annualized Family Income at or below 400% of the FPL"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "April 2024 Revised Policy approved by BILH EVP/CFO"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "BIDHP will provide care at 100% discount under this policy for patients/Guarantors whose Family Income is at or below 400% of the current FPL"
+      ],
+      "page": 17
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance will be offered to eligible underinsured patients, providing such assistance is in accordance with the insurer's contractual agreement."
+      ],
+      "page": 17
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical Hardship: A 100% discount will be provided for eligible patients whose medical debt is greater than or equal to 25% of their Family Income"
+      ],
+      "page": 17
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as:",
+        "Patients/Guarantors determined to be Homeless."
+      ],
+      "page": 20
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients/Guarantors who qualify for state Medicaid programs will be eligible for Financial Assistance for any cost sharing obligations associated with the program or non-covered services."
+      ],
+      "page": 20
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out-of- Network co- payments, coinsurance and deductibles are not eligible for Financial Assistance. Likewise, insured patients who opt to not utilize available third party coverage (\"voluntary self-pay\") are not eligible"
+      ],
+      "page": 17
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Sufficient Asset level"
+      ],
+      "page": 19
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance policy also covers the charges from the i ndividuals and entities listed in this section below for services provided within the Hospital facilities listed above",
+        "Harvard Medical Faculty Physicians at Beth Israel Deaconess Medical Center (HMFP)"
+      ],
+      "page": 31
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients that do not qualify for public assistance or Financial Assistance will be provided a discount of 40% contingent upon prompt payment of their account balance"
+      ],
+      "page": 29
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "available to all patients meeting the eligibility requirements set forth in this policy, regardless of geographic location or residency status"
+      ],
+      "page": 16
+    }
+  }
+}

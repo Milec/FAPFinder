@@ -1,0 +1,64 @@
+{
+  "file_name": "p-82de3625b9cfec01.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-02-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB (47.8% LMH / 53.2% LMP) at 401%+ FPG"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 76%; 401%+: AGB discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG: 100%; 301–400%: 76%; 401–500%: AGB discount"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket >25% of gross annual family income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Lima Memorial Health System (OH) Hospital Financial Assistance, Billing and Collections Policy #205, revised 2/24/2026. Ohio HCAP free care at ≤100% FPG; for uninsured up to 100% off at ≤300% FPG, 76% at 301–400%, AGB discount at 401%+ (self-pay discount needs no application at 400%+, hence Combined). Insured patients get 100%/76%/AGB discounts on cost-sharing up to 500% FPG. Medical catastrophic indigence at any income caps out-of-pocket at 25% of income. Excludes insured patients who opt out of billing insurance and out-of-network care. Uses the 413.89 asset wording."
+}

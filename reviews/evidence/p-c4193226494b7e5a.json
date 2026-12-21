@@ -1,0 +1,79 @@
+{
+  "docId": "p-c4193226494b7e5a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:55.231Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For all self-pay individuals regardless of charity care eligibility status, the Hospital will consistently apply a standard adjustment to charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 1/1/07, 2/08, 2/09, 2/10, 2/11, 4/12, 8/12, 4/13, 5/14, 2/15, 5/16, 10/16, 10/17, 8/18, 8/18, 12/19, 2/20, 8/20, 4/21, 5/22, 2/23, 2/24, 1/25, 5/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "For all self-pay individuals regardless of charity care eligibility status, the Hospital will consistently apply a standard adjustment to charges."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Policy provides a full adjustment for individuals and families with annual incomes at or below 200% of the FPG with no allowance for a nominal charge;"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: Sliding scale up to 10% of the amount that would have been paid for the service(s) by Medicaid.",
+        "Uninsured patients: Sliding scale up to 20% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 15
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients: Up to a maximum of 10% of the amount that would have been paid pursuant to such patient's insurance cost sharing"
+      ],
+      "page": 15
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "For a one-time charity care adjustment, the individual account will automatically be run through a reliable, industry recognized web based tool, Search America, to determine adjustment amount."
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If the patient is eligible for Medicaid, but the service is non-covered by Medicaid, Financial Assistance will automatically be applied to the patients account."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for adjustments is based on income and family size and no other factors (e.g. assets, insurance status, participation in the Health Insurance Marketplace, citizenship, population type)."
+      ],
+      "page": 6
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients must be located in the Primary Service Area or a resident of the United States in order to qualify for Financial Assistance. Other areas will be determined on a case by case basis."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payment plans cannot exceed 5% of patients income",
+        "No interest will be charged on payments due."
+      ],
+      "page": 22
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

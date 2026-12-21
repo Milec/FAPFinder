@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6aaa827888c49db6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "rev0924",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mayo Clinic Minnesota FAP, dated only by form code rev0924. 100% adjustment at or below 200% FPG (income and assets), 50% adjustment up to 400% FPG; for uninsured and under-insured, but insured patients must be in-network and patients who decline coverage may be denied (red flag). Presumptive eligibility via Medicaid enrollment or market data. 'Catastrophic circumstances' and humanitarian cases are discretionary with no defined trigger, so catastrophic = No; non-U.S. residents only via humanitarian/student exceptions. Assets considered generically, not Medicare-specific."
+}
