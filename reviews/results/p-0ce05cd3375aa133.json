@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0ce05cd3375aa133.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–250% FPG: patient pays first $500–$2,000"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Central Valley Medical Center (UT) FAP, effective July 1, 2022. Uninsured patients automatically receive at least the AGB discount without an application (Combined). Underinsured patients get the difference between payments and AGB. Additional income-based Charity Care schedule: patient share $0 at or below 100% FPL, first $500 to $2,000 of the bill at 101-250% FPL. A timely-pay cash discount is 'in addition to' the policy. ED physicians and listed clinics are covered."
+}

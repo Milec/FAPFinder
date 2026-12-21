@@ -1,0 +1,64 @@
+{
+  "file_name": "p-dcdc97046e8934a0.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-04-22",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "35% (hospital); 20% (ambulatory)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: 75%–69% (AGB)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bill >150% of annual gross income: 75% discount"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "35% hospital / 20% ambulatory self-pay discount"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "direct plan ≤12 months; HELP Financial ≤36 months at 0%"
+    }
+  },
+  "summary": "Beacon Health System consolidated FAP, last revised 4/15/2025 and signed 4/22/2025. Uninsured patients get an automatic 35% hospital (20% ambulatory) discount that cannot be combined with other discounts (Combined). Free care at or below 200% FPG, 75% at 201–300%, AGB (69%) at 301–350%; a catastrophic path gives 75% off when the bill exceeds 150% of income. Insured balances and Medicare patients are eligible, but services denied for non-compliance with insurance rules are excluded. Employed physician coverage is inferred from the physician-services discount; a list of non-covered groups is attached."
+}

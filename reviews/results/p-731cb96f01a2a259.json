@@ -1,0 +1,64 @@
+{
+  "file_name": "p-731cb96f01a2a259.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-04-07",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 70% (≤AGB)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly income, interest-free"
+    }
+  },
+  "summary": "Providence Oregon Financial Assistance (Charity Care) Policy, implemented 4/7/2026, for insured and uninsured patients (income at or below 400% FPL). Free care at or below 300% FPL; 70% discount (capped at AGB) at 301–400% FPL; one-time catastrophic write-off inside the 301–400% band when medical bills exceed 20% of income. Presumptive screening via Experian with 100/75/50/25% write-offs. Medicare patients (not dual Medicaid) have assets collected per CMS. Uninsured \"will receive a discount\" with no rate stated (scored Yes loosely). Payment plans capped at 10% of monthly income."
+}

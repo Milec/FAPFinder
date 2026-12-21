@@ -1,0 +1,48 @@
+{
+  "docId": "h-2280b9741d64a4ee",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:42.889Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Up to 100% if the total household income is less than 200% of the Federal Poverty Guidelines (FPG)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "From 73% to 90% when the total household’s income is between 201% and 400% of the FPG"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Up to 100% if the total balance due is more than 25% of the total household’s annual income"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Doctors that are a part of our Memorial Physician Group offer financial assistance."
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Financial assistance is not available when the patient chooses to pay the “self-pay” rate that is available when the payment is made prior to service or discharge."
+      ]
+    }
+  }
+}

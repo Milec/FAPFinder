@@ -1,0 +1,51 @@
+{
+  "docId": "p-42f23f33263f0b9f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:56.383Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured care: Annual household income is less than $125,000 annually without health insurance. The uninsured care program discount for 2026 is 41%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured care: Annual household income is less than $125,000 annually without health insurance. The uninsured care program discount for 2026 is 41%."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Because their annual income is less than two times the Federal Poverty rate, they would qualify for free care after applying for Medical Assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "they would qualify for a 50% discount on their outstanding self-pay bill for the calendar year after applying for Medical Assistance"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Glencoe Regional Health may presumptively determine that a patient is eligible for financial assistance based on prior eligibility determination or meeting certain circumstances"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients must exhaust all efforts with third-party insurance, including following all the rules of their insurance policy"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "docId": "p-64f77e23c33ebfc3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes the actions that may be taken in the event of nonpayment for medical care provided by RCMH, including but not limited to Extraordinary Collection Actions (ECA)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISED/REVIEWED: 8/31/2015"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

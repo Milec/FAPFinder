@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1f8e7619069d867a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "9/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: nominal fee 10%–20% of NYS Medicaid rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of gross monthly income"
+    }
+  },
+  "summary": "Rome Health (NY) Financial Assistance Program, last revised 9/2026. Income up to 400% FPG: 100% discount at or below 200% FPG; nominal fee of 10% (201-300%) or 20% (301-400%) of the NYS Medicaid rate, for uninsured and underinsured alike. Excludes accounts where patients choose not to have their insurer billed. Medicaid-eligible patients with non-covered services qualify. Payments capped at 5% of gross monthly income. Employed providers covered. Eligibility is open to people 'within the State and beyond' (not clearly international, so No)."
+}

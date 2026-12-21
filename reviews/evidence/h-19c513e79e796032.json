@@ -1,0 +1,41 @@
+{
+  "docId": "h-19c513e79e796032",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.997Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Financial Assistance Program (FAP) is for Delta Health"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "### FAP Charity Care Discount Scale:"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All Guarantors, whether insured or uninsured, become eligible for a discount under FAP by completing the Charity Care Application"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans for patients who qualify cannot be more than four (4) % of the patient’s gross monthly income for bills from the hospital."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All Guarantors, whether insured or uninsured, become eligible for a discount under FAP by completing the Charity Care Application"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

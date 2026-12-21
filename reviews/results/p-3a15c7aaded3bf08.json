@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3a15c7aaded3bf08.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-06-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "UMC Health System (Lubbock, TX) FAP, revised June 6, 2024. No income tiers: uninsured patients not eligible for other programs (e.g. county indigent program) automatically get charges reduced to AGB; no application needed. Eligibility is limited to uninsured patients (those with exhausted days or non-covered charges are treated as uninsured), so scored as insured exclusion. Exhausted-days language is not Medicaid-specific, so Medicaid non-covered/LOS is No (borderline). Covers named ER physician, radiologist and professional-services groups."
+}

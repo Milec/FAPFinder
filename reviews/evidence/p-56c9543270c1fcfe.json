@@ -1,0 +1,66 @@
+{
+  "docId": "p-56c9543270c1fcfe",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:19.867Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients and patients who qualify for financial assistance will not be charged for emergency or other medically necessary care at rates higher than the \"amounts generally billed\" to third payers.",
+      "Conway Regional Health System recognizes, as a not-for-profit health care delivery system, its obligation to provide financial assistance to patients in need of such."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 1/1/19 Revised 1/1/22 Revised 1/1/17 Revised 1/1/20 Revised 1/1/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The current AGB discount of 74% at Conway Regional Medical Center, 62% at Conway Regional Health System Primary and Specialty Care Clinics, and 52% at Conway Regional Rehabilitation Hospital"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligibility for uncompensated services is limited to persons whose verifiable family income is equal to or less than 225% of the current poverty income guidelines"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligibility for reduced compensation services is limited to persons whose verifiable income is greater than 225% of the current poverty income guidelines but not greater than 300% of the current poverty income guidelines"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This Policy will be applied equally to all patients regardless of payer source."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In the following situations (known as presumptive financial assistance), a patient is deemed to be eligible for 100% reduction of charges"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If a patient was eligible for Medicaid on the date of service, but had exhausted their Medicaid benefits."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This Policy will be applied equally to all patients regardless of payer source."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

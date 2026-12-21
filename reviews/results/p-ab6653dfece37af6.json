@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ab6653dfece37af6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-06-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: sliding scale based on AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "full assistance at ≤250% FPG"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Altru Health System FAP (policy 2614), reviewed/revised 06/01/2024. Full assistance at 250% FPG or less; 251-400% FPG receives a partial sliding-scale discount based on AGB (no percentages given). Presumptive eligibility uses a third-party predictive model for uninsured patients at or below 250% FPG. The policy does not say whether insured balances qualify, so insured access is No; applicants must exhaust other payment sources. Physician services billed by Altru are covered."
+}

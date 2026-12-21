@@ -1,0 +1,64 @@
+{
+  "file_name": "p-dae9923c9164214c.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2020-02-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "$15,950 income (family of 1)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "$15,951–$27,150 income (family of 1): 75%–63% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "63%, 75% or 100% discount"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Southern Ohio Medical Center Financial Assistance Policy (Charity) PFS 01.03, revised 02/10/2020. Eligibility: uninsured, underinsured or ineligible for government programs. Table gives 100% discount at low incomes (HCAP charity), 75% and 63% discounts at higher incomes (dollar bands, family of 1 to 6). All uninsured patients also get a 40% self-pay discount, so typed Combined. Presumptive scoring via a data platform. Physician groups are listed as not covered. FPG percentages are not stated for the bands, so dollar amounts are reported."
+}

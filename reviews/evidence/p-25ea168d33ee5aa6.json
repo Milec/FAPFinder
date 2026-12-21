@@ -1,0 +1,59 @@
+{
+  "docId": "p-25ea168d33ee5aa6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:05.696Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy (FAP): The hospital policy that outlines:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "HHH851/0926"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial assistance includes a range of benefits from free/charity care, stratified discounted care, payment plans, to assistance with insurance obligations."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial assistance includes a range of benefits from free/charity care, stratified discounted care, payment plans, to assistance with insurance obligations."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may act as a secondary payor if the patient has commercial coverage. The secondary coverage may provide for a reduction in the amount of co-payments, deductibles, and co-insurance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may act as a secondary payor if the patient has commercial coverage."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "FAP includes all-inclusive of Part A (HHH) and Part B (Physician) services"
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Approved payment plans will not include interest, and total monthly payments may not exceed 20% of a patient's gross monthly income."
+      ],
+      "page": 5
+    }
+  }
+}

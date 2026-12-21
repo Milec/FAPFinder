@@ -1,0 +1,63 @@
+{
+  "docId": "p-d36afa8f577429a2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:07:04.419Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 03/07/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "CH will offer a reduction up to 100% of the patient portion of billed charges for households with income at or below 225% of Federal Poverty Guidelines."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "CH will offer catastrophic assistance on a sliding fee scale for uninsured patients with income between 225% and 500% of the federal poverty guidelines."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The reduction applies to uninsured patients as well as underinsured patients as defined in this policy."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Information from the predictive model may be used by CH to grant presumptive eligibility in cases where there is an absence of information provided directly by the patient."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The reduction applies to uninsured patients as well as underinsured patients as defined in this policy."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "CONCORD HOSPITAL COVERED LOCATIONS/PROVIDERS UNDER FINANCIAL ASSISTANCE PROGRAM"
+      ],
+      "page": 9
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the remaining balance of their accounts may be set up on a payment plan for up to 24 months."
+      ],
+      "page": 5
+    }
+  }
+}

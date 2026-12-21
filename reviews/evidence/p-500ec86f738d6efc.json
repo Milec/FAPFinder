@@ -1,0 +1,59 @@
+{
+  "docId": "p-500ec86f738d6efc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.402Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance and Sliding Scale"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised Date: 11/13/2019 Last Reviewed Date: 05/07/2020 Approved Date: 12/17/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Has income that does not exceed 100 percent of the most current federal HHS poverty guidelines."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Has income that is greater than 170 percent but does not exceed 200 percent of the most current federal HHS poverty guidelines."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Amounts considered for financial assistance will be determined based on charges for medically necessary care and treatment provided by Lucas County Health Center less available benefits from medical resources and financial resources."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility in the amount of 100% may be determined on the basis of individual life circumstances"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "less available benefits from medical resources and financial resources."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers who deliver emergency or other medically necessary care at LCHC are covered by this financial assistance policy."
+      ],
+      "page": 7
+    }
+  }
+}

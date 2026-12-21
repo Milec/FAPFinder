@@ -1,0 +1,54 @@
+{
+  "docId": "h-d60d6a5bb423ec44",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:44.032Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured/Self-Pay – financial assistance will be approved for patients who provide the required documentation and whose family income for the preceding twelve (12) months falls below 300% FPG. For those who qualify, balances will be reduced to zero."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured – financial assistance will also be approved for patients who are underinsured."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "For these patients, the balance remaining after third party liability must be $1,000 or more."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients whose family income is less than 400% FPG with an uncollectable balance that exceeds 25% of their annual family income for the preceding 12 months will also be eligible for financial assistance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured – financial assistance will also be approved for patients who are underinsured."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Financial assistance applies to certain hospital and physician services, as described herein."
+      ]
+    }
+  }
+}

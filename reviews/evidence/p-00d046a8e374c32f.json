@@ -1,0 +1,61 @@
+{
+  "docId": "p-00d046a8e374c32f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PMC shall provide fair financial assistance to underinsured or uninsured patients who meet the eligibility criteria set forth in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: July 26, 2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "271-300% 15% 251-270% 25% 221-250% 35% 181-220% 50% 151-180% 75% 0-150% 100%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "271-300% 15% 251-270% 25% 221-250% 35% 181-220% 50% 151-180% 75% 0-150% 100%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "PMC shall provide fair financial assistance to underinsured or uninsured patients who meet the eligibility criteria set forth in this policy."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "To qualify as \"medically indigent\" medical bills from PMC must exceed 15 percent of the patient's Household Income"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who meet presumptive eligibility criteria under Section B1d shall be granted full charity care (100% discount) without completing the financial assistance application."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "PMC shall provide fair financial assistance to underinsured or uninsured patients who meet the eligibility criteria set forth in this policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Waivers or discounts of Medicare or Medicaid copays or deductibles may be granted based on financial need."
+      ],
+      "page": 2
+    }
+  }
+}

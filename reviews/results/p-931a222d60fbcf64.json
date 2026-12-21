@@ -1,0 +1,64 @@
+{
+  "file_name": "p-931a222d60fbcf64.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "12/2023",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–450% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mission Regional Medical Center (Prime Healthcare, TX) Patient FAP, last revised 12/2023. Charity Care is free at or below 300% FPL for patients with no third-party coverage; the Discount Payment Program reduces balances to AGB for patients at 301-450% FPL or medically indigent, insured or uninsured. Insured patients are barred from Charity Care but may use the discount program for coinsurance, copays and deductibles. Presumptive eligibility explicitly covers Medicaid non-covered services and days past length-of-stay limits. Physicians not employed by the hospital are not covered."
+}

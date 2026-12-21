@@ -1,0 +1,64 @@
+{
+  "file_name": "h-6cf13c9549b278ac.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "120%–200% FPG: 90%–50% discount (ER/primary care)"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical expenses ≥50% of income: 50%–85% discount"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes all insured"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Newman Regional Health FAP (web text, undated). Sliding fee: ER/primary care/Express Care 100% FPG = 100% discount down to 200% FPG = 50%; other services 100%–150% FPG, 100%–50% write-off. A separate Medical Indigency Discount (medical expense/income 50% to >200%) gives 50%–85% with no income ceiling. Presumptive 100% for homeless, no estate, incapacitated. Purpose names patients \"not covered by health insurance\"; read as excluding insured (ambiguous). Kansas service-area residency required."
+}

@@ -1,0 +1,48 @@
+{
+  "docId": "p-3eaf59899ab90d85",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:04:39.132Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of HRMC to provide services without charge to eligible patients who cannot afford to pay based on HRMC guidelines."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVED BY:__Sherry Jensen______________________________07/02/2020__________ Vice President Date"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Applicants who are approved and their income are at or below 200% of the federal poverty guidelines, will be granted a 100% adjustment of the balance of the bill from the date of application."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Applicants with income over 200% of the poverty guidelines may be eligible for a discount if their income is at or below the maximum level of 250%."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical indigence or Medical hardship will be considered for MFA if the income alone does not meet the guidelines and the patient does not qualify for any assistance.",
+        "There must be $40,000 in Medical expenses to qualify for the medical hardship."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Account balances considered will include only self pay balances after all other avenues to obtain financial assistance and third party payments have been exhausted, including Medicaid."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

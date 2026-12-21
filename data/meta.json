@@ -1,22 +1,36 @@
 {
-  "generatedAt": "2026-12-15T22:29:33.429Z",
-  "total": 4704,
+  "generatedAt": "2026-12-17T03:37:15.059Z",
+  "total": 4504,
   "statesCovered": 56,
-  "withWebsite": 4654,
+  "withWebsite": 4476,
   "byOwnership": {
-    "community": 4442,
-    "federal": 198,
+    "community": 4440,
+    "federal": 0,
     "state": 64,
     "unknown": 0
   },
   "byFunding": {
-    "non-profit": 3913,
+    "non-profit": 3713,
     "profit": 791,
     "unknown": 0
+  },
+  "policyCoverage": {
+    "checked": 4491,
+    "withFap": 3342,
+    "withCharityCare": 2567,
+    "withUninsuredDiscount": 3001,
+    "missingAll": 1099,
+    "linkErrors": 116,
+    "byFetchStrategy": {
+      "http": 3764,
+      "playwright": 498,
+      "waf_manual": 229
+    }
   },
   "sources": [
     "CMS Hospital General Information",
     "HIFLD Open Hospitals",
-    "Wikidata"
+    "Wikidata",
+    "CareCarta"
   ]
 }

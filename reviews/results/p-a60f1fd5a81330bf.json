@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a60f1fd5a81330bf.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-11-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 80%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Kettering Health organization-wide FAP, effective 11/06/2026 (origin 10/3/17). KH Sliding Scale: 100% for HCAP (0–100% FPG) and up to 250% FPG, 80% from 251–400% FPG, for uninsured and insured patients with remaining balances. Presumptive eligibility includes homelessness, deceased, incarcerated and third-party scoring. Other uninsured discount programs are mentioned but not described and cannot be combined. KH Medical Group is within the policy's adoption list; private physician groups are excluded. HCAP requires Ohio residency."
+}

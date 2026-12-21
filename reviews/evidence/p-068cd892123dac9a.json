@@ -1,0 +1,59 @@
+{
+  "docId": "p-068cd892123dac9a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NYS Uniform Hospital Financial Assistance Application You may be eligible for hospital financial assistance/Charity Care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Below 200% FPL ______________________ Waive all charges"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured patients: Sliding scale up to 10% of the amount that would have been paid for the service(s) by Medicaid.",
+        "Uninsured patients: Sliding scale up to 20% of the amount that would have been paid for the service(s) by Medicaid."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients: Up to a maximum of 10% of the amount that would have been paid pursuant to such a patientOs insurance cost sharing.",
+        "if you have health insurance but have proof of paid medical expenses totaling more than 10% of your income"
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "if you have health insurance but have proof of paid medical expenses totaling more than 10% of your income"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured patients: Up to a maximum of 10% of the amount that would have been paid pursuant to such a patientOs insurance cost sharing."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments cannot exceed 5% of your gross monthly income and the rate of interest charged to the patient on the unpaid balance, if any, shall not exceed 2%."
+      ],
+      "page": 4
+    }
+  }
+}

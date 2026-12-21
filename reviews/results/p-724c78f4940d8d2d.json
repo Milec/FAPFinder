@@ -1,0 +1,64 @@
+{
+  "file_name": "p-724c78f4940d8d2d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2023-11-27",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 80%–60%, capped at AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Schneck Medical Center (IN) FAP, revised 11/2023 and approved by CEO and Board 11/27/23. Full assistance at or below 200% of CSA poverty guidelines with liquid assets under $12,000 per family member; partial 80%/60% for 201–300%, capped at AGB. Applies to uninsured and underinsured (patient responsibility after insurance). Patients may not decline their coverage to obtain assistance; non-covered charges and charges covered by insurance are excluded. Presumptive eligibility only for CHCJC clients. Provider list referenced, not reproduced."
+}

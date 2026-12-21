@@ -1,0 +1,59 @@
+{
+  "docId": "p-2548fbf078363c47",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:01.892Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "ECU Health maintains three (3) types of financial assistance:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance - Hospital Billing (09/2025)"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discount of 100% for individuals with incomes below 200% FPL."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount of at least 75% for individuals with incomes between 200% - 250% FPL. o Discount of at least 50% for individuals with incomes between 251% - 300% FPL."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "ECU Health will consistently apply discounts to uninsured and insured individuals."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "ECU Health will deem patients presumptively eligible for financial assistance based on the following non-income criteria and documentation will not be required"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "ECU Health will consistently apply discounts to uninsured and insured individuals."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "ECU Health will offer a payment plan that does not exceed a duration of 36 months with monthly payments no greater than 5% of monthly household income."
+      ],
+      "page": 3
+    }
+  }
+}

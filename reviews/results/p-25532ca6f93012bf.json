@@ -1,0 +1,64 @@
+{
+  "file_name": "p-25532ca6f93012bf.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-09-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "40%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Arkansas Valley Regional Medical Center FAP, revised 9/1/2022, following the Colorado Hospital Discounted Care Act. Uninsured patients with income not above 250% FPG get a full charity write-off; all other uninsured patients automatically get a 40% self-pay discount. Insured patients are screened only on request. Out-of-state Medicaid balances are written off as charity. Pages 4–7 (the HDC flowchart) have no extractable text. Does not mention an income-tiered sliding scale, physicians beyond AVRMC clinics, or payment-plan caps."
+}

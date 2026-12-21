@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d067eefea0b83434.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "March 2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "60% hospital / 50% professional"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income"
+    }
+  },
+  "summary": "Stanford Health Care (CA) FAP, last approved March 2025. Free care at or below 400% FPG for uninsured patients; insured patients qualify only as \"Patients with High Medical Costs\" (out-of-pocket above 10% of income, ≤400% FPG). Uninsured Patient Discount of 60% off hospital and 50% off professional charges, tied to a separate policy but listed in this policy. Medicare cost-sharing asset test cites federal bad-debt rules. Cash-pay and special pricing programs are excluded. Payment plan default 10% of income."
+}

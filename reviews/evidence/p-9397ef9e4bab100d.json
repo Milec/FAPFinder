@@ -1,0 +1,71 @@
+{
+  "docId": "p-9397ef9e4bab100d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.327Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Asistencia financiera (de beneficencia)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "FECHA ACTUAL 9/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Nivel de ingresos (de FPL) Descuento de los cargos de AGB 100 % - 200 % 100 %"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201 % - 250 % 80 % 251 % - 300 % 70 % 301 % - 350 % 60 % 351 % - 400 % 50 %"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "La asistencia financiera no incluye deudas incobrables o deficits contractuales de programas gubernamentales, pero puede incluir copagos de seguros, deducibles o ambos."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Si la responsabilidad financiera del paciente excede el 30 % de los ingresos familiares brutos y el paciente no puede pagar, el monto excedente se tratara como un descuento de asistencia financiera catastrofica"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Los pacientes que cumplan con cualquiera de los criterios anteriores para la presunta elegibilidad se consideraran elegibles para un descuento del 100 %"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Elegible para Medicaid, pero no en la fecha del servicio o para servicios no cubiertos."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "pero puede incluir copagos de seguros, deducibles o ambos."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "la politica tambien cubre la prestacion de servicios profesionales por parte de medicos y otros proveedores empleados o contratados"
+      ],
+      "page": 1
+    }
+  }
+}

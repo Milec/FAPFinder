@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5aac965353b24a12.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "09/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "reduction to top commercial payer rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 5%–20% of AGB owed; 401–500%: AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG (5%–20% of cost sharing)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket > 10% of annual gross income (prior 12 months)"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Northwell Health FAP (Policy 300.20), approved 2/6/2025 with a later 'Mod 09/2025' (file named revised 9.29.25). All uninsured patients automatically get a reduction to the top commercial payer rate regardless of means (Combined). Free care at or below 200% FPG; 5%–20% of AGB owed at 201–400% FPG; 100% of AGB at 401–500%. Underinsured (out-of-pocket over 10% of income in prior 12 months) get the same scale on cost sharing. Employed physicians covered. Non-New York residents: case-by-case with senior approval (residency, not international)."
+}

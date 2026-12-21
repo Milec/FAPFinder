@@ -1,0 +1,39 @@
+{
+  "docId": "h-e51d3269c650a214",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:02.245Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a discounted/sliding fee schedule is available based on family size and income"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Whether you have health insurance or not, our Patient Financial Services Department (PFS) and financial counselors are here to ensure you receive the care you need."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Whether you have health insurance or not, our Patient Financial Services Department (PFS) and financial counselors are here to ensure you receive the care you need."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Our short-term payment plan is interest-free and requires all outstanding balances to be paid off within one year."
+      ]
+    }
+  }
+}

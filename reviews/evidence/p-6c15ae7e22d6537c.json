@@ -1,0 +1,57 @@
+{
+  "docId": "p-6c15ae7e22d6537c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "free or discounted care consistent with the Internal Revenue Code"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates Initials 05/18 NF"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients are eligible for assistance at 100% if they qualify as Financially Indigent."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Table 1 - Patient's liability will be no more than the greater of ___% of income or net worth and as limited by amounts generally billed: FPL % of Income % of Net Worth 151-300% 10% 5% 301-500% 15% 7.5% 501% + 20% 10%"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medically Indigent qualifications are those who have medical bills and related debt from Decatur Health in excess of a percent of the greater of the patient's household income or net worth following the table below."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Decatur Health reserves the right to provide financial assistance even though an application has not been submitted, in which case the patient will be provided the maximum possible level of assistance."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Care provided by the Hospital and Hospital-employed physicians and practitioners is covered by this policy."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

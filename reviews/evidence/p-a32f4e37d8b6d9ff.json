@@ -1,0 +1,68 @@
+{
+  "docId": "p-a32f4e37d8b6d9ff",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:17Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PHELPS MEMORIAL HEALTH CENTER Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 11/23/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who qualify for financial assistance as Financially Indigent are eligible for 100% financial assistance on their balances"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "To qualify as Financially Indigent, the patient must be Uninsured or Underinsured and meet both of the following criteria:",
+        "has a copay or deductible assessed under the patient's insurance contract."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Have medical bills with the Hospital for which the patient is responsible in excess of 20 percent (20%) of Household Net Worth",
+        "the patient's total medical bills with the Hospital must exceed the greater of 10 percent (10%) of Household Net Worth or 12 percent (12%) of Household Income"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who qualify for financial assistance as Medically Indigent will be responsible for the medical bills up to the greater of 10% of their Net Worth or 12% of their Household Income. Any remaining amount will be considered financial assistance under this policy."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Circumstances in which presumptive eligibility may be utilized include, but are not limited to: homelessness, participation in WIC program, food stamp eligible"
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "a patient who is a participant or beneficiary of an employee benefit plan, insurer, or other non-governmental payer, with which the Hospital has no contractual agreement",
+        "may not be eligible for financial assistance under this policy"
+      ],
+      "page": 4
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Care provided by the Hospital, Hospital-based physicians and Hospital-based practitioners are to be covered by this policy."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

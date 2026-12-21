@@ -1,0 +1,35 @@
+{
+  "docId": "h-3a5b5a55325177d9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:02:55.624Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "If you have no insurance, you may qualify for a 15% discount through this program."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "If you have no insurance, you may qualify for a 15% discount through this program."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the balance is either discounted or the entire balance is adjusted, based on the sliding fee schedule"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

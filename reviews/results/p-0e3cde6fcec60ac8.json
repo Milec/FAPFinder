@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0e3cde6fcec60ac8.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-07-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 75%–50% charity"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Skyline Health (WA) Financial Assistance-Charity Care Policy for care on/after July 1, 2022 (no other date). 100% charity at or below 300% FPL, 75% at 301-350%, 50% at 351-400%; applies even with insurance. Mentions a separate discount for uninsured patients with no terms (Combined, Yes with no number). Non-emergent care limited to Klickitat/Skamania residents (not international). Assets standard follows CMS cost reporting: 'convertible to cash and unnecessary for the patient's daily living'."
+}

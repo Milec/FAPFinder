@@ -1,0 +1,43 @@
+{
+  "docId": "p-478e21943152941b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:36.683Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To further Mitchell County Hospital Health Systems (MCHHS) mission in meeting community needs through the provision of financial assistance for medically necessary healthcare"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE: September 28, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income as Percent of Federal Poverty Guideline Percent of Assistance Discount 0-150% 100%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured or Under-insured Patients who do not have the means to pay for services provided at MCHHS may request to be considered for awards of financial assistance under the Policy."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Uninsured or Under-insured Patients who do not have the means to pay for services provided at MCHHS may request to be considered for awards of financial assistance under the Policy."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Assets-These include checking accounts, savings accounts, trust funds and other investments."
+      ],
+      "page": 1
+    }
+  }
+}

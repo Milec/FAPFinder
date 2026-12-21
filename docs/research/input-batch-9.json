@@ -1,0 +1,2553 @@
+[
+  {
+    "domain": "adventhealth.com",
+    "hospitals": [
+      {
+        "id": "cms-060125",
+        "cmsId": "060125",
+        "name": "Adventhealth Castle Rock",
+        "city": "Castle Rock",
+        "state": "CO",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-castle-rock",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-060113",
+        "cmsId": "060113",
+        "name": "Adventhealth Littleton",
+        "city": "Littleton",
+        "state": "CO",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100211",
+        "cmsId": "100211",
+        "name": "Adventhealth Dade City",
+        "city": "Dade City",
+        "state": "FL",
+        "funding": "profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-dade-city",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100137",
+        "cmsId": "100137",
+        "name": "Adventhealth Heart of Florida",
+        "city": "Davenport",
+        "state": "FL",
+        "funding": "profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-heart-florida",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100045",
+        "cmsId": "100045",
+        "name": "Adventhealth Deland",
+        "city": "Deland",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100099",
+        "cmsId": "100099",
+        "name": "Adventhealth Lake Wales",
+        "city": "Lake Wales",
+        "state": "FL",
+        "funding": "profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100014",
+        "cmsId": "100014",
+        "name": "Adventhealth New Smyrna Beach",
+        "city": "New Smyrna Beach",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-new-smyrna-beach",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100062",
+        "cmsId": "100062",
+        "name": "Adventhealth Ocala",
+        "city": "Ocala",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100072",
+        "cmsId": "100072",
+        "name": "Adventhealth Fish Memorial",
+        "city": "Orange City",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100007",
+        "cmsId": "100007",
+        "name": "Adventhealth Orlando",
+        "city": "Orlando",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100118",
+        "cmsId": "100118",
+        "name": "Adventhealth Palm Coast",
+        "city": "Palm Coast",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100363",
+        "cmsId": "100363",
+        "name": "Adventhealth Palm Coast Parkway",
+        "city": "Palm Coast",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-palm-coast-parkway",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100077",
+        "cmsId": "100077",
+        "name": "Adventhealth Port Charlotte",
+        "city": "Port Charlotte",
+        "state": "FL",
+        "funding": "profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100364",
+        "cmsId": "100364",
+        "name": "Adventhealth Riverview",
+        "city": "Riverview",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-riverview",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100109",
+        "cmsId": "100109",
+        "name": "Adventhealth Sebring",
+        "city": "Sebring",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100069",
+        "cmsId": "100069",
+        "name": "Adventhealth Carrollwood",
+        "city": "Tampa",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-carrollwood",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100173",
+        "cmsId": "100173",
+        "name": "Adventhealth Tampa",
+        "city": "Tampa",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-tampa",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100055",
+        "cmsId": "100055",
+        "name": "Adventhealth North Pinellas",
+        "city": "Tarpon Springs",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100057",
+        "cmsId": "100057",
+        "name": "Adventhealth Waterman",
+        "city": "Tavares",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-101300",
+        "cmsId": "101300",
+        "name": "Adventhealth Wauchula",
+        "city": "Wauchula",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-wauchula",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100319",
+        "cmsId": "100319",
+        "name": "Adventhealth Wesley Chapel",
+        "city": "Wesley Chapel",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100046",
+        "cmsId": "100046",
+        "name": "Adventhealth Zephyrhills",
+        "city": "Zephyrhills",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-zephyrhills",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-170014",
+        "cmsId": "170014",
+        "name": "Adventhealth Ottawa",
+        "city": "Ottawa",
+        "state": "KS",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/locations/hospitals/ottawa",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-170208",
+        "cmsId": "170208",
+        "name": "Adventhealth South Overland Park, Inc",
+        "city": "Overland Park",
+        "state": "KS",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/locations/hospitals/south-overland-park",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-341322",
+        "cmsId": "341322",
+        "name": "Advent Health Polk",
+        "city": "Columbus",
+        "state": "NC",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://hospitalpricedisclosure.com/error/default.htm",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-450152",
+        "cmsId": "450152",
+        "name": "Adventhealth Central Texas",
+        "city": "Killeen",
+        "state": "TX",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "https://www.adventhealth.com/hospital/adventhealth-central-texas",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 1,
+      "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Company-wide policy reviewed May 21, 2026. Check facility exclusions.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "valleyhealthlink.com",
+    "hospitals": [
+      {
+        "id": "cms-490033",
+        "cmsId": "490033",
+        "name": "Warren Memorial Hospital",
+        "city": "Front Royal",
+        "state": "VA",
+        "funding": "non-profit",
+        "system": "Valley Health System",
+        "website": "https://www.valleyhealthlink.com/warren-memorial-hospital/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-491307",
+        "cmsId": "491307",
+        "name": "Page Memorial Hospital, Inc",
+        "city": "Luray",
+        "state": "VA",
+        "funding": "non-profit",
+        "system": "Valley Health System",
+        "website": "https://www.valleyhealthlink.com/page",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-490005",
+        "cmsId": "490005",
+        "name": "Winchester Medical Center",
+        "city": "Winchester",
+        "state": "VA",
+        "funding": "non-profit",
+        "system": "Valley Health System",
+        "website": "https://www.valleyhealthlink.com/WMC",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-491305",
+        "cmsId": "491305",
+        "name": "Shenandoah Memorial Hospital",
+        "city": "Woodstock",
+        "state": "VA",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.valleyhealthlink.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-511309",
+        "cmsId": "511309",
+        "name": "Valley Health War Memorial Hospital",
+        "city": "Berkeley Springs",
+        "state": "WV",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.valleyhealthlink.com/war",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-511311",
+        "cmsId": "511311",
+        "name": "Hampshire Memorial Hospital",
+        "city": "Romney",
+        "state": "WV",
+        "funding": "non-profit",
+        "system": "Valley Health System",
+        "website": "https://www.valleyhealthlink.com/hampshire",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 1,
+      "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.valleyhealthlink.com/documents/financial%20assistance/Financial-Assistance-Policy-June-2025.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "Valley Health System Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "System-wide policy lists participating Virginia and West Virginia locations.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "abrazohealth.com",
+    "hospitals": [
+      {
+        "id": "cms-030094",
+        "cmsId": "030094",
+        "name": "Abrazo Arrowhead Hospital",
+        "city": "Glendale",
+        "state": "AZ",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://www.abrazohealth.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-030110",
+        "cmsId": "030110",
+        "name": "Abrazo West Campus",
+        "city": "Goodyear",
+        "state": "AZ",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://www.abrazohealth.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-030030",
+        "cmsId": "030030",
+        "name": "Abrazo Central Campus",
+        "city": "Phoenix",
+        "state": "AZ",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://www.abrazohealth.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-030083",
+        "cmsId": "030083",
+        "name": "Abrazo Scottsdale Campus",
+        "city": "Phoenix",
+        "state": "AZ",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://www.abrazohealth.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 2,
+      "billingHubUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.abrazohealth.com/patients/financial-assistance-program",
+      "notes": "Charity Care and Compact with Uninsured discounts are described on the program page.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "browardhealth.org",
+    "hospitals": [
+      {
+        "id": "cms-100276",
+        "cmsId": "100276",
+        "name": "Broward Health Coral Springs",
+        "city": "Coral Springs",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "Broward Health",
+        "website": "https://www.browardhealth.org/bhcs",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100086",
+        "cmsId": "100086",
+        "name": "Broward Health North",
+        "city": "Deerfield Beach",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "Broward Health",
+        "website": "https://www.browardhealth.org/Default.aspx?id=3&sid=3&CWFriendlyUrl=true",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100200",
+        "cmsId": "100200",
+        "name": "Broward Health Imperial Point",
+        "city": "Fort Lauderdale",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "Broward Health",
+        "website": "https://www.browardhealth.org/Default.aspx?id=4&sid=4&CWFriendlyUrl=true",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-100039",
+        "cmsId": "100039",
+        "name": "Broward Health Medical Center",
+        "city": "Fort Lauderdale",
+        "state": "FL",
+        "funding": "non-profit",
+        "system": "Broward Health",
+        "website": "https://www.browardhealth.org/bhmc",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 2,
+      "billingHubUrl": "https://www.browardhealth.org/patients-and-visitors/billing-and-insurance/financial-assistance-program",
+      "fapPdfUrls": [
+        {
+          "url": "https://cd.browardhealth.org/-/media/broward-health/files/patients-and-visitors/fa-program-policy-23.ashx",
+          "state": "FL",
+          "isPls": false,
+          "title": "Broward Health Financial Assistance Program GA-018-055"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "The English policy link serves a PDF via ASHX. Revised June 2023, effective July 2023. Income-based assistance for uninsured residents.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "lovelace.com",
+    "hospitals": [
+      {
+        "id": "cms-320009",
+        "cmsId": "320009",
+        "name": "Lovelace Medical Center",
+        "city": "Albuquerque",
+        "state": "NM",
+        "funding": "profit",
+        "system": "Ardent Health",
+        "website": "http://www.lovelace.com/albuquerque-hospital/lovelace-medical-center",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://lovelace.com/policies-and-disclosures/price-transparency/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-320074",
+        "cmsId": "320074",
+        "name": "Lovelace Westside Hospital",
+        "city": "Albuquerque",
+        "state": "NM",
+        "funding": "profit",
+        "system": "Ardent Health",
+        "website": "https://lovelace.com/patients-and-visitors/leadership/lovelace-westside-hospital/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://lovelace.com/policies-and-disclosures/price-transparency/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-320017",
+        "cmsId": "320017",
+        "name": "Lovelace Women's Hospital",
+        "city": "Albuquerque",
+        "state": "NM",
+        "funding": "profit",
+        "system": "Ardent Health",
+        "website": "https://lovelace.com/locations/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://lovelace.com/policies-and-disclosures/price-transparency/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-320086",
+        "cmsId": "320086",
+        "name": "Lovelace Regional Hospital - Roswell",
+        "city": "Roswell",
+        "state": "NM",
+        "funding": "profit",
+        "system": "Ardent Health",
+        "website": "https://lovelace.com/patients-and-visitors/leadership/lovelace-regional-hospital/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://lovelace.com/policies-and-disclosures/price-transparency/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 2,
+      "billingHubUrl": "https://mychart.lovelace.com/Authentication/Login",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "The Lovelace site directs online bill payment to MyChart. No official English policy located.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "adventisthealthcare.com",
+    "hospitals": [
+      {
+        "id": "cms-210057",
+        "cmsId": "210057",
+        "name": "Adventist Healthcare Shady Grove Medical Center",
+        "city": "Rockville",
+        "state": "MD",
+        "funding": "non-profit",
+        "system": "Adventist Healthcare",
+        "website": "https://www.adventisthealthcare.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventisthealthcare.com/patients-visitors/billing-financial/assistance/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-210016",
+        "cmsId": "210016",
+        "name": "Adventist Healthcare White Oak Medical Center",
+        "city": "Silver Spring",
+        "state": "MD",
+        "funding": "non-profit",
+        "system": "Adventist Healthcare",
+        "website": "https://www.adventisthealthcare.com/locations/profile/white-oak-medical-center/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventisthealthcare.com/patients-visitors/billing-financial/assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 2,
+      "billingHubUrl": "https://www.adventisthealthcare.com/patients-visitors/billing-financial/assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.adventisthealthcare.com/app/files/public/cecfe073-900d-4040-99bf-98e381c6452d/AHC-FinancialAssistance-Policy.pdf",
+          "state": "MD",
+          "isPls": false,
+          "title": "Adventist HealthCare Financial Assistance AHC 3.19"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "The hospital copy has a more recent revision than the FY24 Maryland registry filing. Includes uninsured eligibility for charity care.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "cancercenter.com",
+    "hospitals": [
+      {
+        "id": "cms-110233",
+        "cmsId": "110233",
+        "name": "Southeastern Regional Medical Center, Inc",
+        "city": "Newnan",
+        "state": "GA",
+        "funding": "profit",
+        "system": "Coh Holdco",
+        "website": "https://www.cancercenter.com/southeastern/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.cityofhope.org/locations/chicago/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-140100",
+        "cmsId": "140100",
+        "name": "Midwestern Region Med Center, Inc",
+        "city": "Zion",
+        "state": "IL",
+        "funding": "profit",
+        "system": "Coh Holdco",
+        "website": "https://www.cancercenter.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.cityofhope.org/locations/chicago/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 3,
+      "billingHubUrl": "https://www.cityofhope.org/locations/chicago/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.cityofhope.org/sites/www/files/2025-09/COH%20Atlanta%20Financial%20Assistance%20Policy%202023.pdf",
+          "state": "GA",
+          "isPls": false,
+          "title": "City of Hope Atlanta Financial Assistance Policy"
+        },
+        {
+          "url": "https://www.cityofhope.org/sites/www/files/files/Illinois-COH-Financial-Assistance-Policy-012026.pdf",
+          "state": "IL",
+          "isPls": false,
+          "title": "City of Hope Illinois Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Cancer Treatment Centers of America rebranded to City of Hope. Illinois effective 2022-09-02 and Georgia effective 2023-07-01. Atlanta hub at https://www.cityofhope.org/locations/atlanta/becoming-a-patient/financial-assistance",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "firelands.com",
+    "hospitals": [
+      {
+        "id": "cms-360107",
+        "cmsId": "360107",
+        "name": "Bellevue Hospital",
+        "city": "Bellevue",
+        "state": "OH",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.firelands.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-360025",
+        "cmsId": "360025",
+        "name": "Firelands Regional Medical Center",
+        "city": "Sandusky",
+        "state": "OH",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.firelands.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 2,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Ohio filings describe charity assistance but reference only the Firelands homepage. No verified policy or billing page found.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "nacmedicalcenter.com",
+    "hospitals": [
+      {
+        "id": "cms-450656",
+        "cmsId": "450656",
+        "name": "Nacogdoches Medical Center",
+        "city": "Nacogdoches",
+        "state": "TX",
+        "funding": "non-profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://www.nacmedicalcenter.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-450508",
+        "cmsId": "450508",
+        "name": "Nacogdoches Memorial Hospital",
+        "city": "Nacogdoches",
+        "state": "TX",
+        "funding": "profit",
+        "system": null,
+        "website": "https://www.nacmedicalcenter.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 3,
+      "billingHubUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.nacmedicalcenter.com/patients/financial-assistance-program",
+      "notes": "The hospital explains charity eligibility and a separate uninsured discount program online.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "prohealthcare.org",
+    "hospitals": [
+      {
+        "id": "cms-520062",
+        "cmsId": "520062",
+        "name": "Oconomowoc Memorial Hospital",
+        "city": "Oconomowoc",
+        "state": "WI",
+        "funding": "non-profit",
+        "system": "Prohealth Care",
+        "website": "http://www.prohealthcare.org/locations/locations-v2-detail/?id=1123",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.prohealthcare.org/patients-families/billing-and-insurance/financial-assistance-and-payment-plans/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-520008",
+        "cmsId": "520008",
+        "name": "Waukesha Memorial Hospital",
+        "city": "Waukesha",
+        "state": "WI",
+        "funding": "non-profit",
+        "system": "Prohealth Care",
+        "website": "http://www.prohealthcare.org/locations/locations-v2-detail/?id=1119",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.prohealthcare.org/patients-families/billing-and-insurance/financial-assistance-and-payment-plans/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 3,
+      "billingHubUrl": "https://www.prohealthcare.org/patients-families/billing-and-insurance/financial-assistance-and-payment-plans/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.prohealthcare.org/app/files/public/0cf5b470-b8c4-470d-9c15-89657cf928c3/Financial_assistance_policy.pdf",
+          "state": "WI",
+          "isPls": false,
+          "title": "ProHealth Care Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "All ProHealth entities. Effective June 2019 and reviewed November 2025.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "tidelandshealth.org",
+    "hospitals": [
+      {
+        "id": "cms-420020",
+        "cmsId": "420020",
+        "name": "Tidelands Georgetown Memorial Hospital",
+        "city": "Georgetown",
+        "state": "SC",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.tidelandshealth.org/locations/profile/?id=3",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.tidelandshealth.org/patients-visitors/billing-insurance/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      },
+      {
+        "id": "cms-420098",
+        "cmsId": "420098",
+        "name": "Tidelands Waccamaw Community Hospital",
+        "city": "Murrells Inlet",
+        "state": "SC",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.tidelandshealth.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.tidelandshealth.org/patients-visitors/billing-insurance/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 3,
+      "billingHubUrl": "https://www.tidelandshealth.org/patients-visitors/billing-insurance/financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.tidelandshealth.org/app/files/public/ee236571-5b4a-4a7d-a4b8-c0f17fe00030/Financial%20Assistance%20Policy%2008.2026.pdf",
+          "state": "SC",
+          "isPls": false,
+          "title": "Tidelands Health Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "The full policy includes the plain language summary.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "avera-holyfamily.org",
+    "hospitals": [
+      {
+        "id": "cms-161351",
+        "cmsId": "161351",
+        "name": "Avera Holy Family Hospital",
+        "city": "Estherville",
+        "state": "IA",
+        "funding": "non-profit",
+        "system": "Avera Health",
+        "website": "http://www.avera-holyfamily.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.avera.org/app/files/public/4735/avera-financial-assistance-policy.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "Avera Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Legacy domain for Avera Holy Family Hospital (Estherville, IA); integrated into Avera Health (avera.org) and covered under system-wide Avera Financial Assistance Policy.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "averasacredheart.com",
+    "hospitals": [
+      {
+        "id": "cms-430012",
+        "cmsId": "430012",
+        "name": "Avera Sacred Heart Hospital",
+        "city": "Yankton",
+        "state": "SD",
+        "funding": "non-profit",
+        "system": "Avera Health",
+        "website": "http://www.averasacredheart.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.avera.org/app/files/public/4735/avera-financial-assistance-policy.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "Avera Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Legacy domain for Avera Sacred Heart Hospital (Yankton, SD); integrated into Avera Health (avera.org) and covered under system-wide Avera Financial Assistance Policy.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "beloithealthsystem.org",
+    "hospitals": [
+      {
+        "id": "cms-520100",
+        "cmsId": "520100",
+        "name": "Beloit Health System",
+        "city": "Beloit",
+        "state": "WI",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.beloithealthsystem.org/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.beloithealthsystem.org/patients-visitors/insurance-billing/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.beloithealthsystem.org/patients-visitors/insurance-billing/",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.beloithealthsystem.org/patients-visitors/insurance-billing/",
+      "notes": "Non-profit health system in Beloit, WI. Only blank English application and Spanish summary PDFs were indexed via search (excluded); insurance and billing hub outlines charity care/financial assistance availability.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "brodstonehospital.org",
+    "hospitals": [
+      {
+        "id": "cms-281315",
+        "cmsId": "281315",
+        "name": "Brodstone Healthcare",
+        "city": "Superior",
+        "state": "NE",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.brodstonehospital.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.brodstonehealthcare.org/patients/finance-services",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.brodstonehealthcare.org/patients/finance-services",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.brodstonehealthcare.org/sites/default/files/Brodstone%20Financial%20Assistance%20Brochure%207-1-25.pdf",
+          "state": "NE",
+          "isPls": true,
+          "title": "Brodstone Healthcare Financial Assistance Brochure (Summary)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Rebranded from Brodstone Memorial Hospital (brodstonehospital.org) to Brodstone Healthcare (brodstonehealthcare.org). Official 2025-07-01 brochure PDF summarizes charity care and sliding-fee discount program; full policy PDF not separately indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "capitalmedical.com",
+    "hospitals": [
+      {
+        "id": "cms-500139",
+        "cmsId": "500139",
+        "name": "Capital Medical Center",
+        "city": "Olympia",
+        "state": "WA",
+        "funding": "non-profit",
+        "system": "MultiCare Health System",
+        "website": "http://www.capitalmedical.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.multicare.org/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 4,
+      "billingHubUrl": "https://www.multicare.org/financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+          "state": "WA",
+          "isPls": false,
+          "title": "Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf",
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "MultiCare lists this hospital in its Washington policy. Direct PDF check returned 403. Uninsured discount not independently confirmed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "childresshospital.com",
+    "hospitals": [
+      {
+        "id": "cms-450369",
+        "cmsId": "450369",
+        "name": "Childress Regional Medical Center",
+        "city": "Childress",
+        "state": "TX",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.childresshospital.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://pricetransparency.clearforkdigital.com/machine-readable-files?facilityId=11",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.childresshospital.com/getpage.php?name=Price_Transparency",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Hospital district facility (Childress Regional Medical Center, Childress, TX). Only price transparency / Good Faith Estimate and community assistance pages were found; no online FAP, charity care, or uninsured discount policy PDF or HTML page found.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "communityhospitalokc.com",
+    "hospitals": [
+      {
+        "id": "cms-370203",
+        "cmsId": "370203",
+        "name": "Community Hospital, LLC",
+        "city": "Oklahoma City",
+        "state": "OK",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://communityhospitalokc.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "For-profit physician-owned specialty hospital (Community Hospital, LLC in Oklahoma City, OK; distinct from INTEGRIS Health Community Hospitals). No public FAP, charity care, or uninsured discount policy found on communityhospitalokc.com.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "creteareamedicalcenter.com",
+    "hospitals": [
+      {
+        "id": "cms-281354",
+        "cmsId": "281354",
+        "name": "Crete Area Medical Center",
+        "city": "Crete",
+        "state": "NE",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.creteareamedicalcenter.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.bryanhealth.com/patients-visitors/pricing-insurance-financial-assistance-billing/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": "https://www.bryanhealth.com/patients-visitors/pricing-insurance-financial-assistance-billing/financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.bryanhealth.com/app/files/public/1775/Financial-Assistance-Policy-Bryan-Health-2016.pdf",
+          "state": "NE",
+          "isPls": false,
+          "title": "Bryan Health Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Crete Area Medical Center (Crete, NE) is part of Bryan Health (bryanhealth.com). Covered under unified Bryan Health Financial Assistance Policy (100% charity care <=200% FPG, sliding-scale discounts, and uninsured patient discounts).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "fcmh.net",
+    "hospitals": [
+      {
+        "id": "cms-251330",
+        "cmsId": "251330",
+        "name": "Franklin County Memorial Hospital",
+        "city": "Meadville",
+        "state": "MS",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.fcmh.net/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.fcmh.net/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 5,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "County-owned Critical Access Hospital (Franklin County Memorial Hospital, Meadville, MS; distinct from fcmh.com in Franklin, NE). Only a blank assistance application PDF on Webflow CDN was indexed (excluded per rules); no standalone policy PDF or official HTML policy page found.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "frhs.org",
+    "hospitals": [
+      {
+        "id": "cms-280125",
+        "cmsId": "280125",
+        "name": "Faith Health",
+        "city": "Norfolk",
+        "state": "NE",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.frhs.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.faith.health/patients-visitors/billing-insurance-financial-assistance/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": "https://www.faith.health/patients-visitors/billing-insurance-financial-assistance/financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.faith.health/app/files/public/83519ee5-cbd9-4f16-9658-2cff6b953512/FRHS_PatientFinancialServices_AssistancePolicy_2025.pdf",
+          "state": "NE",
+          "isPls": false,
+          "title": "Faith Regional Health Services Patient Financial Assistance Policy (2025)"
+        },
+        {
+          "url": "https://www.faith.health/app/files/public/2c6f8ddc-79d2-4e90-9462-241a63928a0b/Patient%20Financial%20Assistance%20Policy.pdf",
+          "state": "NE",
+          "isPls": false,
+          "title": "Faith Regional Health Services Patient Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Faith Regional Health Services (frhs.org) rebranded to faith.health. Covers uninsured and underinsured patients up to 400% FPL with AGB billing protections.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "gothenburghealth.org",
+    "hospitals": [
+      {
+        "id": "cms-281313",
+        "cmsId": "281313",
+        "name": "Gothenburg Health",
+        "city": "Gothenburg",
+        "state": "NE",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.gothenburghealth.org/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.gothenburghealth.org/patients-visitors/patient-resources-financial-services",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": "https://www.gothenburghealth.org/patients-visitors/patient-resources-financial-services",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.gothenburghealth.org/patients-visitors/patient-resources-financial-services",
+      "notes": "Non-profit hospital in Gothenburg, NE. Financial services page describes Financial Assistance Program, 10% prompt pay discount, and GH Loan Program; no standalone FAP PDF indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "hardinmedicalcenter.org",
+    "hospitals": [
+      {
+        "id": "cms-440109",
+        "cmsId": "440109",
+        "name": "Hardin Medical Center",
+        "city": "Savannah",
+        "state": "TN",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.hardinmedicalcenter.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.hardinmedicalcenter.org/question-about-a-bill-form",
+          "accessNotes": "rate_limit_429"
+        }
+      }
+    ],
+    "priorResearch": null
+  },
+  {
+    "domain": "houstonphysicianshospital.com",
+    "hospitals": [
+      {
+        "id": "cms-670008",
+        "cmsId": "670008",
+        "name": "Memorial Hermann Houston Physicians Hospital",
+        "city": "Webster",
+        "state": "TX",
+        "funding": "profit",
+        "system": "Memorial Hermann Usp Surgery Centers IV Llp",
+        "website": "https://houstonphysicianshospital.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "For-profit physician-owned joint-venture surgical hospital (affiliated with Memorial Hermann / USPI / Tenet). No public FAP, charity care, or uninsured discount policy PDF or HTML page found on houstonphysicianshospital.com.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "johnstonhealth.org",
+    "hospitals": [
+      {
+        "id": "cms-340090",
+        "cmsId": "340090",
+        "name": "Johnston Health",
+        "city": "Smithfield",
+        "state": "NC",
+        "funding": "non-profit",
+        "system": "University of North Carolina Health Care System",
+        "website": "https://www.johnstonhealth.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "html_only",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.unchealthjohnston.org/patients-visitors/billing-financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": "https://www.unchealthjohnston.org/patients-visitors/billing-financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.unchealthcare.org/app/files/public/7686133e-e499-445b-a922-b445a609401f/pdf-medctr-FAP.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "UNC Health Financial Assistance Policy"
+        },
+        {
+          "url": "https://www.unchealthcare.org/app/files/public/15882/pdf-system-Financial-Assistance-Policy-2020.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "UNC Health System Financial Assistance Policy (2020)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Johnston Health rebranded to UNC Health Johnston (unchealthjohnston.org) under UNC Health (unchealthcare.org). Includes system FAP, automatic uninsured discount, and local Project Access charity care.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "kauai.hhsc.org",
+    "hospitals": [
+      {
+        "id": "cms-121300",
+        "cmsId": "121300",
+        "name": "Kauai Veterans Memorial Hospital",
+        "city": "Waimea",
+        "state": "HI",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://kauai.hhsc.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.hhsc.org/price-transparency/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": "https://kauai.hhsc.org/price-transparency/",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Public hospital under Hawaii Health Systems Corporation (HHSC Kauai Region). Only price transparency page and HHSC Annual Report PDF were indexed; no standalone FAP or charity care policy page/PDF found.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "ljmh.org",
+    "hospitals": [
+      {
+        "id": "cms-430779",
+        "cmsId": "430779",
+        "name": "Landmann Jungman Memorial Hospital Corporation",
+        "city": "Scotland",
+        "state": "SD",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.ljmh.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://locations.avera.org/landmann-jungman-memorial-hospital-avera",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 6,
+      "billingHubUrl": "https://locations.avera.org/landmann-jungman-memorial-hospital-avera",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.avera.org/app/files/public/063bdb1f-0b60-40a9-9ec8-aaa841702977/LJMH%20Financial%20Assistance%20Policy.pdf",
+          "state": "SD",
+          "isPls": false,
+          "title": "Landmann-Jungman Memorial Hospital Avera Financial Assistance Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Landmann-Jungman Memorial Hospital (Scotland, SD) operates under Avera Health (avera.org). Facility-specific Avera FAP PDF verified.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "matherhospital.org",
+    "hospitals": [
+      {
+        "id": "cms-330185",
+        "cmsId": "330185",
+        "name": "John T Mather Memorial Hospital of Port Jefferson",
+        "city": "Port Jefferson",
+        "state": "NY",
+        "funding": "non-profit",
+        "system": "Northwell Health",
+        "website": "https://www.matherhospital.org/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.matherhospital.org/patients-visitors/for-patients/paying-for-your-hospital-care/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 4,
+      "billingHubUrl": "https://www.matherhospital.org/patients-visitors/for-patients/paying-for-your-hospital-care/",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-program",
+      "notes": "Mather directs patients to Northwell. Older hospital policy PDFs returned 404.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "meadehospital.com",
+    "hospitals": [
+      {
+        "id": "cms-171321",
+        "cmsId": "171321",
+        "name": "Meade District Hospital",
+        "city": "Meade",
+        "state": "KS",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.meadehospital.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.avhealthsystem.com/financial",
+          "accessNotes": "rate_limit_429"
+        }
+      }
+    ],
+    "priorResearch": null
+  },
+  {
+    "domain": "mmhok.net",
+    "hospitals": [
+      {
+        "id": "cms-371342",
+        "cmsId": "371342",
+        "name": "McCurtain Memorial Hospital",
+        "city": "Idabel",
+        "state": "OK",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.mmhok.net/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.mmhok.net/billing",
+          "accessNotes": "rate_limit_429"
+        }
+      }
+    ],
+    "priorResearch": null
+  },
+  {
+    "domain": "mplex.org",
+    "hospitals": [
+      {
+        "id": "cms-451323",
+        "cmsId": "451323",
+        "name": "Adventhealth Rollins Brook",
+        "city": "Lampasas",
+        "state": "TX",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "http://www.mplex.org/about-us/rollins-brook",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-w-nc-changes-policy-2026-07142026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (07/14/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (05/28/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/financial-assistance-plain-language-summary-2026.pdf",
+          "state": null,
+          "isPls": true,
+          "title": "AdventHealth Financial Assistance Plain Language Summary (2026)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Formerly Metroplex Health System (mplex.org); now AdventHealth Rollins Brook (Lampasas, TX) covered by AdventHealth system-wide CW F 50.1 Financial Assistance Policy (100% free care <=250% FPG, sliding scale and uninsured discounts).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "murraymedical.org",
+    "hospitals": [
+      {
+        "id": "cms-110050",
+        "cmsId": "110050",
+        "name": "Adventhealth Murray",
+        "city": "Chatsworth",
+        "state": "GA",
+        "funding": "non-profit",
+        "system": "AdventHealth",
+        "website": "http://www.murraymedical.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-w-nc-changes-policy-2026-07142026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (07/14/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (05/28/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/financial-assistance-plain-language-summary-2026.pdf",
+          "state": null,
+          "isPls": true,
+          "title": "AdventHealth Financial Assistance Plain Language Summary (2026)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Formerly Murray Medical Center (Chatsworth, GA); rebranded as AdventHealth Murray under AdventHealth CW F 50.1 Financial Assistance Policy (free care <=250% FPG, sliding scale 251%-400% FPG, uninsured discount up to 600% FPG).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "myrgh.org",
+    "hospitals": [
+      {
+        "id": "cms-320084",
+        "cmsId": "320084",
+        "name": "Roosevelt General Hospital",
+        "city": "Portales",
+        "state": "NM",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.myrgh.org/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.myrgh.org/patients-visitors/billing-insurance-information/financial-counseling-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.myrgh.org/patients-visitors/billing-insurance-information/financial-counseling-assistance/",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.myrgh.org/patients-visitors/rgh-financial-assistance/",
+      "notes": "Roosevelt General Hospital (Portales, NM) publishes financial assistance guidelines as HTML pages (only blank application forms are PDFs, excluded). Requires Roosevelt County Indigent Program screening first.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "northernhospital.com",
+    "hospitals": [
+      {
+        "id": "cms-340003",
+        "cmsId": "340003",
+        "name": "Northern Regional Hospital",
+        "city": "Mount Airy",
+        "state": "NC",
+        "funding": "non-profit",
+        "system": null,
+        "website": "http://www.northernhospital.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "html_only",
+          "billingHubUrl": "https://choosenorthern.org/patient-visitor-info/about-your-bill-and-insurance/uninsured/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://choosenorthern.org/patient-visitor-info/about-your-bill-and-insurance/uninsured/",
+      "fapPdfUrls": [
+        {
+          "url": "https://choosenorthern.org/wp-content/uploads/2025/03/Updated-Medical-Debt-Relief-Policy-NRH-03132025.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "Northern Regional Hospital Medical Debt Relief Policy (03/13/2025)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Northern Regional Hospital (Mount Airy, NC) rebranded domain to choosenorthern.org; March 2025 Medical Debt Relief Policy PDF (NC MDRIP presumptive eligibility) and Uninsured/Charity Care HTML hub (100% discount <=200% FPG) verified.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "okmh.org",
+    "hospitals": [
+      {
+        "id": "cms-451364",
+        "cmsId": "451364",
+        "name": "Otto Kaiser Memorial Hospital",
+        "city": "Kenedy",
+        "state": "TX",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.okmh.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://pricetransparency.clearforkdigital.com/?facilityId=14",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.okmh.org/business-office",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Otto Kaiser Memorial Hospital (Karnes County Hospital District, Kenedy, TX); business-office page references Indigent program inquiries by phone/in-person, but no FAP, charity care, or uninsured discount policy PDF/HTML is published online.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "palmbayhospital.com",
+    "hospitals": [
+      {
+        "id": "cms-100316",
+        "cmsId": "100316",
+        "name": "Palm Bay Hospital",
+        "city": "Palm Bay",
+        "state": "FL",
+        "funding": "profit",
+        "system": "Holmes Regional Medical Center",
+        "website": "http://palmbayhospital.com/hospitals_services/pbch/index.cfm",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.hf.org/healthcare-home/patients-visitors/price-estimates-and-financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.hf.org/healthcare-home/patients-visitors/price-estimates-and-financial-assistance",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.hf.org/healthcare-home/patients-visitors/price-estimates-and-financial-assistance",
+      "notes": "Palm Bay Hospital (Palm Bay, FL) is part of Health First (non-profit system, hf.org). Financial assistance overview hosted on hf.org; direct official policy PDF on hf.org not indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "pattersonhc.org",
+    "hospitals": [
+      {
+        "id": "cms-171346",
+        "cmsId": "171346",
+        "name": "Hospital District #6 Patterson Health Center",
+        "city": "Anthony",
+        "state": "KS",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://pattersonhc.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://pattersonhc.org/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://pattersonhc.org/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://pattersonhc.org/sites/default/files/summary_of_uncompensated_care_policy.pdf",
+          "state": "KS",
+          "isPls": true,
+          "title": "Patterson Health Center Summary of Uncompensated Care Policy"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Hospital District #6 Patterson Health Center (Anthony, KS) publishes Summary of Uncompensated Care Policy PDF on pattersonhc.org (100% free care <=125% FPG, discounted care 126%-200% FPG, AGB protections); full policy PDF not separately indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "pmcindiana.com",
+    "hospitals": [
+      {
+        "id": "cms-150172",
+        "cmsId": "150172",
+        "name": "Physicians' Medical Center LLC",
+        "city": "New Albany",
+        "state": "IN",
+        "funding": "profit",
+        "system": "United Health Group",
+        "website": "https://www.pmcindiana.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Proprietary for-profit surgical hospital (New Albany, IN; rebranded PMC Regional Hospital, pmcregionalhospital.com) with no emergency department; Indiana state hospital fiscal reports list $0 charity care and no public FAP/charity care policy is published online.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "redmondregional.com",
+    "hospitals": [
+      {
+        "id": "cms-110168",
+        "cmsId": "110168",
+        "name": "Adventhealth Redmond",
+        "city": "Rome",
+        "state": "GA",
+        "funding": "profit",
+        "system": "AdventHealth",
+        "website": "http://www.redmondregional.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-w-nc-changes-policy-2026-07142026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (07/14/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+          "state": null,
+          "isPls": false,
+          "title": "AdventHealth CW F 50.1 Financial Assistance Policy (05/28/2026)"
+        },
+        {
+          "url": "https://www.adventhealth.com/sites/default/files/assets/financial-assistance-plain-language-summary-2026.pdf",
+          "state": null,
+          "isPls": true,
+          "title": "AdventHealth Financial Assistance Plain Language Summary (2026)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Formerly HCA's for-profit Redmond Regional Medical Center (Rome, GA); acquired by non-profit AdventHealth in 2021 as AdventHealth Redmond and covered under AdventHealth CW F 50.1 Financial Assistance Policy.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "rmchospital.com",
+    "hospitals": [
+      {
+        "id": "cms-191313",
+        "cmsId": "191313",
+        "name": "Riverside Medical Center",
+        "city": "Franklinton",
+        "state": "LA",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.rmchospital.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.rmchospital.com/getpage.php?name=Charge_Master&sub=Price%20Transparency",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 7,
+      "billingHubUrl": null,
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Riverside Medical Center (Washington Parish Hospital Service District No. 1, Franklinton, LA); rmchospital.com lists financial counselor phone numbers and a Medicaid Application Center but publishes no FAP, charity care, or uninsured discount policy PDF/HTML online.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "scbh.org",
+    "hospitals": [
+      {
+        "id": "cms-241365",
+        "cmsId": "241365",
+        "name": "Centracare - Benson",
+        "city": "Benson",
+        "state": "MN",
+        "funding": "non-profit",
+        "system": "Centracare Health System",
+        "website": "http://www.scbh.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.centracare.com/patient-visitor-resources/financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.centracare.com/patient-visitor-resources/financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.centracare.com/app/files/public/44362464-4f68-4c78-8452-a3d22abb223f/CentraCare-FA-Summary-English.pdf",
+          "state": "MN",
+          "isPls": true,
+          "title": "CentraCare Financial Assistance Summary (English)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Formerly Swift County-Benson Hospital; integrated into CentraCare (centracare.com) as CentraCare - Benson and explicitly covered by CentraCare's unified FAP (<250% FPL with AGB protection). English Plain Language Summary PDF verified; hub also at https://www.centracare.com/patient-visitor-resources/financial-assistance/income-based/.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "sireading.com",
+    "hospitals": [
+      {
+        "id": "cms-390316",
+        "cmsId": "390316",
+        "name": "Surgical Institute of Reading",
+        "city": "Wyomissing",
+        "state": "PA",
+        "funding": "profit",
+        "system": "Tenet Healthcare Corporation",
+        "website": "https://sireading.com/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://sireading.com/Financial-Information",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://sireading.com/Financial-Information",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://sireading.com/Financial-Information",
+      "notes": "For-profit specialty surgical hospital (USPI / Healthcare Partners Investments affiliate). Financial Information page states counselors help uninsured patients evaluate government and needs-based assistance programs; no standalone FAP or uninsured discount PDF published.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "stamfordhealth.org",
+    "hospitals": [
+      {
+        "id": "cms-070006",
+        "cmsId": "070006",
+        "name": "Stamford Hospital",
+        "city": "Stamford",
+        "state": "CT",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.stamfordhealth.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": null,
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": null,
+      "fapPdfUrls": [
+        {
+          "url": "https://www.stamfordhealth.org/patients/fap/-/media/b88396fc6db5457fa88b2c6c565feb9f.ashx",
+          "state": "CT",
+          "isPls": false,
+          "title": "Stamford Health Financial Assistance Policy (FAP)"
+        },
+        {
+          "url": "https://www.stamfordhealth.org/-/media/project/healthcare-websites/stamfordhealth/documents/english---plain-language-summary-english_92722.pdf/?rev=bbe9e007a4a343598c5e8d5055f96113",
+          "state": "CT",
+          "isPls": true,
+          "title": "Stamford Health Financial Assistance Plain Language Summary (English)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Non-profit CT hospital. Full FAP PDF (.ashx) and English PLS PDF verified (<=250% FPG 100% free care; 251-400% FPG 60-90% sliding-scale discounts on uninsured gross charges; presumptive eligibility <=200% FPG).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "tcmh.org",
+    "hospitals": [
+      {
+        "id": "cms-260024",
+        "cmsId": "260024",
+        "name": "Texas County Memorial Hospital",
+        "city": "Houston",
+        "state": "MO",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.tcmh.org/",
+        "currentStatus": {
+          "fap": "html_only",
+          "charityCare": "combined_in_fap",
+          "uninsuredDiscount": "combined_in_fap",
+          "billingHubUrl": "https://www.tcmh.org/patients-visitors/billing/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.tcmh.org/patients-visitors/billing/",
+      "fapPdfUrls": [],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": "https://www.tcmh.org/patients-visitors/billing/",
+      "notes": "Non-profit county hospital in Houston, MO. Billing page outlines Charity Care program for uninsured/underinsured patients (and clinic sliding fee schedules <=200% FPL); no standalone FAP PDF indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "tiogahealth.org",
+    "hospitals": [
+      {
+        "id": "cms-351300",
+        "cmsId": "351300",
+        "name": "Tioga Medical Center",
+        "city": "Tioga",
+        "state": "ND",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.tiogahealth.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.tiogahealth.org/surprise-billing",
+          "accessNotes": "rate_limit_429"
+        }
+      }
+    ],
+    "priorResearch": null
+  },
+  {
+    "domain": "unclenoir.org",
+    "hospitals": [
+      {
+        "id": "cms-340027",
+        "cmsId": "340027",
+        "name": "UNC Lenoir Health Care",
+        "city": "Kinston",
+        "state": "NC",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.unclenoir.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.unclenoir.org/patients-visitors/billing-financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.unclenoir.org/patients-visitors/billing-financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.unclenoir.org/app/files/public/355/pdf-lenoir-financial-assistance-policy.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "UNC Lenoir Health Care Financial Assistance Policy"
+        },
+        {
+          "url": "https://www.unclenoir.org/app/files/public/356/pdf-lenoir-financial-assistance-summary.pdf",
+          "state": "NC",
+          "isPls": true,
+          "title": "UNC Lenoir Health Care Financial Assistance Summary"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Non-profit UNC Health affiliate in Kinston, NC. Direct facility FAP PDF and Plain Language Summary PDF verified (<=250% FPG charity care, medical indigence >20% income, plus UNC Health uninsured discounts).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "virginiahospitalcenter.com",
+    "hospitals": [
+      {
+        "id": "cms-490050",
+        "cmsId": "490050",
+        "name": "Virginia Hospital Center",
+        "city": "Arlington",
+        "state": "VA",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.virginiahospitalcenter.com/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.vhchealth.org/patients-visitors/billing-financial-assistance/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.vhchealth.org/patients-visitors/billing-financial-assistance/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.vhchealth.org/app/files/public/5c5b20c3-c722-415a-aafd-0b7e74a02e01/VHC%20FINANCIAL%20ASSISTANCE%20POLICY%202026-01%20revision.pdf",
+          "state": "VA",
+          "isPls": false,
+          "title": "VHC Health Financial Assistance Policy (2026-01 Revision)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Rebranded from Virginia Hospital Center to VHC Health (vhchealth.org). Direct 2026-01 FAP PDF verified (<=200% FPG free care; catastrophic >25% of income; 20% self-pay uninsured allowance).",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "waynehealth.org",
+    "hospitals": [
+      {
+        "id": "cms-340010",
+        "cmsId": "340010",
+        "name": "UNC Health Care Wayne",
+        "city": "Goldsboro",
+        "state": "NC",
+        "funding": "non-profit",
+        "system": "University of North Carolina Health Care System",
+        "website": "https://www.waynehealth.org/",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.unchealthwayne.org/patients-visitors/billing-financial-services/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.unchealthwayne.org/patients-visitors/billing-financial-services/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.unchealthcare.org/app/files/public/7686133e-e499-445b-a922-b445a609401f/pdf-medctr-FAP.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "UNC Health Financial Assistance Policy (System)"
+        },
+        {
+          "url": "https://www.wayneunc.org/app/files/public/59/wayne-financial-assistance-policy-march-2018_final.pdf",
+          "state": "NC",
+          "isPls": false,
+          "title": "Wayne UNC Health Care Financial Assistance Policy (March 2018)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Rebranded as UNC Health Wayne (unchealthwayne.org / wayneunc.org), part of UNC Health. Covered by UNC Health system FAP (<=250% FPG charity care + automatic 40% uninsured discount); legacy Wayne UNC March 2018 FAP PDF also verified.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  },
+  {
+    "domain": "westsuburbanmc.com",
+    "hospitals": [
+      {
+        "id": "cms-140049",
+        "cmsId": "140049",
+        "name": "West Suburban Medical Center",
+        "city": "Oak Park",
+        "state": "IL",
+        "funding": "non-profit",
+        "system": null,
+        "website": "https://www.westsuburbanmc.com/Home.aspx",
+        "currentStatus": {
+          "fap": "not_found",
+          "charityCare": "not_found",
+          "uninsuredDiscount": "not_found",
+          "billingHubUrl": "https://www.westsuburbanmc.com/for-patients/insurance-and-financial-support/financial-assistance-program/",
+          "accessNotes": "waf_403"
+        }
+      }
+    ],
+    "priorResearch": {
+      "batch": 8,
+      "billingHubUrl": "https://www.westsuburbanmc.com/for-patients/insurance-and-financial-support/financial-assistance-program/",
+      "fapPdfUrls": [
+        {
+          "url": "https://www.westsuburbanmc.com/wp-content/uploads/sites/15/2022/02/west-suburban-financial-assistance-info-for-website-2-2021.pdf",
+          "state": "IL",
+          "isPls": true,
+          "title": "West Suburban Medical Center Financial Assistance Program Information (2021-02)"
+        }
+      ],
+      "charityCarePdfUrl": null,
+      "uninsuredDiscountPdfUrl": null,
+      "htmlOnlyFapUrl": null,
+      "notes": "Oak Park, IL hospital operated by Resilience Healthcare (formerly Pipeline Health). Financial Assistance Program Information PDF (2021-02) verified; full policy PDF not separately indexed.",
+      "outcome": "URLs found by earlier web search could not be downloaded (same WAF) or failed the PDF content gate"
+    }
+  }
+]

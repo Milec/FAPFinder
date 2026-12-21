@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1496f1cffc27a774.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "76% (AGB)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 90%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "24 months"
+    }
+  },
+  "summary": "Coosa Valley Medical Center (AL) FAP. Free care at or below 200% FPG; sliding discounts for 200-400% FPG per an FY27 table (garbled; read as 90%-50%); an automatic 76% AGB-based discount for all uninsured accounts makes it Combined. Applies after insurer payment, so insured patients qualify. Presumptive eligibility, employed physicians and Exhibit A providers covered; 24-month payment plans. 'Effective August 1, 2026' is attached to the table only, so no policy date is recorded."
+}

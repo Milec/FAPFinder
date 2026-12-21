@@ -1,0 +1,76 @@
+{
+  "docId": "p-597fbaccbff0c5a4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:52.745Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes the financial eligibility criteria to determine which patients qualify for Financial Assistance, including full Charity Care and partial Charity Care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Self-Pay Patients with Patient's Family incomes not exceeding 400% of the FPL and who reside in the Hospital's primary service area as defined in Appendix 1 may be eligible for a 100% Charity Care discount"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Self-Pay Patients with Patient's Family incomes between 401% and 450% of FPL and who reside in the Hospital's primary service area as defined in Appendix 1, may be eligible for a partial Charity Care discount"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "High Medical Cost Patients with Patient's Family incomes not exceeding 400% of the FPL, who reside in the Hospital's primary service area as defined in Appendix 1, may be extended a 100% Charity Care discount"
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Has out-of-pocket medical expenses in the prior twelve (12) months (whether incurred in or out of any Hospital) to include annual out-of-pocket costs at the hospital, that exceed the lesser of 10% of the current Family income or Family income in the prior 12 months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility for Financial Assistance may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "which may include patients who are eligible for Medi-Cal but Medi-Cal does not cover all services provided or the entire hospital stay."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Hospitals shall not routinely waive coinsurance, copayment or deductible amounts."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Uninsured patients who do not meet the criteria for Financial Assistance under this policy may be referred to the UCLA Health Cash Discount Policy."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments that are not more than 10 percent of a Patient's Family income for a month, excluding deductions for essential living expenses.",
+        "Standard payment plan length will be twelve (12) months."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

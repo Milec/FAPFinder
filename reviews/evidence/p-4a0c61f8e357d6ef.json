@@ -1,0 +1,43 @@
+{
+  "docId": "p-4a0c61f8e357d6ef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:58.142Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Services eligible under this Policy will be make available to the patient on a sliding fee scale, in accordance with financial need"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive free care;"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is between 100% and 250% of the FPL will be eligible for a percent off discount."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for assistance will be considered for those individuals who are uninsured, under insured, ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

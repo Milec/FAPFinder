@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a66eb7233cd78eaa.md",
+  "policy_type": "Other",
+  "effective_or_approval_date": "2023-12-31",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "$5,000 balance per encounter"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Methodist Le Bonheur Healthcare Billing and Collections Policy, effective 12/31/2023, so typed Other. It does not set income tiers; it only mentions Level One, Level Two and Medically Underinsured programs (insured patients with a balance over $5,000). Insured patients who choose not to file insurance get a flat 60% discount and a pay-first rule instead of the FAP process, scored as an opt-out (inferred, not an explicit denial). Package-plan encounters are excluded from financial assistance."
+}

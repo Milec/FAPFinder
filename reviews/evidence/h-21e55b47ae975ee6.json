@@ -1,0 +1,25 @@
+{
+  "docId": "h-21e55b47ae975ee6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.998Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "You may also qualify for our Patient Financial Assistance Program which provides discounted services to our patients for all services at Delhi Hospital & Clinics."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

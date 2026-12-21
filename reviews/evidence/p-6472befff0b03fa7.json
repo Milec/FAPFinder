@@ -1,0 +1,71 @@
+{
+  "docId": "p-6472befff0b03fa7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All Patients who do not have any third-party insurance coverage, and who do not qualify for any government payment program, will receive 50% discount from billed charges without taking into consideration their ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED: 03/27/2024 POLICY #: EFFECTIVE 06/17/2021 : REVISED: 03/27/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All Patients who do not have any third-party insurance coverage, and who do not qualify for any government payment program, will receive 50% discount from billed charges"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0 to 200% of the federal poverty guideline - 100% charity write- off"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201 to 250% of the federal poverty guideline - 75% charity write- off"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "uninsured and underinsured patients may qualify to have either all their bill covered by Charity Care or a portion covered by Discount Payment"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient, who is homeless and uninsured, has no family, and no estate, may be considered for presumptive charity."
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services and related services provided to Medi - Cal eligible beneficiaries are considered a form of Charity Care."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "uninsured and underinsured patients may qualify to have either all their bill covered by Charity Care or a portion covered by Discount Payment"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments that are not more than 10 percent of a patient's family income for a month"
+      ],
+      "page": 7
+    }
+  }
+}

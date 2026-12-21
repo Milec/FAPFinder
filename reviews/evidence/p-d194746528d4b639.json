@@ -1,0 +1,60 @@
+{
+  "docId": "p-d194746528d4b639",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:12:09.778Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to define the Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Reviewed: 7/14/2026 Last Revised: 7/14/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "offering a full 100% discount for all patients at 400% Federal Poverty Level and lower that do not have insurance"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance discounts are also available to eligible patients to decrease the cost of coinsurance, co-payments and deductibles",
+        "Financial Assistance is available for uninsured and underinsured patients"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the hospital may consider the patient to be Presumptively Eligible for Financial Assistance"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available for uninsured and underinsured patients"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This program covers health system and hospital based and employed physician services that are determined to be medically necessary by a physician"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly installment payments will be capped at 5% of gross monthly income of the patient"
+      ],
+      "page": 4
+    }
+  }
+}

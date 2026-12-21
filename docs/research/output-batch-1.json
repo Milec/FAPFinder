@@ -1,0 +1,393 @@
+[
+  {
+    "domain": "adventhealth.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "AdventHealth CW F 50.1 Financial Assistance"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Company-wide policy reviewed May 21, 2026. Check facility exclusions."
+  },
+  {
+    "domain": "avera.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.avera.org/patients-visitors/pay-my-bill/apply-for-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.avera.org/app/files/public/6b12ae61-682d-4d4e-83e9-9294397befb7/avera-financial-assistance-policy.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "Avera Financial Assistance and Billing Practices"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-05-20",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The hub also lists a Minnesota uninsured discount determination process."
+  },
+  {
+    "domain": "northwell.edu",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-policy",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-policy",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "The New York Attorney General’s Northwell agreement identifies this policy page and describes sliding fees. The agreement itself is excluded."
+  },
+  {
+    "domain": "rwjbh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.rwjbh.org/billing/financial-resources/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.rwjbh.org/documents/bh/Financial-Assistance-and-Billing-Collection-Policies.pdf",
+        "state": "NJ",
+        "isPls": false,
+        "title": "RWJBarnabas Health Financial Assistance and Billing Collection Policies"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-01-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Includes New Jersey charity care and uninsured assistance."
+  },
+  {
+    "domain": "prismahealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://prismahealth.org/patients-and-guests/billing-and-insurance/financial-assistance",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://prismahealth.org/patients-and-guests/billing-and-insurance/financial-assistance",
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "South Carolina hub is embedded. Excluded the Blount Memorial policy for Tennessee and translated documents."
+  },
+  {
+    "domain": "peacehealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.peacehealth.org/patient-financial-services/request-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.peacehealth.org/sites/default/files/2022-02/ph_fap_policy_900.1.262.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "PeaceHealth Financial Assistance Policy 900.1.262"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2019-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Historical system PDF reviewed June 2020. Consult the hub’s PolicyStat link for current terms."
+  },
+  {
+    "domain": "centracare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.centracare.com/patient-visitor-resources/financial-assistance/income-based/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.centracare.com/app/files/public/0093f50d-7846-41f1-88fa-b01def0825ed/Financial-Assistance-Policy-English.pdf",
+        "state": "MN",
+        "isPls": false,
+        "title": "CentraCare Financial Assistance"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Last revised June 2025. The hub lists covered entities."
+  },
+  {
+    "domain": "presencehealth.org",
+    "rebrandedDomain": "mercymedcenter.com",
+    "billingHubUrl": "https://mercymedcenter.com/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://mercymedcenter.com/wp-content/uploads/2025/10/Mercy-Medical-Center_FAP-Policy-10-15-25.pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "Mercy Medical Center Aurora Patient Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-10-25",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Former Presence Mercy in Aurora passed through Ascension to Prime Healthcare. Applies to the sample hospital only. Date follows the Last Revised field."
+  },
+  {
+    "domain": "phhealthcare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.phhealthcare.org/PATIENTS-VISITORS/FINANCIAL-ASSISTANCE-POLICY",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.phhealthcare.org/download/?dl=1&id=7091",
+        "state": "PA",
+        "isPls": false,
+        "title": "Penn Highlands Healthcare Financial Assistance Policy (Medical)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2016-06-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "The 2025 packet contains the full policy after introductory forms. Effective date is original. Review history extends through September 2023."
+  },
+  {
+    "domain": "promedica.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.promedica.org/pay-my-bill/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.promedica.org/_media/documents/patient-resources2/uninsured_discount_policy.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "ProMedica Acute Care Uninsured/Underinsured Financial Assistance and Billing and Collection"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Full acute care policy CP02.03.06. Check the listed hospitals."
+  },
+  {
+    "domain": "gundersenhealth.org",
+    "rebrandedDomain": "emplifyhealth.org",
+    "billingHubUrl": "https://www.gundersenhealth.org/patients-visitors/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.gundersenhealth.org/sites/default/files/acquiadam_assets/2023-05/GLMC%20Financial-Assistance-Policy%20English%202023.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "Gundersen Financial Assistance GL-2555"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2023-04-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Gundersen and Bellin adopted Emplify Health. This earlier Gundersen policy has a facility appendix. The current hub links to a Widen viewer."
+  },
+  {
+    "domain": "forresthealth.org",
+    "rebrandedDomain": "myforrest.org",
+    "billingHubUrl": "https://www.myforrest.org/patients-visitors/billing-financial-information/financial-assistance-overview/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.myforrest.org/patients-visitors/billing-financial-information/financial-assistance-overview/",
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Forrest now publishes assistance information at MyForrest. The hospital summary is a Word document. The clinic sliding fee policy is separate."
+  },
+  {
+    "domain": "multicare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.multicare.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://doh.wa.gov/sites/default/files/hospital-policies/CCPMulticare.pdf?uid=63f28fa0b61fc",
+        "state": "WA",
+        "isPls": false,
+        "title": "MultiCare Charity Care Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-05",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "state_registry",
+    "notes": "Washington DOH copy covers named licensed hospitals including Auburn and Tacoma General. Assistance for people without insurance is stated, but a separate uninsured discount was not verified."
+  },
+  {
+    "domain": "valleyhealthlink.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "http://www.valleyhealthlink.com/charitycare",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.valleyhealthlink.com/documents/financial%20assistance/Financial-Assistance-Policy-June-2025.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "Valley Health System Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2025-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "System-wide policy lists participating Virginia and West Virginia locations."
+  },
+  {
+    "domain": "integrishealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://integrishealth.org/patient-information/billing-and-payment/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://integrishealth.org/-/media/pdf/financial-assistance/2026/financial-assistance-2026.pdf?revision=4ede7377-6525-4919-a05e-af387e06a544",
+        "state": "OK",
+        "isPls": false,
+        "title": "INTEGRIS Health Financial Assistance SYS-RCM-100"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Addresses uninsured discounts for qualifying patients."
+  },
+  {
+    "domain": "mcleodhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mcleodhealth.org/about-us/us-healthcare-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mcleodhealth.org/wp-content/uploads/2026/10/Financial-Assistance-Policy-10.2026.pdf",
+        "state": "SC",
+        "isPls": false,
+        "title": "McLeod Health Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2026-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "English policy linked by McLeod’s healthcare assistance page."
+  },
+  {
+    "domain": "northside.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.northside.com/patients-visitors/billing-and-insurance/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.northside.com/docs/default-source/billing-and-insurance-documents/financial-assistance-policy9e30a4bdc7474dfb943c28fbc8a06bba.pdf",
+        "state": "GA",
+        "isPls": false,
+        "title": "Northside Hospital Financial Assistance Program Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Full and partial discounts depend on eligibility. No revision date confirmed."
+  },
+  {
+    "domain": "midmichigan.org",
+    "rebrandedDomain": "mymichigan.org",
+    "billingHubUrl": "https://www.mymichigan.org/patients-visitors/billing-insurance/patient-notice-of-financial-aid",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.mymichigan.org/patients-visitors/billing-insurance/patient-notice-of-financial-aid",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "MidMichigan Health became MyMichigan Health. The page describes income-based discounts and links to PolicyStat. No direct English policy PDF confirmed."
+  },
+  {
+    "domain": "hillcrest.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://hillcrest.com/policies-and-disclosures/price-transparency/",
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "The Financial Assistance section gives request instructions. Hillcrest community benefit reports describe uninsured discounts. No current hospital policy PDF confirmed."
+  },
+  {
+    "domain": "archbold.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.archbold.org/patients-visitors/billing-insurance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.archbold.org/documents/content/FAP/Indigent-Care-Trust-Fund.pdf",
+        "state": "GA",
+        "isPls": false,
+        "title": "Archbold Financial Assistance Program – Indigent Care Trust Fund"
+      },
+      {
+        "url": "https://www.archbold.org/documents/content/FAP/Uninsured-Patients.pdf",
+        "state": "GA",
+        "isPls": false,
+        "title": "Archbold Financial Assistance Program – Uninsured Patients"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.archbold.org/documents/content/FAP/Indigent-Care-Trust-Fund.pdf",
+    "uninsuredDiscountPdfUrl": "https://www.archbold.org/documents/content/FAP/Uninsured-Patients.pdf",
+    "htmlOnlyFapUrl": null,
+    "lastUpdated": "2024-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Archbold publishes separate full policies for indigent care and uninsured patients."
+  }
+]

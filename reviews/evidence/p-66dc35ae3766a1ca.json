@@ -1,0 +1,44 @@
+{
+  "docId": "p-66dc35ae3766a1ca",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "TITLE Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Sky Lakes will give services free of charge for traditional, non-elective, and medically necessary services to patients who meet the financial requirements set by the facility"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "With a balance of at least $1500 owed to the hospital after all adjustments from insurance or third-party payers, if applicable, have been made."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Sky Lakes will perform a prescreening on eligible patients to determine presumptive eligibility for financial assistance."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "With a balance of at least $1500 owed to the hospital after all adjustments from insurance or third-party payers, if applicable, have been made."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

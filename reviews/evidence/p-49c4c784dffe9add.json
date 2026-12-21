@@ -1,0 +1,72 @@
+{
+  "docId": "p-49c4c784dffe9add",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.317Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Policy",
+      "these patients will have an uninsured discount applied to their total account balance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Exhibit A Salem Regional Medical Center Physicians Who Are Covered By The Salem Regional Medical Center Financial Assistance Policy* Effective July 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "It has always been the practice of the Center that these patients will have an uninsured discount applied to their total account balance."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual Family Income Amount of Discount From AGB <150 % FPG 100%"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151% -200% FPG 6 5% 201% -250% FPG 40% 251% -3 00% FPG 25% 301% -400% FPG 15%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with insurance who are billed for residual amounts may be eligible for assistance under this Policy"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If the patient's Annual Family Income exceeds 400% of the FPG, and the patient supplies information to support exceptional medical circumstances"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges that receive a non-covered remittance code from Medicaid will be adjusted off from the patient balance and the patient will not be billed."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance who are billed for residual amounts may be eligible for assistance under this Policy"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Salem Regional Medical Center Physicians Who Are Covered By The Salem Regional Medical Center Financial Assistance Policy"
+      ],
+      "page": 8
+    }
+  }
+}

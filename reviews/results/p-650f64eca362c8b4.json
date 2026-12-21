@@ -1,0 +1,64 @@
+{
+  "file_name": "p-650f64eca362c8b4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-03-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "275% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "276–350% FPG: 60% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "St. Peter's Health Patient Assistance Policy, approved 03/06/2025. Free care at or below 275% FPG; 60% discount from 275% to 350% FPG; FAP-eligible patients capped at AGB (50.3%). Medical debt limited to 25% of household income per 12 months; treated as a cap within the tiers, not a catastrophic tier. 'Underinsured' appears only in definitions and no insured-access text is stated, so insured_charity_care is No. 'Immigrant status' is not used in eligibility, but non-U.S. residents are not addressed."
+}

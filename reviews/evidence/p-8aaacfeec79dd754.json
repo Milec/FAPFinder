@@ -1,0 +1,53 @@
+{
+  "docId": "p-8aaacfeec79dd754",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:13.603Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Healthcare Financial Assistance (\"HFA\") is a program that covers patients without health insurance and those with only partial insurance coverage"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Issued: 12/2015 Reviewed/revised 2/17 , 6/17 , 6/19 , 2/22"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals with an income level at 200% FPG or below receive 100% discount on healthcare services."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria described herein"
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic financial assistance is defined as a patient that has medical or hospital bills after payment by all third parties that exceed 25% of the patient's total reported income and the patient is unable to pay the remaining bill."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If a patient has elected not to purchase health insurance coverage or enter the marketplace/exchange, financial assistance may not be extended until they do so."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

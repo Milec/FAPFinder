@@ -1,0 +1,64 @@
+{
+  "file_name": "p-873476ad6e319539.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "April 2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, responsibility ≥25% of annual household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Covenant Medical Center (Saginaw, MI) Financial Assistance Policy AP.130, last approved April 2026. 100% assistance at or below 200% FPG and 75% at 201–300% FPG; insured copays, coinsurance, deductibles, out-of-network and exhausted benefits are eligible. Catastrophic review when responsibility is 25%+ of income. Mentions a self-pay discount under separate policy 1.18 with no terms (typed Combined; uninsured_discount_in_fap No as it is outside this policy). Intended for US citizens or visa/permanent residents (international No). Medicaid non-covered services covered."
+}

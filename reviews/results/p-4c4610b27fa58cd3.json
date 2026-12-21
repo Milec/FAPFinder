@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4c4610b27fa58cd3.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "25% (Wentworth-Douglass 40%)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150–300% FPG: 85%–70% (acute hospitals)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG: medical expenses >30% (>40% above 600% FPG) of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100% (full HSN) / 70% (partial HSN)"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "family <201% FPG, declaration of inability to pay incl. assets"
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": "non-residents: emergency treatment"
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mass General Brigham combined Financial Assistance and Uninsured Patient Discount Policy, FY2026, effective 01/01/2026. FA: 100% to 150% FPG, 85%–70% for 150–300% FPG (acute hospitals), and medical-expense tiers above 300% FPG (30%) and 600% FPG (40% of income). Uninsured discount 25% (WDH 40%) for all uninsured regardless of income. Presumptive via HSN. Insured patients who knowingly go out of network are typically excluded. Medicare bad debt written off for patients under 201% FPG. Non-residents eligible for emergency treatment."
+}

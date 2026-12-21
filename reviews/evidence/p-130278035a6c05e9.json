@@ -1,0 +1,55 @@
+{
+  "docId": "p-130278035a6c05e9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.259Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the following criteria have been established to assist staff in making consistent objective decisions regarding eligibility for charity care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: December 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of District charges will be determined to be charity care for a patient whose gross family income is at or below 300 percent of the current federal poverty level"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {},
+    "insured_charity_care": {
+      "quotes": [
+        "Charity care is available when third-party coverage, if any, has been exhausted."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "the hospital will grant charity care based solely on this initial determination. In these cases, the hospital is not required to complete full verification or documentation."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity care is available when third-party coverage, if any, has been exhausted."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

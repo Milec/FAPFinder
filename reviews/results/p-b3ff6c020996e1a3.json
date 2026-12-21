@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b3ff6c020996e1a3.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-01-05",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–240% FPG: up to 90% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "240% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Boone Memorial Hospital FAP, revised Jan 5, 2026. Uninsured or underinsured patients at or below 100% FPG get free care; 101-240% FPG get up to a 90% sliding-scale discount. Medicaid-recipient non-covered care, homeless addresses, deceased patients and benefit-program participants are handled without an application. Discounts cannot be combined with prompt-pay discounts. Non-employed physicians bill separately. Payment plans only 'may' be offered, no cap."
+}

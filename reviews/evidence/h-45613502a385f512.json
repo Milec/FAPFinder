@@ -1,0 +1,30 @@
+{
+  "docId": "h-45613502a385f512",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.870Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Plain Language Summary of Various Financial Assistance Options and Hierarchy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients that have an annual family income below 300% of the Federal Poverty Level (FPL) are eligible to apply for financial assistance using our Community Care Application. Please reference the table below for eligible discounts based on FPL."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

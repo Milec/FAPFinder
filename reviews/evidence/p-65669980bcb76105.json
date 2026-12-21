@@ -1,0 +1,58 @@
+{
+  "docId": "p-65669980bcb76105",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Services eligible under this Policy will be made available to the patient on a sliding fee scale, in accordance with financial need"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVISED: 1/1/2018, 1/11/2019, 1/1/2020, 1/1/2021, 1/1/2022, 1/1/2023, 1/1/2024, 1/1/2025, 1/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive free care for professional services rendered by a medical provider."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "All Other Services - Patients whose gross household income falls below 200% of Federal Poverty Level will be considered for an allowable financial assistance write off."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Mobridge Regional Hospital and Clinic shall determine whether or not patients are eligible to receive financial assistance for deductibles, co-insurance, or co-payment responsibilities."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Mobridge Regional Hospital and Clinic employed medical providers rendering care at Mobridge Regional Hospital and Clinic are covered under this policy."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "docId": "p-94e11b6a41946b7f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:54.324Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay discounts shall be provided to all (a) patients with accounts that are 100% self-pay and who are uninsured patients with the ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients qualify for 100% financial assistance if their family income is at or below 300% of the Federal Poverty Level Guidelines (FPL)."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Lesser discounts are available for patients with a family income between 301% and 400% of the Federal Poverty Level Guidelines."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with third party insurance are eligible for financial assistance on co -payments and deductibles if they qualify as underinsured."
+      ],
+      "page": 7
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Underinsured Patients - Patients with health insurance but have spent more than ten percent (10%) of their gross family income on out-of-pocket medical expenses in the past twelve months."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Catholic Health shall grant 100% financial assistance discounts to patients determined to have presumptive financial assistance eligibility."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with third party insurance are eligible for financial assistance on co -payments and deductibles if they qualify as underinsured."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Catholic Health does not consider a patient's liquid assets when reviewing eligibility for financial assistance."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Prompt-pay discounts may be provided to uninsured patients who make a full payment within 48 hours of discharge."
+      ],
+      "page": 13
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "While patients visiting from out of the country and requiring emergency services are eligible for financial assistance"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly amounts collected from an individual eligible for financial assistance shall not exceed five percent (5%) of that individual's gross monthly family income."
+      ],
+      "page": 11
+    }
+  }
+}

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FAPFinder — U.S. Hospital Directory</title>
-  <meta name="description" content="FAPFinder: a national directory of U.S. hospitals with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
+  <meta name="description" content="FAPFinder: a national directory of every U.S. hospital potentially eligible to file Worksheet S-10 of the Medicare cost report, with ownership, funding and website, the foundation for an audit of hospital financial assistance policies.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b3d91'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%23fff'/%3E%3C/svg%3E">
   <link rel="preload" href="data/hospitals.json" as="fetch" crossorigin>
@@ -27,20 +27,30 @@
     </div>
     <div class="wrap intro">
       <h1>National Hospital Directory</h1>
-      <p class="lede">Find a U.S. hospital’s website, location, ownership and funding. Financial assistance policy reviews are planned for phase 2.</p>
+      <p class="lede">Compare financial assistance policies, charity care and uninsured discounts at U.S. hospitals potentially eligible to file Worksheet S-10 of the Medicare cost report.</p>
       <p class="updated" id="updated" aria-live="polite"></p>
     </div>
   </header>
 
   <main>
     <details class="wrap kpis">
-      <summary>National statistics</summary>
+      <summary>Directory statistics</summary>
+      <p class="kpi-scope" id="kpi-scope" aria-live="polite" hidden></p>
       <dl class="kpi-grid" id="kpis">
         <div class="kpi"><dt>Total Hospitals</dt><dd data-kpi="total">—</dd></div>
         <div class="kpi"><dt>States &amp; Territories</dt><dd data-kpi="states">—</dd></div>
         <div class="kpi"><dt>Non-Profit <span aria-hidden="true">/</span><span class="sr-only">versus</span> For-Profit</dt><dd data-kpi="funding">—</dd></div>
         <div class="kpi"><dt>Community · Federal · State</dt><dd data-kpi="ownership">—</dd></div>
         <div class="kpi"><dt>Website Coverage</dt><dd data-kpi="website">—</dd></div>
+      </dl>
+      <div class="kpi-subhead">Policy Audit Coverage</div>
+      <dl class="kpi-grid kpi-grid-policy" id="policy-kpis">
+        <div class="kpi"><dt>Policies Checked</dt><dd data-kpi="policy-checked">—</dd></div>
+        <div class="kpi"><dt>With FAP</dt><dd data-kpi="policy-fap">—</dd></div>
+        <div class="kpi"><dt>Charity Care</dt><dd data-kpi="policy-charity">—</dd></div>
+        <div class="kpi"><dt>Uninsured Discount</dt><dd data-kpi="policy-discount">—</dd></div>
+        <div class="kpi"><dt>Missing All</dt><dd data-kpi="policy-missing">—</dd></div>
+        <div class="kpi"><dt>Link Errors</dt><dd data-kpi="policy-link-errors">—</dd></div>
       </dl>
     </details>
 
@@ -49,7 +59,7 @@
 
       <form class="controls" id="controls" role="search" aria-label="Search and filter hospitals">
         <div class="field field-search">
-          <label for="q">Search by hospital name, city, state, ZIP, website or CMS Certification Number (CCN)</label>
+          <label for="q">Search by hospital name, city, state, ZIP, health system, website or CMS Certification Number (CCN)</label>
           <input id="q" name="q" type="search" placeholder="Enter a name, location, website or CCN" autocomplete="off" spellcheck="false">
         </div>
         <div class="field">
@@ -74,11 +84,27 @@
           </select>
         </div>
         <div class="field">
+          <label for="system">Health System</label>
+          <select id="system" name="system"><option value="all">All systems</option></select>
+        </div>
+        <div class="field">
           <label for="website">Website</label>
           <select id="website" name="website">
             <option value="all">All</option>
             <option value="has">Has website</option>
             <option value="missing">Missing website</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="policy">Policy Status</label>
+          <select id="policy" name="policy">
+            <option value="all">All policies</option>
+            <option value="checked">Checked only</option>
+            <option value="has_fap">Has FAP</option>
+            <option value="missing_fap">Missing FAP</option>
+            <option value="has_discount">Has standalone discount</option>
+            <option value="undated_outdated">Undated / Outdated</option>
+            <option value="link_errors">Link Errors</option>
           </select>
         </div>
         <div class="field field-actions">
@@ -89,6 +115,9 @@
 
       <div class="results-bar">
         <p tabindex="-1" id="status" class="status" role="status" aria-live="polite">Loading hospital directory…</p>
+        <label class="review-toggle" id="review-toggle-wrap" hidden>
+          <input type="checkbox" id="show-review"> Show policy review columns
+        </label>
         <div class="field field-inline">
           <label for="page-size">Rows per page</label>
           <select id="page-size">
@@ -114,11 +143,13 @@
               <th scope="col" data-sort="state"><button type="button">State</button></th>
               <th scope="col" data-sort="ownership"><button type="button">Ownership</button></th>
               <th scope="col" data-sort="funding"><button type="button">Funding</button></th>
+              <th scope="col" data-sort="system"><button type="button">System</button></th>
               <th scope="col" data-sort="website"><button type="button">Website</button></th>
+              <th scope="col" data-sort="policies"><button type="button">Policies</button></th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr class="placeholder"><td colspan="7"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
+            <tr class="placeholder"><td colspan="9"><span class="spinner" aria-hidden="true"></span> Loading…</td></tr>
           </tbody>
         </table>
       </div>
@@ -160,12 +191,14 @@
           <p class="muted">“Unknown” appears only when no source could verify the value.</p>
         </div>
       </div>
+      <h3>Locating policies</h3>
+      <p>Each hospital's website is crawled for its Financial Assistance Policy (FAP) and any separate Charity Care or Uninsured Discount policy. Sites that need JavaScript are opened in a browser, and policies on sites that block automated requests are found through web search, state filing portals or a slow, visible browser. FAPFinder never solves CAPTCHAs or works around bot protection. A PDF is kept only if its text reads as a real financial assistance policy (501(r), poverty-guideline or charity-care terms) rather than a summary, form or unrelated document. “Combined in FAP” means the FAP itself covers free care or uninsured discounts. Stored PDFs are re-checked at their source, and earlier versions stay available in each policy's version history.</p>
     </section>
 
     <section class="wrap prose" id="roadmap" aria-labelledby="roadmap-title">
-      <h2 id="roadmap-title" class="section-title">Phase 2 roadmap</h2>
+      <h2 id="roadmap-title" class="section-title">Roadmap</h2>
       <ol class="roadmap">
-        <li><strong>Locate</strong> each hospital's Financial Assistance Policy (FAP), plain-language summary and application.</li>
+        <li><strong>Locate</strong> each hospital's Financial Assistance Policy (FAP), plain-language summary and application. <em>Under way: most hospitals already link to a stored copy of their policy.</em></li>
         <li><strong>Audit</strong> eligibility thresholds (% of Federal Poverty Level), discounts, asset tests and application requirements.</li>
         <li><strong>Compare</strong> policies across states, ownership types and non-profit vs for-profit hospitals.</li>
         <li><strong>Publish</strong> per-hospital scorecards and open data downloads.</li>
@@ -180,5 +213,28 @@
       <p><a href="data/hospitals.json">Download full dataset (JSON)</a> · <a href="data/meta.json">Dataset metadata</a></p>
     </div>
   </footer>
+
+  <div class="modal-backdrop" id="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" hidden>
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div class="modal-meta">
+          <h2 id="pdf-modal-title" class="modal-title"></h2>
+          <p id="pdf-modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <div class="modal-actions">
+          <div class="modal-version-wrap" id="pdf-modal-version-wrap" hidden>
+            <label for="pdf-modal-version" class="modal-version-label">Version</label>
+            <select id="pdf-modal-version" class="modal-version-select" aria-label="Select policy PDF version"></select>
+          </div>
+          <a id="pdf-modal-open" class="btn btn-primary btn-sm" href="#" target="_blank" rel="noopener noreferrer">Open PDF in New Tab</a>
+          <a id="pdf-modal-source" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>Original Source ↗</a>
+          <button type="button" id="pdf-modal-close" class="btn btn-secondary btn-sm" aria-label="Close PDF preview">Close</button>
+        </div>
+      </header>
+      <div class="modal-body">
+        <iframe id="pdf-modal-frame" title="Hospital policy PDF preview"></iframe>
+      </div>
+    </div>
+  </div>
 </body>
 </html>

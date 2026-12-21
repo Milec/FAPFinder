@@ -1,0 +1,482 @@
+[
+  {
+    "domain": "arrowheadregional.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.arrowheadregional.org/"
+  },
+  {
+    "domain": "avmc.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.avmc.org/"
+  },
+  {
+    "domain": "bartonhealth.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.bartonhealth.org/"
+  },
+  {
+    "domain": "bch.org",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "https://www.bch.org/"
+  },
+  {
+    "domain": "capitalmedical.com",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "http://www.capitalmedical.com/"
+  },
+  {
+    "domain": "casacolina.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.casacolina.org/"
+  },
+  {
+    "domain": "chomp.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.chomp.org/"
+  },
+  {
+    "domain": "claxtonhepburn.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.claxtonhepburn.org/"
+  },
+  {
+    "domain": "cliftonspringshospital.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.cliftonspringshospital.org/"
+  },
+  {
+    "domain": "coalingamedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.coalingamedicalcenter.com/"
+  },
+  {
+    "domain": "deborah.org",
+    "hospitals": 1,
+    "states": [
+      "NJ"
+    ],
+    "sampleWebsite": "http://www.deborah.org/"
+  },
+  {
+    "domain": "doctorsmanteca.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.doctorsmanteca.com/"
+  },
+  {
+    "domain": "ecrmc.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.ecrmc.org/"
+  },
+  {
+    "domain": "enloe.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.enloe.org/"
+  },
+  {
+    "domain": "fmh.org",
+    "hospitals": 1,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "https://www.fmh.org/"
+  },
+  {
+    "domain": "fortwashingtonmc.org",
+    "hospitals": 1,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "https://www.fortwashingtonmc.org/"
+  },
+  {
+    "domain": "gunnisonvalleyhealth.org",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "https://www.gunnisonvalleyhealth.org/"
+  },
+  {
+    "domain": "hazelhawkins.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.hazelhawkins.com/"
+  },
+  {
+    "domain": "hdmc.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.hdmc.org/"
+  },
+  {
+    "domain": "henrymayo.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.henrymayo.com/"
+  },
+  {
+    "domain": "hopkinsbayview.org",
+    "hospitals": 1,
+    "states": [
+      "MD"
+    ],
+    "sampleWebsite": "http://www.hopkinsbayview.org/"
+  },
+  {
+    "domain": "hrrmc.com",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "https://www.hrrmc.com/"
+  },
+  {
+    "domain": "huntingtonhealth.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.huntingtonhealth.org/"
+  },
+  {
+    "domain": "jmhny.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.jmhny.org/"
+  },
+  {
+    "domain": "mammothhospital.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.mammothhospital.com/"
+  },
+  {
+    "domain": "maringeneral.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.maringeneral.org/"
+  },
+  {
+    "domain": "marshallmedical.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.marshallmedical.org/"
+  },
+  {
+    "domain": "matherhospital.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.matherhospital.org/"
+  },
+  {
+    "domain": "meememorial.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.meememorial.com/"
+  },
+  {
+    "domain": "montefioreslc.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.montefioreslc.org/"
+  },
+  {
+    "domain": "myskylinehealth.org",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://myskylinehealth.org/"
+  },
+  {
+    "domain": "newbridgehealth.org",
+    "hospitals": 1,
+    "states": [
+      "NJ"
+    ],
+    "sampleWebsite": "https://www.newbridgehealth.org/"
+  },
+  {
+    "domain": "nih.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.nih.org/"
+  },
+  {
+    "domain": "nyackhospital.org",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "http://www.nyackhospital.org/"
+  },
+  {
+    "domain": "pmhmedicalcenter.com",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://pmhmedicalcenter.com/"
+  },
+  {
+    "domain": "porterhospital.org",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "http://www.porterhospital.org/"
+  },
+  {
+    "domain": "pvhmc.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.pvhmc.org/"
+  },
+  {
+    "domain": "redlandshospital.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.redlandshospital.org/"
+  },
+  {
+    "domain": "rrh.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.rrh.org/"
+  },
+  {
+    "domain": "scvh.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://scvmc.scvh.org/home"
+  },
+  {
+    "domain": "sierra-view.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.sierra-view.com/"
+  },
+  {
+    "domain": "skagitregionalhealth.org",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://www.skagitregionalhealth.org/location-details/cascade-valley-hospital"
+  },
+  {
+    "domain": "skagitvalleyhospital.org",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "http://www.skagitvalleyhospital.org/"
+  },
+  {
+    "domain": "svmh.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.svmh.com/"
+  },
+  {
+    "domain": "torrancememorial.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.torrancememorial.org/"
+  },
+  {
+    "domain": "tristatehospital.org",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://www.tristatehospital.org/"
+  },
+  {
+    "domain": "upstate.edu",
+    "hospitals": 1,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.upstate.edu/hospital/"
+  },
+  {
+    "domain": "valleypres.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.valleypres.org/"
+  },
+  {
+    "domain": "vvh.org",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "https://www.vvh.org/"
+  },
+  {
+    "domain": "vvmc.com",
+    "hospitals": 1,
+    "states": [
+      "CO"
+    ],
+    "sampleWebsite": "http://www.vvmc.com/"
+  },
+  {
+    "domain": "warrenhospital.org",
+    "hospitals": 1,
+    "states": [
+      "NJ"
+    ],
+    "sampleWebsite": "https://www.warrenhospital.org/"
+  },
+  {
+    "domain": "whhs.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.whhs.com/"
+  },
+  {
+    "domain": "yakimamemorial.org",
+    "hospitals": 1,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://www.yakimamemorial.org/"
+  },
+  {
+    "domain": "desertcarenetwork.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.desertcarenetwork.com/locations/detail/desert-regional-medical-center"
+  },
+  {
+    "domain": "dmc-modesto.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.dmc-modesto.com/"
+  },
+  {
+    "domain": "emanuelmedicalcenter.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.emanuelmedicalcenter.org/"
+  },
+  {
+    "domain": "fresnosurgicalhospital.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://fresnosurgicalhospital.com/"
+  },
+  {
+    "domain": "jfkmemorialhosp.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.jfkmemorialhosp.com/"
+  },
+  {
+    "domain": "paradisevalleyhospital.org",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "http://www.paradisevalleyhospital.org/"
+  },
+  {
+    "domain": "sanramonmedctr.com",
+    "hospitals": 1,
+    "states": [
+      "CA"
+    ],
+    "sampleWebsite": "https://www.sanramonmedctr.com/"
+  }
+]

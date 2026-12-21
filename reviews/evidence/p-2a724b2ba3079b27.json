@@ -1,0 +1,53 @@
+{
+  "docId": "p-2a724b2ba3079b27",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:50.933Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The compassionate care discount is only for uninsured patients and is not dependent on income or asset criteria, and no application is required."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 01/01/2016 Last Updated: 04/30/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients who qualify for the uninsured discount will be charged the lesser of 115% of the Medicare rate or Amount Generally Billed (AGB); whichever is less."
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "less than or equal to 200% 0%"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "greater than 200% but less than or equal to 225% 20% greater than 225% but less than or equal to 250% 40%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only for part of the bill"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only for part of the bill"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

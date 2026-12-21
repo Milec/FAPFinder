@@ -1,0 +1,28 @@
+{
+  "docId": "h-f3689725a0d1971e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:53.100Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Hospital Ambulatory Care Network (ACN or clinic) providers are covered by Hospital's Charity Care Policy; other providers are not."
+      ]
+    }
+  }
+}

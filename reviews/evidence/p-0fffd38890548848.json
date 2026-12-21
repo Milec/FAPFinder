@@ -1,0 +1,88 @@
+{
+  "docId": "p-0fffd38890548848",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:27.011Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients/Guarantors who do not have health insurance and do not qualify for Masshealth or Financial Assistance, will have a 40% discount applied"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Lahey Clinic Financial Assistance Policy Page 1 Revised April 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will have a 40% discount applied to the hospital and physician services as listed in Appendix 5 of the Financial Assistance Policy."
+      ],
+      "page": 22
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Lahey Clinic will provide care at 100% discount under this policy for patients/Guarantors whose Family Income is at or below 400% of the current FPL"
+      ],
+      "page": 18
+    },
+    "uninsured_sliding_scale": {},
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance will be extended to Uninsured Patients, Underinsured Patients and their respective Guarantors who meet specific criteria as defined below."
+      ],
+      "page": 16
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Health Safety Net - Medical Hardship (Medical Hardship) through the Health Safety Net if allowable medical expenses have so depleted his or her countable income",
+        "Medical Hardship: A 100% discount will be provided for eligible patients whose medical debt is greater than or equal to 25% of their Family Income"
+      ],
+      "page": 18
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as:"
+      ],
+      "page": 22
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients/Guarantors who qualify for state Medicaid programs will be eligible for Financial Assistance for any cost sharing obligations associated with the program or non-covered services."
+      ],
+      "page": 22
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out-of- Network co-payments, coinsurance and deductibles are not eligible for Financial Assistance.",
+        "insured patients who opt to not utilize available third party coverage (\"voluntary self-pay\") are not eligible for Financial Assistance"
+      ],
+      "page": 18
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "In-Network and Out -of-Network professional fees for Emergency Care as defined above, rendered by providers employed by Lahey Clinic and its affiliates, as listed in Appendix Five (5)."
+      ],
+      "page": 9
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Self-Pay Elect services (services in which there is already a dedicated self- pay fee schedule)"
+      ],
+      "page": 22
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "available to all patients meeting the eligibility requirements set forth in this policy, regardless of geographic location or residency status"
+      ],
+      "page": 17
+    },
+    "default_payment_plan_cap": {}
+  }
+}

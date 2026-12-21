@@ -1,0 +1,30 @@
+{
+  "docId": "h-4d6cd46bb5070c81",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.871Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care/Financial assistance plain-language summary"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "We provide financial assistance to eligible patients on a sliding fee scale for medically necessary services. Our discounts range from 15% to 100% based on the Federal Poverty Guidelines."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

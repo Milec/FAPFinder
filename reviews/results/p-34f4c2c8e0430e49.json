@@ -1,0 +1,64 @@
+{
+  "file_name": "p-34f4c2c8e0430e49.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "07/26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: 80%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Glacial Ridge Health System Charity Care/Financial Assistance Policy 120.01 (original effective 06-21-04; latest revision stamp '07/26'). Uninsured and underinsured patients get discounts on a sliding scale from 100% at 100% FPG down to 25% at 175–200% FPG. Extraordinary-cost relief for those over criteria is case-by-case with no defined trigger, so not scored as catastrophic. Facility-level provider list excludes visiting doctors and specialists. Date format ambiguous."
+}

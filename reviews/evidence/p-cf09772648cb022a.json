@@ -1,0 +1,47 @@
+{
+  "docId": "p-cf09772648cb022a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:43.284Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Eligible individuals include patients who do not have insurance and patients who have insurance but are underinsured."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 09/2017 Reviewed: 10/2018 02/2020 12/2022 11/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full charity write-off (100%) will be granted to those patients whose income level is equal to or less than 250% of the most recent Federal Poverty Income Guidelines."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible individuals include patients who do not have insurance and patients who have insurance but are underinsured."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "you may be eligible for financial assistance without having to complete a financial assistance application"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligible individuals include patients who do not have insurance and patients who have insurance but are underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

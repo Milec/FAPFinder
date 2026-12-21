@@ -1,0 +1,69 @@
+{
+  "docId": "p-2a830e11ac1fce95",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.127Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A 35% discount will be given to patients paying cash for services, without requiring evidence of eligibility for the Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 5/26/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance, entire (100%) patient liability portion of the bill for services, will be written off."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Financial Assistance, the patient payment obligation will be a 50% of the gross amount the Medicare program would have paid for the services."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient obligation will be reduced by the insurance payments"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Hoag, in certain instances, may make reasonable assumptions based on the Automated Predictive Scoring Tool (ASPT) to qualify patients for Charity Care."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Denied inpatient days of care; charges related to days exceeding a length of stay limit."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medi-Cal Share of Cost obligations are not eligible for charity write off or the discount program.."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "people in the QMB program have no legal obligation to pay Medicare providers Part A or Part B cost-sharing."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Emergency Medicine physicians who provide services to patients in the Hoag Emergency Department at either Hoag Hospital campus, are required by law to provide discounts to uninsured patients"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "A 35% discount will be given to patients paying cash for services, without requiring evidence of eligibility for the Financial Assistance Program"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments pursuant to a reasonable payment cannot exceed more than 10% of the patient's family income"
+      ]
+    }
+  }
+}

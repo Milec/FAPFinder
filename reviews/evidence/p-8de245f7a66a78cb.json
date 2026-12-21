@@ -1,0 +1,52 @@
+{
+  "docId": "p-8de245f7a66a78cb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:06:36.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy establishes the Financial Assistance Program that is available to uninsured patients.",
+      "Wayne County Hospital, Inc. limits the amount charged for any emergency or other medically necessary care it provides to all self-pay patients to no more than the amounts generally billed"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Wayne County Hospital, Inc. limits the amount charged for any emergency or other medically necessary care it provides to all self-pay patients to no more than the amounts generally billed to individuals with insurance that covers their care (AGB)."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The 100% discount will be extended to those self-pay patients(uninsured) whose family income is equal to or less than 150% of the Federal Poverty Level."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy establishes the Financial Assistance Program that is available to uninsured patients."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "List of providers who follow Wayne County Hospital, Inc. Financial Assistance Policy:"
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "To participate in a payment plan, the Patient's remaining balance must be a minimum of $25 a month and/or paid off in 36 months."
+      ],
+      "page": 3
+    }
+  }
+}

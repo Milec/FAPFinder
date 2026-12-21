@@ -1,0 +1,87 @@
+{
+  "docId": "p-78b7be682ebaa525",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:51.351Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients with no third-party coverage will be granted a discount on the Touro Infirmary bills equal to that of the amount generally billed."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 2-1-2018/ 2-8-2019/4-17-2019/1-1-2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients with no third-party coverage will be granted a discount on the Touro Infirmary bills equal to that of the amount generally billed."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose gross family income is at or below 250% of the current federal poverty level and assets are not available to pay the amount due"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "251%-400% FPL 75% 25%"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance also applies to patient liability , including but limited to deductibles, copayments, and co -insurance of insured patients."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients, or their guarantors, may be eligible for medical hardship assistance if they have incurred out-of-pocket obligations exceeding 20% of gross income or 50% of total assets"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be granted to patients based on their eligibility for other programs or life circumstances such as:"
+      ],
+      "page": 13
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered , medically necessary services provided to patients eligible for Medicaid or other indigent care programs;",
+        "Charges for patients that have exceeded the approved length of stay for Medicaid or other indigent care programs;"
+      ],
+      "page": 13
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is typically not available for patient co -payment or balances after insurance when a patient fails to comply reasonably with insurance req uirements such as obtaining proper referrals or authorizations."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "the Centers for Medicare and Medicaid Services (CMS) Medicare Bad Debt requirements (42 CFR § 413.89)"
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Services of healthcare providers employed by and delivered in a Touro Infirmary."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "a payment plan may be extended for up to three months",
+        "If approved, the plan will be interest-free."
+      ],
+      "page": 8
+    }
+  }
+}

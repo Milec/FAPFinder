@@ -1,0 +1,59 @@
+{
+  "docId": "p-7411d4b4542f067d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:55.161Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance under this policy is a resource of last resort and is provided to patients who are uninsured, or underinsured, and are unable to pay for their care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 2/5/2026, 2/7/2025, 2/7/2024 Approval Date: 2/10/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "services will be free if household income is at or below 200% of the poverty guidelines as shown in Appendix A"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance does not include contractual shortfalls from government programs, but may include insurance co-payments, deductibles, or both."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstances that may include: a. Homeless"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligible, but not on the date of service or for non-covered services"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not include contractual shortfalls from government programs, but may include insurance co-payments, deductibles, or both."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the policy also covers the rendering of professional services by eligible physicians and other practitioners employed or contracted by MCHC for hospital services performed, as listed on Appendix C of this policy."
+      ],
+      "page": 1
+    }
+  }
+}

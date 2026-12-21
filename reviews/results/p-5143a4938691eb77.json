@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5143a4938691eb77.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "06/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: discount per table"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Manning Regional Healthcare Center (IA) Patient Financial Assistance Policy, last revised 06/2022 (status Pending, approvals 06/2022). Free care at or below 200% FPL; 201–300% FPL gets discounts per a separate FPL table (not in the document); above 300% only case-by-case at MRHC discretion (not scored as catastrophic: no defined trigger). Uninsured and underinsured eligible. Broad presumptive list including WIC, food stamps, homeless. Provider coverage is only by reference to a website list. No payment-plan cap."
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-d6e631e0f58bb0d4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:46.357Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients not qualifying for financial assistance will qualify for a 40 percent discount from billed charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Issued: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Hardship charity, under guidelines established by BayCare, extends beyond AHCA charity limits and includes patients with gross family income up to 250 percent of the federal poverty level.",
+        "will receive a 100 percent discount"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For insured patients (non-Medicare): If available liquid assets exceed five times the patient responsibility amount, the patient may not be eligible for BayCare financial assistance."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "and/or the unpaid portion of the hospital bill due from the patient exceeds 25 percent of the annual family income",
+        "The total gross family income can't exceed four times the federal poverty level for a family of four"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive financial assistance decisions for uninsured emergency room patients within three months of date of service may be determined based on third party analytics",
+        "Patients identified as homeless or deceased patients with no estate"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "those who are Medicare/Medicaid eligible who have exhausted benefits or receiving non-covered services",
+        "Charges not covered under Medicaid as part of the patient's Medicaid share of cost"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals who are eligible for other third-party coverage but choose not to use their coverage, or patients who seek care outside their provider network"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "All Medicare recipients must provide proof of income and assets to be considered for financial assistance. If available liquid assets are over $50,000 for the household, the patient may not be eligible for financial assistance."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "These 40 percent and 10 percent discounts don't constitute \"financial assistance\" under this policy."
+      ],
+      "page": 4
+    }
+  }
+}

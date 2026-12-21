@@ -1,0 +1,72 @@
+{
+  "docId": "p-02f13b24688ff042",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients shall receive a 48 % discount according to exhibit"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 07/01/13, 3/01/2015, 11/2016, 11/14/17, 2018, 2020, 2021, 2022, 2023, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will be given an automatic discount equal to 48% applied to hospital charges."
+      ],
+      "page": 14
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Allowance to Give 100% 80% 60% 40% 20% 0%"
+      ],
+      "page": 10
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Allowance to Give 100% 80% 60% 40% 20% 0%"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Ozark Health, Inc. is committed to providing financial assistance to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program",
+        "Charges that are remaining after third-party payments may be eligible for financial assistance write- off."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "a patient is deemed to be eligible for 100% reduction from charges (i.e. full write-offs)"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "If patient is duel eligible for Medicare and Medicaid they may be eligible on the oral medication that are not covered."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Ozark Health, Inc. is committed to providing financial assistance to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans are expected to be resolved within one year."
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-33a7d75cc53bb7fe.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "4/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<300% FPL"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "300–500% FPL: 75%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPL"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, balance >25% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$50/month minimum, interest-free"
+    }
+  },
+  "summary": "Harrison Memorial Hospital FAP, last revised 4/2026. Free care under 300% FPL; 75%/50%/25% write-offs up to 500% FPL; all uninsured patients are automatically limited to AGB (Combined). Insured/underinsured eligible. Automatic 100% for homeless and incarcerated patients; catastrophic provision for balances over 25% of income capped at 15% of income (also 'case-by-case'). Interest-free plans, $50/month minimum. Contracted providers excluded; provider list only referenced."
+}

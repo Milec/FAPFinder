@@ -1,0 +1,59 @@
+{
+  "docId": "p-a3afc1c25d9f2477",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:08:17.877Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE POLICY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Appendix A updated: 10/01/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Generally, the full amount of the Hospital's charges will be determined to be the Financial Assistance for a Patient whose modified adjusted gross income for the household is at or below 100% of the current federal poverty level."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101 - 150% Federal Poverty Level 80% Discount 151 - 200% Federal Poverty Level 60% Discount 201 - 250% Federal Poverty Level 40% Discount 251 - 300% Federal Poverty Level 20% Discount"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured means those patients who have limited healthcare coverage, or coverage that leaves the patient with an out-of-pocket liability"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Hospital, at its discretion, may refer to or rely on external sources and/or other program enrollment resources to determine that a Patient is eligible for 100% Financial Assistance."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "coverage that leaves the patient with an out-of-pocket liability (not including co-insurance)"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician professional services of Heather Mewes, D.O."
+      ],
+      "page": 8
+    }
+  }
+}

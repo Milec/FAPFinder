@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f45628249ccb981a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2019-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "0–175% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "176–300% FPG: 90%–10% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, bills >30% of household income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Memorial Hospital (Seward, NE) FAP effective 10/1/2019. Uninsured or underinsured patients get a sliding scale: 100% off to 175% FPG, then 90% down to 10% off up to 300% FPG, taken from the lesser of AGB or the amount owed. Medically Indigent route has no income ceiling when bills exceed 30% of income. Presumptive eligibility is based on a prior application or discretion. Patients must apply for Medicaid when asked (not an opt-out). Covers employed and ER physicians."
+}

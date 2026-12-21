@@ -1,0 +1,63 @@
+{
+  "docId": "p-0609a7f6e34775f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "This policy was approved by the Holyoke Medical Center's Board of Directors on August 25, 2016."
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If any member of the PBFG has an FPL below 150.1% there is no deductible for any member of the PBFG."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients that qualify for Health Safety Net Primary or Health Safety Net - Secondary with MassHealth MAGI Household income or Medical Hardship Family Countable Income between 150.1% and 300% of the FPL may be subject to an annual deductible"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income, as described in 101 CMR 613.04(1), between 0 and 300% of the FPL may be determined eligible for Health Safety Net Eligible Services."
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A Massachusetts resident of any income may qualify for Medical Hardship through the Health Safety Net if allowable medical expenses have so depleted his or her countable income that he or she is unable to pay for health services."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The hospital may also assist patients with enrolling in the Health Safety Net using a presumptive determination process, which provides a limited period of eligibility."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients that are Massachusetts residents with primary health insurance and MassHealth MAGI Household income or Medical Hardship Family Countable Income, as described in 101 CMR 613.04(1), between 0 and 300% of the FPL may be determined eligible for Health Safety Net Eligible Services."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "In addition, the hospital financial assistance policy covers those Emergent, Urgent, and Primary care services provided by the following provider types within the hospital locations listed above:"
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-0a22b5fc4ff3972d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:04:53.932Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of the hospital to provide free, or partially free, medically necessary health care services to patients who have demonstrated that they are uninsured, under-insured or medically indigent."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Care discounted at to 135% of hospital cost for uninsured Illinois residents with family incomes up to 600% FPL in urban areas, and 300% FPL in rural areas."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial assistance is provided for 100% of the patient's responsibility when their income is less than 200% of the Annual Poverty"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A reduced fee schedule is available from 200% to 400% of the Annual Poverty Guideline.",
+        "Fee Reduction 100% 80% 68%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance may be provided for the entire account balance for self-pay patients or for coinsurance, deductibles and non-covered, non-elective services, if the patient meets the eligibility criteria."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Special circumstances charity care may be considered as presumptive eligibility for charity care and does not require a charity care application to be on file."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid patients are eligible for special circumstance charity care for denied stays, denied days of care, and non-covered services",
+        "Services not covered by non-par MC+ plans, out-of-state Medicaid programs and non-covered Medicaid services are also classified as financial assistance."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance may be provided for the entire account balance for self-pay patients or for coinsurance, deductibles and non-covered, non-elective services, if the patient meets the eligibility criteria."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

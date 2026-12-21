@@ -1,0 +1,41 @@
+{
+  "docId": "p-dbb1b12aed76f799",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:44.934Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "DECH will grant Free Care services to applicants who provide the required documentation and have income at or below 200% of the Federal Poverty Level"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 08/2025 Effective 08/2025 Last Revised 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discounts of 100% on gross charges, known as \"free care\", are available for individual or family income at or below 200% of the most current Federal Poverty Level."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "any amounts remaining due after payment by the insurer or medical assistance program shall be considered for financial assistance."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "DECH may deny eligibility for Free Care when DECH has strong reason to believe that the applicant failed to comply with provisions of their health care insurance coverage when coverage for services does exist."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

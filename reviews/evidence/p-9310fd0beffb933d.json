@@ -1,0 +1,65 @@
+{
+  "docId": "p-9310fd0beffb933d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.325Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients may qualify for a 34% prompt pay discount if the full balance due is paid within 30 days of the first statement mailing date"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Approved: 12/19/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients may qualify for a 34% prompt pay discount if the full balance due is paid within 30 days of the first statement mailing date"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Corporation has evidence from an independent reporting agency that indicates the patient's family income is 200% or less of the applicable Federal Poverty Income Guidelines."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The sliding discount scale includes 40%, 60%, and 100% reductions for medically necessary services. Qualifying income levels range from 0% to 400% of Federal Poverty Guidelines."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance discounts are applied to qualifying accounts after all other paying resources including, medical insurance, government programs"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the state of Oregon requires all hospitals to prescreen any patient for presumptive financial assistance eligibility"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance discounts are applied to qualifying accounts after all other paying resources including, medical insurance, government programs"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment plans generally do not exceed 36 months, unless it is authorized by the Patient Financial Services Manager or Director of Business Services."
+      ],
+      "page": 5
+    }
+  }
+}

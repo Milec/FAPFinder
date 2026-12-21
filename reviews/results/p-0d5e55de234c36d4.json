@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0d5e55de234c36d4.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-03-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, balance >30% of household income (appeal)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "McLaren Health Care FAP effective 3/16/2026. 100% discount for family income up to 400% FPG (with a $100,000 non-excluded asset ceiling), no partial tier; separate NHSC clinic sliding-fee program is also 100% at or below 250% FPG. Open to insured and uninsured but non-emergency care must be in-network. Denied patients with balances over 30% of household income may appeal to reduce to 30% (scored as catastrophic). Presumptive via third-party data/Medicaid. Permanent U.S. residence required; owned professional entities covered, independent providers not."
+}

@@ -1,0 +1,66 @@
+{
+  "docId": "p-8332eae98a039ee1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:01.808Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy CCHS's policy is to provide Emergency Care and Medically Necessary Care on a non-profit basis"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Rev. 1/1/26 Financial Assistance Policy"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your Annual Family Income is up to 250% of the FPG, you will receive free care."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If your Annual Family Income is between 251% and 400% of the FPG, you will receive care discounted from gross charges to the \"amount generally billed\" to Insured Patients for such services."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who have excessive medical expenses have resulted in a balance due to CCHS on charges incurred for an episode of care that are greater than 25% of the patient's Annual Family Income."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "An Uninsured or Insured patient who does not otherwise qualify for financial assistance under this Policy but is unable to pay for the cost of Medically Necessary Care may seek assistance in the following circumstances"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "will be deemed eligible for financial assistance without further information or documentation"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients are only eligible for certain assistance under this Policy",
+        "Patients are not eligible for financial assistance if the applicable health insurance lists Cleveland Clinic as out-of-network"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Most services provided by physicians at Cleveland Clinic facilities are covered by the CCHS FAP"
+      ],
+      "page": 7
+    }
+  }
+}

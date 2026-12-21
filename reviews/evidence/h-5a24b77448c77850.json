@@ -1,0 +1,35 @@
+{
+  "docId": "h-5a24b77448c77850",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:03.629Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Presbyterian offers a 30% discount on all services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Providers in certain rural clinics may offer a sliding scale discount at the time of service for uninsured or underinsured patients who are eligible."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance and counselors are available to our patients who are uninsured or underinsured, and have difficulty paying for care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

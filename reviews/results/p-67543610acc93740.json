@@ -1,0 +1,64 @@
+{
+  "file_name": "p-67543610acc93740.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2022-10-18",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "30%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Guadalupe Regional Medical Center (TX) Charity Care and Financial Assistance Policy, approved 10/18/2022. Charity at or below 200% FPL gives 'free or discounted care' (no tiers or free-care guarantee stated, so no free-care or sliding-scale Yes); Indigent program below 100% poverty for uninsured. Automatic 30% self-pay discount for all uninsured plus 20% prompt-pay. Insured/underinsured cost-sharing eligible. Predictive-model presumptive eligibility; Medicaid non-covered charges written off. Interest-free payment plans, no cap stated."
+}

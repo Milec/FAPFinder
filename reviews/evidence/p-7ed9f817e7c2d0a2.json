@@ -1,0 +1,67 @@
+{
+  "docId": "p-7ed9f817e7c2d0a2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:39.911Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy (\"FAP\" or \"Policy\") implements Maimonides' financial assistance program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE: March, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "may access free or discounted emergency and other medically necessary care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Attachment A to this Policy, \"Sliding Scale Fee Discount Schedule for Inpatient Services,\" sets forth the discounts for covered inpatient services."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients earning up to 400% FPL are eligible to apply for financial assistance."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients with incomes below 400% of the Federal Poverty level are presumptively eligible for assistance under the FAP"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with HMO/commercial insurance that is not accepted at MMC are not eligible for financial assistance, unless the patient has exhausted their insurance benefits."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patient assets are not considered in any eligibility determination."
+      ],
+      "page": 6
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to Maimonides Medical Center, Bay Ridge Emergency Department, Faculty Practices and Article 28 sites"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The monthly payment will not be greater than 5% of the patient's gross monthly income."
+      ],
+      "page": 8
+    }
+  }
+}

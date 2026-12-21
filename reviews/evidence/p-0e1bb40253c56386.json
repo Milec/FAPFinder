@@ -1,0 +1,66 @@
+{
+  "docId": "p-0e1bb40253c56386",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:03:09.072Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients whose Family Income is greater than 350% of the U.S. Federal Poverty Guidelines may qualify for a 65% self-pay discount on Gross Charges",
+      "The purpose of this Financial Assistance Policy (\"Policy\") is to describe the eligibility, application, and approval process for financial assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Financial Assistance Policy Effective 02/01/2026, updated 05/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If Family Income of a patient who is not enrolled in Medicaid and is uninsured is at least 201% but less than or equal to 350% of the Federal Poverty Guidelines, the patient will receive 100% financial assistance"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If Family Income of a patient not enrolled in Medicaid is less than or equal to 200% of the Federal Poverty Guidelines, the patient will receive 100% charity care adjustment for Eligible Health Care Services"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Emory Healthcare uses an External Screening Process to presumptively determine financial assistance eligibility."
+      ],
+      "page": 7
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "patients who are Medicaid beneficiaries will be deemed presumptively to qualify for 100% financial assistance for Medicaid non-covered charges for Eligible Health Care Services"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For insured patients, the adjusted Gross Charges will be used to calculate only the patient's out-of-pocket financial responsibility"
+      ],
+      "page": 11
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "by physicians employed by The Emory Clinic and Emory Specialty Associates"
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients who qualify for a self-pay discount under this section are not treated as qualifying for financial assistance under this Policy"
+      ],
+      "page": 5
+    }
+  }
+}

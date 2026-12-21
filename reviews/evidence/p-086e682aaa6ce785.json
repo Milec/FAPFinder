@@ -1,0 +1,67 @@
+{
+  "docId": "p-086e682aaa6ce785",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount Program: Uninsured patients not eligible for any of the above programs (Medicare and Medicare HMOs, Medicaid and Medicaid HMOs, HCAP, Charity Program) will receive a discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEW/REVISED: 7/01/2017, 7/1/2024, 7/1/2025, 7/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discount Program: Uninsured patients not eligible for any of the above programs (Medicare and Medicare HMOs, Medicaid and Medicaid HMOs, HCAP, Charity Program) will receive a discount."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Income <= 150% FPG 100% Assistance"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income >150% and <=200%FPG 75% Assistance Income >200% and <=300% FPG 50% Assistance"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Typically, this includes patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria described herein."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "To claim accounts upon death of the patient as charity, notice of probate must be obtained indicating no assets."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Typically, this includes patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured) who meet the income and other eligibility criteria described herein."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "an analysis of assets (only those convertible to cash and unnecessary for the patient's daily living)"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All members of The Christ Hospital Physicians, LLC are Eligible Providers."
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-77b537659dd8b6fa",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:18.817Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "In the event that a patient does not qualify for charity assistance, or the patient is responsible for a portion of the balance after charity assistance has been applied, the uninsured discount or other"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION EFFECTIVE DATE: November 01, 2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the uninsured discount or other"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financially Indigent means an uninsured or underinsured person who is accepted for care with no obligation or with a discounted obligation to pay for the services rendered"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The range of discount will vary from 40-90%."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financially Indigent means an uninsured or underinsured person who is accepted for care"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients with abnormally large accounts may qualify as catastrophic eligible when their remaining balance exceeds a specified percentage of their income."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "SDHP may use electronic validation from a third party vendor (i.e. credit scoring methodology) to provide financial assistance to patients who have not met the requirement of completing a Financial Assistance Application."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financially Indigent means an uninsured or underinsured person who is accepted for care"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

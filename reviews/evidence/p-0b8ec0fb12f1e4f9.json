@@ -1,0 +1,41 @@
+{
+  "docId": "p-0b8ec0fb12f1e4f9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:23.916Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Northwood Deaconess Health Center to establish a Financial Assistance Program for emergent and other medically necessary care provided to FAP-eligible patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED/REVISED: 02/28/20;05/06/21;07/09/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Those new established charges may then be discounted according to the Charity Care sliding fee scale - which is a separate program."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "FAP-eligible patients are those that meet the income guidelines and have no insurance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers delivering care at Northwood Deaconess Health Center are covered by the hospital's financial assistance policy."
+      ],
+      "page": 1
+    }
+  }
+}

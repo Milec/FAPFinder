@@ -1,0 +1,64 @@
+{
+  "file_name": "p-562c82beebd646c5.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "$25/month minimum, 3 years max"
+    }
+  },
+  "summary": "St. Luke Community Healthcare (MT) Patient Financial Assistance Policy; no date in the document. Eligibility is secondary to other payers; the guidelines table gives discounts by public-program enrollment (WIC, TANF, SNAP, LIEAP, Medicaid 100%, HMK 75%), not by FPG tiers, so free-care and sliding-scale are scored No (ambiguous). Deceased with no estate and transient patients get full charity. Denied amounts from non-compliance with a payer may be ineligible. Payment plan minimum $25/month over at most 3 years. Only services billed by St. Luke covered."
+}

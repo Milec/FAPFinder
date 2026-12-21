@@ -1,0 +1,69 @@
+{
+  "docId": "p-ee8faca3d461ee40",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:14.578Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Discount from charges This ensures no uninsured patient pays gross charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discount from charges This ensures no uninsured patient pays gross charges."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "≤ 250% FPL 100% Discount $0"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "251%-300% FPL 80% Discount 20% 301%-350% FPL 75% Discount 25% 351%-400% FPL 70% Discount 30%"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient's remaining responsibility (deductibles, copayments, and coinsurance) is then reduced according to the Financial Assistance schedule."
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient's responsibility for medically necessary services exceeds 20% of annual household gross income."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Centra may determine eligibility for financial assistance without requiring a completed application."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available to patients who:"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Policy applies to emergency and other medically necessary services provided by participating Centra facilities and employed providers."
+      ],
+      "page": 1
+    }
+  }
+}

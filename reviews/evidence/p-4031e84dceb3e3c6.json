@@ -1,0 +1,71 @@
+{
+  "docId": "p-4031e84dceb3e3c6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:26.400Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Prime Healthcare provides Charity Care and self-pay discounts adhering to the requirements of federal and state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The payment obligation of a patient eligible for the Discount Payment Program will be determined on a case-by-case basis but will not exceed the Amount Generally Billed (AGB)"
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "(3) the patient's Family income does not exceed 350% of the Federal Poverty Level."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A self-pay patient qualifies for the Discount Payment Program if the patient's Family Income does not exceed 450% of the current Federal Poverty Level."
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances as listed below (presumptive eligibility)."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid or other indigent care program denials; ¥ Charges related to days exceeding a length of stay limit;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "does not qualify for Charity Care, but may qualify for the Discount Payment Program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

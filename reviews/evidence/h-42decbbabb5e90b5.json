@@ -1,0 +1,30 @@
+{
+  "docId": "h-42decbbabb5e90b5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:15.870Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance, also known as charity care, is available to eligible patients who need help paying for hospital services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "have income up to 250% of the current Federal Poverty Guidelines may qualify for a 100% discount on eligible hospital services."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

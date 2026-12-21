@@ -1,0 +1,59 @@
+{
+  "docId": "p-80911c49c192441e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:32.174Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Hegg Health Center is committed to providing charity care to persons who have healthcare needs and are uninsured, underinsured, ineligible for a government program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised 04/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients whose income/family income does not exceed 150% of the current Federal Poverty Guidelines may be granted 100% forgiveness of their charges"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Uninsured and underinsured patients whose income/family income is greater than 150% of the Federal Poverty Guidelines may be granted up to 90% forgiveness of their charges for emergent or medically necessary care based on a sliding scale."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured and underinsured patients whose income/family income does not exceed 150% of the current Federal Poverty Guidelines may be granted 100% forgiveness of their charges"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Some patients are presumed to be eligible for charity care discounts on the basis of individual life circumstances (e.g., homelessness, patients who have no income, patients who have qualified for other financial assistance programs such as food stamps or WIC)."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who were offered health insurance and chose not to participate in the employers health plan AND whose income is in excess of 400% of the Federal Poverty Guidelines."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Hegg Health Center has the option to provide a prompt pay discount. Such discounts are at the discretion of the organization and will NOT be counted as charity care."
+      ],
+      "page": 5
+    }
+  }
+}

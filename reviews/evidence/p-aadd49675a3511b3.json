@@ -1,0 +1,81 @@
+{
+  "docId": "p-aadd49675a3511b3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:01:54.801Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Table 1: Patient Financial Assistance Eligibility Uninsured Patients Insured Patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE(S): 6-24-16, 6-1-23, 1-1-24, 6-13-24, 12-17-24, 8-22-2025, 8- 27-2025, 11-25-2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "> 4 51% of the Federal Poverty Level 30% discount No Discount"
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "200% or less of the Federal Poverty Level Zero (Full Charity) Zero (Full Charity)"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% of the Federal Poverty Level 10% of charges",
+        "401-450% of the Federal Poverty Level 60% of charges"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "200% or less of the Federal Poverty Level Zero (Full Charity) Zero (Full Charity)",
+        "351-400% of the Federal Poverty Level 50% of charges 50% of remaining patient responsibility"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MH may grant presumptive eligibility based on an objective, good faith determination of financial need"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services and related services provided to Medicaid-eligible beneficiaries are considered a form of Charity Care.",
+        "charges related to days exceeding length-of-stay limits"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Table 1: Patient Financial Assistance Eligibility Uninsured Patients Insured Patients"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "in most cases it includes the physician professional fees"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments will not be more than 10 percent of a patient's Family Income for a month",
+        "All extended payment plans shall be interest free."
+      ],
+      "page": 3
+    }
+  }
+}

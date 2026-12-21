@@ -1,0 +1,22 @@
+{
+  "file_name": "h-173c41df32292134.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-03-01",
+  "criteria": {
+    "uninsured_discount_in_fap": { "yes_no": "Yes", "percentage": null },
+    "uninsured_100pct_charity_care": { "yes_no": "Yes", "percentage": "200% FPG" },
+    "uninsured_sliding_scale": { "yes_no": "Yes", "percentage": "201–250% FPG: 80%; 251–300% FPG: 65%" },
+    "insured_charity_care": { "yes_no": "Yes", "percentage": "300% FPG" },
+    "insured_high_medical_cost_hurdle": { "yes_no": "No", "percentage": null },
+    "catastrophic_tier_above_fpg": { "yes_no": "Yes", "percentage": "bills >20% of family income, no significant assets" },
+    "presumptive_eligibility": { "yes_no": "Yes", "percentage": "100%" },
+    "explicit_medicaid_noncovered_los": { "yes_no": "Yes", "percentage": null },
+    "insured_opt_out_red_flag": { "yes_no": "No", "percentage": null },
+    "medicare_bad_debt_asset_carveout": { "yes_no": "No", "percentage": null },
+    "covers_physician_services": { "yes_no": "No", "percentage": null },
+    "excludes_cash_pay_special_pricing": { "yes_no": "No", "percentage": null },
+    "includes_international_patients": { "yes_no": "No", "percentage": null },
+    "default_payment_plan_cap": { "yes_no": "No", "percentage": null }
+  },
+  "summary": "UK King's Daughters web page bundling its Kentucky and Ohio FAPs, an AGB policy (eff. 2/2/26) and a summary. Free care to 200% FPG, 80% off at 201–250%, 65% off at 251–300%; insured patients may get help with cost-sharing; catastrophic path when out-of-pocket exceeds 20% of income; presumptive eligibility; all uninsured get a Self-pay Discount (so Combined). U.S. citizenship required. Date from the Ohio FAP (3/1/25); Kentucky FAP undated. Provider list only referenced."
+}

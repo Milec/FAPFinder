@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3589cd79c3616c57.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 87% discount (SoCal 85%), capped at AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "first $100,000 of assets disregarded"
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "≤10% of monthly income less living costs, no interest"
+    }
+  },
+  "summary": "Providence California FAP (Charity Care/Discount Payment), dated 12/1/2025 with implementation date 1/1/2026 (used as effective date). Free care at or below 300% FPL; 301-400% FPL discounted payment (85% SoCal, 87% NorCal; most generous reported) capped at AGB. Covers uninsured and insured cost-sharing. Catastrophic path applies only at or below 400% FPL so scored No. Medi-Cal non-covered services/denied days are charity; presumptive eligibility via screening tool. Typed Combined because 'Patients without insurance will receive a discount' is stated generally; borderline vs FAP. Physician list is referenced only."
+}

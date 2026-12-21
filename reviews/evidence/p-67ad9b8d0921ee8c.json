@@ -1,0 +1,73 @@
+{
+  "docId": "p-67ad9b8d0921ee8c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:14.000Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For those uninsured patients who do not qualify for any of the financial assistance discounts described in this policy, BSMH extends an automatic (self-pay) discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 3/1/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals with an income level at 200% FPG or below receive free care."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals with an income level from 201% to 300% FPG, and 301% to 400% FPG, respectively, receive discounted care based on the chart on Attachment"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "balances attributed to the patients' deductible (including co-pay and co-insurance amounts) will require payment based on a sliding scale given their current household income"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic financial assistance is defined as a patient that has medical or hospital bills after payment by all third parties that exceed 25% of the patient's total Reported Income"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients determined to have presumptive financial assistance eligibility will be provided 100% financial assistance."
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered charges occur on a Medicaid eligible encounter"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It covers patients without health insurance and those with only partial insurance coverage (i.e. the uninsured and underinsured)"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "categorized as convertible to cash and unnecessary for the patient's essential daily living expenses"
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "This self-pay discount is not means- tested, and therefore is not subject to the section 501(r) AGB requirement"
+      ],
+      "page": 4
+    }
+  }
+}

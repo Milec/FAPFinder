@@ -1,0 +1,65 @@
+{
+  "docId": "p-b5724da3bec15b38",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:35.758Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay discounts qualify as charity under this financial assistance policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date 09/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay Discount: A discount on gross charges may be applicable to uninsured patients without requiring evidence of inability to pay."
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured, underinsured, or insured but currently unemployed and have a household income at or below 200% of the Federal Poverty Guidelines (FPG) (shown in Table A) may receive free care (a 100% charity adjustment)."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who are uninsured, underinsured, or insured but currently unemployed and have a household income at or below 200% of the Federal Poverty Guidelines"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Individuals with any single account greater than 300% of the patient's gross income may be eligible for a catastrophic event discount on the qualifying account."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Singing River may refer to, or rely on external sources and/or other program enrollment resources to determine eligibility when:"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with commercial insurance are not generally eligible for financial assistance write-offs due to health-plan and legal requirements related to billing patients for their full cost-share portion"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Both facility and employed physician fees will be considered for financial assistance."
+      ],
+      "page": 2
+    }
+  }
+}

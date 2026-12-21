@@ -1,0 +1,51 @@
+{
+  "docId": "p-38fee098989a823b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "maintains this Charity Care Financial Assistance Policy (\"FAP\") through which it provides free or discounted care to individuals without health insurance and those with only partial insurance coverage"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients earning up to 115% percent of the Federal Poverty Guidelines will receive a 100% discount."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients earning between 116% up to 405% percent of the Federal Poverty Guidelines will receive discounts ranging between 95% and 5%."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For insured patients, discounts under this policy are applied against the remaining balance of charges due after reduction for amounts paid or assumed by insurance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For insured patients, discounts under this policy are applied against the remaining balance of charges due after reduction for amounts paid or assumed by insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "as well as certain other providers delivering Emergency Medical Care or other Medically Necessary Care in the Hospital's facilities (\"Covered Services\")"
+      ]
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "regardless of race, age, gender, color, ethnic background, national origin, citizenship, primary language"
+      ]
+    }
+  }
+}

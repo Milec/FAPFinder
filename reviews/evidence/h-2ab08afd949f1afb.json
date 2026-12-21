@@ -1,0 +1,38 @@
+{
+  "docId": "h-2ab08afd949f1afb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:08:00.665Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients may be eligible for a self-pay discount. This discount is up to:"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If your family adjusted income is less than 200% of federal poverty guidelines, you may be eligible for up to a 100% discount."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Non-United States residents may be reviewed on an exception basis (emergent, urgent or traumatic care, but may not apply to aftercare / follow-up services)."
+      ]
+    }
+  }
+}

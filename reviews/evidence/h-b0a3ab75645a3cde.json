@@ -1,0 +1,39 @@
+{
+  "docId": "h-b0a3ab75645a3cde",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:10.480Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The sliding fee program is available regardless of a patient’s insurance status"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The sliding fee program is available regardless of a patient’s insurance status"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The sliding fee program is available regardless of a patient’s insurance status"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Minnie Hamilton Health Care Center offers interest free loans for up to one year to assist patients"
+      ]
+    }
+  }
+}

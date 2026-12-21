@@ -1,0 +1,65 @@
+{
+  "docId": "p-8a890c2b7463a53f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:47.638Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "HOSPITAL CARE ASSURANCE PROGRAM (HCAP) and FINANCIAL ASSISTANCE PROGRAM (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Current Effective Date: January 12, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured and have a household income at or below 100% of the Federal Poverty Guidelines (FPG) (Attachment A) may receive free care (a 100% discount) under Hospital Care Assurance Program (HCAP)."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with annual household incomes between 101% and 200% of the FPG will be eligible for a 51% discount off of gross charges"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured: Insured patients whose households' income based upon family size is at or below 200% of the Federal Poverty Guidelines for purposes of this policy."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Highland District Hospital may refer to or rely on external resources and/or other program enrollment resources to determine eligibility when:"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients covered under Medicaid do not qualify for HCAP or hospital financial assistance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency and medically necessary care delivered by the providers listed below is covered under this financial assistance policy:"
+      ],
+      "page": 7
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Neither HCAP nor financial assistance may be used in conjunction with any other approved prompt pay discount."
+      ],
+      "page": 6
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-139ab651917caf78",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:23.275Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "all uninsured patients who receive eligible healthcare services are granted an Uninsured Patient Discount prior to the first billing statement. This Uninsured Patient Discount is granted without consideration of patient financial status."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "VII. Approval: Finance Policy and Core Finance Audit Committee September 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "This Uninsured Patient Discount may be ultimately classified as a Financial Assistance Discount if the patient meets the income-based criteria"
+      ],
+      "page": 10
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients with adjusted gross income of less than or equal to 3.0 times the FPG, a 100% Financial Assistance Discount is applied to Estimated Patient Liability."
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For patients with adjusted gross income above 3.0 times but less than or equal to 3.5 times FPG for the most recent year, an 85% discount is applied to Estimated Patient Liability"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "VUMC may apply one of four methods to determine if an uninsured or underinsured patient is eligible for Financial Assistance."
+      ],
+      "page": 6
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "the patient may still be eligible for Catastrophic Financial Assistance if the patient's un-reimbursed medical expenses at VUMC during a one-year period exceed 100% of the responsible party's current calendar year annual household income"
+      ],
+      "page": 9
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "FAP-eligible patients under the Alternate Charity Process are automatically qualified for a 100% discount"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "VUMC may apply one of four methods to determine if an uninsured or underinsured patient is eligible for Financial Assistance."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Financial Assistance Policy applies to Vanderbilt Medical Group and any VUMC workforce members who provide emergency and other medically necessary care in VUMC facilities."
+      ],
+      "page": 12
+    }
+  }
+}

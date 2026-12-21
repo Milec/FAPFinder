@@ -1,0 +1,64 @@
+{
+  "file_name": "p-744ce2ebe07faa54.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-05-20",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–300% FPG: 75%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG, medical expenses >25–50% of family income: 50%/100%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Bonner General Health (ID) FAP v12, approved 05/20/2026. Facility accounts: 100% discount at 0–150% FPL, 75% at 151–200%, 50% at 201–250%, 25% at 251–300%; clinic scale is less generous (most generous term reported). Catastrophic assistance above 300% FPL when medical expenses exceed 25–50% of family income (50% or 100% discount). Presumptive eligibility allowed. Insured patients are not addressed (only nondiscrimination re Medicare/Medicaid coverage); treated as No."
+}

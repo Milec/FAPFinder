@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0e1bb40253c56386.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-05-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": "65% self-pay discount (>350% FPG)"
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Emory Healthcare FAP, effective 2/1/2026 and updated 5/1/2026. Free care at or below 200% FPG for any non-Medicaid patient and up to 350% FPG for uninsured patients; Medicaid non-covered charges are 100% presumptive. Uninsured patients above 350% FPG may get a 65% self-pay discount that the policy says is not financial assistance (so uninsured_discount_in_fap is No, but the document is still typed Combined). Catastrophic adjustment above 225% FPG is case-by-case with CFO approval and no defined trigger, so scored No. 'Temporary Visitor' is defined but never used for eligibility. Employed Emory Clinic physicians covered."
+}

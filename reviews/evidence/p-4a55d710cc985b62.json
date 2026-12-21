@@ -1,0 +1,55 @@
+{
+  "docId": "p-4a55d710cc985b62",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE POLICY",
+      "outline the circumstances under which UP Health System Marquette will provide free or discounted care to uninsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 08/2025 Effective 08/2025 Last Revised 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "reduction of an eligible patient's account balance for Covered Services under the terms of this policy"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "free or discounted care to uninsured patients who require emergency or other medically necessary care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Amounts charged to a patient eligible for Financial Assistance under this policy will be based on the applicable discount stated in the table above multiplied by the gross charges otherwise billable to the patient."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources.",
+        "UP Health System Marquette is committed to providing Financial Assistance for Covered Services to uninsured patients"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy applies to UPHS Marquette to the extent of Covered Services provided by UPHS physicians within the Hospital Facility."
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "docId": "p-1cc377b2ba6cc6b4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:10:00.963Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 11/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured self-pay patients shall qualify for an automatic eighty percent (80%) discount off of the full billed charges"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An uninsured self-pay patient additionally qualifies for charity care if the income of the Patient's Family does not exceed three hundred percent (300%) of the current Federal Poverty Level."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family income greater than 300% but less than 400% of current Federal Poverty Level will qualify for a 90% discount on their qualifying Hospital services"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "but may qualify for the discounted payment program if he or she has a Family"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "does not qualify for charity care, but may qualify for the discounted payment program"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

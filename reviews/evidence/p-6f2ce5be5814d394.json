@@ -1,0 +1,59 @@
+{
+  "docId": "p-6f2ce5be5814d394",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:05.176Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Prime Healthcare provides Charity Care and self-pay discounts adhering to the requirements of state law."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised: 01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the income of the Patient's Family does not exceed 300% of the Federal Poverty Level"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The payment obligation of an uninsured patient eligible for the Discount Payment Program is the Amount Generally Billed (AGB) amount"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "The Hospital may use an outside agency or determination from the Director of the Hospital's Patient Financial Services, (\"PFS\") Department to extend Charity Care or the Discount Payment Program to patients under the circumstances as listed below (presumptive eligibility)."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid or other indigent care program denials; ¥ Charges related to days exceeding a length of stay limit"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

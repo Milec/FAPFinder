@@ -1,0 +1,58 @@
+{
+  "docId": "p-45ebd8a9f38e249b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:02.476Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Daniels Memorial Healthcare Center as a non-profit organization to provide care for all persons in need of care regardless of their ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 1/2024 Original Date 3/1/2002 Approval Date: 1/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "a 100% Charity Care reduction may be provided to patients as adjusted for family size and the family's gross income is below 200% of the Federal Income Poverty Guidelines"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Charity Care may be provided to patients if family size and the gross family income is between 201% and 400% of the Federal Income Poverty Guidelines",
+        "201% TO 300% 80% 301% TO 400% + 60%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "To the extent the hospital charges related to appropriate hospital based medical services are not covered by third-party coverage",
+        "The unpaid balance after third party payments for patients meeting these criteria will be discounted according to the following sliding fee scale"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off the account balance",
+        "Participation in Women, Infants and Children programs (WIC)"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "To the extent the hospital charges related to appropriate hospital based medical services are not covered by third-party coverage"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "the existence and availability of family assets"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "docId": "h-889c62d4868f30cc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:53.096Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "if you are an uninsured person with no public or private source of payment for medical services, Covenant Health will provide, at a reduced rate, medically indicated services."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "if you are an uninsured person with no public or private source of payment for medical services, Covenant Health will provide, at a reduced rate, medically indicated services."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

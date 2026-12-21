@@ -1,0 +1,41 @@
+{
+  "docId": "p-34e095e711588ed9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:05:45.347Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of CoxHealth's Financial Assistance Policy (FAP) is intended solely for the benefit of Indigent patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients enrolled in Medicaid automatically qualify for Financial Assistance for emergency and medically necessary hospital services that are not covered by Medicaid."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients enrolled in Medicaid automatically qualify for Financial Assistance for emergency and medically necessary hospital services that are not covered by Medicaid."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "It also does not apply to the portion of services that have been paid for by a third party such as an insurance company or government program."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The FAP and any corresponding procedures apply to all CoxHealth hospitals and physician clinics set forth on Schedule 3"
+      ]
+    }
+  }
+}

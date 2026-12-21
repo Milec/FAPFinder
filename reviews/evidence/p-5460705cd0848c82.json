@@ -1,0 +1,73 @@
+{
+  "docId": "p-5460705cd0848c82",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:01:54.026Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide the framework under which financial assistance may be provided to patients who do not have the ability to pay for medically necessary services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 12/2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If a patient's income is below one hundred ninety percent (190%) of the FPG they receive a 100% discount."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For patients with income between one hundred ninety percent (190%) and four hundred percent (400%) of the FPG, a discount equal to the difference between the charges on the account and one hundred thirty-five percent (135%) of Cost will be applied."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The SBLHS Financial Assistance policy is to be utilized only as a means to assist individuals (not employers, or employer plans) with amounts owed due to lack of insurance, deductibles and coinsurance."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Eligibility Criteria for Presumptive Determinations: The presumptive eligibility criteria set forth below shall be applied to a patient prior to or as soon as reasonably possible after the patient's receipt of health care services"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "The patient is eligible for Medicaid, but not on date of service or for non-covered service."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "assist individuals (not employers, or employer plans) with amounts owed due to lack of insurance, deductibles and coinsurance"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare regulations require collection of asset information on the financial need application to review medically indigent status"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "The patient is a foreign national who was in the area for a limited period of time and appears to have limited means as best we can tell."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The maximum amount collected in a 12-month period from an eligible guarantor is twenty (20%) of the family's annual gross income."
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "docId": "p-8ab816fd7b15400c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:05:13.603Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PCSH provides financial assistance in the form of charity care to patients residing in its local service area who require emergency and medically necessary care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 06/2018 Approved: 06/2018 Last Revised: 06/2018"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured or underinsured for a medically necessary service, who are ineligible for governmental or other insurance coverage, and who have family incomes not in excess of 200% of the Federal Poverty Guidelines are eligible for Charity Care."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "who have exhausted or limited insurance benefits; and meet household income standards as defined below"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "who have exhausted or limited insurance benefits; and meet household income standards as defined below"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

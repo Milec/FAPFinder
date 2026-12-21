@@ -1,0 +1,24 @@
+{
+  "docId": "h-1ccea3a982f4d54d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:04:40.649Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If you do not have health insurance or think that you might not be able to pay in full for your healthcare, other options may be available for you."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "docId": "p-0760166beeda3071",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy sets forth the actions that University of Michigan Health-West may undertake in the event of non-payment of any patient balance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 08/2025 Effective 08/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All patients who have no insurance coverage or other third-party payment source will automatically be granted the Self-Pay Discount in accordance with University of Michigan Health-West's Financial Assistance Policy PFS-03."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The Care Payment Program will provider for (i) the account to be paid within 48 months based on the balance, following the date of care (subject to extension in the case of substantial balances, and (ii) a minimun month payment of at least $25 based on the balance of the outstanding balance. The Care Payment Program is an interest free program."
+      ],
+      "page": 2
+    }
+  }
+}

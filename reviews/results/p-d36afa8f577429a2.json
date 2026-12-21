@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d36afa8f577429a2.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-03-07",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "225–500% FPG: sliding fee scale (catastrophic assistance)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "up to 24 months"
+    }
+  },
+  "summary": "Concord Hospital (NH) FAP, effective 03/07/2025. Up to 100% reduction at or below 225% FPG for uninsured and underinsured patients. 'Catastrophic assistance' on a sliding fee scale for uninsured patients at 225%–500% FPG, scored as a sliding scale; trigger ('medical hardship', 'large medical bills') is undefined, so catastrophic_tier is No (ambiguous). Payment plans up to 24 months for partial discounts. Presumptive eligibility via predictive scoring. Covered providers listed in Appendix B."
+}

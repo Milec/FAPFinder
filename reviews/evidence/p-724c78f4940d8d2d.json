@@ -1,0 +1,53 @@
+{
+  "docId": "p-724c78f4940d8d2d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:08:33.765Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide guidelines for Financial Assistance to uninsured and under-insured individuals/patients who do not have adequate financial resources"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved by: Title: President/ CEO Dr. Fish, CEO Date: 11/27/23"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Individuals, or families, whose annual gross income is at or below 200% of the current CSA Poverty Income Guidelines and secure Liquid Assets less than $12,000 per family member will be considered eligible for full Financial Assistance"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "partial Financial Assistance will be granted to individuals and families with an annual gross income between 200% and 300% of the current CSA Poverty Income Guidelines"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "then such amount may be eligible for Financial Assistance under Section 2, as determined by the Director of Patient Financial Services and theChief Financial Officer."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "will be presumed eligible for the Financial Assistance amount as stated on their CHCJC identification card"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient specifically may not decline to use his or her own coverage through health insurance, third party liability, or a governmental program and instead obtain Financial Assistance from Schneck Medical Center."
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

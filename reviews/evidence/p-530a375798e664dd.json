@@ -1,0 +1,68 @@
+{
+  "docId": "p-530a375798e664dd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:01:55.149Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance is available through multiple programs",
+      "Uninsured Patient Free And Discounted Care Program (set forth on Appendix C)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 02/06/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free Care: An Applicant with Household Income equal to or less than 250% of the then current Federal Poverty Guideline applicable to the Applicant's Family Size shall be eligible for Free Care."
+      ],
+      "page": 15
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "An Applicant with Household Income more than 250% and up to and including 600% of the then current Federal Poverty Guideline applicable to the Applicant's Family Size shall be eligible for a Cost-of-Care Discount."
+      ],
+      "page": 15
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured Illinois Residents with Household Income of 250% or less of the then current Federal Poverty Guideline applicable to the Applicant's Family Size, shall be eligible for a 100% discount. The discount shall be applied to co -insurance and deductibles"
+      ],
+      "page": 14
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "An Uninsured Patient demonstrating eligibility under one or more of the following programs shall be deemed eligible for Free Care"
+      ],
+      "page": 17
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligibility, but not on date of service or for non-covered service"
+      ],
+      "page": 17
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Free Care and Discounted Care for Insured Patients shall not be available for the following services:",
+        "Co-payments;",
+        "Financial Assistance is not available for out -of-network costs."
+      ],
+      "page": 13
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "NMHC Physician Affiliates to which this policy applies are listed on Appendix A-2."
+      ],
+      "page": 10
+    }
+  }
+}

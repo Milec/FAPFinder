@@ -1,0 +1,45 @@
+{
+  "docId": "p-6cd6946193c8d21f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:19.161Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PRMC will provide uninsured hospital patients who receive Medically Necessary Services with a 30% discount from PRMC's gross charges if the patient has no coverage at the time of service."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: 02/17/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "PRMC will provide uninsured hospital patients who receive Medically Necessary Services with a 30% discount from PRMC's gross charges if the patient has no coverage at the time of service."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Financial Assistance will be provided to a patient/guarantor with a household income ≤ 200% of Federal Poverty Guidelines."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A patient/guarantor will be given partial Financial Assistance based on his/her income level up to 300% of Federal Poverty Guidelines"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

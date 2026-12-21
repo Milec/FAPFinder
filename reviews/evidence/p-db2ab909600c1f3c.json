@@ -1,0 +1,59 @@
+{
+  "docId": "p-db2ab909600c1f3c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:23.974Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "automatically qualify under this Financial Assistance Policy for a 30% discount off total charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised Date: 12/4/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "automatically qualify under this Financial Assistance Policy for a 30% discount off total charges"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "based upon a sliding discount schedule associated to the Federal Poverty Levels, which is revised annually (see attached)"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Self-Pay Balance - Includes Self-Pay Accounts and Balance Due after Insurance amounts."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients whose patient liability is considered catastrophic (in excess of $25,000 per diagnostic event) will be considered for Financial Assistance based on individual circumstances."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "such discounts will only apply to the self-pay portion of a guarantor's account after all third-party financial resources"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the policy also covers rendering of professional services by physicians and other providers as listed on Attachment PBO-204-B"
+      ],
+      "page": 1
+    }
+  }
+}

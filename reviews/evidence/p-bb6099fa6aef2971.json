@@ -1,0 +1,67 @@
+{
+  "docId": "p-bb6099fa6aef2971",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:00.181Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "GHC and GMC offer a Financial Assistance Program (FAP) to reduce the burden of medical expenses"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 2024-08-23"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free Care/Waiver of 100% of Out of Pocket Costs"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "40% Discount"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "patients with insurance will have the sliding fee discount applied to any and all out-of-pocket costs (co-payments, deductibles)"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If medical bills for patient care exceed 20% of the household income, amount due reduced to 20% of household income"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may be deemed eligible under presumptive financial assistance eligibility"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "All patients (regardless of insurance status) are assessed for income and family size"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "does not include an assessment of assets"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "all providers employed or contracted by GHC and GMC delivering emergency or other medically necessary care are covered by the GHC and GMC Financial Assistance Policy"
+      ],
+      "page": 4
+    }
+  }
+}

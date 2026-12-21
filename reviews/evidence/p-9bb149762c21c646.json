@@ -1,0 +1,59 @@
+{
+  "docId": "p-9bb149762c21c646",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:04:58.261Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "BSWH provides financial assistance, and its policies are designed to support qualifying patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "These Financially Indigent patients are eligible for a 100% discount on patient account balances"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "the attached Financial Assistance Eligibility Discount Guidelines (Attachment B) are utilized to determine what amount, if any, of the patient account balance will be discounted after payment by all third parties."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "after payment by all third parties, are equal to or greater than 5% of their Yearly Household Income"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "BSWH may review credit reports and other publicly available information to determine, consistent with applicable legal requirements, estimated household size and income amounts"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "the attached Financial Assistance Eligibility Discount Guidelines (Attachment B) are utilized to determine what amount, if any, of the patient account balance will be discounted after payment by all third parties."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers Covered by BSWH Financial Assistance Policy that are Providing Emergency or Other Medically Necessary Care in a BSWH Hospital Facility"
+      ],
+      "page": 9
+    }
+  }
+}

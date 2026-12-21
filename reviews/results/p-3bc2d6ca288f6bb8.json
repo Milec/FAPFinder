@@ -1,0 +1,64 @@
+{
+  "file_name": "p-3bc2d6ca288f6bb8.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-06-05",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "10%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "126–301%+ FPG: 50%–10%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free: 6 months (<$600), 12 months (>$600)"
+    }
+  },
+  "summary": "Hardin County General Hospital (IL) FAP and presumptive eligibility policy, revised June 5, 2025, with an automatic 10% uninsured discount (Illinois Uninsured Patient Discount Act) in the same policy. Free care to 125% FPG; 50%/30%/10% reductions at 126–200/201–300/301%+. Wording says assistance is for 'persons who are uninsured' and expects insured copays/deductibles, yet presumptive rules cover Medicaid-secondary deductibles; both insured access and opt-out flagged Yes (conflicting). 'Medically indigent' lacks a defined trigger. Includes Medicare bad-debt procedures (42 CFR 413.89)."
+}

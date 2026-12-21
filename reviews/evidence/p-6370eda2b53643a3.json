@@ -1,0 +1,65 @@
+{
+  "docId": "p-6370eda2b53643a3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:05:03.705Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "St. John's Episcopal Hospital provides charity care and/or financial assistance to those who are unable to afford to pay for hospital care"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date of Current Revision: November 29, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care - Refers to free or low cost care by hospital to uninsured or underinsured patients."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "review the Poverty Level Schedule/Fee Scale chart, and determine the patient's responsibility"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity Care - Refers to free or low cost care by hospital to uninsured or underinsured patients."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the facility may use outside sources from software vendors (i.e.: income and credit verification software tools) to assist in estimating patient income to determine Presumptive Financial Assistance eligibility"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "or is eligible for Medicaid or other indigent care programs, but has charges for services rendered that were non-covered"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charity Care - Refers to free or low cost care by hospital to uninsured or underinsured patients."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This charity care program covers some Physicians billing"
+      ],
+      "page": 3
+    }
+  }
+}

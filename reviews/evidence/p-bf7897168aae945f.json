@@ -1,0 +1,65 @@
+{
+  "docId": "p-bf7897168aae945f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:01.962Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients that do not qualify for financial assistance will receive a 50% self-pay adjustment off eligible billed charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 11/01/2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients that do not qualify for financial assistance will receive a 50% self-pay adjustment off eligible billed charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Be uninsured and have household income at or below 200% of the Federal Poverty Level to receive a 100% write off"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Be uninsured with a household income between 201% and 400% of the Federal Poverty Level to receive a 75% write off eligible billed charges."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Be insured and have household income at or below 200% of the Federal Poverty Level to receive a 100% write off patient liability after insurance has been finalized"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "If a patient's aggregate medical bills within a twelve-month period total more than 100% of annual income, the patient will be declared medically indigent and is eligible for 100% charity of patient liable amount, regardless of income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Uninsured patients can be qualified for financial assistance through presumptive charity using third party scoring software when available."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Be insured and have household income at or below 200% of the Federal Poverty Level to receive a 100% write off patient liability after insurance has been finalized"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

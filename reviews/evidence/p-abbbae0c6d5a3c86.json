@@ -1,0 +1,47 @@
+{
+  "docId": "p-abbbae0c6d5a3c86",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:03.411Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "to indigent, medically indigent, uninsured or underinsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date of Board Approval: 11-28-17 Updated: 10/18/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient's Household income (as defined below) must be less than 200% of the poverty level to receive 100% financial assistance."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "indigent, medically indigent, uninsured or underinsured patients"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility will be used to give a 100 percent discount to patients who are eligible because of one of the following examples"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "whether payment for those services would be made under Medicare, Medicaid, or the Children's Health Insurance Program"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

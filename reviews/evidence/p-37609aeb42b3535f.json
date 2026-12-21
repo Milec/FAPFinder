@@ -1,0 +1,79 @@
+{
+  "docId": "p-37609aeb42b3535f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:00.607Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "For patients who are uninsured, the financial assistance discount is applied to gross charges for the eligible services after first deducting the self pay discount."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 01/2018 Approved 01/2026 Last Revised 03/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "the financial assistance discount is applied to gross charges for the eligible services after first deducting the self pay discount"
+      ],
+      "page": 5
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Upon granting approval for 100% financial assistance, all collection efforts related to that amount will cease."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The financial assistance discount is based on a sliding scale of between 0 - 300% of the FPG for the current year"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance applies to patient liability only, including but not limited to, deductibles, co-payments, and co-insurances",
+        "Underinsured - Patient has some form of third party assistance but still has out-of-pocket expenses that exceed his/her ability to pay"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "whose incurred medical liabilities owed to the Health System are equal to, or exceed, 50% of their gross annual income, are referred to as Medically Indigent Patients"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients may also be presumed to be eligible for financial assistance based on evidence provided via use of a third party screening tool"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Services defined and processed by State Medicaid/Medikan/Sobra programs as a non-covered benefit",
+        "days in the hospital exceeding a State defined amount of days"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who electively come to the Health System with either an out-of-network or non- contracted payer"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients who are not United States Citizens or Permanent Resident Aliens, except for those with emergency healthcare needs other than transplant related services."
+      ],
+      "page": 1
+    }
+  }
+}

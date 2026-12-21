@@ -1,0 +1,83 @@
+{
+  "docId": "p-4ca30b9123ce2fd9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:59.056Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy outlines the Policy and Procedures around obtaining financial assistance for these bills."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will be eligible for discounted Medically Necessary care. The individual's financial responsibility, after discounts, will not exceed amounts generally billed to patients with commercial and Medicare coverage."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full financial assistance will be provided to those",
+        "at or below 200% of the federal poverty guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Private-pay patients and any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients not otherwise eligible, but who are financially needy as a result of long-term catastrophic illness, may be considered for financial assistance."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If the screening indicates probable financial assistance eligibility based on set criteria, application requirements may be waived."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Private-pay patients and any patient with a liability after third party coverage who indicate an inability to pay are required to complete a Financial Assistance Application Form"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "International patients will be considered for financial assistance when the following criteria are met",
+        "Applicant is a legal resident of the United States and proof of permanent residency (green card) or student visa is provided as part of the application."
+      ],
+      "page": 8
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

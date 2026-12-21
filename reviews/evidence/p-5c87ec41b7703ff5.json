@@ -1,0 +1,53 @@
+{
+  "docId": "p-5c87ec41b7703ff5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:46.283Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity and Financial Assistance Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE OF LAST REVISION: 7/1/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 200% 100%"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201%-210% 90% 211%-220% 80%"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients meeting these qualifications that have a valid presumptive eligibility element qualify for 100% assistance immediately"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who have active IL Medicaid eligibility, but not on the date of service or for non-covered services"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The HUPDA program covers only patients who have no other coverage. Patients with high deductible plans are not eligible"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

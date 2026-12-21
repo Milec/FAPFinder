@@ -1,0 +1,61 @@
+{
+  "docId": "p-50dc8a57835f1ccc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:45.198Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Samaritan Healthcare is committed to the provision of Health Care Services to all persons in need of medical attention regardless of ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 2/5/2023 Last Revised 2/5/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "family income equal to or below two hundred percent (200%) of the federal income poverty guideline, adjusted by family size, shall be determined to be indigent persons qualifying for financial assistance for the full amount"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between three hundred one percent (301%) and four hundred percent (400%) of the federal income poverty guideline, shall be determined to be indigent persons qualifying for a twenty five percent (25%) discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is secondary to all other third-party coverage and financial resources available to the patient"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients that are homeless, and deceased patients without an estate"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "patients who qualify for Medicaid with charges for days or services not covered"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is secondary to all other third-party coverage and financial resources available to the patient"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Samaritan Healthcare will not take into consideration the existence, availability, and value of assets of the patient and/or guarantor to reduce sliding scale discounts."
+      ],
+      "page": 6
+    }
+  }
+}

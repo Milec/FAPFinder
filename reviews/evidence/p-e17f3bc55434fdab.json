@@ -1,0 +1,48 @@
+{
+  "docId": "p-e17f3bc55434fdab",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:32.786Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Patients with family gross income less than 500% of the FPIG will not be billed amounts that exceed 115% of applicable Medicare rates."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed: 05/02/2019"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay Patients with family gross income less than 500% of the FPIG will not be billed amounts that exceed 115% of applicable Medicare rates."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free care provided to patients who are uninsured for the relevant, medically necessary service",
+        "who have family incomes not in excess of 200% of the Federal Poverty Income Guidelines"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "greater than 200% but less than or equal to 225% 20% greater than 225% but less than or equal to 250% 40% greater than 250% but less than or equal to 275% 60% greater than 275% but less than or equal to 300% 80%"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Cooper will provide Charity Care (as defined below) to those uninsured patients who are unable to pay based upon the eligibility criteria set forth herein."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

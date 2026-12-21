@@ -1,0 +1,64 @@
+{
+  "file_name": "h-f1226caebc97abd1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-03-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 80%–65% reduction"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket >20% of family income (no significant assets)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "King's Daughters Medical Center Ohio FAP, effective 3/1/25 (an attached Limitation on Charges sub-policy is dated 2/2/2026). Free care at or below 200% FPG, 80% at 201–250%, 65% at 251–300%, for uninsured and insured balances alike, plus a self-pay discount for all uninsured patients and a catastrophic tier (out-of-pocket >20% of income, no significant assets). Presumptive eligibility incl. WIC/SNAP; HCAP non-covered services. Patients must be U.S. citizens (international excluded). Provider list only referenced."
+}

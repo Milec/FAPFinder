@@ -1,0 +1,35 @@
+{
+  "docId": "p-18845ec7b42d6a19",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:07:29.029Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy describes the actions NS-EEH may take to collect self-pay hospital and physician balances for services provided to NS-EEH patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Greg Arnold Signature Sr. Vice President, Revenue Cycle . Title . 6/1/2023 Date"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible patients may include uninsured patients, low income patients, and those patients who have partial coverage but who are unable to pay some or all of the remainder of their medical bills."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligible patients may include uninsured patients, low income patients, and those patients who have partial coverage but who are unable to pay some or all of the remainder of their medical bills."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

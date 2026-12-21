@@ -1,0 +1,51 @@
+{
+  "docId": "h-3810d607f1791b25",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:03:38.815Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "JCMH will provide, without discrimination, care for emergency medical conditions"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients that complete the financial assistance application process may be approved for a discount based on the estimated Medicare reimbursement for services provided"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off of the account balance"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient or responsible party’s income must fall below 300% of poverty guidelines."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

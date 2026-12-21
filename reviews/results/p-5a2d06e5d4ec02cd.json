@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5a2d06e5d4ec02cd.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-03",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "<=200% FPG; scale not stated"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Bothwell Regional Health Center FAP (PTAC-108), revised 03-2026. Applies to patients with a self-pay balance at or below 200% FPL, with a sliding scale by FPL whose numbers are not given (called Yes, scale not stated). Copayments are expressly excluded (insured cost-sharing exclusion). Any separate Self Pay Discount is reversed if FAP assistance is given. Scope covers hospital and physician offices; service area limited to nine named counties. Catastrophic circumstances reviewed by CFO with no trigger."
+}

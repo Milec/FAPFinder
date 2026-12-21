@@ -1,0 +1,25 @@
+{
+  "docId": "p-7b14343151a1f4cd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:04:39.183Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "they will be offered discounted pricing for the services provided at rates equivalent to the hospital's current managed care rates"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

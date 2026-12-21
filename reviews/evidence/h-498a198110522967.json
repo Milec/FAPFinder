@@ -1,0 +1,71 @@
+{
+  "docId": "h-498a198110522967",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:53.101Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay Discounted Care | A discount for those who choose to pay the bill themselves directly or who are uninsured and do not qualify for Indigent Care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 9/17/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay Discounted Care | A discount for those who choose to pay the bill themselves directly or who are uninsured and do not qualify for Indigent Care."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a household income at or below 200% of the Federal Poverty Level (FPL) and not disqualified by the Asset Test",
+        "the account will be adjusted at 100% of charges to a charity adjustment code"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient’s FPL is 201-300% and the account is 60-days post discharge / service date. In this circumstance the account will be adjusted at 86% of charges to a charity adjustment code"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Indigent Care is offered after third-party health insurance coverage has been exhausted.",
+        "lack financial resources or have used up their health insurance benefits"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "their related medical bills are more than at least 25% of the patient’s Household Income and the patient is unable to pay the bill"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients having presumptive VCUHS Charity eligibility do not need to meet income or asset eligibility criteria or fill out a financial assistance application."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered medically necessary charges occur on a Medicaid eligible encounter; and the provider is not credentialed or contracted."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who have active coverage with an insurance product that is non-contracted (e.g. out-of-network) with VCU Health system are ineligible to qualify for charity / indigent care as a primary payor for non-urgent, non-emergent services."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "MCV Associated Physicians d/b/a MCV Physicians",
+        "Except for the physician services acting as a department of the hospital identified above, this Financial Assistance Policy does not apply to services provided by independent physicians"
+      ]
+    }
+  }
+}

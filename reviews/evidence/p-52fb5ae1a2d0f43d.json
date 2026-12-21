@@ -1,0 +1,35 @@
+{
+  "docId": "p-52fb5ae1a2d0f43d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:34.164Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "200% or LESS of FPG 225% or LESS of FPG 250% or LESS of FPG 275% or LESS of FPG HOUSEHOLD SIZE 2026 FEDERAL POVERTY GUIDELINES (FPG) 100% SERVICE DISCOUNT"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% SERVICE DISCOUNT 50% SERVICE DISCOUNT 30% SERVICE DISCOUNT"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

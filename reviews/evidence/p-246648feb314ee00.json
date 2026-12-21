@@ -1,0 +1,78 @@
+{
+  "docId": "p-246648feb314ee00",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:24.080Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The uninsured rate is 25% of AGB and is applied at the time of billing."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE(S): 3/19,10/2020, 02/2025, 2/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The uninsured rate is 25% of AGB and is applied at the time of billing."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "< 200% FPL 100% financial assistance allowance $0"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "between 201% up to 250% FPL 90% allowance on MCR FFS rate $300",
+        "between 351% up to 400% FPL 50% allowance on MCR FFS rate $2,000"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients: Patients who have insurance coverage which results in high patient financial responsibility toward payment of their medical bills."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may be eligible for a discount of the full unpaid balance in the absence of a completed financial assistance application form if the patient meets one of the following:"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid benefits are exhausted or charges for services that are non-covered by Medicaid."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who are seeking, or have received any emergency or medically necessary services and who demonstrate the inability to pay for services, will be considered for the financial assistance policy."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "providers delivering emergency or other medically necessary care in the facility that are also covered by this Financial Assistance Policy include Tower Health Medical Group"
+      ],
+      "page": 1
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients visiting from out of the country and requiring emergency services are eligible for consideration of financial assistance."
+      ],
+      "page": 4
+    }
+  }
+}

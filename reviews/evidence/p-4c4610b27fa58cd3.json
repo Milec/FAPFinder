@@ -1,0 +1,80 @@
+{
+  "docId": "p-4c4610b27fa58cd3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:03:24.056Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patient Discount, Section IV: a discount program for all uninsured patients that is available regardless of the patient's financial status"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Current Version Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured Discounts and Exclusions 1. Available discounts The following discount are available at the following entities",
+        "All Mass General Brigham entities generally provide Uninsured Patients a discount from charges, for most services."
+      ],
+      "page": 16
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income % FPG Acute Care Hospitals listed in Appendix 1 EXCEPT WDH Wentworth-Douglass Hospital (WDH) 0 to 150% 100% 1 100%"
+      ],
+      "page": 12
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "150.1 to 250% 85% 2 100% 251 to 300% 70% 3 0%"
+      ],
+      "page": 12
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy has been developed to assist uninsured patients and underinsured patients with limited financial resources."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients with a family income of more than 300% but less than or equal to 600% of the FPG may still qualify if they can demonstrate that their annual medical expenses exceeded 30% of their income"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "patients with Health Safety Net Full and Health Safety Net Partial will be presumptively eligible for Financial Assistance"
+      ],
+      "page": 14
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who know in advance that their health insurance plan will not cover services at a Mass General Brigham facility either due to contracting, network limitations or prior - authorization requirements"
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "When a patient is covered by Medicare, excluding Medicare Advantage Plans, there is a goal to report any balances written off as Medicare Bad Debt."
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians Organizations Massachusetts General Physicians Organization (MGPO) Brigham and Women's Physicians Organization (BWPO)"
+      ],
+      "page": 19
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients must be a resident of MA, NH, or a non-resident who receives emergency treatment at an MGB facility"
+      ],
+      "page": 6
+    }
+  }
+}

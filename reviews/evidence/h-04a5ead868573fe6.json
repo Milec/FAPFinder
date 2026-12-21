@@ -1,0 +1,44 @@
+{
+  "docId": "h-04a5ead868573fe6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "There is a discounted/sliding fee schedule available based on family size and income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "All patients without regard to race, color, sex, age, disability, creed, religion, national origin, political belief, residency, or health insurance provider are eligible for Financial Assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "or health insurance provider are eligible for Financial Assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "All patients without regard to race, color, sex, age, disability, creed, religion, national origin, political belief, residency, or health insurance provider are eligible for Financial Assistance."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "In house payment plans are 6 months or less."
+      ]
+    }
+  }
+}

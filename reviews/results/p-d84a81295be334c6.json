@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d84a81295be334c6.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-08-12",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: 90%–60% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Maria Parham Health / Maria Parham Franklin (NC) FAP updated 8/12/2025. Discount 100% to 200% FPG, then 90/80/70/60% up to 300% FPG, never above AGB. Presumptive eligibility for homelessness, Medicaid and SNAP/WIC enrollment, plus a July 2025 charity write-off for NC Medicaid enrollees. Insured balances are not addressed beyond 'does not apply to amounts covered by insurance', so insured_charity_care scored No. Undocumented residents may apply (residents, not international). Owned physician practices covered."
+}

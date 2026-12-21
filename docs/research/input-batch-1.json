@@ -1,0 +1,175 @@
+[
+  {
+    "domain": "adventhealth.com",
+    "hospitals": 26,
+    "states": [
+      "CO",
+      "FL",
+      "KS",
+      "NC",
+      "TX"
+    ],
+    "sampleWebsite": "https://www.adventhealth.com/hospital/adventhealth-dade-city"
+  },
+  {
+    "domain": "avera.org",
+    "hospitals": 20,
+    "states": [
+      "IA",
+      "MN",
+      "NE",
+      "SD"
+    ],
+    "sampleWebsite": "https://locations.avera.org/avera-merrill-pioneer-hospital"
+  },
+  {
+    "domain": "northwell.edu",
+    "hospitals": 14,
+    "states": [
+      "NY"
+    ],
+    "sampleWebsite": "https://www.northwell.edu/find-care/locations/southside-hospital"
+  },
+  {
+    "domain": "rwjbh.org",
+    "hospitals": 12,
+    "states": [
+      "NJ"
+    ],
+    "sampleWebsite": "https://www.rwjbh.org/clara-maass-medical-center/"
+  },
+  {
+    "domain": "prismahealth.org",
+    "hospitals": 11,
+    "states": [
+      "SC"
+    ],
+    "sampleWebsite": "https://prismahealth.org/locations/hospitals/laurens-county-hospital"
+  },
+  {
+    "domain": "peacehealth.org",
+    "hospitals": 9,
+    "states": [
+      "AK",
+      "OR",
+      "WA"
+    ],
+    "sampleWebsite": "https://www.peacehealth.org/"
+  },
+  {
+    "domain": "centracare.com",
+    "hospitals": 8,
+    "states": [
+      "MN"
+    ],
+    "sampleWebsite": "https://www.centracare.com/locations/long-prairie/"
+  },
+  {
+    "domain": "presencehealth.org",
+    "hospitals": 8,
+    "states": [
+      "IL"
+    ],
+    "sampleWebsite": "http://www.presencehealth.org/presence-mercy-medical-center-aurora"
+  },
+  {
+    "domain": "phhealthcare.org",
+    "hospitals": 7,
+    "states": [
+      "PA"
+    ],
+    "sampleWebsite": "https://www.phhealthcare.org/"
+  },
+  {
+    "domain": "promedica.org",
+    "hospitals": 7,
+    "states": [
+      "MI",
+      "OH"
+    ],
+    "sampleWebsite": "https://www.promedica.org/defiance-regional-hospital/Pages/default.aspx"
+  },
+  {
+    "domain": "gundersenhealth.org",
+    "hospitals": 7,
+    "states": [
+      "IA",
+      "MN",
+      "WI"
+    ],
+    "sampleWebsite": "https://www.gundersenhealth.org/locations/palmer/palmer-lutheran-hospital"
+  },
+  {
+    "domain": "forresthealth.org",
+    "hospitals": 6,
+    "states": [
+      "MS"
+    ],
+    "sampleWebsite": "https://www.forresthealth.org/our-locations/marion-general-hospital/"
+  },
+  {
+    "domain": "multicare.org",
+    "hospitals": 6,
+    "states": [
+      "WA"
+    ],
+    "sampleWebsite": "https://www.multicare.org/location/auburn-medical-center/"
+  },
+  {
+    "domain": "valleyhealthlink.com",
+    "hospitals": 6,
+    "states": [
+      "VA",
+      "WV"
+    ],
+    "sampleWebsite": "https://www.valleyhealthlink.com/warren-memorial-hospital/"
+  },
+  {
+    "domain": "integrishealth.org",
+    "hospitals": 5,
+    "states": [
+      "OK"
+    ],
+    "sampleWebsite": "https://integrishealth.org/locations/hospital/integris-health-enid-hospital"
+  },
+  {
+    "domain": "mcleodhealth.org",
+    "hospitals": 5,
+    "states": [
+      "SC"
+    ],
+    "sampleWebsite": "https://www.mcleodhealth.org/locations/mcleod-cheraw/?rf=mcleodhealthcheraw"
+  },
+  {
+    "domain": "northside.com",
+    "hospitals": 5,
+    "states": [
+      "GA"
+    ],
+    "sampleWebsite": "https://www.northside.com/"
+  },
+  {
+    "domain": "midmichigan.org",
+    "hospitals": 5,
+    "states": [
+      "MI"
+    ],
+    "sampleWebsite": "https://www.midmichigan.org/gratiot"
+  },
+  {
+    "domain": "hillcrest.com",
+    "hospitals": 5,
+    "states": [
+      "OK"
+    ],
+    "sampleWebsite": "https://hillcrest.com/locations/hillcrest-hospital-claremore/"
+  },
+  {
+    "domain": "archbold.org",
+    "hospitals": 4,
+    "states": [
+      "GA"
+    ],
+    "sampleWebsite": "https://www.archbold.org/"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a3afc1c25d9f2477.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–300% FPG: 80%–20% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hillsdale Hospital (MI) FAP. Free care at or below 100% FPG; sliding scale 101–300% FPG (80% to 20% discount); AGB cap for eligible patients. Covers uninsured and underinsured, but the underinsured definition excludes co-insurance, treated as an insured cost-sharing exclusion. Presumptive eligibility incl. Medicaid, homeless, food stamps. Liquid asset cap $7,500/$15,000 is generic (no Medicare link). Appendix A lists covered physicians. Date: Appendix A updated 10/01/26; policy last signed 10/25 (ambiguous)."
+}

@@ -1,0 +1,57 @@
+{
+  "docId": "p-012767888b717c3c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 7/1/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "a 100% financial assistance reduction may be provided to cover RMH's charges for patients where:"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The gross income of the responsible parties is greater than 200% and less than or equal to 400% of the Federal Income Poverty Guidelines as adjusted for household size."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "eligible patients with insurance coverage are not personally responsible to pay more than AGB after all payments by the health insurer have been applied"
+      ],
+      "page": 8
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical debt will be defined as medical debt which is more that 25% of the annual income of the patient's family."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the only discount that can be granted is a 100% write off the account balance"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "eligible patients with insurance coverage are not personally responsible to pay more than AGB after all payments by the health insurer have been applied"
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

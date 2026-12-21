@@ -1,0 +1,64 @@
+{
+  "file_name": "p-fb05b957ac17d874.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2024-12-31",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Uninsured Rate: 100% of expected Medicare rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG (California addendum)"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly household income (California)"
+    }
+  },
+  "summary": "Tenet corporate Financial Assistance for Uninsured Patients (EAC.05.03), effective 12/31/2024, with California addendum. Uninsured patients get an automatic Uninsured Rate (100% of expected Medicare rate); Financially Indigent uninsured patients below 200% FPL get 100% charity care. Insured patients are routed to separate copay/deductible waiver policies; copays and deductibles are not Non-Covered Services (flagged). California addendum extends discounts to anyone at or below 400% FPL and high-medical-cost patients, and sets a 10% income payment-plan cap. No tiered sliding scale; Medicare bad debt not addressed."
+}

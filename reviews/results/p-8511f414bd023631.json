@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8511f414bd023631.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-12-10",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "301–400% FPG: 75% off gross charges (Atrium); IL 301–600% FPG per HUPDA"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Advocate Health enterprise FAP (Atrium, Aurora, Advocate Care) revised 12/10/2026. Uninsured: 100% aid at 0–300% FPG; Atrium 301–400% FPG get 75% off gross charges; Illinois 301–600% FPG per HUPDA (rate not stated). Insured patients: 100% of the self-pay balance at 0–300% FPG, but only if in-network (ED excepted), which counts as a plan-rule red flag. Presumptive eligibility incl. Medicaid non-covered service (IL). NC residents are governed by an appendix/other policy. Generic payment-plan reference only; no asset or Medicare language."
+}

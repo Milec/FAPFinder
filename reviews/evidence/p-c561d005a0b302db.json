@@ -1,0 +1,67 @@
+{
+  "docId": "p-c561d005a0b302db",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:16.960Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay Discount: A 25% discount on total charges is automatically applied to all uninsured accounts at billing."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 6-3-2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay Discount: A 25% discount on total charges is automatically applied to all uninsured accounts at billing."
+      ],
+      "page": 8
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients with family income at or below 400% of the Federal Poverty Level (FPL) qualify for free care (Charity Care)."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with family income at or below 400% of the FPL whose medical bills are more than 10% of their family income in the past 12 months (from Sharp or other providers) qualify for free care (Charity Care)."
+      ],
+      "page": 7
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Insured patients with family income at or below 400% of the FPL whose medical bills are more than 10% of their family income in the past 12 months (from Sharp or other providers) qualify for free care (Charity Care)."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Special situations where the patient may be considered eligible for Charity Care without sending a full application:"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who qualify for Medi-Cal or other government low-income programs can get Charity Care when these programs do not pay (for example: denied inpatient stays, services not covered"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient is Insured with a family income at or below 400% of the most recent FPL; and Out-of- Pocket Medical expenses"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Hospitals will not look at a patient's savings or property"
+      ],
+      "page": 7
+    }
+  }
+}

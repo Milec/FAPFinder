@@ -1,0 +1,59 @@
+{
+  "docId": "p-dae9923c9164214c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:11.300Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients are eligible for a minimum self-pay discount of 40% of gross charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION: 02/10/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients are eligible for a minimum self-pay discount of 40% of gross charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "HCAP Charity Yearly Income Yearly Income Size 100% Discount 100% Discount 75% Discount 63% Discount 1 $ 12,760 $ 12,760 $ 15,950 $ 15,951 $ 21,550 $ 21,551 $ 27,150"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "HCAP Charity Yearly Income Yearly Income Size 100% Discount 100% Discount 75% Discount 63% Discount 1 $ 12,760 $ 12,760 $ 15,950 $ 15,951 $ 21,550 $ 21,551 $ 27,150"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured or ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Based on this presumptive evaluation, patients may be eligible for a 63%, 75% or 100% discount."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured or ineligible for any government health care benefit program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

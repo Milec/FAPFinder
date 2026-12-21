@@ -1,0 +1,64 @@
+{
+  "file_name": "p-e9ed57f0c97368f1.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-04-24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "50%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG (HCAP)"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–300% FPG: 75%–69% assistance"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Holzer Health System FAP (501r), effective 02/03/2026 and 04/24/2026. Ohio HCAP gives free care at or below 100% FPG (Attachment A); the HHS program pays 75% at 101–200% FPG and 69% at 201–300% FPG. Insured patients are eligible for deductibles, copays and coinsurance. Self-pay patients who do not qualify get an automatic 50% discount (Combined). Catastrophic or exceptional cases are referred for consideration with no defined trigger. Covered practice groups are listed in Attachment B. The sliding tiers rest on the Attachment A table text, which is somewhat garbled."
+}

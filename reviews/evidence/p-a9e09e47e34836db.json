@@ -1,0 +1,81 @@
+{
+  "docId": "p-a9e09e47e34836db",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:12:28.843Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Essentia Health offers discounts to patients who are uninsured and who require medically necessary services",
+      "Traditional Charity Care (All Patients)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Amendment Dates: 06/30/2016; 6/20/2017; 6/2/2020; 2/16/2021, minor revisions 7/18/2023, 1/8/2024, 11/1/2024, 5/6/2026",
+      "East Market Board: 2/6/2025, 5/7/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Essentia Health offers discounts to patients who are uninsured and who require medically necessary services",
+        "The Uninsured Discount will be applied to the Gross Charges billed to the patient."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Fully discounted care is provided when gross income is at or below 200% of the FPG."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partially discounted care (50% adjustment) is provided when gross income is between 201% and 300% of the FPG."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance will be considered for those Patients who are uninsured, Underinsured and/or unable to pay for their care"
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "has met all criteria listed under \"Eligibility Criteria\" with the exception of household income",
+        "will pay no more than 20% of annual income on all eligible charges"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive Charity Care eligibility is the process of proactively classifying eligibility for financial assistance on the basis of limited financial information."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If a patient's insurance coverage is not within network for Essentia Health, only emergent services may be eligible for a financial assistance program discount."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "including both facility and professional services will be eligible unless otherwise noted in Attachment A"
+      ],
+      "page": 4
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Foreign National Patients: A patient who is (1) residing in the United States but is not a citizen"
+      ],
+      "page": 4
+    }
+  }
+}

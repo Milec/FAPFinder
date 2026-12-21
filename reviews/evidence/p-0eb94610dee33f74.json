@@ -1,0 +1,61 @@
+{
+  "docId": "p-0eb94610dee33f74",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide a financial assistance program for uncompensated health care to patients that are determined to be unable to pay for services."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE REVIEWED/REVISED 12/8/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "may provide uncompensated care for families with income less than 200% of the Federal Poverty Guidelines"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Income between 200% and 250% may receive a reduction up to 99.98% based on a sliding scale calculation"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Deductibles and co-insurance amounts are eligible for benefits if financial circumstances warrant."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Community Memorial Hospital will presume eligibility as determined by the patient's proven qualification for certain means -tested public programs."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Deductibles and co-insurance amounts are eligible for benefits if financial circumstances warrant."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Self Pay balances on Medicare deductibles and coinsurance qualify for a 100% reduction."
+      ]
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

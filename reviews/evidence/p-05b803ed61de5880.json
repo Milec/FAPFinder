@@ -1,0 +1,59 @@
+{
+  "docId": "p-05b803ed61de5880",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A 41% AGB discount is applied to the gross charge for uninsured patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: Mar 25, 2019; Oct 1, 2020, Dec 19, 2022, Feb 3, 2023, Mar 10, 2023, Feb 21, 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "A 41% AGB discount is applied to the gross charge for uninsured patients, as long as a completed financial assistance application and proof of income are on file and they do not qualify for free or discounted care"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% discount (free care) for patients with an income level between 101% and 150% of the Federal Poverty Guidelines who complete the financial assistance application"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "75% discount for patients with an income level between 150% and 200% of the Federal Poverty Guidelines who complete the financial assistance application"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility - for a 100% discount (that is, free care) will be provided to those uninsured patients on the basis of individual situations"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This Financial Assistance Policy outlines the eligibility options for 1) uninsured patients who require emergency or medically necessary services"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician services provided by Orthopedic Surgery provided by Carlos Gomez, M.D., general surgery provided by Peter Lalor, M.D., vascular surgery provided by David Vicente, M.D., wound care provided by Patricia Noble, C.F.N.P., CRNA services, the Ob/GYN Department and Pediatric Department are covered by this policy."
+      ],
+      "page": 1
+    }
+  }
+}

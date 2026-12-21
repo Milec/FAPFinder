@@ -1,0 +1,59 @@
+{
+  "docId": "p-f38d1aaf3a6136e5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:06:39.013Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients whose Gross Family Income does not exceed 300% of the Federal Poverty Level (FPL) Guidelines"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Origination 05/2021 Last Approved 03/2026 Effective 03/2026 Last Revised 03/2026"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "If the patient has third party coverage or is eligible for coverage under COBRA, only the patient portion as indicated on the insurance Explanation of Benefits is eligible for consideration under the Financial Assistance Policy."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient accounts will be screened for catastrophic approval if their outstanding CHNw medical expense is 5%"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Leadership may approve financial assistance with less than a fully completed Financial Assistance Application if other information supports the patient's eligibility for financial assistance"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Community Health Network reserves the right to deny coverage under this policy to patients who do not file claims with their insurance provider or opt-out of such coverage for a certain procedure or appointment."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency and medically necessary care delivered by the providers listed below are also covered under this Financial Assistance Policy. Community Health Network Physicians"
+      ],
+      "page": 6
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Visitors from another state or country outside the Community Health Network Service Area, either short term or long term, are not eligible for financial assistance. Exceptions may be made for visits that begin in the Emergency Department."
+      ],
+      "page": 4
+    }
+  }
+}

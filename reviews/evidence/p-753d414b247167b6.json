@@ -1,0 +1,60 @@
+{
+  "docId": "p-753d414b247167b6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:31.076Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "True self pay patient will receive 25% discount before adjusting the balance to the appropriate adjustment code"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "1/21/26 Financial Assistance Purpose",
+      "Slide Fee Scale-Effective Date 1/21/2026 to Present"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "True self pay patient will receive 25% discount before adjusting the balance to the appropriate adjustment code"
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "with an income level 200% Federal Poverty Guidelines or below will receive free care"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Individuals with an income level from 201% to 400% FPG will receive discounted care based on a sliding scale."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Income based financial assistance is available for self-pay, insured patients and under insured."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Income based financial assistance is available for self-pay, insured patients and under insured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Henry County Hospital Providers covered by the Financial Assistance Policy for both the hospital bill and provider bill"
+      ],
+      "page": 5
+    }
+  }
+}

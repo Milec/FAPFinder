@@ -1,0 +1,37 @@
+{
+  "docId": "h-13e671a333e09fcc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:03.780Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Indiana Regional Medical Center's Financial Assistance Program helps eligible persons receive medically necessary healthcare services at no cost or reduced cost, depending on their family income."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Category A: 0%."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Category B: 25%.",
+        "Category C: 50%."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Elective services provided to an individual at a facility deemed by the insurance carrier to be “out of network” or “noncontracted” will not qualify for the Financial Assistance discount unless the pt has out of network benefits in their insurance plan."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

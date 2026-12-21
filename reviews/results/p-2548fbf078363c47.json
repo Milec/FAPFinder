@@ -1,0 +1,64 @@
+{
+  "file_name": "p-2548fbf078363c47.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "09/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200–300% FPG: at least 75%–50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of monthly household income, 36 months"
+    }
+  },
+  "summary": "ECU Health hospital billing financial assistance policy (09/2025), NC. Application-based charity: 100% below 200% FPL, at least 75% at 200-250%, at least 50% at 251-300%, applied consistently to uninsured and insured. Presumptive write-off at 200% FPL after day 121, plus non-income presumptive criteria (homeless, Medicaid enrollment, SNAP/WIC) for NC residents. Medicaid-enrolled NC patients' past debt reclassified as charity (not scored as non-covered services). Payment plans for 200-300% FPL capped at 5% of income over 36 months."
+}

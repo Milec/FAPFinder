@@ -1,0 +1,29 @@
+{
+  "docId": "p-ec438cd9d37bcdb1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:36.243Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A 40% discount will be given if paid in full at time of service or within 30 days from the date of 1 st statement on all self-pay balances."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 7/1/2022"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If a patient does not want their insurance billed for a visit, admissions staff will scan that information in to their account."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

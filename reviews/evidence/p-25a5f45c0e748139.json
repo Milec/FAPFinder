@@ -1,0 +1,67 @@
+{
+  "docId": "p-25a5f45c0e748139",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:05.678Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "uninsured patients who do not qualify for Charity Care and whose income is less than or equal to 500% of the FPL may be eligible for a percentage discount off of gross Hospital charges"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 1/2020; 5/6/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients who qualify for the uninsured discount will be charged 115% of the Medicare rate or Amount Generally Billed, whichever is less.",
+        "which is a discount of 33% of account balance for medically necessary and emergency care they receive"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are uninsured and have a household income and assets at or below 200% of the FPL are eligible to receive free care."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with annual household incomes greater than 200% but not more than 300% of the FPL are eligible for discounts based on a sliding scale"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "has no health coverage or has coverage that pays only for part of the bill"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patient is eligible for food stamps or subsidized school lunch program",
+        "Patient is homeless"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "has no health coverage or has coverage that pays only for part of the bill"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "emergency and medically necessary care delivered by the providers listed below is also covered under this Policy."
+      ],
+      "page": 8
+    }
+  }
+}

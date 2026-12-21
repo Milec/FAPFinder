@@ -1,0 +1,61 @@
+{
+  "docId": "p-939ee2e8cfd7d868",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.327Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CRMC also shall offer a \"prompt pay\" discount to patients on out -of-pocket charges."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "SUBJECT: Financial Assistance Policy Effective 1/1/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "CRMC shall offer a prompt payment discount on inpatient and/or outpatient hospital charges and charges from CRMC- owned primary care clinics of Thirty Percent (30%) on balances up to $999.99, to all self-pay patients, including balance after insurance."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151 - 200% of FPL 50% 55% 60% 65% 70% 75% 80% 201 - 250% of FPL 40% 45% 50% 55% 60% 65% 70% 251 - 300% of FPL 30% 35% 40% 45% 50% 55% 60%"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Underinsured patients, (for example, insured patients with coinsurance, deductibles, and copayment amounts related to medically necessary services)"
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who are eligible for Medicaid or other indigent care programs and receive non-covered services;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "provided, however, that CRMC may reduce or deny the financial assistance that would otherwise be available based upon a review of the patient/guarantor's insurance information"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "any deductible and coinsurance amounts claimed as Medicare bad debt by CRMC shall be excluded from the reporting of charity care."
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The list of providers identifies which providers are covered by this Financial Assistance Policy."
+      ],
+      "page": 6
+    }
+  }
+}

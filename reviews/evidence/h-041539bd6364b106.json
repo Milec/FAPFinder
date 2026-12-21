@@ -1,0 +1,41 @@
+{
+  "docId": "h-041539bd6364b106",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:37.909Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Below is a summary of our Financial Assistance Policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "your fee for service cannot be more than the amount we generally receive from patients covered by insurance, including Medicare. Your first billing statement reflects this discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Southern New Hampshire Health is committed to providing charitable care to persons who have health care coverage needs. This includes persons that are uninsured, underinsured"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Are uninsured, and do not qualify for any other funding sources such as the New Hampshire Healthcare Insurance Exchange or New Hampshire Medicaid"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "You can use financial aid to pay charges at the Medical Center or from Foundation Medical Partners."
+      ]
+    }
+  }
+}

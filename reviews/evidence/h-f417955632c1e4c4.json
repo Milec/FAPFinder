@@ -1,0 +1,31 @@
+{
+  "docId": "h-f417955632c1e4c4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "An uninsured or underinsured person may be provided charity care based on the"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "An uninsured or underinsured person may be provided charity care"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "An uninsured or underinsured person may be provided charity care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

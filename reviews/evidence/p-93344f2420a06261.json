@@ -1,0 +1,59 @@
+{
+  "docId": "p-93344f2420a06261",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.326Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "POLICY TITLE: Financial Assistance Policy OWNER: Kiowa County Memorial Hospital (KCMH)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 12/22/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% adjustment of the self-pay balance for applicants without household income of equal to or less than 200% of the Federal Poverty Guidelines (Appendix A)"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "50% adjustment of the self-pay balance for applicants with household income of up to 200% of the Federal Poverty Guidelines"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "These patients or guarantors do not need to complete the financial application if they provide proof that they qualify for certain programs"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "a fair and consistent method for uninsured and under-insured patients to apply and be considered for financial assistance"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All KCMH providers rendering care at KCMH are covered under this policy."
+      ],
+      "page": 1
+    }
+  }
+}

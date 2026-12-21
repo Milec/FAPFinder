@@ -1,0 +1,64 @@
+{
+  "file_name": "p-8ec7949d463bae53.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-01-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "<150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "151–275% FPG: 75%; 276–400% FPG: 51%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Reedsburg Area Medical Center (WI) Community Care and Financial Assistance Policy, governing-board approved/revised 1/16/2024. Sliding scale: 100% below 150% FPG, 75% at 151–275%, 51% at 276–400% FPG, applied to gross charges or balances after insurance, with AGB limit. Applicants must have applied for and been denied other payers; service-area residency (or local PCP) required. Presumptive eligibility covers deceased with no assets, homeless, Medical Assistance approval. Employed physician groups are covered; hospitalist group Apogee has its own program. No payment-plan cap."
+}

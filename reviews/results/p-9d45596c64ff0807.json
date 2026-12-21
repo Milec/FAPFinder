@@ -1,0 +1,64 @@
+{
+  "file_name": "p-9d45596c64ff0807.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2023-05-03",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–250% FPG: 75%–46% (AGB 54%)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Simpson General Hospital (MS) Financial Assistance Guidelines / Sliding Fee Program, revised 5-3-2023. 100% discount at or below 100% FPL; 75% at 100-133%, 50% at 134-175%, and AGB (54% of charges, 46% discount) at 176-250%; $20 nominal fee for partial-discount patients. Uninsured and underinsured eligible. Dually eligible Medicare/Medicaid accounts are written off and also claimed as Medicare bad debt (carveout scored Yes). Presumptive eligibility and Medicaid non-covered/exhausted days covered. Listed employed physicians covered; named outside groups excluded."
+}

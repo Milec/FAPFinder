@@ -1,0 +1,48 @@
+{
+  "docId": "p-1ff3cd815d1d970b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:02:30.364Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients may be eligible for financial assistance in the form of reduced charges for services rendered if the FAP financial criteria (See Section V)) is not met"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Discounted Care - For purposes of this policy, a fixed discount amount is applied to any services provided to patient with no other funding sources. Also referred to as self pay discount or private pay discount. Discount rate is calculated using the AGB lookback method."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "MRC only offers full Financial Assistance Waiver (free care) to qualifying first-time inpatient referrals.",
+        "Annual household income less than 250% of Federal Poverty Guidelines and inability to pay for care."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who are unable to meet the patient liability requirements of their own insurance coverage may be eligible for discounts/financial assistance in the form of full waiver of patient liability, including unmet deductible, coinsurance or copays"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients who are unable to meet the patient liability requirements of their own insurance coverage may be eligible for discounts/financial assistance"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

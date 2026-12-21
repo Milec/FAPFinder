@@ -1,0 +1,53 @@
+{
+  "docId": "p-d6e61895071ed19c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:07:39.842Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Services eligible under this Policy will be made available to the patient on a sliding fee scale"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Policy Date: 04/29/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 150% of the FPL are eligible to receive free care."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is between 151% and 200% of the FPL would be eligible for a 75% discount."
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Mt. Graham Regional Medical Center shall determine whether or not patients are eligible to receive charity for deductibles, co- insurance, or co-payment responsibilities."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care program"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

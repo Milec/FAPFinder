@@ -42,6 +42,9 @@ jobs:
             mkdir -p _site/data
             find data -maxdepth 1 -type f -name '*.json' -exec cp {} _site/data/ \;
           fi
+          # Stored policy PDFs: the site's "View PDF" links point at ./policies/sha256/<sha256>.pdf
+          if [ -d policies ]; then cp -R policies _site/; fi
+          du -sh _site
 
       - uses: actions/upload-pages-artifact@v3
         with:

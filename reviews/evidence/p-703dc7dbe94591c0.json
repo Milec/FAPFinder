@@ -1,0 +1,65 @@
+{
+  "docId": "p-703dc7dbe94591c0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:41.452Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Kirby Medical Center (KMC) understands that not all people are able to pay their hospital bills due to a variety of financial reasons."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Version (14) Approved 03/19/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the household's income is equal to or less than 200% of FPG, the individual is eligible for 100% financial assistance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the household's income is greater than 200% and equal to or less than 500% of FPG, the individual is eligible for partial financial assistance based upon the following sliding scale formula."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The discount is multiplied by the patient's responsibility after insurance."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Kirby Medical Center may presumptively determine an individual to be eligible for a 100 percent reduction from charges (i.e. full write -off) after insurance has processed."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The discount is multiplied by the patient's responsibility after insurance."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All other providers' services are eligible for financial assistance under the Kirby Financial Assistance program"
+      ],
+      "page": 6
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "they may qualify for other discounts, such as catastrophic care or prompt pay. Those discounts are governed by other policies and procedures."
+      ],
+      "page": 5
+    }
+  }
+}

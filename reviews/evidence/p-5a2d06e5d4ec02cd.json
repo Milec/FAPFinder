@@ -1,0 +1,47 @@
+{
+  "docId": "p-5a2d06e5d4ec02cd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:46.283Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE: 03-2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A sliding scale, based on the FPL, is used to determine the amount of the discount."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance does not apply to patient copayments."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Bothwell Regional Health Center (the \"Hospital and Physician offices\") is committed to providing patients a fair and compassionate process"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "any discount provided under the Self Pay Discount will be reversed"
+      ],
+      "page": 2
+    }
+  }
+}

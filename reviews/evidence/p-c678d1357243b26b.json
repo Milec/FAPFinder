@@ -1,0 +1,62 @@
+{
+  "docId": "p-c678d1357243b26b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:02:08.613Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Grady offers a Financial Assistance or Charity Care Program that provides free or discounted care to eligible patients who are unable to pay for all or part of their hospital bills."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Chief Financial Officer (Party Authorized to Adopt Policy) March 20, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Tier 1: Patients with annual gross family income up to 250% of the current Federal Poverty Level (FPL) are eligible for financial assistance, subject to applicable copayments.",
+        "Tier 2: Patients with annual gross family income between 251% and 400% of the current Federal Poverty Level (FPL) are eligible for financial assistance, subject to applicable copayments."
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient responsibility for services not covered by Medicare (including deductibles, coinsurance, and non-covered services) will be reviewed under this policy."
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "each patient is electronically assessed for a Federal Poverty Level (FPL) ranking using automated third-party presumptive eligibility software."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to Medicaid recipients will also be adjusted in accordance with the patient's approved financial assistance eligibility."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient responsibility for services not covered by Medicare (including deductibles, coinsurance, and non-covered services) will be reviewed under this policy."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients deemed eligible through the charity care screening process will receive an appropriate discount applied to their self- pay balance."
+      ],
+      "page": 8
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician groups and advanced practice providers participate in and adhere to Grady's Financial Assistance Program policy."
+      ],
+      "page": 8
+    }
+  }
+}

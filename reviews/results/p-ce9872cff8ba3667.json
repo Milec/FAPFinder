@@ -1,0 +1,64 @@
+{
+  "file_name": "p-ce9872cff8ba3667.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-01-31",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–10% write off of AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of gross monthly income"
+    }
+  },
+  "summary": "Community Memorial Hospital (Hamilton, NY) FAP FIN-1, effective 1/31/2025. Uninsured: 100% write-off at or below 200% FPL, then 75%/50%/25%/10% off AGB at 201-400%. Underinsured get the same write-off percentages on deductible/coinsurance/copays. Prompt-pay discounts for self-pay patients who do not qualify are separate from the FAP (typed Combined). Presumptive eligibility via WIC, food stamps, homelessness. Payment plans capped at 10% of gross monthly income. Covered providers listed in attachment."
+}

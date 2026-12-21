@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5a3eae71085ee848.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-09-04",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "350% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "351–600% FPG: discount, not above AGB or Medicare/Medicaid expected payment"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "600% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket > lesser of 10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Saint Francis Hospital (Evanston, IL) FAP, last revised 09/04/2025. Charity Care (100%) only for patients without third-party coverage at or below 350% FPL; Discount Payment Program up to 600% FPL for self-pay patients and, for insured patients, only if out-of-pocket costs exceed 10% of income. Charges capped at the greater of AGB or Medicare/Medicaid expected payment. Insured excluded from free tier (scored as cost-sharing red flag). Ambiguous: physician coverage is only implied (non-employed physicians not bound), so scored No."
+}

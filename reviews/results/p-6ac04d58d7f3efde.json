@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6ac04d58d7f3efde.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-07-07",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–350% FPG: sliding scale (Table 1 not readable)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">350% FPG, patient liability >$30,000 (guideline)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "Plans generally no longer than 12 months, interest-free"
+    }
+  },
+  "summary": "John C. Fremont Healthcare District (CA) Financial Assistance Program F-3, approved 07/07/2025 (page headers show older dates). Free care at or below 200% FPL; sliding scale 201-350% FPL (Table 1 text not in extraction); eligible if family income under 400% FPL, insured or not. Case-by-case catastrophic consideration above 350% FPL with a $30,000 liability guideline. Medi-Cal denied days and non-covered services are charity care. Medicare patients require an asset analysis. Presumptive: homeless, deceased no estate."
+}

@@ -1,0 +1,49 @@
+{
+  "docId": "h-c8837e55e21a48b7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patient may qualify for 20% private pay discount."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A discount up to 100% will be extended to patients whose family income is equal to or less than 200% of federal poverty guidelines."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government healthcare program (including Medicaid)"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government healthcare program (including Medicaid)"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients are allowed to pay 10% of their balance due monthly (10-month re-payment plan) or a $50 minimum payment, whichever is greater."
+      ]
+    }
+  }
+}

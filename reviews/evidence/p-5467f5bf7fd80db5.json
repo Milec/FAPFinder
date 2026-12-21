@@ -1,0 +1,73 @@
+{
+  "docId": "p-5467f5bf7fd80db5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:02:10.827Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay patients will automatically be billed at a discounted amount.",
+      "Charity Care will be made available to patients whose family income is at or below 200% of FPL."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Reviewed/Revised Date(s): 6/04, 3/05, 8/05, 9/05, 12/06, 5/09, 9/14, 12/14, 11/15, 4/17, 7/18, 5/19, 9/22, 4/23, 12/23, 11/24, 8/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients will automatically be billed at a discounted amount.",
+        "For Uninsured patients, the patient's responsibility will be 12% of total facility charges."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity Care will be made available to patients whose family income is at or below 200% of FPL."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If the patient's family income is between 201% and 450% of the FPL, then the patient responsibility will not be more than the expected reimbursement under Medicare or Medi-Cal (whichever is greater)."
+      ],
+      "page": 18
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For Underinsured patients, if the health plan pays more than Medicare would allow, then there will be no patient responsibility."
+      ],
+      "page": 18
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "TMMC may determine that the patient is eligible for financial assistance for the current services based on information it has obtained or assessed without looking to the patient to provide all information required by the usual Application process"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured means patients who have health insurance but need assistance to meet their share of costs due to high premiums or Out-of-Pocket Costs."
+      ],
+      "page": 13
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Policy only applies to services provided by TMMC and by physicians who are contracted with TMMC and are required to participate in the application of this Policy"
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "TMMC shall create a reasonable Payment Plan, where monthly payments are not more than 10% of the patient's monthly family income, excluding deductions for Essential Living Expenses."
+      ],
+      "page": 7
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-7258014c3717d062.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-05-26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 75%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "225% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Dardanelle Regional Medical Center (AR) FAP, latest revision 5/26/2026. 100% discount at or below 225% FPG; reduced compensation 225–300% FPG per a chart that is not in the extracted text (table not readable). All uninsured patients are charged no more than AGB (current AGB discount 75%), so typed Combined. Applied regardless of payer source. Presumptive 100% for Medicaid exhaustion/retro eligibility, homelessness, incapacity. Medicare crossover deductibles go to the Medicare bad debt log. Physician charges not billed by the hospital excluded."
+}

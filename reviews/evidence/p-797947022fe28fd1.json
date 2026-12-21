@@ -1,0 +1,77 @@
+{
+  "docId": "p-797947022fe28fd1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:28.519Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CMC will offer a standard discount in the amount of 60% of total charges to Uninsured Patients who do not otherwise qualify for Financial Assistance under this Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 10-1-2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Any patient whose gross family income is at or below 200% of the FPL will be extended a full 100% charity care discount for any Uninsured Balance or Balance After Insurance on patient responsibility for Covered Services."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Any patient whose gross family income is more than 200% and less than 301% of the FPL will be extended a partial charity care discount"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "for any Uninsured Balance or Balance After Insurance on patient responsibility for Covered Services"
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Any patient whose balance, which can include Balance After Insurance, exceeds 20% of patient's annual gross family income will be provided a 100% charity care discount for the balance in excess of 20% of the patient's gross family income."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "CMC will evaluate a patient to determine if the patient is presumptively eligible for Financial Assistance under this Policy without the patient completing an application."
+      ],
+      "page": 11
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligible for Medicaid or indigent programs but not on date of service or for non-covered services; Medicaid or indigent program benefits have been exhausted or exceeded the length of stay for Medicaid or indigent program"
+      ],
+      "page": 12
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "for any Uninsured Balance or Balance After Insurance on patient responsibility for Covered Services"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Conway Medical Center organization wide (CMC as used here) including our employed physician practices, surgical centers, and other healthcare entities."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "In the interest of completeness for CMC the Uninsured Discount is included in this Policy but is not need-based and is not intended to be subject to Internal Revenue Code"
+      ],
+      "page": 16
+    }
+  }
+}

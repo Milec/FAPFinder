@@ -1,0 +1,41 @@
+{
+  "docId": "h-fc47ea3ac459a932",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Program Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Or, do you have insurance, but it’s not enough or can’t afford the high deductible? If so, you may have options."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Memorial Hospital may presumptively approve charity for individuals meeting certain criteria"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Or, do you have insurance, but it’s not enough or can’t afford the high deductible? If so, you may have options."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "excluding office visits, cash package services and elective services"
+      ]
+    }
+  }
+}

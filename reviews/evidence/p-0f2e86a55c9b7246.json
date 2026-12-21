@@ -1,0 +1,55 @@
+{
+  "docId": "p-0f2e86a55c9b7246",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "COLUMBUS COMMUNITY HOSPITAL FINANCIAL ASSISTANCE POLICY SUMMARY"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "H:/501(r) Charity Documents/CCH Financial Assistance Policy Summary/5-1-16"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {},
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "you must be uninsured or underinsured and have a household income equal to or less than 200% of Federal Poverty Level"
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "you must be uninsured or underinsured and have a household income equal to or less than 200% of Federal Poverty Level"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "you must have medical bills from the Hospital that exceed 30% of your annual household income"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {},
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "you must be uninsured or underinsured and have a household income equal to or less than 200% of Federal Poverty Level"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

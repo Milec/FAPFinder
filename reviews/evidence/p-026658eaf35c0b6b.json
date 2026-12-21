@@ -1,0 +1,72 @@
+{
+  "docId": "p-026658eaf35c0b6b",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:08:34.990Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "if the patient qualifies as Uninsured, total charges are adjusted to the AGB by applying the Uninsured Discount to total Gross Charges.",
+      "All applying Uninsured patients are eligible for an additional discount based upon financial need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "01/20 3/23, 12/23, 05/24, 11/24, 6/25 Reviewed: 4/11"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Uninsured Discount will automatically be applied before the first post-discharge billing statement if the patient's status as Uninsured has been determined at that time."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "FPG Income Range FAP Discount < 200% 100%"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% 95% 251-300% 90% 301-350% 85% 351-400% 80%"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Medically Underinsured patients will receive a 25% discount off the patient liability greater than $5,000."
+      ],
+      "page": 5
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "any Insured patient who has incurred an out-of-pocket liability for hospital Technical Charges in excess of $5,000 for a single Encounter is deemed Medically Underinsured"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Baptist reserves the right to use external scoring systems to predict presumptive charity."
+      ],
+      "page": 10
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "When a Baptist entity is not credentialed with a patient's out-of-state Medicaid program and therefore ineligible to receive Medicaid reimbursement for services provided, account balances will be classified as charity as the Medicaid patients are classified as indigent."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If the patient is insured unless the patient qualifies for a discount herein as Medically Underinsured."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

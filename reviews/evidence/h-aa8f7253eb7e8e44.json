@@ -1,0 +1,26 @@
+{
+  "docId": "h-aa8f7253eb7e8e44",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:52.052Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This file does not account for all financial assistance or uninsured/underinsured discounts that are available to eligible patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

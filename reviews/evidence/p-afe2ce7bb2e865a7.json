@@ -1,0 +1,61 @@
+{
+  "docId": "p-afe2ce7bb2e865a7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:02.296Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Parrish Medical Center's Board of Directors establishes this policy for the provision of patient financial assistance (charity care)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 01/2020 Last Approved: 01/2020 Last Revised: 01/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income less than 200% of Federal Poverty Level (adjusted for family size)",
+        "Financial Assistance 0% to 200% 100% 0%"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Care Pass card once issued is available to individuals with household income between 200% and 400% of the Federal Poverty Level (adjusted for family size). Based on FPG, a patient can qualify for either 60%, 80% or 100% discount."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient balances after insurance including, but not limited to co-payments, co-insurance, and deductibles may be considered for financial assistance"
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients will be considered for presumptive charity care, if external resources indicate that household family income does not exceed 200% of the current FGP"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Individuals with health insurance",
+        "Patient has no health insurance coverage and is:"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Non residents presenting for services due to an emergency will be considered for Financial Assistance."
+      ],
+      "page": 6
+    }
+  }
+}

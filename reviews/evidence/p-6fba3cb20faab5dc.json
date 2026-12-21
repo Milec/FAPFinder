@@ -1,0 +1,59 @@
+{
+  "docId": "p-6fba3cb20faab5dc",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:22.307Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients will be considered for financial assistance based upon a sliding fee scale, in accordance with financial need, as determined by Federal Poverty Levels (FPL)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised 02/27/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 100% of the FPL are eligible to receive free care."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose family income is over 100% and below 125% of the FPL would be eligible for up to an 80% discount."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "RGH shall determine whether or not patients are eligible to receive financial assistance for deductibles, co- insurance, or other payment responsibilities."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "RGH shall determine whether or not patients are eligible to receive financial assistance for deductibles, co- insurance, or other payment responsibilities."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "RGH FAP applies to hospital, clinics and all employed providers which include:"
+      ],
+      "page": 2
+    }
+  }
+}

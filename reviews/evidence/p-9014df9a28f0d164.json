@@ -1,0 +1,27 @@
+{
+  "docId": "p-9014df9a28f0d164",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.323Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Policy Name: Debt Collection Policy Number: UCSDHP 750.4"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revised Date: December 23, 2025"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

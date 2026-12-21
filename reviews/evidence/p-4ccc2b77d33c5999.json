@@ -1,0 +1,60 @@
+{
+  "docId": "p-4ccc2b77d33c5999",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:13Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy Adm. Policy Number: 1.64"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: January 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If the patient and/or guarantor's household income is at or below 200% of the Federal Poverty Level (FPL) Guidelines, then 100% of the balance for which the patient is still responsible will be forgiven by HVHS."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "their patient responsible balances, which may result in copayments, deductibles, and coinsurance"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical Hardship: As an alternative to step 2, a patient may demonstrate Medical Hardship.",
+        "meet or exceed 25% of the individual's Annual Income, shall be deemed to have suffered a Medical Hardship"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "In determining presumptive eligibility, HVHS may use scoring software to determine if the patient has the ability to pay."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "whose responsible balances, after exhaustion of all liquid assets, insurance, and other third-party benefits"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Charity care determinations apply only to hospital services (technical charges) and Emergency Room Physicians"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "docId": "h-feb5a800f693bab4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CH-F has a charity/medically indigent program that can assist financially–restricted patients needing medical services at CH-F."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "ADMIN2005-Financial Assistance Policy-2026-10-01"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts for essential services are offered based on family size and income."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "to assist its uninsured or underinsured patients to find a source of funding"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "to assist its uninsured or underinsured patients to find a source of funding"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

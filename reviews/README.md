@@ -1,0 +1,66 @@
+# Policy review workflow
+
+Reviewer agents read every stored FAP, charity care and uninsured discount document and answer 14 criteria about it. The results appear on the site as per-hospital columns.
+
+```
+data/hospitals.json ──► 1. build-docs ──► reviews/markdown/<docId>.md + reviews/queue.json
+                         2. make-batches ──► reviews/batches/batch-NNN.txt
+                         3. agents (AGENT_PROMPT.md + CRITERIA.md) ──► reviews/results/<docId>.json
+                                                                       reviews/evidence/<docId>.json
+                         4. validate-reviews --write ──► data/policy-reviews.json   (one row per document)
+                                                         data/hospital-reviews.json (one row per hospital → site columns)
+```
+
+## Unit of work: the document, not the hospital
+
+Many hospitals share one system-wide policy, so the queue holds **unique documents**:
+
+- PDFs are keyed by sha256 (`p-<16 hex>`).
+- HTML-only policies are keyed by URL (`h-<16 hex>`).
+- 2,644 hospitals with a stored FAP resolve to ~1,170 PDFs. HTML-only policies add ~400 documents.
+
+Each document is reviewed once, and the result is rolled up to every hospital that uses it.
+
+## Stages
+
+| # | Command | What it does |
+|---|---|---|
+| 1 | `node scripts/review/build-docs.mjs [--fetch-html]` | Converts every stored PDF to Markdown, offline in about 20 s, with `## Page N` markers and a provenance header. `--fetch-html` downloads HTML-only policies once into `reviews/html/` using a plain GET, ≥3 s per host, and no WAF bypass. Writes `queue.json` with each document's status: `ready`, `no_text` (scanned image), `blocked`, `fetch_failed` or `not_fetched`. |
+| 2 | `node scripts/review/make-batches.mjs [--max-docs 25 --max-chars 600000]` | Splits the documents that lack a valid review into disjoint batches. The most-shared documents come first. |
+| 3 | one agent task per batch | The agent follows [`AGENT_PROMPT.md`](AGENT_PROMPT.md) and [`CRITERIA.md`](CRITERIA.md). It writes only its own `results/` and `evidence/` files, then runs the validator on its batch. |
+| 4 | `node scripts/review/validate-reviews.mjs [--batch f] [--write]` | Rejects any review that breaks [`review.schema.json`](review.schema.json) or whose evidence quotes are not found verbatim in the Markdown. `--write` aggregates the valid reviews for the site. |
+
+## Guarantees
+
+- **Exact output shape.** Every `results/<docId>.json` matches the requested format exactly: no extra keys, enums enforced, and `percentage` null whenever the answer is No.
+- **No invented answers.** Every `Yes`, and both red-flag criteria even when No, must cite a quote that exists in the document text. Whitespace, quote style and dashes may differ. A paraphrased or invented quote fails validation.
+- **Re-runnable.**
+  - Re-running stage 1 after a policy refresh changes only the documents whose sha256 or URL changed. Those then lack a review and land in the next batches.
+  - Old reviews for documents no hospital uses any more are still validated, but they reach no hospital.
+- **Versioned codebook.** `CRITERIA.md` carries a version number, and each evidence file records the version it followed.
+  - A review made under an older version is **stale**. It stays published, but `make-batches` requeues it, so a codebook change re-checks old reviews without discarding them.
+- **Calibrated codebook.** v2 came out of the pilot wave: 86 documents in 4 Sonnet batches, all valid, about $8.60. The opt-out flag now records its type: `excludes all insured`, `excludes insured from charity care only` (added mid-run, when insured patients are barred from free care but keep a discount path), `excludes insured cost-sharing` or `out-of-network / plan rules only`. The codebook was first tested on a pilot document (`p-174bfaef7b79efbc`, CommonSpirit G-003, used by 78 hospitals). That run found four ambiguous rules, which were fixed before rollout.
+
+## Site columns
+
+`data/hospital-reviews.json` holds one compact row per hospital: `{ t: policy_type, d: date, c: ["Y:<percentage>" | "Y" | "N", … in criteria order], docs }`.
+
+A hospital with several documents is rolled up as follows:
+
+- A criterion is **Yes** if any of its documents says Yes.
+- The percentage comes from the first Yes, checked in the order FAP, then charity care, then discount.
+- The type and date come from the FAP.
+
+On the site:
+
+- The directory shows the 16 columns behind a **Show policy review columns** switch.
+- The columns sort, and the Policy Status filter gains **Policy reviewed** and **Review red flag**.
+- CSV export adds the `review.*` columns.
+
+## Review rollout handoff
+
+Batches 001–057 are complete under codebook v2. The validator accepted 1,380 of 1,485 queued documents, with zero stale or invalid reviews and 105 missing. This includes 82 documents recorded as unreadable. The regenerated site data has review rows for 3,031 hospitals.
+
+1. Resume with the existing batch files 058–062. Batches 058–061 contain 25 documents each and batch 062 contains five. The earlier attempts at 058–061 had no commits beyond the parent branch at handoff. Batch 059 reported a provider quota failure. Keep the fixed batch files for this rollout.
+2. Re-read the 50 policies in [the opt-out recheck list](opt-out-recheck.txt). This combines the earlier flags based on descriptive wording with a fresh scan for reviews that code “excludes all insured” while recording an insured assistance path. Update the result and evidence together wherever the source warrants a change. The queue is a starting point for source review. In particular, earlier “No” answers may still warrant the charity-care-only label when a separate discount path remains open.
+3. Run the validator on each batch, then run the full validator and confirm zero missing, stale or invalid reviews. Run `node scripts/review/validate-reviews.mjs --write` to regenerate both site datasets, followed by `npm test` and `npm run validate`.

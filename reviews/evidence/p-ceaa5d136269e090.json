@@ -1,0 +1,71 @@
+{
+  "docId": "p-ceaa5d136269e090",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:02:18.817Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Offers an automatic 73.38% discount off gross charges. No application needed."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 08/2024 Last Revised 08/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Offers an automatic 73.38% discount off gross charges. No application needed."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients whose family income is at or below 200% of the FPL are eligible to receive free care;"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Using a sliding scale, a partial discount may be offered based on the individual's"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances that may include:"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligibility for charity will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients receiving special pricing for the delivery of a baby, bariatric surgery, dietary consults, cardiac rehabilitation Phases 3 and 4 or other special priced services requiring payment in full prior to service being provided are not eligible for further discounting."
+      ],
+      "page": 7
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Uninsured patients may be eligible for a maximum collectible amount of 20% of the patient's family income"
+      ],
+      "page": 7
+    }
+  }
+}

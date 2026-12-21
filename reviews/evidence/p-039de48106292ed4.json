@@ -1,0 +1,59 @@
+{
+  "docId": "p-039de48106292ed4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.120Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Effective 7/1/2022 Bayhealth's Financial Assistance program provides a 100% discount (full coverage) for those with incomes at or below 300% of the current Federal Poverty Levels (FPL)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date November 16, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Effective 7/1/2022 Bayhealth's Financial Assistance program provides a 100% discount (full coverage) for those with incomes at or below 300% of the current Federal Poverty Levels (FPL)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "a 50% discount for those with incomes between 301% - 350% of the FPL with the establishment of a payment plan"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance may be available for both the uninsured and underinsured and may be approved as either full or premium payments."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Bayhealth has a presumptive charity program whereby all uninsured patients will be screened for financial assistance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid patients whose stay is no longer medically necessary, and they remain in the hospital as there is not a safe discharge may have the balance of their stay that is not medically necessary or custodial adjusted as charity",
+        "will have the balance of non covered services as charity"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance may be available for both the uninsured and underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "1.1.2 Bayhealth Medical Group, 1.1.3 Bayhealth Emergency Physicians"
+      ]
+    }
+  }
+}

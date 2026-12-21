@@ -1,0 +1,58 @@
+{
+  "docId": "p-3593fe52b36aa8c5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:17.733Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "PPHS hospitals and PPG physicians shall provide financial assistance according to the PPHS Financial Assistance Program (FAP) policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 8/11/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Level 1 Status: Household incomes at or below 200% of the FPG are eligible for free care as provided in the FAP."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Level 2 Status: Household incomes between 201% and 400% of FPG qualify for discounted charges for care (see Exhibit 1)."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "persons who have healthcare needs and are uninsured or under-insured, and otherwise unable to pay for medically necessary care"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "PPHS may use a propensity-to-pay or presumptive charity scores to determine a patient's financial status and a patient's ability to pay for bills already incurred."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "PPHS includes Medicaid non-covered services as charity adjustments for patients who qualify for financial assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "persons who have healthcare needs and are uninsured or under-insured, and otherwise unable to pay for medically necessary care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "PPG Physicians: Emergency Room Physicians, Anesthesiologists, Radiologists, Hospitalists, Critical Care Physicians"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "docId": "p-7bd9b698280d5782",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:06:12.751Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "g) Uninsured individuals and underinsured above 500% of FPL residing in the Hospital's primary service area who receive medically necessary or emergency care are eligible for a courtesy discount"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED DATE: 02/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured individuals and underinsured above 500% of FPL residing in the Hospital's primary service area who receive medically necessary or emergency care are eligible for a courtesy discount"
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For uninsured and underinsured individuals at or below 200% of FPL who are approved for financial assistance, patient financial responsibility will be waived"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For uninsured individuals between 201% to 300% of FPL who are approved for financial assistance, patient financial responsibility will be based on a 10% of the current Medicaid rate"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For underinsured individuals between 201% to 300% of FPL who are approved for financial assistance, patient financial responsibility will be equal to 10% of cost share"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may also be based on prior FAP Eligibility or the Hospital may use enrollment in certain specified means-tested public programs to presumptively determine that individuals are FAP-eligible"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This financial assistance policy also applies to medically necessary non-covered services and non-covered days exceeding a length of stay limit for patients either eligible for or covered by Medicaid who otherwise meet the Hospital's policy criteria."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured patients with high insurance benefit cost shares residing in the Hospital's primary service area receiving medically necessary services or emergency care."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The schedule shows fees for Professional (PB), Hospital (HB) and Combined (PB + HB)."
+      ],
+      "page": 10
+    }
+  }
+}

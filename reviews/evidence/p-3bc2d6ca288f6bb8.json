@@ -1,0 +1,81 @@
+{
+  "docId": "p-3bc2d6ca288f6bb8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:00.404Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The bill will automatically reflect a 10% discount off of billed charges for all uninsured customers with an additional 10% discount if paid promptly.",
+      "Financial Assistance may be given in the form of free care, discounts on bills and/or payment plans."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: June 5, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The bill will automatically reflect a 10% discount off of billed charges for all uninsured customers with an additional 10% discount if paid promptly."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "All patients whose income is less than or equal to 125% of the FPL and have been approved for assistance will receive 100% reduction (free care)."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "126%-200% X's FPL- 50% reduction in charges. 201%-300% X's FPL- 30% reduction in charges."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who have Medicaid secondary coverage or become Medicaid eligible after filing date passes, with a deductible/coinsurance, not paid or covered by Medicaid."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the hospital will attempt to determine if the patient automatically qualifies for free care based on presumptive eligibility criteria as follows:"
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Billed Medicaid services that have been denied or rejected for payment by HFS."
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Community Service in the form of financial assistance and/or charity will be available to persons who are uninsured.",
+        "In the event the patient is deemed insured, Co-payments and deductibles will be expected at time of service."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The debt must be related to covered service and derived from deductible and coinsurance amounts only applicable to payment systems based on costs"
+      ],
+      "page": 7
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The financial assistance program includes all bills from the hospital, provider based rural health clinic and hospital employed providers who have reassigned their benefits to the hospital"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "6-month interest-free loan for amounts less than $600. 12-month interest free loan for amounts over $600."
+      ],
+      "page": 4
+    }
+  }
+}

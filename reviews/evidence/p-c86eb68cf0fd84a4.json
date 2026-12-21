@@ -1,0 +1,81 @@
+{
+  "docId": "p-c86eb68cf0fd84a4",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:02:53.517Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Discounts offered under the Facility's Financial Assistance Program may include the Charity Care Discount, the Uninsured Discount, and the Catastrophic Care Discount.",
+      "Physicians Regional Healthcare System Collier offers a discount of 76% from inpatient gross charges for all Uninsured patients eligible for the Uninsured Discount under this Policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Effective Date: 3/31/2011 Revision Date: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Physicians Regional Healthcare System Collier offers a discount of 76% from inpatient gross charges for all Uninsured patients eligible for the Uninsured Discount under this Policy."
+      ],
+      "page": 20
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Eligible patients with an adjusted individual or family gross income of 101%-200% of the FPL may receive a balance adjustment of the entire bill, if their financial status is validated using documentation provided by the patient in the FAP Application process"
+      ],
+      "page": 13
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligible Patients with an adjusted individual or family gross income of 201%-300% of the FPL may receive a balance adjustment of 85% of their bill",
+        "Patients with an adjusted individual or family gross income of 301%-400% will receive a balance adjustment of 80% of their bill"
+      ],
+      "page": 14
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "we have expanded our Charity Care Discount policy to apply to accounts for which other payment or funding sources exist, including Medicare benefits, if the patient's income falls within a certain percentage of the current FPL"
+      ],
+      "page": 14
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Eligible patients with an adjusted individual or family gross income at or below 100% of the FPL will receive a balance adjustment of the entire Balance Due on the patient's account that is greater than $1,500."
+      ],
+      "page": 14
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients for whom the Balance Due on the patient's account exceeds 25% of the patient's annual gross income (after payment by third party payors) may receive a balance adjustment of 80% of the Balance Due."
+      ],
+      "page": 14
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "A patient is deemed eligible for a Charity Care Discount through the Facility's Presumptive Eligibility screening process if the patient"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients who are eligible for Medicaid coverage but have medically necessary services that are excluded from coverage due to \"spell of illness\" or other Medicaid benefit limitations will be eligible for charity upon verification of Medicaid coverage for the service dates."
+      ],
+      "page": 8
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For Insured patients, a patient is deemed eligible for a Charity Care Discount applied to the Balance Due that exceeds $1,500 after Facility evaluation of the FAP Application if the patient, (1) Received Emergency Services;"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Patients eligible for Medicare must complete and submit a Financial Assistance Application and an Asset Test in order to qualify for a Charity Care Discount for benefits not covered by Medicare."
+      ],
+      "page": 5
+    }
+  }
+}

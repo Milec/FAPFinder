@@ -1,0 +1,64 @@
+{
+  "file_name": "p-572c8bfd0bd5c3b0.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "03/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "<=500% FPG; scale in Appendix A not readable"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">500% FPG, medical debt >25% of income: 20% reduction"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "5% of monthly household income"
+    }
+  },
+  "summary": "Frederick Health (MD) Financial Assistance, Self Pay Collections and Payment Plan Policy FN 100, effective/revised 03/2026. Sliding fee scale up to 500% FPL (Appendix A, not in the text, so free-care and scale rows are Yes with no figures; table not readable). Medical Hardship: debt over 25% of income gets 20% off regardless of income (applies above 500% FPL). Insured/underinsured eligible, but patients whose plans deny coverage (HMO/PPO etc.) are excluded. Broad presumptive list. Non-US residents get assistance for date of service only. Payment plans capped at 5% of monthly income."
+}

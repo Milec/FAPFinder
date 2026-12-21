@@ -1,0 +1,64 @@
+{
+  "file_name": "p-653b0e095531bf26.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-04-06",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket > lesser of 10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "≤10% of monthly family income, interest-free"
+    }
+  },
+  "summary": "MemorialCare (California) FAP FP-236, effective 4/6/2026. Full assistance at or below 250% FPL and partial (LIFA, reduced to Medicare-based AGB) up to 400% FPL for self-pay or High Medical Cost patients (out-of-pocket above 10% of income). Presumptive eligibility via predictive score and Medicaid non-covered/length-of-stay denials. Payment plans capped at 10% of income. Third-party physicians covered only for categories listed in Attachment A; international non-emergent surgical patients may be denied."
+}

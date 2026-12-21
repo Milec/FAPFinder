@@ -1,0 +1,54 @@
+{
+  "docId": "p-06396be7fe865853",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients with no third-party coverage will be provided an uninsured discount at the time that the undiscounted charges are rendered."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date OED: 12/01/05 Last Review: 04/01/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients with no third-party coverage will be provided an uninsured discount at the time that the undiscounted charges are rendered."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Assistance will be given to patients with gross family income equal to or below 200% of the FPL, adjusted for family size",
+        "If approved, the hospital will apply 100 percentage discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "South County Health is committed to providing financial assistance to persons who have healthcare needs and are uninsured or underinsured low income individuals"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "If South County Health determines that the patient is presumptively eligible, it provides 100% financial assistance for medical necessary treatment under the presumptive eligibility guidelines."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Deductibles and coinsurance associated with medically necessary services provided to patients as defined by their insurers unless otherwise approved via the appeal process defined in Section 8 of this policy."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

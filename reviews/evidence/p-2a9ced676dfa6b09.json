@@ -1,0 +1,66 @@
+{
+  "docId": "p-2a9ced676dfa6b09",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:05:02.157Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy is intended to describe Mee Memorial Healthcare System's Financial Assistance (Charity Care and Discount Payment) Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income less than or equal to 200% of the FPL -- 100% assistance"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household income greater than 200 and less than 300% of the FPL - - 50% assistance towards AGB (Discount)"
+      ],
+      "page": 7
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance, including charges determined uninsured for the hospital stay, coinsurance, copayment, deductible amounts"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Mee Memorial Healthcare System will apply a presumptive Charity Care determination of 100% assistance in the following situations"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Non-covered and denied services and related services provided to Medicaid-eligible beneficiaries are considered a form of Charity Care.",
+        "charges related to days exceeding length-of-stay limits"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may be applied to uninsured patients, as well as the patient liability for patients with insurance"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Mee Memorial Healthcare System may require documentation of the patient's monetary assets to the extent required for Mee Memorial Healthcare System to be reimbursed under the Medicare program for Medicare bad debt."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments will not be more than 10 percent of a patient's Household Income for a month, excluding deductions for Essential Living Expenses"
+      ],
+      "page": 7
+    }
+  }
+}

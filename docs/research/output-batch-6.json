@@ -1,0 +1,1452 @@
+[
+  {
+    "domain": "forrestgeneral.com",
+    "rebrandedDomain": "myforrest.org",
+    "billingHubUrl": "https://www.myforrest.org/patients-visitors/billing-financial-information/financial-assistance-overview/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.myforrest.org/patients-visitors/billing-financial-information/financial-assistance-overview/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "Forrest General Hospital operates under Forrest Health (myforrest.org / forresthealth.org). The overview page hosts hospital Financial Assistance Summary downloads; an outpatient clinic Sliding Fee Discount Program Policy PDF was also indexed separately."
+  },
+  {
+    "domain": "freseniuskidneycare.com",
+    "rebrandedDomain": "hospitalpaviaarecibo.com",
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Input domain freseniuskidneycare.com is an unrelated dialysis provider; Hospital Pavia Arecibo is a for-profit hospital in Puerto Rico part of Metro Pavia Health System (hospitalpaviaarecibo.com / metropavia.com). No public FAP, charity care, or uninsured discount policy published online."
+  },
+  {
+    "domain": "frhs.org",
+    "rebrandedDomain": "faith.health",
+    "billingHubUrl": "https://www.faith.health/patients-visitors/billing-insurance-financial-assistance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.faith.health/app/files/public/83519ee5-cbd9-4f16-9658-2cff6b953512/FRHS_PatientFinancialServices_AssistancePolicy_2025.pdf",
+        "state": "NE",
+        "isPls": false,
+        "title": "Faith Regional Health Services Patient Financial Assistance Policy (2025)"
+      },
+      {
+        "url": "https://www.faith.health/app/files/public/2c6f8ddc-79d2-4e90-9462-241a63928a0b/Patient%20Financial%20Assistance%20Policy.pdf",
+        "state": "NE",
+        "isPls": false,
+        "title": "Faith Regional Health Services Patient Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Faith Regional Health Services (frhs.org) rebranded to faith.health. Covers uninsured and underinsured patients up to 400% FPL with AGB billing protections."
+  },
+  {
+    "domain": "fshsanantonio.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://fshsanantonio.com/Financial-Information",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://fshsanantonio.com/Financial-Information",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "For-profit surgical hospital. Financial Information page mentions uninsured options, payment expectations, and CareCredit financing; no formal 501(r) FAP or charity care PDF published."
+  },
+  {
+    "domain": "gcmcpa.org",
+    "rebrandedDomain": "ahn.org",
+    "billingHubUrl": "https://www.ahn.org/patients-visitors/patients/financial-services/uninsured-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/patients-visitors/patients/financial-services/uninsured-financial-assistance/financial-assistance-policy/financial-assistance-policy-English.pdf",
+        "state": "PA",
+        "isPls": false,
+        "title": "Allegheny Health Network Financial Assistance Policy (English)"
+      },
+      {
+        "url": "https://www.ahn.org/content/dam/ahn/en/dmxahn/documents/about/language-legal-docs/english/financial-assistance-with-ahn-bills.pdf",
+        "state": "PA",
+        "isPls": true,
+        "title": "Financial Assistance with AHN Bills (Plain Language Summary)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Grove City Medical Center joined Allegheny Health Network (AHN Grove City). Covered under the system-wide AHN Financial Assistance Policy."
+  },
+  {
+    "domain": "gmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.gmc.org/patients-families/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.gmc.org/documents/financial_assistance_policy.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Glendive Medical Center Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Non-profit critical access hospital in Glendive, MT. Policy covers free care up to 100% FPL, sliding-scale discounts to 300% FPL, and AGB limits for uninsured/underinsured patients."
+  },
+  {
+    "domain": "goodsamaritanmc.com",
+    "rebrandedDomain": "palmbeachhealthnetwork.com",
+    "billingHubUrl": "https://www.palmbeachhealthnetwork.com/patients/financial-assistance-program",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tenethealth.com/docs/global/ref-sources-and-bus-prac-policies/comprcc-453-financial-assistance-for-uninsured-patients.pdf?sfvrsn=539ebb80_1&c=9EC",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.53 Financial Assistance for Uninsured Patients"
+      },
+      {
+        "url": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.56A Compact with Uninsured Patients"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "For-profit Tenet Healthcare hospital operating under Palm Beach Health Network (palmbeachhealthnetwork.com). Corporate Tenet COMP-RCC 4.53 and Compact with Uninsured Patients (4.56A) govern charity care and managed-care-equivalent uninsured discounts."
+  },
+  {
+    "domain": "gordonhospital.com",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Gordon Hospital rebranded to AdventHealth Gordon (adventhealth.com). Covered under company-wide AdventHealth Policy CW F 50.1 (100% charity care at/below 250% FPG and AGB uninsured limits)."
+  },
+  {
+    "domain": "gothenburghealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.gothenburghealth.org/patients-visitors/patient-resources-financial-services",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.gothenburghealth.org/patients-visitors/patient-resources-financial-services",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Non-profit hospital in Gothenburg, NE. Financial services page describes Financial Assistance Program, 10% prompt pay discount, and GH Loan Program; no standalone FAP PDF indexed."
+  },
+  {
+    "domain": "grahamhospital.org",
+    "rebrandedDomain": "grahamhealthsystem.org",
+    "billingHubUrl": "https://www.grahamhealthsystem.org/patient-visitor-resources/billing-financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.grahamhealthsystem.org/docs/default-source/financial-assistance/ghs-financial-assistance-policy-feb-2026.pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "Graham Health System Financial Assistance Policy (Feb 2026)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-02",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Graham Hospital Association operates as Graham Health System (grahamhealthsystem.org). Full February 2026 English FAP PDF published."
+  },
+  {
+    "domain": "greenwichhospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.greenwichhospital.org/patients-visitors/billing-insurance/Financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.lmhospital.org/-/media/Files/YNHHS/financial-assistance-policy/2025/2296/English_YNHHS_Financial_Assistance_Program_Policy_-_Clean_approved_2-28-25_003.ashx",
+        "state": null,
+        "isPls": false,
+        "title": "YNHHS Financial Assistance Program Policy 2296 (Approved 2025-02-28)"
+      },
+      {
+        "url": "https://www.greenwichhospital.org/-/media/Files/YNHHS/financial-assistance-policy/2024/2296r/YNHHS_LRSD-2296-v12_Financial_Assistance_Program_Policy_FINAL_rev_07-24.ashx",
+        "state": null,
+        "isPls": false,
+        "title": "YNHHS Financial Assistance Program Policy 2296 (Rev. 07-24)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-02-28",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Part of Yale New Haven Health System (YNHHS). Unified Policy 2296 explicitly covers Greenwich Hospital (100% free care <=250% FPL, sliding-scale discounts 251%-550% FPL)."
+  },
+  {
+    "domain": "grmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.grmc.org/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.grmc.org/patients-visitors/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Gila Regional Medical Center (Silver City, NM). Financial assistance page covers charity/financial assistance for uninsured and underinsured patients; only blank application (Attachment B) was indexed as PDF and excluded."
+  },
+  {
+    "domain": "hallmarkhealth.org",
+    "rebrandedDomain": "tuftsmedicine.org",
+    "billingHubUrl": "https://www.tuftsmedicine.org/for-patients/financial-assistance-policies",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tuftsmedicine.org/sites/default/files/2025-12/13144-EN-Tufts-Medicine-Financial-Assistance-Policy-12-25.pdf",
+        "state": "MA",
+        "isPls": false,
+        "title": "Tufts Medicine Financial Assistance Policy (Dec 2025)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-12",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Hallmark Health / MelroseWakefield Healthcare merged into Tufts Medicine (tuftsmedicine.org). Covered under the unified December 2025 Tufts Medicine FAP."
+  },
+  {
+    "domain": "harperhospital.org",
+    "rebrandedDomain": "dmc.org",
+    "billingHubUrl": "https://www.dmc.org/patients/insurance-financial-support",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tenethealth.com/docs/global/ref-sources-and-bus-prac-policies/comprcc-453-financial-assistance-for-uninsured-patients.pdf?sfvrsn=539ebb80_1&c=9EC",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.53 Financial Assistance for Uninsured Patients"
+      },
+      {
+        "url": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.56A Compact with Uninsured Patients"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": "https://www.dmc.org/patients/insurance-financial-support",
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "For-profit Tenet Healthcare hospital under Detroit Medical Center (dmc.org). DMC web page details 100% charity care <200% FPL and 40%-80% discounts for 200%-500% FPL; Tenet corporate PDFs govern uninsured discounts and assistance."
+  },
+  {
+    "domain": "haskellmemorialhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://haskellmemorialhospital.com/services/business-office/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://haskellmemorialhospital.com/services/business-office/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Non-profit hospital in Haskell, TX. Business Office page covers indigent/charity care (including Texas CIHCP) and payment reductions; only blank application PDF was indexed and excluded."
+  },
+  {
+    "domain": "hcmhosp.net",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://hcmhosp.net/patients-visitors/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://hcmhosp.net/patients-visitors/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Hardeman County Memorial Hospital (Quanah, TX). Patients & Visitors page notes financial assistance for uninsured patients facing hardship; no public FAP PDF indexed."
+  },
+  {
+    "domain": "hendersoncchospital.com",
+    "rebrandedDomain": "henderson.health",
+    "billingHubUrl": "https://henderson.health/forms/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://henderson.health/forms/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "For-profit hospital in Lexington, TN operating at henderson.health (distinct from hendersonhealthcare.org in NE). Offers charity care/financial assistance; only blank application PDF was indexed and excluded."
+  },
+  {
+    "domain": "hennepinhealthcare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Public safety-net hospital in Minneapolis, MN (HCMC). No official patient FAP/charity care PDF or financial assistance HTML URL on hennepinhealthcare.org was returned by web search (only audited financial statements PDF)."
+  },
+  {
+    "domain": "henrycountyhospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.henrycountyhospital.org/patients-visitors/patient-financial-services/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.henrycountyhospital.org/documents/content/Financial-Assistance-Policy-2026.pdf",
+        "state": "OH",
+        "isPls": false,
+        "title": "Henry County Hospital Financial Assistance Policy (2026)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Non-profit hospital in Napoleon, OH. 2026 FAP provides 100% free care <=200% FPL and sliding-scale discounts for 201%-400% FPL with AGB protections."
+  },
+  {
+    "domain": "henryfordmacomb.com",
+    "rebrandedDomain": "henryford.com",
+    "billingHubUrl": "https://www.henryford.com/visitors/billing/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.henryford.com/-/media/files/henry-ford/patients-visitors/financial-assistance-program-documents/2024/english-program-policy-revised-8-14-24.pdf",
+        "state": "MI",
+        "isPls": false,
+        "title": "Henry Ford Health Financial Assistance Program Policy (Rev. 08-14-2024)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2024-08-14",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Henry Ford Macomb Hospital consolidated under henryford.com. System policy provides 100% charity care <=250% FPL, sliding scale 250%-400% FPL, and uninsured discounts."
+  },
+  {
+    "domain": "hmc.org",
+    "rebrandedDomain": "ochsner.org",
+    "billingHubUrl": "https://www.ochsner.org/patients-visitors/billing-and-financial-services/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://ochsner-craft.s3.amazonaws.com/www/static/English_OHS.REV.042-1-1-2025-09232025.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "Ochsner Health System Financial Assistance Policy OHS.REV.042 (2025)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-09-23",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Hancock Medical Center became Ochsner Medical Center-Hancock (ochsner.org). Covered by system policy OHS.REV.042 (100% free care <=200% FPL plus standard uninsured discounts)."
+  },
+  {
+    "domain": "homestead.com",
+    "rebrandedDomain": "nemhs.net",
+    "billingHubUrl": "https://www.nemhs.net/patients-visitors/financial-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.nemhs.net/documents/2314_001.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Northeast Montana Health Services Financial Assistance Policy"
+      },
+      {
+        "url": "https://www.nemhs.net/documents/FAP-Plain-Language-Summary-2024-03.pdf",
+        "state": "MT",
+        "isPls": true,
+        "title": "NEMHS Financial Assistance Plain Language Summary (2024-03)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2024-03",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Input domain homestead.com was a legacy website host; Trinity Hospital in Wolf Point, MT is operated by Northeast Montana Health Services (nemhs.net)."
+  },
+  {
+    "domain": "houstonphysicianshospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "For-profit physician-owned joint-venture surgical hospital (affiliated with Memorial Hermann / USPI / Tenet). No public FAP, charity care, or uninsured discount policy PDF or HTML page found on houstonphysicianshospital.com."
+  },
+  {
+    "domain": "hrmc.org",
+    "rebrandedDomain": "arh.org",
+    "billingHubUrl": "https://www.arh.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.arh.org/wp-content/uploads/2020/10/FinancialAssistancePolicy.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "Appalachian Regional Healthcare Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2020-10",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Highlands Regional Medical Center was acquired by not-for-profit Appalachian Regional Healthcare (arh.org) as Highlands ARH Regional Medical Center. Covered under ARH system FAP."
+  },
+  {
+    "domain": "huhealthcare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.huhealthcare.com/patients-visitors/financial-services/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.huhealthcare.com/patients-visitors/financial-services/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Howard University Hospital (Washington, DC). Financial assistance page outlines medically necessary care coverage and application documentation; no standalone FAP PDF indexed."
+  },
+  {
+    "domain": "hvsh.org",
+    "rebrandedDomain": "dmc.org",
+    "billingHubUrl": "https://www.dmc.org/patients/insurance-financial-support",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.tenethealth.com/docs/global/ref-sources-and-bus-prac-policies/comprcc-453-financial-assistance-for-uninsured-patients.pdf?sfvrsn=539ebb80_1&c=9EC",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.53 Financial Assistance for Uninsured Patients"
+      },
+      {
+        "url": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+        "state": null,
+        "isPls": false,
+        "title": "Tenet Healthcare COMP-RCC 4.56A Compact with Uninsured Patients"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": "https://www.tenethealth.com/docs/global/gen-ethics-and-compliance-policies/comprcc-456a-compact-with-uninsured-patients.pdf?sfvrsn=23b60fbf_1",
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": "https://www.dmc.org/patients/insurance-financial-support",
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "For-profit Tenet Healthcare hospital under Detroit Medical Center (dmc.org). DMC web page details 100% charity care <200% FPL and 40%-80% discounts for 200%-500% FPL; Tenet corporate PDFs govern uninsured discounts and assistance."
+  },
+  {
+    "domain": "infirmaryhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.infirmaryhealth.org/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.infirmaryhealth.org/documents/content/FA_PolicyProcedureforIHWebsite2019Oct01Revision.pdf",
+        "state": "AL",
+        "isPls": false,
+        "title": "Infirmary Health Financial Assistance Policy and Procedure (Rev. 2019-10-01)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2019-10-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Covers Infirmary Health not-for-profit hospitals including Mobile Infirmary Medical Center (sliding scale up to 350% FPG with AGB protections)."
+  },
+  {
+    "domain": "johnstonhealth.org",
+    "rebrandedDomain": "unchealthjohnston.org",
+    "billingHubUrl": "https://www.unchealthjohnston.org/patients-visitors/billing-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.unchealthcare.org/app/files/public/7686133e-e499-445b-a922-b445a609401f/pdf-medctr-FAP.pdf",
+        "state": "NC",
+        "isPls": false,
+        "title": "UNC Health Financial Assistance Policy"
+      },
+      {
+        "url": "https://www.unchealthcare.org/app/files/public/15882/pdf-system-Financial-Assistance-Policy-2020.pdf",
+        "state": "NC",
+        "isPls": false,
+        "title": "UNC Health System Financial Assistance Policy (2020)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": "https://www.unchealthjohnston.org/patients-visitors/billing-financial-assistance/project-access/",
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Johnston Health rebranded to UNC Health Johnston (unchealthjohnston.org) under UNC Health (unchealthcare.org). Includes system FAP, automatic uninsured discount, and local Project Access charity care."
+  },
+  {
+    "domain": "jrmcnd.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://jrmcnd.com/resources/patient-accounts/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://jrmcnd.com/resources/patient-accounts/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Jamestown Regional Medical Center (Jamestown, ND). Patient Accounts page confirmed via North Dakota Hospital Association directory; no standalone FAP PDF indexed."
+  },
+  {
+    "domain": "jupitermed.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.jupitermed.com/patients-visitors/for-patients/billing-financial-information/financial-assistance-programs/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.jupitermed.com/documents/Financial-Assistance-FAP-2025.002).pdf",
+        "state": "FL",
+        "isPls": false,
+        "title": "Jupiter Medical Center Financial Assistance Policy (2025)"
+      },
+      {
+        "url": "https://www.jupitermed.com/documents/content/Financial-Assistance-Policy.5490_3).pdf",
+        "state": "FL",
+        "isPls": false,
+        "title": "Jupiter Medical Center Financial Assistance Policy (Ref. 5490)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.jupitermed.com/patients-visitors/for-patients/billing-financial-information/patient-pricing/uninsured-patients/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Non-profit hospital in Jupiter, FL. FAP covers up to 400% FPG; separate Uninsured Patients web page outlines discounted self-pay pricing."
+  },
+  {
+    "domain": "kapiolani.org",
+    "rebrandedDomain": "hawaiipacifichealth.org",
+    "billingHubUrl": "https://www.hawaiipacifichealth.org/patient-resources/financial-assistance-program/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.hawaiipacifichealth.org/patient-resources/financial-assistance-program/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": "https://www.hawaiipacifichealth.org/patient-resources/understanding-bills/",
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "Pali Momi Medical Center operates under not-for-profit Hawaii Pacific Health (hawaiipacifichealth.org). Web page details 100% free care <=200% FPG, 85% discount 200%-400% FPG, and uninsured self-pay discounts; only translated PDFs and an English application packet were indexed."
+  },
+  {
+    "domain": "kauai.hhsc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://kauai.hhsc.org/price-transparency/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Public hospital under Hawaii Health Systems Corporation (HHSC Kauai Region). Only price transparency page and HHSC Annual Report PDF were indexed; no standalone FAP or charity care policy page/PDF found."
+  },
+  {
+    "domain": "kchs.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://kchs.org/patient-forms-information",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://kchs.org/patient-forms-information",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "Kearney County Health Services (Minden, NE). Patient Forms & Information page hosts Financial Assistance Program info and Payment-Information.pdf (billing/payment plans); blank application PDF excluded."
+  },
+  {
+    "domain": "kdmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.kdmc.org/patients-visitors/billing/patient-financial-resources/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.kdmc.org/images/KDMC-Financial-Assistance-Policy.pdf",
+        "state": "MS",
+        "isPls": false,
+        "title": "King's Daughters Medical Center Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "King's Daughters Medical Center in Brookhaven, MS (independent from UK King's Daughters in KY/OH). Direct English FAP PDF verified."
+  },
+  {
+    "domain": "kdmcohio.com",
+    "rebrandedDomain": "ukkingsdaughters.com",
+    "billingHubUrl": "https://www.ukkingsdaughters.com/financial-resources",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.ukkingsdaughters.com/patient-visitors/financial-services-resources/financial-assistance-policy-portsmouth",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "King's Daughters Medical Center Ohio (Portsmouth, OH) rebranded under UK King's Daughters (ukkingsdaughters.com). Full Portsmouth-specific Financial Assistance Policy is published as an HTML page."
+  },
+  {
+    "domain": "kearnycountyhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.kearnycountyhospital.com/patient-resources/",
+    "fapPdfUrls": [
+      {
+        "url": "http://www.kearnycountyhospital.com/wp-content/uploads/2024/03/Financial-Aid-Policy.pdf",
+        "state": "KS",
+        "isPls": false,
+        "title": "Kearny County Hospital Financial Aid Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2024-03",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Kearny County Hospital (Lakin, KS). Full Financial Aid Policy PDF covers self-pay/uninsured and high-deductible patients based on HHS Federal Poverty Guidelines."
+  },
+  {
+    "domain": "kirbyhealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.kirbyhealth.org/patients-visitors/insurance-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.kirbyhealth.org/documents/content/Kirby-Financial-Assistance-Program[1].pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "Kirby Medical Center Financial Assistance Program Policy"
+      },
+      {
+        "url": "https://www.kirbyhealth.org/documents/content/Kirby-Financial-Assistance-Program-plain-language-summary-20260217.pdf",
+        "state": "IL",
+        "isPls": true,
+        "title": "Kirby Financial Assistance Program Plain Language Summary (2026-02-17)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-02-17",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Kirby Medical Center (Monticello, IL). Covers full charity care <=200% FPG, sliding-scale discounts up to 500% FPG, presumptive eligibility, and AGB protections."
+  },
+  {
+    "domain": "lakeside-wh.com",
+    "rebrandedDomain": "integrishealth.org",
+    "billingHubUrl": "https://integrishealth.org/patient-information/billing-and-payment/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://integrishealth.org/-/media/patient-information/financial-assistance/financial-assistance---plain-language-summary-2025.ashx?revision=9239cc07-8fef-43b2-8210-c77988794c9c",
+        "state": "OK",
+        "isPls": true,
+        "title": "INTEGRIS Health Financial Assistance Plain Language Summary (2025)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Lakeside Women's Hospital (Oklahoma City, OK) is a joint-venture affiliate of INTEGRIS Health governed by INTEGRIS Policy SYS-RCM-100 (100% charity care <=200% FPL, sliding scale 201%-400% FPL). Only 2025 English PLS PDF and Spanish SYS-RCM-100 PDF were returned by search."
+  },
+  {
+    "domain": "lcmh.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.lcmh.com/patients-visitors/billing-financial/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.lcmh.com/documents/billing%20and%20financial/LCMH-Financial-Assistance-Policy-2025.pdf",
+        "state": "LA",
+        "isPls": false,
+        "title": "Lake Charles Memorial Health System Financial Assistance Policy (2025)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Lake Charles Memorial Health System (Lake Charles, LA). Direct 2025 English Financial Assistance Policy PDF verified."
+  },
+  {
+    "domain": "lenoxhill.northwell.edu",
+    "rebrandedDomain": "northwell.edu",
+    "billingHubUrl": "https://www.northwell.edu/billing-and-insurance/financial-assistance-programs-policies/financial-assistance-policy",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.northwell.edu/sites/northwell.edu/files/2025-12/300.20-financial-assistance-policy-revised-9.29.25.pdf",
+        "state": "NY",
+        "isPls": false,
+        "title": "Northwell Health Financial Assistance Policy 300.20 (Rev. 2025-09-29)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-09-29",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Lenox Hill Hospital is part of Northwell Health (northwell.edu). System Policy 300.20 (revised 2025-09-29) covers free care <=200% FPG and sliding-scale discounts 201%-500% FPG."
+  },
+  {
+    "domain": "livingstonhealthcare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.livingstonhealthcare.org/patients-visitors/patient-financial-services/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.livingstonhealthcare.org/documents/Financial-assistance-policy-Hospital-FY-2025.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Livingston HealthCare Hospital Financial Assistance Policy (FY 2025)"
+      },
+      {
+        "url": "https://www.livingstonhealthcare.org/documents/2025-RHC-Policy-Financial-Assistance.pdf",
+        "state": "MT",
+        "isPls": false,
+        "title": "Livingston HealthCare RHC Financial Assistance Policy (2025)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Livingston HealthCare (Billings Clinic affiliate in Livingston, MT). Publishes FY 2025 Hospital FAP and 2025 Rural Health Clinic FAP covering up to 400% FPL."
+  },
+  {
+    "domain": "ljmh.org",
+    "rebrandedDomain": "avera.org",
+    "billingHubUrl": "https://locations.avera.org/landmann-jungman-memorial-hospital-avera",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.avera.org/app/files/public/063bdb1f-0b60-40a9-9ec8-aaa841702977/LJMH%20Financial%20Assistance%20Policy.pdf",
+        "state": "SD",
+        "isPls": false,
+        "title": "Landmann-Jungman Memorial Hospital Avera Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Landmann-Jungman Memorial Hospital (Scotland, SD) operates under Avera Health (avera.org). Facility-specific Avera FAP PDF verified."
+  },
+  {
+    "domain": "llanoregional.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://llanoregional.org/home/financial-assistance-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://llanoregional.org/wp-content/uploads/2026/09/CHARITY-POLICY-ENGLISH-LRH.pdf",
+        "state": "TX",
+        "isPls": false,
+        "title": "Llano Regional Hospital Charity Care Policy (English)"
+      }
+    ],
+    "charityCarePdfUrl": "https://llanoregional.org/wp-content/uploads/2026/09/CHARITY-POLICY-ENGLISH-LRH.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-09",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Mid Coast Medical Center - Central / Llano Regional Hospital (Mid Coast Health System affiliate in Llano, TX). Charity Care Policy provides full assistance <=300% FPG and sliding scale up to 700% FPG."
+  },
+  {
+    "domain": "lmhospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.lmhospital.org/patients-visitors/patients/billing-insurance/Financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.lmhospital.org/-/media/Files/YNHHS/financial-assistance-policy/2025/2296/English_YNHHS_Financial_Assistance_Program_Policy_-_Clean_approved_2-28-25_003.ashx",
+        "state": null,
+        "isPls": false,
+        "title": "YNHHS Financial Assistance Program Policy 2296 (Approved 2025-02-28)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2025-02-28",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Lawrence + Memorial Hospital (New London, CT) is part of Yale New Haven Health System (YNHHS). Unified Policy 2296 provides 100% free care <=250% FPL and sliding scale 251%-550% FPL."
+  },
+  {
+    "domain": "lorettohospital.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.lorettohospital.org/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.lorettohospital.org/documents/patients/Loretto-Hospital-Policy-(signed-3-1-16-KM).pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "Loretto Hospital Financial Assistance and Charity Care Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.lorettohospital.org/documents/patients/Loretto-Hospital-Policy-(signed-3-1-16-KM).pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2016-03-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Safety-net hospital in Chicago, IL. Policy covers 100% charity care <=200% FPG, sliding scale up to 400% FPG, and Illinois Hospital Uninsured Patient Discount Act protections."
+  },
+  {
+    "domain": "magnoliahospital.org",
+    "rebrandedDomain": "baptist-health.org",
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://app-bhns01saas32d4fp001.cms.optimizely.com/globalassets/documents/financial-assistance/baptist-health-charity-guidelines-222.pdf",
+        "state": "AR",
+        "isPls": false,
+        "title": "Baptist Health Arkansas Charity Care Guidelines"
+      },
+      {
+        "url": "https://mychartpoc.baptist-health.org/mychart/en-US/docs/FinancialAssistance.pdf",
+        "state": "AR",
+        "isPls": false,
+        "title": "Baptist Health Arkansas Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://app-bhns01saas32d4fp001.cms.optimizely.com/globalassets/documents/financial-assistance/baptist-health-charity-guidelines-222.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Magnolia Regional Medical Center (Magnolia, AR) joined Baptist Health Arkansas (baptist-health.org). System policy includes automatic 74% uninsured discount and income-based charity care."
+  },
+  {
+    "domain": "magruderhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.magruderhospital.com/patients-visitors/financial-information/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.magruderhospital.com/app/files/public/4f9f0341-fa31-421c-b1da-738cb039822d/Financial%20Documents%2007%202026/Financial%20Assistance%20Policy0726.pdf",
+        "state": "OH",
+        "isPls": false,
+        "title": "Magruder Hospital Financial Assistance Policy (07/2026)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-07",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Non-profit hospital in Port Clinton, OH. Covers Ohio HCAP (free care <=100% FPG), Magruder sliding scale 100%-300% FPG, and uninsured self-pay discounts."
+  },
+  {
+    "domain": "majorhospital.org",
+    "rebrandedDomain": "mymhp.org",
+    "billingHubUrl": "https://www.mymhp.org/patients-guests/resources/billing/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mymhp.org/images/2025_Financial-Assistance-Policy-8.5-x-11-copy.1).pdf",
+        "state": "IN",
+        "isPls": false,
+        "title": "Major Health Partners Financial Assistance Policy (2025)"
+      },
+      {
+        "url": "https://www.mymhp.org/images/Plain-Language-Summary-of-Financial-Assistance-Policy-2026.1).pdf",
+        "state": "IN",
+        "isPls": true,
+        "title": "Major Health Partners FAP Plain Language Summary (2026)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Major Hospital (Shelbyville, IN) operates as Major Health Partners (mymhp.org). Covers up to 300% FPL with 25%-100% discounts and AGB limits."
+  },
+  {
+    "domain": "manchestermemorial.org",
+    "rebrandedDomain": "adventhealth.com",
+    "billingHubUrl": "https://www.adventhealth.com/legal/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.adventhealth.com/sites/default/files/assets/cw-f-50.1-financial-assistance-05282026.pdf",
+        "state": null,
+        "isPls": false,
+        "title": "AdventHealth CW F 50.1 Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Manchester Memorial Hospital rebranded to AdventHealth Manchester (adventhealth.com). Covered under company-wide AdventHealth Policy CW F 50.1."
+  },
+  {
+    "domain": "mangoldmemorial.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mangoldmemorial.org/getpage.php?name=Revised_Business_Office_Policies",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.mangoldmemorial.org/getpage.php?name=Revised_Business_Office_Policies",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "html_only",
+    "notes": "W. J. Mangold Memorial Hospital (Lockney, TX; Lockney General Hospital District). Business Office Policies HTML page references Charity Care policy and payment options; no standalone FAP PDF indexed."
+  },
+  {
+    "domain": "marthajefferson.org",
+    "rebrandedDomain": "sentara.com",
+    "billingHubUrl": "https://www.sentara.com/en/health-care/billing/financial-assistance/sentara-martha-jefferson-hospital",
+    "fapPdfUrls": [
+      {
+        "url": "https://shc-p-001.sitecorecontenthub.cloud/api/public/content/a6d0bf423ffd46219ac0efb039de1335?v=4f1f08a9",
+        "state": null,
+        "isPls": false,
+        "title": "Sentara Financial Assistance Policy (Covers Martha Jefferson)"
+      },
+      {
+        "url": "https://shc-p-001.sitecorecontenthub.cloud/api/public/content/6be0fca82062499baeb7ec66074454c4?v=08b291b7",
+        "state": null,
+        "isPls": false,
+        "title": "Sentara Financial Assistance Policy"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Martha Jefferson Hospital merged into Sentara Health as Sentara Martha Jefferson Hospital (sentara.com). Policy provides 100% free care <=300% FPL, 80% discount 300%-400% FPL, and Sentara Uninsured Patient Discount Program."
+  },
+  {
+    "domain": "mayhillhospital.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "For-profit UHS behavioral health hospital in Denton, TX. Permanently closed as of September 1, 2025; no active FAP or charity care policy."
+  },
+  {
+    "domain": "mchodessa.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mchodessa.com/patients-visitors/billing-financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mchodessa.com/documents/content/Charity-Care-Community-Benefits-ENG.pdf",
+        "state": "TX",
+        "isPls": false,
+        "title": "Medical Center Health System Charity Care / Community Benefits Policy"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.mchodessa.com/documents/content/Charity-Care-Community-Benefits-ENG.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": "https://www.mchodessa.com/patients-visitors/billing-financial-assistance/eligibility-for-the-ector-county-hospital-distri/",
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": null,
+    "sourceType": "hospital_site",
+    "notes": "Public hospital district in Odessa, TX (Medical Center Health System). Administers charity care and Ector County Hospital District Assistance Program (ECHDA)."
+  },
+  {
+    "domain": "mchospital.org",
+    "rebrandedDomain": "madeliahealth.org",
+    "billingHubUrl": "https://www.madeliahealth.org/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.madeliahealth.org/wp-content/uploads/Madelia-Health-Financial-Assistance-Summary-Final.pdf",
+        "state": "MN",
+        "isPls": true,
+        "title": "Madelia Health Financial Assistance Policy Summary"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Madelia Community Hospital rebranded to Madelia Health (madeliahealth.org). Offers 100% assistance <100% FPG and sliding scale 100%-200% FPG with AGB protections. Only English summary PDF and Spanish full policy PDF were indexed."
+  },
+  {
+    "domain": "mchswecare.com",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://mchswecare.com/no-title/",
+    "fapPdfUrls": [
+      {
+        "url": "https://mchswecare.com/wp-content/uploads/2026/09/Eng-Span-Sliding-Scale-Fee.pdf",
+        "state": "KS",
+        "isPls": false,
+        "title": "Morton County Health System Sliding Scale Fee Policy (Eng/Span)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-09",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Morton County Hospital / Health System (Elkhart, KS). Patient Resources hub (hosted at /no-title/) links to Sliding Scale Fee policy PDF, charity application, and FPL guidelines."
+  },
+  {
+    "domain": "mckenziehealth.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mckenziehealth.org/patients-visitors/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mckenziehealth.org/documents/content/financial-assistance-program-charity-care-a-4-5-6.pdf",
+        "state": "MI",
+        "isPls": false,
+        "title": "McKenzie Health System Financial Assistance / Charity Care Policy A-4-5-6"
+      },
+      {
+        "url": "https://www.mckenziehealth.org/documents/content/Plain-Language-Summary-Financial-Assistance-Policy.pdf",
+        "state": "MI",
+        "isPls": true,
+        "title": "McKenzie Health System FAP Plain Language Summary"
+      }
+    ],
+    "charityCarePdfUrl": "https://www.mckenziehealth.org/documents/content/financial-assistance-program-charity-care-a-4-5-6.pdf",
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "McKenzie Health System (Sandusky, MI). Policy A-4-5-6 covers 100% free care <=100% FPG and sliding-scale discounts 101%-250% FPG down to AGB."
+  },
+  {
+    "domain": "mcmh.us",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mcmh.us/wp-content/uploads/2020/07/cd-003-financial-assistance-policy-revised-jan-2019.pdf",
+        "state": "FL",
+        "isPls": false,
+        "title": "Madison County Memorial Hospital Financial Assistance Policy CD-003"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2019-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Madison County Memorial Hospital (Madison, FL). Direct English FAP Policy CD-003 PDF verified."
+  },
+  {
+    "domain": "mdh.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mdh.org/patients-visitors/financial-services/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.mdh.org/patients-visitors/financial-services/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "McDonough District Hospital (Macomb, IL). Financial Assistance page covers charity care and Illinois Hospital Uninsured Patient Discount Act (20% annual family income cap); only blank application Form NS-91 was indexed as PDF and excluded."
+  },
+  {
+    "domain": "memorialhermannkingwood.com",
+    "rebrandedDomain": "memorialhermann.org",
+    "billingHubUrl": "https://memorialhermannkingwood.com/Financial-Assistance-Program",
+    "fapPdfUrls": [
+      {
+        "url": "https://memorialhermann.org/-/media/memorial-hermann/org/files/patients-and-visitors/financial-assistance-program/english_financial-assistance-policy.ashx",
+        "state": "TX",
+        "isPls": false,
+        "title": "Memorial Hermann Health System Financial Assistance Policy"
+      },
+      {
+        "url": "https://memorialhermann.org/-/media/memorial-hermann/org/files/patients-and-visitors/financial-assistance-program/english_patient-financial-assistance-summary.pdf",
+        "state": "TX",
+        "isPls": true,
+        "title": "Memorial Hermann Patient Financial Assistance Summary"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "For-profit surgical hospital affiliated with Memorial Hermann Health System (memorialhermann.org). Site links to Memorial Hermann FAP (100% free care <=200% FPL, sliding scale to 400% FPL, plus Uninsured Discount)."
+  },
+  {
+    "domain": "mercy-chicago.org",
+    "rebrandedDomain": "insightchicago.com",
+    "billingHubUrl": "https://insightchicago.com/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://insightchicago.com/wp-content/uploads/2023/06/2023-Financial-Assistance-to-Patients-1708.pdf",
+        "state": "IL",
+        "isPls": false,
+        "title": "Insight Hospital Chicago Financial Assistance Policy 1708 (2023)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2023-06",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Former Mercy Hospital & Medical Center (Chicago, IL) acquired and rebranded to Insight Hospital and Medical Center Chicago (insightchicago.com). Full English Policy 1708 PDF verified."
+  },
+  {
+    "domain": "mercycare.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mercycare.org/patients/billing-insurance/financial-assistance/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.mercycare.org/app/files/public/7469/Financial-Assistance-Policy.pdf",
+        "state": "IA",
+        "isPls": false,
+        "title": "Mercy Medical Center Cedar Rapids Financial Assistance Policy"
+      },
+      {
+        "url": "https://www.mercycare.org/app/files/public/7416/Plain-Language-Financial-Assistance-Summary.pdf",
+        "state": "IA",
+        "isPls": true,
+        "title": "Mercy Medical Center Cedar Rapids FAP Plain Language Summary"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "hospital_site",
+    "notes": "Mercy Medical Center in Cedar Rapids, IA. Provides free care <200% FPG, sliding scale 200%-400% FPG, and an automatic 40% uninsured self-pay discount."
+  },
+  {
+    "domain": "methodisthospital.net",
+    "rebrandedDomain": "deaconess.com",
+    "billingHubUrl": "https://www.deaconess.com/pay-my-bill/financial-assistance",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.deaconess.com/getcontentasset/685e5bac-0211-4ae5-8ee6-78629de90a16/5675f749-da0d-4143-b58b-9f9b6d59d84c/30-04-s-financial-assistance-policy-092226.pdf?language=en-US",
+        "state": null,
+        "isPls": false,
+        "title": "Deaconess Health System Financial Assistance Policy 30-04-S (09/22/2026)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2026-09-22",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Methodist Health (Henderson, KY) joined Deaconess Health System as Deaconess Henderson Hospital (deaconess.com). System policy 30-04-S explicitly covers Deaconess Henderson Hospital (<=350% FPL charity care plus automatic uninsured AGB discounts)."
+  },
+  {
+    "domain": "methodisthospitals.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": null,
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": null,
+    "coversUninsuredDiscount": null,
+    "sourceType": "not_found",
+    "notes": "Methodist Hospitals (Gary and Merrillville, IN; not-for-profit). No official financial assistance page or policy PDF on methodisthospitals.org was returned by web search (only MyChart login FAQ and third-party Indiana 211 listings)."
+  },
+  {
+    "domain": "mgh.net",
+    "rebrandedDomain": "marionhealth.com",
+    "billingHubUrl": "https://www.marionhealth.com/patients-visitors/billing-insurance/financial-assistance-policy/",
+    "fapPdfUrls": [
+      {
+        "url": "https://www.marionhealth.com/documents/Financial-Assistance-Policy.FAP)-FINAL-07-01-24.pdf",
+        "state": "IN",
+        "isPls": false,
+        "title": "Marion Health Financial Assistance Policy (07-01-2024)"
+      }
+    ],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": null,
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": "2024-07-01",
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "parent_rebrand",
+    "notes": "Marion General Hospital (Marion, IN) rebranded to Marion Health (marionhealth.com). Policy covers 100% assistance <=200% FPL, 75% (201%-275% FPL), and 50% (276%-350% FPL)."
+  },
+  {
+    "domain": "mgmc.org",
+    "rebrandedDomain": null,
+    "billingHubUrl": "https://www.mgmc.org/patients-visitors/billing-financial/financial-assistance/",
+    "fapPdfUrls": [],
+    "charityCarePdfUrl": null,
+    "uninsuredDiscountPdfUrl": null,
+    "htmlOnlyFapUrl": "https://www.mgmc.org/patients-visitors/billing-financial/financial-assistance/",
+    "charityCareHtmlUrl": null,
+    "uninsuredDiscountHtmlUrl": null,
+    "lastUpdated": null,
+    "coversCharityCare": true,
+    "coversUninsuredDiscount": true,
+    "sourceType": "html_only",
+    "notes": "Mary Greeley Medical Center (Ames, IA). Financial Assistance page covers sliding-scale assistance up to 350% FPL and MyChart/paper applications; only blank application PDF was indexed and excluded."
+  }
+]

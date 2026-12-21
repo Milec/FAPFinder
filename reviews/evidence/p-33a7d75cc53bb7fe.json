@@ -1,0 +1,64 @@
+{
+  "docId": "p-33a7d75cc53bb7fe",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Discount for the Uninsured and Underinsured: All uninsured patients receiving emergency or medically necessary care are given a discount from gross charges that limits payment responsibility to the AGB by each hospital."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "LAST REVISION DATE: 4/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients receiving emergency or medically necessary care are given a discount from gross charges that limits payment responsibility to the AGB by each hospital."
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "under 300% = 100% write-off"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "300-350% = 75% write-off; 350-400% = 50% write-off; 400-500% = 25% write-off."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for financial assistance will be considered for those individuals who are uninsured, underinsured, ineligible for any government health care benefit program"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patient qualifies when out-of-pocket liability or self-pay balance exceeds 25% of annual household income.",
+        "patient responsibility will be capped at 15% of the annual household income."
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "shall be automatically deemed eligible for 100% write-off under the FAP policy."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients receiving emergency or medically necessary care that is not allowed by the patient's insurance policy may also be given a discount from gross charges"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Harrison Memorial Hospital will offer interest-free payment plans for balances not covered by financial assistance. A monthly minimum payment of $50.00 will be required to participate in a payment plan."
+      ]
+    }
+  }
+}

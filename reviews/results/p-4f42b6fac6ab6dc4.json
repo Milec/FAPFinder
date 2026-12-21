@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4f42b6fac6ab6dc4.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "April 2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–greater of 50% or AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, medical expenses >20% of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Salem Health / West Valley Hospital (OR) Financial Assistance policy, effective April 2025. 100% discount at 0-200% FPG, 75% at 201-300%, greater of 50% or AGB at 301-400%. Catastrophic discount caps liability at 20% of gross family income, with no income ceiling. Presumptive screening via programs like Medicaid, SNAP, WIC. The uninsured discount is only referenced here (rate in a separate policy), so Combined is a judgement call. Self-pay package pricing is not eligible for assistance. Covers Salem Health Medical Group employed providers."
+}

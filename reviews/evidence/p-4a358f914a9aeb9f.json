@@ -1,0 +1,72 @@
+{
+  "docId": "p-4a358f914a9aeb9f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:04:02.318Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Vernon Health, Inc. Financial Assistance Policy (FAP)",
+      "Patients with no third-party coverage (no health insurance) will be issued an uninsured discount on the total charges that are Medically Necessary."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved Ashley Lagerquist, Director - Revenue Cycle 09/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Patients with no third-party coverage (no health insurance) will be issued an uninsured discount on the total charges that are Medically Necessary."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family income equal to or less than 200% FPL are eligible to receive a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family income above 200% FPL but equal to or less than 225% are eligible to receive a 60% discount."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligibility for FAP will be considered for those individuals who are insured, uninsured or underinsured"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "exceed 25% of the adjusted gross income and have income below the equivalent of 600% of the Federal Poverty Level"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Vernon Health, Inc. may use presumptive eligibility to make a determination of the patient's eligibility."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "vi. Copay balances vii. Out of Network balances due"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The lowest payment arrangement that can be made per month on any account is $30.00."
+      ],
+      "page": 7
+    }
+  }
+}

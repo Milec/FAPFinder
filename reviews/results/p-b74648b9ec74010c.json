@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b74648b9ec74010c.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "5/26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: 80%–10% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "CalvertHealth System (Maryland) FAP. Free care to 200% FPG, then 80/60/40/20/10% discounts from 201% to 500% FPG; above 500% only a 'medical hardship review' (no defined trigger). Insured patients may get help with deductibles, coinsurance and copays. Broad presumptive list at 100%. Effective 07/01/2019 with latest listed revision '5/26' (month/year only). Hospital-employed providers covered; ER physicians, radiology etc. listed as not covered. Residency in Maryland, regardless of immigration status."
+}

@@ -1,0 +1,83 @@
+{
+  "docId": "p-cbb537e85277769f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:10.064Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "shall be eligible for an Uninsured Patient Discount",
+      "Hospital Facilities may apply an automatic (self-pay)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: July 1, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Each Hospital Facility shall calculate and determine the discount from gross charges available to eligible patients."
+      ],
+      "page": 7
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Any patient whose Family Income is at or below 200% of the FPL, including, without limitation, any Uninsured or Underinsured patient, is eligible to receive Financial Assistance up to a 100% discount"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "at or above 201% but lower than 400% of the FPL",
+        "to an amount no more than the Hospital Facility's AGB"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is offered to insured patients to the extent allowed under the patient's insurance carrier contract."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "presumptive eligibility may be determined on the basis of individual life circumstances"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "such as charges for days beyond a length of stay limit",
+        "Medicaid patients who receive non-covered medically necessary services will be considered for Presumptive Financial Assistance."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "including, without limitation, any Uninsured or Underinsured patient"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "evidencing the patient's available resources (those convertible to cash and unnecessary for the patient's daily living)",
+        "any deductible and coinsurance amount claimed as a Medicare bad debt shall be excluded from the reporting of charity care"
+      ],
+      "page": 9
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All charges for EMCare provided by a physician or advanced practice clinician who is employed by a CommonSpirit Hospital Organization"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Residents of countries outside the United States of America are not eligible for financial assistance without prior approval from the Hospital Facility Chief Financial Officer (or his or her designee), unless the visit is urgent or emergent."
+      ],
+      "page": 5
+    }
+  }
+}

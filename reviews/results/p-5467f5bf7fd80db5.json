@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5467f5bf7fd80db5.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "8/25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB 12% of facility charges"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–450% FPG: reduced to AGB (12% of charges)"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "450% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income (excl. essential living expenses)"
+    }
+  },
+  "summary": "Torrance Memorial Medical Center (CA) FAP with plain-language summary and Attachment B. Effective 1/1/2025; latest revision listed as 8/25 (month/year only, so copied as written; ambiguous vs. 2025-01-01). Charity care at or below 200% FPL; 201–450% FPL pays no more than Medicare/Medi-Cal (uninsured 12% of facility charges). All self-pay patients are automatically discounted without application, so Combined. Underinsured covered. Payment plans capped at 10% of income. Medical indigency is discretionary with no defined trigger."
+}

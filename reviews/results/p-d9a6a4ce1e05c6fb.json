@@ -1,0 +1,64 @@
+{
+  "file_name": "p-d9a6a4ce1e05c6fb.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-01-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "200.01–400% FPG: reduced to 100% of Medicare Rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "out-of-pocket >10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG, liability >$75,000 (guideline, case-by-case)"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income after essential living expenses; $25/month minimum"
+    }
+  },
+  "summary": "Pipeline Health LA Market (California) charity care and discount payment policy, effective 1/1/2025. Full charity at or below 200% FPL and, at 200–400% FPL, liability limited to the Medicare Rate; open to uninsured patients and insured patients with High Medical Costs (out-of-pocket above 10% of income). Excludes Medi-Cal share of cost and subsidized exchange cost-sharing. Covers Medi-Cal denied days and non-covered services, presumptive for homeless/unknown, and Medicare coinsurance not claimed as bad debt. Catastrophic guideline over $75,000 (case-by-case). Payment plan capped at 10% of income. Hospital charges only; no international terms."
+}

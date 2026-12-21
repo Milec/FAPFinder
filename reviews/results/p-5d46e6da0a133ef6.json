@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5d46e6da0a133ef6.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": null,
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "private pay discounted rate"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–500% FPG: at least 75%–40%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "500% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "3% of monthly household income"
+    }
+  },
+  "summary": "Corporate Financial Assistance policy for the District of Columbia acute-care hospitals, under the DC Medical Debt Law of 2026. No policy-level effective date is stated (only that the levels apply to services on or after October 22, 2026, which is a provision date), so date is null. Free care at or below 200% FPL; partial discounts of at least 75%/60%/40% up to 500% FPL, for insured and uninsured. Self-pay discount even above 500% FPL. Medicaid non-covered services reclassified as charity care; Medicare bad debt is carved out. Payment plans capped at 3% of monthly household income."
+}

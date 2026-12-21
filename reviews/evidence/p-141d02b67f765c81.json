@@ -1,0 +1,63 @@
+{
+  "docId": "p-141d02b67f765c81",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.260Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Minnesota residents receiving emergency or medically necessary care and services at Windom Area Health are eligible for the uninsured discount if they have no insurance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Minnesota residents receiving emergency or medically necessary care and services at Windom Area Health are eligible for the uninsured discount if they have no insurance."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with a gross income less than 200% of the FPG may be granted a full write off"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "less than 250% may be granted a 75% write off, less than 300% may be granted a 50% write off, less than 350% may be granted a 25% write off"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy is specifically targeted at low-income, uninsured and underinsured patients who meet certain eligibility requirements"
+      ],
+      "page": 1
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Deductibles and co-payments remaining on patient claims paid in full or part by Minnesota Health Care Programs (MHCP) will be considered presumptive financial assistance and will be written off."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy is specifically targeted at low-income, uninsured and underinsured patients who meet certain eligibility requirements"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {}
+  }
+}

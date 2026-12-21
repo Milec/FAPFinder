@@ -1,0 +1,64 @@
+{
+  "file_name": "p-600eb588d9a0119a.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "7/24",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "60% (251–400% FPG)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: 60%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": "assets considered only if income exceeds 200% FPL; first $5,000 excluded"
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Trios Southridge Hospital (Washington) Charity Care Policy. 100% discount at 0-250% FPL, 60% at 251-400% FPL, for insured and uninsured persons (deductibles and coinsurance included). Income above 400% FPL gets only case-by-case consideration (no defined trigger, so not catastrophic). Medicare beneficiaries have a separate asset test following PRM 312. Presumptive eligibility via credit-database data, homelessness, deceased with no estate. Date taken from the latest revision '7/24' (approved March 6, 2024, readopted Jan 11, 2024)."
+}

@@ -1,0 +1,29 @@
+{
+  "docId": "h-dac6c3789a9d11d9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:05:44.032Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is available for patients with limited incomes, no insurance, those who are under insured, and to patients with high deductibles or co-insurance amounts."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance is available for patients with limited incomes, no insurance, those who are under insured, and to patients with high deductibles or co-insurance amounts."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

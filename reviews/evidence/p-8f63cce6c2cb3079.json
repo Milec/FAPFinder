@@ -1,0 +1,37 @@
+{
+  "docId": "p-8f63cce6c2cb3079",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.320Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Putnam County Memorial Hospital would like to extend information on alternatives available to meet your financial needs."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% 125% 150% 175% 200% Higher than 200% 100% 80% 60% 40% 20% 0% Not Eligible"
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounts are based on Federal Poverty Level/Guidelines and are subject to annual change. Patient discount based on annual income."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

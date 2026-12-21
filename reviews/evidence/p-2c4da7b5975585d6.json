@@ -1,0 +1,71 @@
+{
+  "docId": "p-2c4da7b5975585d6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:07:17.514Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This Financial Assistance Policy (FAP) is designed to ensure the PHT provides necessary medical care to individuals regardless of their ability to pay"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: 04/29/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The patient or responsible party has a total household income of less than or equal to 300% of the FPG"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A plan code classification will be issued using a sliding fee scale."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "has a catastrophic balance due which exceeds 25% of their annual household income, but only if the annual household income is less than 4 times the FPG for a family of 4"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the highest discount of full free care will be granted for eligible services for retrospective dates of service only"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patient account balances resulting from non-reimbursed charges are eligible for full charity write-off."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This excludes patient cost share balances after insurance payment."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This Financial Assistance Policy only applies to services provided by JHS at its facilities and services provided by JHS employed physicians."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Financial assistance will not be available when a patient or responsible party elects to pay at the self-pay package discounted rate"
+      ],
+      "page": 2
+    }
+  }
+}

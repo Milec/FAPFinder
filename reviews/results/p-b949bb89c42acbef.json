@@ -1,0 +1,64 @@
+{
+  "file_name": "p-b949bb89c42acbef.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-06-25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "125–300% FPG: 80%–70%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">300% FPG, debt >$10,000"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Southeast Georgia Health System FAP, board-approved June 25, 2025. Free care at or below 125% FPG, 80% of gross charges at 125-200%, 70% at 200-300% FPG, all capped at AGB. Medicare, Medicaid and other insured patients can get help with copays and deductibles. Catastrophic assistance may be considered above the tiers for Health System debt over $10,000. Covered physician groups are listed (Exhibit A). Eligible patients must be legal residents of six named Georgia counties, a residency rule rather than an international one."
+}

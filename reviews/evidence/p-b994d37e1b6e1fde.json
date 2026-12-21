@@ -1,0 +1,53 @@
+{
+  "docId": "p-b994d37e1b6e1fde",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:17.914Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity adjustments may only be granted to patients receiving non-elective care."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISION DATE: 06/24/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family income of 150% or less of the Federal Poverty Guidelines qualifies for a 100% charity adjustment, which means that their services are free."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A family income between 151%-185%of the Federal Poverty Guidelines qualifies for an adjustment based on the Medicare reimbursement rate plus an additional 40%."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients are eligible for charity if their family income is 200% or less of the Federal Poverty Guidelines and they meet all other criteria."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Insured patients or uninsured patients who are not eligible for charity and the patient's responsibility exceeds 25% of the annual gross family income may qualify for a catastrophic charity adjustment of up to 75% of the patient's account."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients are eligible for charity if their family income is 200% or less of the Federal Poverty Guidelines and they meet all other criteria."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

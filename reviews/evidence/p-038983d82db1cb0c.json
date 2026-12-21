@@ -1,0 +1,59 @@
+{
+  "docId": "p-038983d82db1cb0c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All uninsured patients will receive a discount from standard charges on their bill."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised: June 2014, October 2018, June 2021, December 2021, November 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All uninsured patients will receive a discount from standard charges on their bill. The discount will be equal to 30% of billed charges."
+      ],
+      "page": 2
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with household income less than 200% of the Federal Poverty Guidelines may be eligible for a 100% bill reduction."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household income between 201% and 250% of the Federal Poverty Guidelines may be eligible for a 50% reduction, and household incomes between 251% and 300% of the Federal Poverty Guidelines may be eligible for a 25% reduction."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with insurance, or that are covered by government or private programs may have the private pay portion of their bill adjusted based on the Patient Financial Assistance Guidelines."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance, or that are covered by government or private programs may have the private pay portion of their bill adjusted based on the Patient Financial Assistance Guidelines."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "unless such fees are for services performed by a physician employed by LCH"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "docId": "p-0bbb7137cd7ee412",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:06:53.135Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Nathan Littauer Hospital & Nursing Home shall offer Financial Assistance in accordance with this Financial Assistance Program (FAP)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Those found to be at or below 200% of the Federal Poverty Guidelines will receive a 100% discount."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Eligibility is based upon a sliding fee scale and reviewed annually to align with the current Federal Poverty Guidelines.",
+        "The discount is a sliding scale, depending on family size and income."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any payments the patient is required to make to the hospital or clinic including, but not limited to, the \"spend down\" amount and co-pay and/or deductible amounts are eligible for consideration in our financial aid program."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Homeless patients are automatically eligible for financial assistance."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured individuals are those with public or private insurance policies that do not cover all necessary medical services"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare accounts will not be considered for legal action and will be reported as Medicare bad debt after return from external collection agency."
+      ],
+      "page": 3
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "All Patients, regardless of residency of the city, state, or country is not a determining factor for financial assistance for those patients at or below 200% of the Federal Poverty Guidelines"
+      ],
+      "page": 3
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "the hospital will request no more than 10% of the household gross monthly income as the monthly payment."
+      ],
+      "page": 3
+    }
+  }
+}

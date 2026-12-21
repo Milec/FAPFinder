@@ -1,0 +1,42 @@
+{
+  "docId": "p-778bc92f86699e66",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:07:49.560Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "by waiving all or part of the charges for services provided by CCMC based on a sliding payment scale"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 04/11/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "by waiving all or part of the charges for services provided by CCMC based on a sliding payment scale",
+        "The patient's family income must be equal to or below 200% of the Federal Poverty Level at the time of application submission."
+      ],
+      "page": 1
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient must be uninsured or under-insured."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient must be uninsured or under-insured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

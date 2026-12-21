@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1ff2db73fa6800bb.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "July 2024",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150–400% FPG: sliding scale; partial charity up to 95% of AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Madison Regional Health System (SD) FAP GA-075; effective 11/24/93, latest revision 7/2024. Free care up to 150% FPG; sliding scale 150-400% FPG (partial charity up to 95% of AGB); assets over $50,000 disqualify. Above 400% FPG only a discretionary cash discount that is not charity care. Targets uninsured and underinsured; presumptive eligibility allowed. Covers professional fees billed by the system. Typed FAP; the discretionary cash discount makes Combined arguable."
+}

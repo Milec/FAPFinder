@@ -1,0 +1,65 @@
+{
+  "docId": "p-b79500b005d916f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:26.357Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Kaweah Health is committed to providing access to Financial Assistance programs when patients are uninsured, underinsured, or may need help paying their hospital bill."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Approved: 01/06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A full write-off of all balances due from a patient, whether the patient is insured, underinsured or self-pay, shall be granted to those financially qualified patients whose family income is up to 200% of the most recent Federal Poverty Guidelines."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted Care will be granted to Financially Qualified Patients earning between 201% and 600% of the Federal Poverty Level"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A full write-off of all balances due from a patient, whether the patient is insured, underinsured or self-pay"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Kaweah Health presumes any patient who can provide proof of eligibility for or participation in a public benefits program, such as CalWORKS, CalFresh, SSI/SSP, Medicare Savings Program, WIC, or general assistance/general relief, to be qualified for charity care."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "It also includes charges related to Medi-Cal denied stays or denied days of care, non-covered medically necessary Medi-Cal services received on a Medi-Cal remittance advice"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A full write-off of all balances due from a patient, whether the patient is insured, underinsured or self-pay"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments cannot exceed more than ten percent of a patient's family income for a month after deductions for essential living expenses"
+      ],
+      "page": 10
+    }
+  }
+}

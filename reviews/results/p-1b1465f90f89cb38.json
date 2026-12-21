@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1b1465f90f89cb38.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "01/2026",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "Yes",
+      "percentage": "10% of family income"
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "10% of monthly family income"
+    }
+  },
+  "summary": "UC Davis Health charity care screening policy 1891, effective 01/2026 (California). 100% charity care for uninsured patients at or below 400% FPL and for insured 'high medical cost' patients (out-of-pocket >10% of family income, income at or below 400% FPL); no partial tiers. Self-pay definition covers Medi-Cal patients not covered for the full stay. Uninsured patients above the criteria are referred to a separate Policy 1851 discount. Physicians in UC Davis Medical Group and emergency physicians are covered; 10% payment-plan cap."
+}

@@ -1,0 +1,77 @@
+{
+  "docId": "p-a013cecbc6238b5e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:05:13.101Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "establish a policy and appropriate procedures for use, in circumstances in which financial assistance, compliant with all applicable federal, state and local laws, is offered to Huntsville Hospital Health System's underinsured patients."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date Last Revised/Reviewed: July 01, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Underinsured Patients with household income levels at or below 200% of the federal poverty level (FPL) free of charge."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 250% 50% of Medicare rate 4.00 251% - 300% 40% of Medicare rate 3.33 301% - 350% 25% of Medicare rate 2.86 351% - 400% 15% of Medicare rate 2.50"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "\"Underinsured Patient\" is defined as a person who is uninsured or insured and qualifies for financial assistance."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "In such circumstances, the patient responsibility will be limited to the lesser of 30% of family income or the amount generally billed."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient obligation amount in the account will receive a 100% financial assistance discount."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients qualifying for Emergency Medicaid will be eligible for assistance associated with emergency or medically necessary services not covered by the Medicaid program"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "\"Underinsured Patient\" is defined as a person who is uninsured or insured and qualifies for financial assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "is not applicable to professional fees, unless such fees are for services performed by a physician employed by Huntsville Hospital Health System."
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Patients receiving pre-negotiated discounts (package pricing) for services will not be eligible for financial assistance."
+      ],
+      "page": 2
+    }
+  }
+}

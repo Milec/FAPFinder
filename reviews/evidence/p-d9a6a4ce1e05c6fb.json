@@ -1,0 +1,70 @@
+{
+  "docId": "p-d9a6a4ce1e05c6fb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:35.034Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "CHARITY CARE POLICY; DISCOUNT PAYMENT POLICY; RELATED ELIGIBILITY PROCEDURES AND REVIEW PROCESS"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 01/01/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Charity care is available to patients that: (1) have a Patient's Family Income of less than or equal to 200 percent of the FPL and (2) are either Uninsured or insured with High Medical Costs."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "For such an Uninsured Patient, the patient's payment obligation will be limited to 100 percent of the Medicare Rate for such services."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For such an insured patient with High Medical Costs, the insured patient's financial responsibility (e.g., copayments and deductibles) will be limited to the amount by which the Medicare Rate for such services exceeds the payment received from the third party payer."
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "High Medical Costs: Means either: (1) annual out-of-pocket costs incurred by the individual at the hospital that exceed 10 percent of the Patient's Family Income in the prior 12 months"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Patients who have high Income do not qualify for routine Full Charity care or Partial Charity Discounts. However, consideration as a catastrophic medical event may be made on a case-by-case basis.",
+        "any account with a patient liability for services rendered that exceeds $75,000 may be considered for eligibility as a catastrophic medical event"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Examples of circumstances not requiring a financial assistance application include, but are not necessarily limited to:"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Specifically included as Uncompensated Care are charges related to denied stays, denied days of care, and non-covered services."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient will NOT be eligible for financial assistance on any of the following: (1) patient's Medi-Cal share of cost; or (2) patient's subsidized or discounted out-of-pocket expenses determined by Covered California"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "which is not reimbursed by Medicare as a Bad Debt"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "The monthly payment must not be more than 10 percent of a patient's family income for a month after deducting essential living expenses"
+      ]
+    }
+  }
+}

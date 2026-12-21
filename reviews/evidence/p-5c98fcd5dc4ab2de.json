@@ -1,0 +1,65 @@
+{
+  "docId": "p-5c98fcd5dc4ab2de",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:03:10.602Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Jackson Hospital & Clinic to discount all self-pay accounts by 81%"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date (this revision): March 24, 2021"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "It is the policy of Jackson Hospital & Clinic to discount all self-pay accounts by 81% and to offer financial assistance"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "100% to 150% of the FPL base = 100% adjustment/write off"
+      ],
+      "page": 8
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151% to 200% of the FPL base = 75% adjustment/write off 201% to 250% of the FPL base = 50% adjustment/write off 251% to 300% of the FPL base = 25% adjustment/write off"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible individuals include patients who do not have insurance and patients who have insurance but are underinsured."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Emergency room patients who cannot pay their bills may be classified as \"charity\" if they do not have a job, mailing address, residence, or insurance."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances on a bill relating to all or a portion of a Medicaid Spend Down are not eligible."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Jackson Hospital employed physicians"
+      ],
+      "page": 3
+    }
+  }
+}

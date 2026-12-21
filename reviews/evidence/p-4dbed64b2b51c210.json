@@ -1,0 +1,85 @@
+{
+  "docId": "p-4dbed64b2b51c210",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:22.878Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Mercy grants financial assistance to patients for emergency and other medically necessary care based on need."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved: Garrett Kates (Exec Dir-Pat Receivables Mgmt) Date: 02/06/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the third-party tool used to evaluate their FPL and Propensity to Pay deems they are less than or equal to 200% of the FPL and their ability to pay is low which will identify the patient as eligible for a 100% charity adjustment"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Mercy uses the Federal Poverty Guidelines as outlined in Exhibit A to determine the level of financial assistance available to the patient."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance will only apply to the patient's liability portion of the charge af ter all other third-party payments are applied."
+      ],
+      "page": 5
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Mercy will grant these patients financial assistance presumptively, without the requirement of an application.",
+        "Patients who are incarcerated or homeless and confirmed no other liable party can be billed, will be deemed 100% financial assistance."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Non-emergent services received by insured patients that are not covered in -network by their insurance plan will not qualify for financial assistance unless their plan offers out - of-network benefits."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All Professional Services are excluded from the Hospital and Health Services Financial Assistance Policy unless specifically listed as included."
+      ],
+      "page": 5
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Special Pricing arrangements (package pricing) do not qualify for Financial Assistance.",
+        "An account cannot receive both an Uninsured Discount and Financial Assistance."
+      ],
+      "page": 15
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

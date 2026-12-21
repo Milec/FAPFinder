@@ -1,0 +1,64 @@
+{
+  "file_name": "p-349cacf3e6e4fbcc.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-06-16",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "<=600% FPG: expenses capped at 20% of income"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 50% discount, then expenses capped at 40% of income"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Carle Health Financial Assistance Program, approved 6/16/2025 (effective 2010). 100% discount at or below 200% FPG, 50% at 201–300%, and expenses capped at 40% of income up to 400% FPG; open to patients regardless of insurance. A table row also caps uninsured patients' expenses at 20% of income up to 600% FPG under the Illinois Uninsured Discount Program (scored as in-FAP and Combined; ambiguous since it cites a separate policy). Medicare patients face a specific asset list. Non-emergent out-of-network care excluded; non-residents get a one-time emergency discount."
+}

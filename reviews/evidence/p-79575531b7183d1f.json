@@ -1,0 +1,85 @@
+{
+  "docId": "p-79575531b7183d1f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:12.644Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance is comprised of Full Charity Care (free care) and Discount Payment (charge for care that is reduced but not free)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective: 08/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured/self-pay Eligible Patient: The patient's payment obligation will be the Medicare payment amount for the services."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An Eligible Patient with Family income at 200% or less of the established poverty income level, based upon current FPL Guidelines, is eligible for Full Charity Care."
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "An Eligible Patient with Family income between 201% and 400% of the established poverty income level, based upon current FPL Guidelines, is eligible for Discount Payment."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance may be granted to individuals to assist with patient liability to ECRMC, including Medicare and commercial cost-sharing amounts."
+      ],
+      "page": 3
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Financial Assistance is available to Eligible Patients (uninsured patients or insured patients with High Medical Costs with Family Income at 400% of the Federal Poverty Limit or less)."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "any account with a patient liability for services rendered that exceeds $150,000.00 may be considered for eligibility as a catastrophic medical event"
+      ],
+      "page": 8
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "ECRMC may grant presumptive Financial Assistance for individuals who are unable to complete the Application or provide financial information"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Specifically included as Full Charity Care are charges related to denied stays or denied days of care."
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medi-Cal share of cost is not eligible for Full Charity Care or Discount Payment."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If the patient is seeking a reduction of the Medicare cost sharing, ECRMC may require documentation of the patient's monetary assets to the extent required for ECRMC to be reimbursed under the Medicare program for Medicare bad debt."
+      ],
+      "page": 4
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments will not be more than 10 percent of a patient's Household Income for a month, excluding deductions for Essential Living Expenses"
+      ],
+      "page": 10
+    }
+  }
+}

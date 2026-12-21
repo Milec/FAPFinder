@@ -1,0 +1,79 @@
+{
+  "docId": "p-8f19d0c06f63cd2c",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:08:22.503Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-Pay patients are given a discount equal to the inverse of the AGB percentage, in the example above, a discount of 80%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: October 1, 2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-Pay patients are given a discount equal to the inverse of the AGB percentage, in the example above, a discount of 80%."
+      ],
+      "page": 15
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For patients with family income equal to or less than 200% of the Federal Poverty Level, which may be found on Attachment C, the amount of financial assistance for which the patient is eligible equals the patient responsible balance."
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Partial Financial Assistance: Total family income plus excess discretionary assets is greater than 200% of FPL, but less than 400% of FPL and the balance due from the patient will be reduced by the AGB%."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance or Discounted Care to patients who are uninsured or underinsured who qualify under our Financial Assistance Policy"
+      ],
+      "page": 16
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Financial assistance for a catastrophic event may be approved for a single episode of care where the patient's total family income exceeds 400% of FPL and the patient's obligation to Baptist Health exceeds two times the total family annual income."
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Baptist Health Hospitals may contract with a third-party vendor who may be utilized in identifying accounts that qualify for presumptive financial assistance eligibility."
+      ],
+      "page": 5
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Any unpaid balance for a Medicaid eligible patient, after processing by the applicable Medicaid payer, will qualify for financial assistance."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patient Responsible Balance: The amount a patient is personally responsible for paying after all third-party contractual payment/obligations, adjustments, and insurance reimbursements have been applied."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Attention Medicare Recipients: Federal regulations require Medicare recipients to provide proof of income and assets when applying for hospital financial assistance."
+      ],
+      "page": 14
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physician companies whose services are rendered in the above-referenced hospital facility locations follow the FAP while providing medically necessary and/or emergent services at Baptist hospital facilities."
+      ],
+      "page": 8
+    }
+  }
+}

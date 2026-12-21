@@ -1,0 +1,44 @@
+{
+  "docId": "p-ae262c5748099a90",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:08.262Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "provide consistent and appropriate discounts from billed charges to uninsured and medically indigent patients who qualify for assistance under the Georgia Indigent Care Trust Fund"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVIEWED: January 2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "eligible Uninsured or Medically Indigent Patients who are residents of the State of Georgia having household incomes at or below 200% of the Federal Poverty Guideline will qualify for"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "a patient whose household income falls below 200% of the Federal Poverty Guideline, regardless of whether that individual has the benefit of health insurance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Relief granted using this method will be identified as presumptive financial assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "DOES NOT apply to the portion of charges an insured patient is personally responsible for paying, i.e., co-pays, co-insurance, and deductibles, unless the insured person is Medically Indigent"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "If a Medically Indigent Patient is enrolled in Medicare, pursuant to requirements of federal law, Archbold will require said Medicare enrollee to complete a verification of resources (assets other than an individual's personal residence) in addition to income"
+      ]
+    }
+  }
+}

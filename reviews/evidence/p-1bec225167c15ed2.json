@@ -1,0 +1,65 @@
+{
+  "docId": "p-1bec225167c15ed2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.238Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients will be billed full charges less 20% uninsured discount if they do not apply for financial assistance."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "DATE EFFECTIVE: 07/17/24"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients will be billed full charges less 20% uninsured discount if they do not apply for financial assistance."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Federal Poverty Guideline Financial Assistance Discount Amount to Collect 0-100% 100% 0%"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "101- 150% 87% 13% 151-200% 77% 23% 201-250% 67% 33% 251-300% 57% 43%"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Uninsured or underinsured patients deemed unable to pay will be eligible to receive available financial assistance."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "For balances less than $1,500 payment predictive software can be used to determine eligibility in lieu of supporting documentation"
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If the person would have been eligible for other third party coverage but failed to comply with the terms of that payor and payment was denied, the denied amount will not be eligible for financial assistance."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All emergency room services including the facility charges and any professional charges for the Emergency Department provider will qualify for financial assistance consideration."
+      ],
+      "page": 2
+    }
+  }
+}

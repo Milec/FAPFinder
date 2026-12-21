@@ -8,7 +8,30 @@ import { compareCanonical, computeStats, normalizeText } from '../assets/directo
 import { formatErrors, validateRecords } from './validate-data.mjs';
 
 export const SHARDS = ['east', 'central', 'west'];
-export const SOURCES = ['CMS Hospital General Information', 'HIFLD Open Hospitals', 'Wikidata'];
+export const SOURCES = ['CMS Hospital General Information', 'HIFLD Open Hospitals', 'Wikidata', 'CareCarta'];
+
+const MINOR_WORDS = new Set(['of', 'and', 'at', 'for', 'in', 'on']);
+
+/**
+ * Normalize display text from mixed sources: collapse runs of whitespace and,
+ * for names, lowercase Title-case connective words after the first word
+ * ("Hospital Of The Valley" -> "Hospital of the Valley"). "The" is lowercased
+ * only right after another connective, so place names like "The Woodlands"
+ * keep their capital; all-caps tokens ("IN" for Indiana) are never touched.
+ */
+export function tidyText(value, { minorWords = false } = {}) {
+  const words = String(value).trim().split(/\s+/);
+  if (!minorWords) return words.join(' ');
+  for (let i = 1; i < words.length; i++) {
+    const w = words[i];
+    if (!/^[A-Z][a-z]+$/.test(w)) continue;
+    const lower = w.toLowerCase();
+    if (MINOR_WORDS.has(lower) || (lower === 'the' && MINOR_WORDS.has(words[i - 1]))) words[i] = lower;
+  }
+  return words.join(' ');
+}
+
+const tidyRecord = (r) => ({ ...r, name: tidyText(r.name, { minorWords: true }), city: tidyText(r.city) });
 
 /** Higher score wins a dedupe collision: CMS-backed first, then data completeness. */
 export function recordScore(r) {
@@ -22,12 +45,17 @@ export function recordScore(r) {
   return s;
 }
 
-/** Fill the winner's null fields from the loser; keep `source` consistent. */
+/** Fill the winner's null fields from the loser; keep `source` and `policies` consistent. */
 function combine(winner, loser) {
   const out = { ...winner };
   for (const f of ['website', 'zip', 'cmsId', 'hifldId']) if (out[f] == null && loser[f] != null) out[f] = loser[f];
   if (out.ownership === 'unknown' && loser.ownership !== 'unknown') out.ownership = loser.ownership;
   if (out.funding === 'unknown' && loser.funding !== 'unknown') out.funding = loser.funding;
+  if ((!out.policies || out.policies.checkedAt == null) && loser.policies && loser.policies.checkedAt != null) {
+    out.policies = loser.policies;
+  } else if (!out.policies && loser.policies) {
+    out.policies = loser.policies;
+  }
   const suffix = [winner.source, loser.source].join('+');
   const base = out.cmsId && out.hifldId ? 'cms+hifld' : out.cmsId ? 'cms' : 'hifld';
   out.source = base + (suffix.includes('wikidata') ? '+wikidata' : '') + (suffix.includes('web') ? '+web' : '');
@@ -69,6 +97,38 @@ export function dedupe(records) {
   return { records: [...byKey.values()].flat(), idCollisions, keyCollisions };
 }
 
+export function computePolicyCoverage(records) {
+  let checked = 0;
+  let withFap = 0;
+  let withCharityCare = 0;
+  let withUninsuredDiscount = 0;
+  let missingAll = 0;
+  let linkErrors = 0;
+  const byFetchStrategy = { http: 0, playwright: 0, waf_manual: 0 };
+  for (const r of records) {
+    const p = r.policies;
+    if (!p || p.checkedAt == null) continue;
+    checked++;
+    const strat = p.fetchStrategy || 'http';
+    if (strat in byFetchStrategy) byFetchStrategy[strat]++;
+    const hasFap = p.fap && p.fap.status !== 'not_found';
+    const hasCharity = p.charityCare && p.charityCare.status !== 'not_found';
+    const hasDiscount = p.uninsuredDiscount && p.uninsuredDiscount.status !== 'not_found';
+    if (hasFap) withFap++;
+    if (hasCharity) withCharityCare++;
+    if (hasDiscount) withUninsuredDiscount++;
+    if (!hasFap && !hasCharity && !hasDiscount) missingAll++;
+    if (strat !== 'waf_manual') {
+      for (const k of ['fap', 'charityCare', 'uninsuredDiscount']) {
+        if (p[k] && typeof p[k].consecutiveFailures === 'number' && p[k].consecutiveFailures >= 2) {
+          linkErrors++;
+        }
+      }
+    }
+  }
+  return { checked, withFap, withCharityCare, withUninsuredDiscount, missingAll, linkErrors, byFetchStrategy };
+}
+
 export function buildMeta(records, generatedAt = new Date().toISOString()) {
   const s = computeStats(records);
   return {
@@ -78,6 +138,7 @@ export function buildMeta(records, generatedAt = new Date().toISOString()) {
     withWebsite: s.withWebsite,
     byOwnership: s.byOwnership,
     byFunding: s.byFunding,
+    policyCoverage: computePolicyCoverage(records),
     sources: SOURCES,
   };
 }
@@ -123,7 +184,7 @@ export function mergeShards({ inputDir = 'data/shards', outDir = 'data', log = c
     throw err;
   }
 
-  const { records, idCollisions, keyCollisions } = dedupe(all);
+  const { records, idCollisions, keyCollisions } = dedupe(all.map(tidyRecord));
   records.sort(compareCanonical);
   const final = validateRecords(records);
   if (!final.ok) {
@@ -175,6 +236,10 @@ function main() {
     console.log(`  ownership: ${Object.entries(meta.byOwnership).map(([k, v]) => `${k}=${v}`).join(', ')}`);
     console.log(`  funding: ${Object.entries(meta.byFunding).map(([k, v]) => `${k}=${v}`).join(', ')}`);
     console.log(`  website coverage: ${meta.withWebsite}/${meta.total} (${pct}%)`);
+    const pc = meta.policyCoverage;
+    const bfs = pc.byFetchStrategy;
+    console.log(`  policy coverage: checked=${pc.checked}, withFap=${pc.withFap}, withCharityCare=${pc.withCharityCare}, withUninsuredDiscount=${pc.withUninsuredDiscount}, missingAll=${pc.missingAll}, linkErrors=${pc.linkErrors}`);
+    console.log(`  fetch strategy: http=${bfs.http}, playwright=${bfs.playwright}, waf_manual=${bfs.waf_manual}`);
     console.log(`  wrote ${join(opts.outDir, 'hospitals.json')} and ${join(opts.outDir, 'meta.json')}`);
   } catch (err) {
     console.error(`✗ ${err.message}`);

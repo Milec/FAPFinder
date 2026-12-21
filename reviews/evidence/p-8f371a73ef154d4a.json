@@ -1,0 +1,47 @@
+{
+  "docId": "p-8f371a73ef154d4a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:50.157Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "relating to providing Kennebec Valley Access to Care and Financial Assistance (also known as \"free care\") to qualifying patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 09/00, 12/02, 01/05, 01/07, 02/09, 02/11, 06/11, 09/13, 06/15, 06/16, 03/17, 11/17, 10/18, 09/19, 09/20, 09/21, 09/22, 03/24, 09/24, 05/25, 11/26"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Full Waiver (1) FI at or below 200% of FPG Covers: Urgent/Emergent Services Only 100% (AGB)"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "amounts remaining due after payment by the insurer or medical assistance program may be considered for a Financial Assistance Waiver for households at or below 200% FPG."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance may not be available for people who opt out of available and affordable insurance coverage."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All MGMC employed physician services are covered by this policy"
+      ],
+      "page": 5
+    }
+  }
+}

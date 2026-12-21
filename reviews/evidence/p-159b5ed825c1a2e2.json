@@ -1,0 +1,77 @@
+{
+  "docId": "p-159b5ed825c1a2e2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.231Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients that present with no insurance or liability information will be evaluated for an uninsured discount that will be automatically applied to the accounts."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 01/07/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "an automatic uninsured discount may be applied, and the patient will not be held responsible for amounts greater than the annual calculation of Liberty Hospital's AGB"
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "200% or less FPG 100% 0%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% up to 220% FPG 95% 5%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients who do not have the ability to pay for emergent or medically necessary portions not covered by insurance who meet the eligibility criteria outlined in this policy."
+      ],
+      "page": 1
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic medical expense is defined as patient responsibility exceeding 25% of annual income available to the patient and/or guarantor."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Balances left after all benefits have exhausted may be considered or presumed eligible for assistance based upon information provided by the vendor."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients with insurance that is out of network with Liberty Hospital, who have acknowledged and agreed to proceed with services that are not contracted and payable by their insurance."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians and Practice Groups Covered by this Policy:"
+      ],
+      "page": 9
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Package pricing terms and arrangements will take precedence over the uninsured discount."
+      ],
+      "page": 4
+    }
+  }
+}

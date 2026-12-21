@@ -1,0 +1,60 @@
+{
+  "docId": "p-8a9df7c66dc1169a",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:04:57.504Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To provide financial assistance to members of our community who seek emergent, urgent and medically necessary healthcare services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approval Date: 02/10/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patient/guarantors that fall below Level 1, 70% of FPL, will receive a 100% discount."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patient/guarantors' who meet Level 1, 100% of FPL, will receive a 95% discount.",
+        "Patient/guarantors' who meet Level 5, 200% of FPL, will receive a 25% discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients and Guarantors applying for financial assistance, regardless if they have insurance coverage will be given up to a 37% AGB charity discount"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Receives record of patient/guarantor's death and that there is not an actively open estate."
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients and Guarantors applying for financial assistance, regardless if they have insurance coverage will be given up to a 37% AGB charity discount"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Professional Services provided by employed and/or contracted Physicians, Nurse Practitioners, and Physician Assistants are covered"
+      ],
+      "page": 4
+    }
+  }
+}

@@ -1,0 +1,63 @@
+# p-6f2e1ae662e3fc9b.md
+
+> **Document:** p-6f2e1ae662e3fc9b (PDF)
+> **Source URL:** https://www.lvhn.org/sites/default/files/2025-07/Interim_Uninsured-Self-Pay_Discount_Policy_with_Matrix.pdf
+> **Stored file:** policies/sha256/6f2e1ae662e3fc9bb05a9626f99db37f7b59de6a3b73c7c1ae891cf20f8c97e0.pdf (sha256 6f2e1ae662e3fc9bb05a9626f99db37f7b59de6a3b73c7c1ae891cf20f8c97e0)
+> **Filed by hospitals as:** Uninsured Discount · **Hospitals using it:** 6
+> **Pages:** 7
+
+<!-- Text below is machine-extracted from the source. Quote it verbatim as evidence. -->
+## Page 1
+
+1 THIS POLICY REPLACES ALL REFERENCES TO SELF-PAY IN THE LVHN CURRENT FINANCIAL ASSISTANCE POLICY. Origination 07/01/2025 Owner Robin Brown-Stovall Effective 07/01/2025 Area Finance & Accounting Applicability Legacy LVHN Interim Uninsured/Self-Pay Discount Policy Contributing Departments: Enterprise Finance I.
+
+PURPOSE: The purpose of this Uninsured/Self-Pay Discount Policy ("Policy") is to define the eligibility criteria for discounts for eligible healthcare services offered to patients who are uninsured and receive emergency and other medically necessary healthcare services within Jefferson Health's hospital facilities. II.
+
+POLICY: Jefferson Health is committed to consistently providing a fair discount for eligible healthcare services to individuals who are uninsured, or, in some cases, insured but without insurance coverage for certain emergency or other medically necessary healthcare services. This Policy establishes the guidelines for an Uninsured/Self-Pay Discount for eligible healthcare services. III.
+
+SCOPE: This Policy applies to patients residing in Jefferson Health's primary service area. As a multi- site healthcare provider, Jefferson Health predominantly serves the residents of Pennsylvania, New Jersey and Delaware. This discount is only available for eligible healthcare services which are emergency or any other medically necessary healthcare services. Certain services provided by Jefferson Health
+
+## Page 2
+
+2 not deemed medically necessary (such as elective cosmetic surgery and other cash based service) utilize alternative pricing methods or packaged rates with no additional discounts and all payments associated with such services are expected prior to or at the time of service. In addition, emergency and any other medically necessary services provided within Jefferson Health hospital facilities may be provided by the hospital facility itself, its employed providers or non-employed providers. Services provided by non-employed providers are not covered under this Policy. Please refer to Appendix B and Attachments for a listing of employed providers that provide emergency or any other medically necessary healthcare services within Jefferson Health hospital facilities. The employed provider listing will be reviewed and updated on an annual basis. IV.
+
+DEFINITIONS: Alternative Pricing: Special pricing developed for certain market sensitive services which allows Jefferson Health to remain competitive in the healthcare marketplace. Such pricing must be prepared and approved by the hospital and physician VP of Revenue Cycle. Staff must utilize the attached Uninsured/Self-Pay Discount Decision Matrix to determine if the patient scenario belongs to an Alternative Pricing method. Eligible Healthcare Services: Services which are emergent and any other medical necessary care. See Appendix A for a list of services that are EXCLUDED from eligible healthcare services. International Individual: Any person receiving medical services who meets one of the following criteria:
+- A non-U.S. citizen with non-U.S. insurance not living in the U.S. or U.S. territory for less than a continuous 12-month period
+- A non-U.S. citizen with no insurance not living in the U.S. or U.S. territory.
+- Embassy sponsored patients Letter of Agreement: A written agreement between Jefferson Health and responsible party which stipulates the financial terms and conditions to provide healthcare services to a patient. Non-Covered Services: Any service deemed not covered or considered not medically necessary by the individual members insurance plan. Private Pay: Patients who elect to opt out of their insurance coverage for specific services. Uninsured/Self-Pay: Patients without health insurance or third party assistance to assist with meeting their payment obligations. Patients who have exhausted their insurance benefits are considered uninsured.
+
+## Page 3
+
+3 Underinsured: A patient who has medical insurance coverage or third party assistance, but still has out-of-pocket expenses that exceed their financial abilities. V.
+
+UNINSURED PATIENT ELIGIBILITY CRITERIA: Jefferson Health shall provide the Uninsured/Self-Pay patient discount to those individuals who meet the definition of Uninsured or Self-Pay. VI.
+
+PROCEDURES: Before being screened for the discount available under this policy, applicants must be screened to determine their potential eligibility for any third-party insurance benefits or Medical Assistance programs that may pay towards their hospital and/or physician bill. Jefferson Health patients must fully cooperate in the information gathering process under this Policy, and failure to do so may affect Jefferson Health's ability to provide the Uninsured/Self-Pay Discount. Jefferson Health shall first assist the patient in determining whether they are eligible for government- sponsored programs or other insurance coverage. An outside firm may be employed to assist in the formal state Medical Assistance program application process, including visiting the patient at home in order to obtain all necessary supporting documentation. The patient will be asked to provide Jefferson Health with all financial and other information needed to assist in enrollment in a publicly sponsored insurance program. Patients who do not cooperate in applying for such programs may be denied the Uninsured/Self-Pay Discount. If a patient is not eligible for any government sponsored programs, they will be provided the Uninsured/ Self-Pay Discount. If the patient may be eligible for more generous assistance, they may apply for financial assistance in accordance with the Jefferson Health Financial Assistance Policy. If a patient meets the criteria for financial assistance, the Uninsured /Self-Pay Discount will not apply and must be reversed from the patient's account. International Individuals, including those who are embassy sponsored, shall have eligibility determined in consultation with applicable Vice Presidents of Finance for both hospital and Lehigh Valley Physician Group (LVPG), or their designee. If the International Individual is sponsored by the embassy, obtain a copy of the Letter of Agreement and provide to the Single Billing Office (SBO) to ensure collection terms are met. VII.
+
+DISCOUNTS - CALCULATION: The Jefferson Health Uninsured/Self-Pay Discount is available to uninsured/self-pay patients who meet the criteria outlined above. Under this Policy, an eligible patient will be charged an amount no greater than 115% of the current years Medicare fee schedule.
+
+## Page 4
+
+4 If a service is being provided and cannot be calculated based on Medicare standard reimbursement methods, alternate pricing calculations will be determined. Note: these uninsured billing limits are in accordance with NJ P.L.2008 c60 as required by New Jersey regulations. VIII.
+
+METHOD FOR WIDELY PUBLICIZING: The following measures are used to publicize this policy to our community and patients. Communication will be written in consumer-friendly terminology and in languages that patients can understand. Jefferson Health provides training to appropriate administrative and clinical staff that interact with patients regarding the content of the Uninsured/Self-Pay Discount offered under this Policy, how to communicate that availability to patients, and how to direct patients to appropriate Financial Counselors for assistance. Paper copies of this Policy are available upon request without charge by mail and are available within various areas throughout the Jefferson Health hospital facilities. This includes, but is not limited to, emergency rooms and patient registration/admission areas. Signs or displays informing patients about the availability of the Uninsured/Self-Pay Discount will be conspicuously posted in public locations including the emergency rooms and patient registration/ admission areas. Appendix A Services EXCLUDED from Eligible Healthcare Services The list below are examples of common scenarios where Uninsured/Self-Pay Discounts are not applicable (this is not a comprehensive list):
+- Cosmetic services
+- Elective services that are not deemed medically necessary (non-covered services)
+- Experimental Services
+- International Individuals
+- Market sensitive services where Alternative Pricing has been developed and deployed
+- Private Pay
+- Retail and Specialty Pharmacy items
+- Research
+
+## Page 5
+
+5 Appendix B LEHIGH VALLEY HEALTH NETWORK PROVIDER LISTING Lehigh Valley Hospital - Cedar Crest Lehigh Valley Hospital - Muhlenberg Lehigh Valley Hospital - 17th Street Lehigh Valley Hospital - Tilghman Lehigh Valley Hospital - Hecktown Oaks Lehigh Valley Hospital - Hazleton Lehigh Valley Hospital - Carbon Lehigh Valley Hospital Schuylkill (Norwegian Street) Lehigh Valley Hospital Schuylkill (Jackson Street) Lehigh Valley Hospital - Pocono Lehigh Valley Hospital - 1503 North Cedar Crest Lehigh Valley Hospital - Highland Ave Lehigh Valley Hospital - Dickson City CHP-LVHN JV, LLC d/b/a Lehigh Valley Hospital - Gilbertsville CHP-LVHN JV, LLC d/b/a Lehigh Valley Hospital - Macungie Lehigh Valley Health Network Outpatient Rehab Services Pocono Ambulatory Surgery Center Eastern Pennsylvania Endoscopy Center (EPEC) Nazareth Endoscopy Center (NEC) Carbon Schuylkill Endoscopy Center Inc. Monroe Endoscopy Center, Inc. Hazleton Surgery Center Lehigh Valley Health Network Emergency Services Lehigh Valley Hospital-Hazleton - SPU - Ambulatory Surgical Center Health Network Laboratories - HNL Lab Medicine Lehigh Valley Physician Group
+
+## Page 6
+
+6 Attachments List of Jefferson Health providers can be located within the following link: Financial Assistance Policy Approval Signatures Step Description Approver Date SVP Revenue Cynthia Fry 7/01/2025 Robin Brown-Stovall 7/01/2025
+
+## Page 7
+
+U n in su red /Self P ay D isco u n t P o licy,1 2 7 .5 5 D ecisio n M atrix U n in su red P atien t h as (lim ited ) in su ran ce co verage (H igh d ed u ctib le p lan s,lim ite d m ed icalb en efit) P atien t h as o u t o f n etw o rk (O O N ) In su ran ce (exclED /M ed N e c Se rvice);o r (+) (+) Em ergen cy;o r Em ergen cy;o r P atien t h as In su ran ce (fo r co vered o r n o n co vered se rvice) M ed ically N ecessary M e d ically N ecessary (+) (+) (+) P atien t req u ests n o t to u se in su ran ce fo r sch ed u led en co u n te r P A ,N J,D E P A ,N J,D E (=) P t re sp .am o u n t is calcu lated at 1 15 % M FS fo r b o th H B an d P B services (=) Estim ate P atien t O u t o f P o cket (=) C h arge b ase d o n A lte rn ative P ricin g M eth o d s (e.g.,M FS $ 1 20 * 1.1 5 = $1 38 ) a) Liab ility u n d er $ 75 0 ,n o co llectio n at p re o r tim e o f se rvice b ) Liab ility o ve r $ 75 0 ,co llect 5 0% o f estim ate H B = O .R .tiered p ricin g;V P reven u e cycle ap p ro ved d ep t.p ackaged rates fo r n o n O .R . P B = TB D ;A n esth esia co n sid er p ricin g o ut P B A n esth esia b ased o n p lan n ed O R tim e B illP atien t's In suran ce (A d ju stm en ts p er co n tract) P B = TB D ;N o n A n esth esia B illp atien t fo r id en tified co st sh are (A n y re q u ire d ad ju stm en ts to b e take n o n th e b acke n d ) P atie n t O p tio n s: a) M ake en tire p aym en t;o r b ) R eq u est Je fferso n p aym en t p lan ;o r c) A p p ly fo r C are P aym en t;o r d ) A p p ly fo r H o sp italFin an cialA ssistan ce M ed ically n ecessary b ase d o n :1 ) in su ran ce b e n e fit; 2 ) Fin an cialC lea ran ce a n d M ed ically A p p ro p riate D e ferralo f Services,1 28 .01 v0 50 1 20 24 U N D ER IN SU R ED U N IN SU R ED / SELF P A Y P R IV A TE P A Y D e fin itio n : P atie n t th at h as m e d icalin su ran ce co ve rage o r th ird p arty assistan ce,b u t stillh as o u t o f p o cket exp en ses th at exce ed th e ir fin an cialab ilities D e fin itio n : P atie n ts w h o elect to o p t o u t o f th e ir in su ran ce co ve rage fo r sp e cific services. D e fin itio n : P atie n ts w ith o u t h e alth in su ran ce o r th ird p arty assistan ce to assist w ith m e etin g th e ir p a ym en t P age 1

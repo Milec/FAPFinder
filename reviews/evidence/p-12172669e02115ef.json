@@ -1,0 +1,78 @@
+{
+  "docId": "p-12172669e02115ef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:09:48.243Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients receive a 20% discount from gross charges unless this discount is replaced by a different approved structure."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 12/23/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients receive a 20% discount from gross charges unless this discount is replaced by a different approved structure."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "≤125%: 100%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "126-225%: 75%",
+        "326-400%: 25%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patient Liability: Amount owed by the guarantor after insurance or other coverage."
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Available when Patient Liability exceeds $20,000, and no other assistance applies.",
+        ">400%: 50%"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MRH may grant Presumptive Charity when sufficient indicators demonstrate financial hardship."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients who decline to bill available insurance, liability, workers' compensation, or other coverage are ineligible for Charity or AGB-limited charges."
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {},
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Maximum term: 60 months; minimum payment $25/month."
+      ],
+      "page": 5
+    }
+  }
+}

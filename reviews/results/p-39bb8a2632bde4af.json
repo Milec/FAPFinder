@@ -1,0 +1,64 @@
+{
+  "file_name": "p-39bb8a2632bde4af.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "October 2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 77% of gross charges"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Willis Knighton Health FAP (October 2025). Free care at or below 200% FPG; 201–400% FPG receives assistance 'equal to 77% of gross charges' (AGB is 77%, so wording is ambiguous). Above 400% FPG only discretionary case-by-case (no defined trigger, so no catastrophic tier). Insured patients considered case-by-case for cost-sharing, but assistance is not typically available to those not complying with insurance rules (out-of-network). Presumptive eligibility via TransUnion and program enrollment. Participating-physician list is only linked, so physicians scored No."
+}

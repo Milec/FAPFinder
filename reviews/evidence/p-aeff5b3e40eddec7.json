@@ -1,0 +1,69 @@
+{
+  "docId": "p-aeff5b3e40eddec7",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:06:22.866Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revision Date: 03/17/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percent Discount Granted 100% 100% 95% 90% 85% 80% 75%"
+      ],
+      "page": 18
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Percent Discount Granted 100% 100% 95% 90% 85% 80% 75%"
+      ],
+      "page": 18
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who have in network insurance or other third-party sources of payment for their health care may still qualify for Financial Assistance under this Policy for the portion of the bill that may be their own personal obligation to pay."
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "information from external sources, such as Experian Health or similar third-party vendors, or other public and private records and data sources may be used in determining whether a patient is eligible for the Financial Assistance Program without completing an application."
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services that are out of network based on the patient's third party insurer benefit plan."
+      ],
+      "page": 9
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the following providers which render emergency or other medically necessary care at a Froedtert hospital or other facility identified above, are also subject to the Froedtert Financial Assistance Policy."
+      ],
+      "page": 12
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services with specific agreed upon packaged pricing"
+      ],
+      "page": 9
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "will be capped at 15% of the applicant's annual gross income per account."
+      ],
+      "page": 10
+    }
+  }
+}

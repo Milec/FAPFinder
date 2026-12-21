@@ -1,0 +1,59 @@
+{
+  "docId": "p-a974635b8bf50320",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:33.011Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 05/15/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "whose care may be provided without charge or at a discount commensurate with their financial resources and ability to pay."
+      ],
+      "page": 1
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Guidelines reflect family income levels tied to the most recent Federal Poverty Guidelines and establishing corresponding discount percentage."
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "there is limited or no health insurance available;"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients who are determined to be Presumptively Eligible will be processed for financial assistance without need for completion of the Financial Assistance Application or other additional information from the patient."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "in cases where third-party coverage is denied because the patient failed to comply with the insurer's stated pre-certification requirements and or coordination of benefit requirements, the patient will be ineligible for financial assistance pursuant to this policy."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "this policy also covers the rendering of professional services, by physicians and other providers employed or"
+      ],
+      "page": 3
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-f809351fcda1c9bc.md",
+  "policy_type": "Uninsured Discount",
+  "effective_or_approval_date": "2016-10-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "Managed Care Rate (emergent services only)"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "interest-free if agreed within 120 days; max 10%/yr after"
+    }
+  },
+  "summary": "Tenet policy COMP-RCC 4.56 implementing its Compact with Uninsured Patients, effective 10-01-16. Uninsured patients, regardless of income, get Compact Rates (no higher than the managed-care rate) but only for emergent services; Federal health care program beneficiaries are excluded. States it is part of policy 4.53 Financial Assistance for Uninsured Patients (scored Yes for in-FAP, somewhat ambiguous) yet also says it is not to be used with other policies. Professional fees are not included. No income tiers, charity care, or presumptive eligibility."
+}

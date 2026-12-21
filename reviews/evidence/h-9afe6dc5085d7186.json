@@ -1,0 +1,32 @@
+{
+  "docId": "h-9afe6dc5085d7186",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:32.454Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "We assist patients with financial needs by providing discounts or by waiving all or part of the charges for services provided by Hillsboro Medical Center."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [],
+    "silent": true
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "You may be able to get free care or pay less for certain services based on your family size and income, even if you have health insurance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may be able to get free care or pay less for certain services based on your family size and income, even if you have health insurance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

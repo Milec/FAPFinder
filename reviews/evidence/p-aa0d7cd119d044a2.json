@@ -1,0 +1,35 @@
+{
+  "docId": "p-aa0d7cd119d044a2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:02.698Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self Pay Discount Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Date: 08/16/2022 Reviewed:10/16/2025"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy does not apply to patients who are \"underinsured\" or patients who have health insurance whose out of pocket responsibility is derived from a non-covered service, copayment, coinsurance or deductible amount."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Discounts cannot be combined with insurance billing or any other financial assistance programs."
+      ],
+      "page": 3
+    }
+  }
+}

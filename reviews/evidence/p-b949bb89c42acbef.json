@@ -1,0 +1,66 @@
+{
+  "docId": "p-b949bb89c42acbef",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:07:59.233Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "This policy (the \"Policy\") establishes guidelines and procedures for ensuring that a patient"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "APPROVED BY THE BOARD OF DIRECTORS: June 25, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Free Care - When the Income of an Eligible Patient or any Responsible Party is either equal to or less than 125 percent of the Federal Poverty Guidelines, Financial Assistance for 100 percent of the Gross Charges"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial Assistance for 80 percent of the Gross Charges of such services provided to such Eligible Patient is available.",
+        "Financial Assistance for 70 percent of the Gross Charges of such services provided to such Eligible Patient is available."
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "for which the Patient has financial responsibility, e.g. co-payments, deductibles"
+      ],
+      "page": 5
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Individuals who do not qualify under the Health System's Financial Assistance programs and have Health System medical debt in excess of $10,000 may be considered for reduced cost/discounted services."
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There are instances when a patient may be presumed or deemed eligible for Financial Assistance based on their enrollment in other programs"
+      ],
+      "page": 7
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "for which the Patient has financial responsibility, e.g. co-payments, deductibles"
+      ],
+      "page": 5
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The Policy covers the Emergency Treatment and Medically Necessary Care performed at the Hospital's Facilities by the following physicians and other providers:"
+      ],
+      "page": 10
+    }
+  }
+}

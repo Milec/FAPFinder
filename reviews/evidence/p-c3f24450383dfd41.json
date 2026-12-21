@@ -1,0 +1,65 @@
+{
+  "docId": "p-c3f24450383dfd41",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:09:38.166Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients who do not qualify for financial assistance (e.g., due to their household income) will receive a discount of 63% on gross charges for medically necessary services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED DATE: 11/1/2015, 7/28/16, 6/1/2017, 6/11/2018, 9/17/2018, 3/4/2019 , 1/28/2021, 7/15/2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients who do not qualify for financial assistance (e.g., due to their household income) will receive a discount of 63% on gross charges for medically necessary services"
+      ],
+      "page": 1
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Up to 100% $15,650 $21,150 $26,650 $32,150 $37,650 $43,150 $48,650 $54,150 100% 0%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Up to 150% $23,475 $31,725 $39,975 $48,225 $56,475 $64,725 $72,975 $81,225 95% 5%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients may also apply for financial assistance to help pay for balances left after insurance."
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Newberry Health may provide financial assistance when:"
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients may also apply for financial assistance to help pay for balances left after insurance."
+      ],
+      "page": 1
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All employed providers of Newberry Health providing medically necessary and/or emergency services at hospital facilities and off-campus clinics participate in this Financial Assistance Policy (FAP)."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

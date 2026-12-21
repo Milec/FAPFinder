@@ -1,0 +1,64 @@
+{
+  "file_name": "p-1e848976963f27a3.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-05-28",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "44%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "150% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "150–300% FPG: prorated from 100% to AGB; >300% to $125,000: most favored insurer rate"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Riverwood Healthcare Center (MN) Community Care Program, effective 05/28/2026. Below 150% FPG: 100%; 150-300% FPG: prorated from 100% down to AGB; above 300% FPG up to $125,000 income: most-favored-insurer discount. Applies to uninsured and medically indigent (balances after insurance). A note says 'Uninsured discount changed to 44%' (typed Combined; borderline). No defined catastrophic trigger, no cost-sharing exclusion. Provider list is an attachment only (physicians No)."
+}

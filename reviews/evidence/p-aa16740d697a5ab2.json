@@ -1,0 +1,64 @@
+{
+  "docId": "p-aa16740d697a5ab2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:30.706Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients not meeting financial assistance criteria under this policy or other available financial assistance programs offered by HFH will be charged for the service based on the uninsured discount rate."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Qualifying uninsured patients with incomes below 250% are given a 100% discount"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household Income % of Medicare Rate 351% - 400% of the FPL 91% 301% - 350% of the FPL 61% 251% - 300% of the FPL 30%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For qualifying insured patients with incomes less than 400% of FPL, patient responsibility is discounted based on the table below"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "out-of-pocket medical expenses that exceed 30% of their gross annual Household Income"
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "HFH may determine qualification for financial assistance on a presumptive basis; using third-party scoring"
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges for non-covered services provided to patients covered under Commercial, Medicare, or Medicaid programs",
+        "Charges for patients that have exceeded the length of stay covered under Commercial, Medicare, or Medicaid programs"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Charges for patients with coverage from a health plan that does not have a contractual relationship with HFH, or when HFH provider does not participate in health plan's network"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

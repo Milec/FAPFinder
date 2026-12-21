@@ -1,0 +1,64 @@
+{
+  "file_name": "p-453a0c2b752aca8d.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2025-02-25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Ohio State Wexner FAP summary-style policy revised 2/25/25, covering Ohio's HCAP plus a hospital program run through a third-party credit-agency need evaluation. Contains an uninsured discount (no percentage given) and 100% awards, but no stated FPG thresholds. Insured non-covered services and out-of-Medicaid-coverage services may be assisted; the uninsured discount is not given in lieu of an insured patient's deductible, and out-of-network patients may be denied. No Medicare asset language; asset protection threshold $12,000 is generic. Combined is a judgement call (uninsured discount not tied to income tiers)."
+}

@@ -1,0 +1,73 @@
+{
+  "docId": "p-cc1d701eac245acd",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:10:45.944Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients with no insurance coverage will have an adjustment applied to the gross charges as determined by the individual hospital, identified as \"Self-Pay Discount.\""
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "03/28/17, 04/16/17, 9/15/17, 1/22/18, 2/15/18, 2/12/19,05/29/20"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "For those whose income is at or below 200% of the Federal Poverty Level, they will receive a 100% discount based on income and family size"
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Reduction Perce 100% 100% 75% 50% 25% 0% 0% 0% 0%"
+      ],
+      "page": 8
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "For patients that have insurance coverage, financial assistance is limited to defined patient liabilities (deductible, coinsurance, co-pay) and non-covered services."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Automatic approval for financial assistance may occur using a charity scoring system under the following circumstances:"
+      ],
+      "page": 6
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "An approved FAP may also include non-covered charges for days exceeding the length-of-stay limit for patients covered by Medicaid or other indigent care programs, if known."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Assistance will not be applied in this circumstance and pt assumes full responsibility for charges."
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Accounts with Medicare - all valid amounts are to be posted using the Medicare Bad Debt-score transaction code as indigent cases."
+      ],
+      "page": 5
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All providers under the hospital's tax ID will be covered under the Financial Assistance Plan."
+      ],
+      "page": 3
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "AGB amounts are not to be classified as bad debt or charity (FAP) but is classified as uncompensated care."
+      ],
+      "page": 3
+    }
+  }
+}

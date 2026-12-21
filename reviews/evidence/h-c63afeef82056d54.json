@@ -1,0 +1,45 @@
+{
+  "docId": "h-c63afeef82056d54",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "gross income should be less than or equal to 100% of the poverty guidelines published annually by the Department of Health and Human Services (HHS) to be eligible."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Charity shall only apply to a patient’s out-of-pocket amount due."
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient may also qualify for charity care if the amount of hospital charges due from the patient exceeds 25% of the annual family income."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients eligible for Medicaid who have exceeded their coverage in days or visits may also qualify as eligible for charity care."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Except in cases of extreme financial hardship, charity care will not apply to Medicare co-insurance or deductibles or to routine co-insurance or deductibles of insurance or managed care plans."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "In no case will Medicare deductibles or co-insurance be routinely waved."
+      ]
+    }
+  }
+}

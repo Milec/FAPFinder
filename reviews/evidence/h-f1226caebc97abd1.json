@@ -1,0 +1,66 @@
+{
+  "docId": "h-f1226caebc97abd1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "All Uninsured patients, as defined in Section 2 of this Policy, will receive a Self-pay Discount",
+      "A patient having a family income at or below 200% of the Federal Poverty Guidelines will be eligible for a 100% reduction"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "EFFECTIVE DATE: 3/1/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "All Uninsured patients, as defined in Section 2 of this Policy, will receive a Self-pay Discount"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A patient having a family income at or below 200% of the Federal Poverty Guidelines will be eligible for a 100% reduction of the patient responsible balance"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "A patient with a family income in excess of 200% but equal to or less than 250% of the Federal Poverty Guidelines will be eligible for an 80% reduction",
+        "A patient with a family income in excess of 250% but equal to or less than 300% of the Federal Poverty Guidelines will be eligible for a 65% reduction"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The patient has Medicare or other insurance and meets the guidelines established in this policy, may be eligible for assistance with deductibles, co-insurance and co-pays"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The patient’s has out-of-pocket obligations that exceed 20% of the patient’s family income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Due to the inherent nature of the presumptive circumstances, the only discount granted in these circumstances will be a 100% write off of the account balance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "qualified HCAP recipients may be eligible for financial assistance under this Policy for medically necessary services provided which are not covered by HCAP"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The patient has Medicare or other insurance and meets the guidelines established in this policy, may be eligible for assistance with deductibles, co-insurance and co-pays"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "The patient has Medicare or other insurance and meets the guidelines established in this policy, may be eligible for assistance with deductibles, co-insurance and co-pays"
+      ]
+    }
+  }
+}

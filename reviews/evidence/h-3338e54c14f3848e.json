@@ -1,0 +1,39 @@
+{
+  "docId": "h-3338e54c14f3848e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:02:33.169Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Households meeting the criteria of being at 100% of the poverty level are entitled to receive free care."
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discounted care is also provided for households up to 300% of the poverty level."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "If you lack insurance, are underinsured, or don’t qualify for adequate coverage from any government program, you may be eligible for Financial Assistance."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "If you lack insurance, are underinsured, or don’t qualify for adequate coverage from any government program, you may be eligible for Financial Assistance."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

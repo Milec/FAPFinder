@@ -1,0 +1,25 @@
+{
+  "docId": "p-4d6b8fea9f71dbb8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:08:19.332Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Schuyler County Hospital District Application For Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

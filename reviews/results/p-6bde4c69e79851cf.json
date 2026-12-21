@@ -1,0 +1,64 @@
+{
+  "file_name": "p-6bde4c69e79851cf.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "09/26",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 50%–75% of Medicare allowed amount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "Yes",
+      "percentage": "Standard 12 months, no interest; monthly payments ≤10% of monthly family income"
+    }
+  },
+  "summary": "Chinese Hospital (San Francisco) Financial Assistance Program Policy PFS.01.01, latest revision 09/26. Charity care for self-pay patients at or below 200% FPL; discount payment 50%/75% of the Medicare allowed amount for 201-400% FPL self-pay; insured patients with high medical costs (10% of income) up to 400% FPL, and insured with non-covered charges, also eligible. Hard call: insured hurdle treated as No because the non-covered-charges path has no hurdle. Medi-Cal non-covered days/services are charity care. Non-billed physician fees excluded."
+}

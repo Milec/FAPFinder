@@ -1,0 +1,43 @@
+{
+  "docId": "p-2ebfbb02caa950a8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:01:41.118Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "FINANCIAL ASSISTANCE DETERMINATION GUIDE"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "11/20/2026 Ver. 17 Updated FPL"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "1 0- 150% 100%"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "2 151% - 200% 80%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "applications will only be considered after insurance processing is complete"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "applications will only be considered after insurance processing is complete"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

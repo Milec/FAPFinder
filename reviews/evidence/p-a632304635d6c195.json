@@ -1,0 +1,66 @@
+{
+  "docId": "p-a632304635d6c195",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:09:26.089Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Charity Care Program"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Governing Board Approval Date: 2/26/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "the patient's Family income does not exceed 350% of the Federal Poverty Level."
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "the patient's Family Income does not exceed 600% of the current Federal Poverty Level;"
+      ],
+      "page": 10
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance, as determined and documented by the Hospital, may qualify for the Discount Payment Program if:"
+      ],
+      "page": 10
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "to extend Charity Care or the Discount Payment Program to patients under the circumstances listed below (presumptive eligibility)."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding a length of stay limit; and",
+        "Medicaid or other indigent care program denials;"
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "A patient who has third party coverage or whose injury is a compensable injury for purposes of workers' compensation, automobile insurance, or other insurance as determined and documented by the Hospital does not qualify for Charity Care"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "the patient has out-of-pocket medical expenses that exceed the lesser of: (a) ten percent (10%) of the patient's Family Income in the prior twelve (12) months"
+      ],
+      "page": 10
+    }
+  }
+}

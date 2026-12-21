@@ -1,0 +1,64 @@
+{
+  "file_name": "p-dbc8f9fafa7df518.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-05-14",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "125% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "126–200% FPG: 85%–71% discount"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, financial responsibility >50% of annual income and resources"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Hutchinson Regional Medical Center (KS) Financial Assistance Policy PA1607, revised 05/14/2026. Addendum: 100% to 125% FPL, then 85/75/71% at 150/175/200% FPL. Uninsured patients may also get an unspecified uninsured discount applied before assistance (typed Combined; its terms are not stated). Insured patients covered for balances insurance or Medicaid do not pay. Catastrophic expense (over 50% of income and resources) qualifies at any income. Third-party presumptive scoring. Provider list names covered and uncovered groups."
+}

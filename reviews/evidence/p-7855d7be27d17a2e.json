@@ -1,0 +1,62 @@
+{
+  "docId": "p-7855d7be27d17a2e",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-17T21:11:38.816Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured patients with a gross family income over 301% of FPL will be provided a significant discount, in accordance with the New Jersey Uninsured Discount",
+      "Uninsured patients with family gross income over 300% will be charged the AGB outlined below or any PA discount policy; whichever is lower."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revision Dates: 01/05/06, 4/20/06, 12/01/08, 10/10, 9/11, 10/12, 04/1/2014, 5/11/2016, 8/5/2016, 8/1/2017, 1/29/2019, 3/19/2020, 4/16/2021, 7/27/2022, 6/30/2023, 1/2/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Uninsured patients with a gross family income over 301% of FPL will be provided a significant discount, in accordance with the New Jersey Uninsured Discount",
+        "Uninsured patients with family gross income over 300% will be charged the AGB outlined below or any PA discount policy; whichever is lower."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured patients with family gross income less than or equal to 300% of FPL may be eligible, based upon verification, for 100% financial assistance."
+      ],
+      "page": 7
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Greater than 200% but less than or equal to 225% 20% Greater than 225% but less than or equal to 250% 40% Greater than 250% but less than or equal to 275% 60% Greater than 275%% but less than or equal to 300% 80%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only part of the bill;"
+      ],
+      "page": 5
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined based on individual life circumstance that may include:",
+        "the patient may be eligible for up to 100% write off of the account balance"
+      ],
+      "page": 10
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "St. Luke's University Health Network also maintains a separate written policy for insured patients who have a balance remaining after insurance which is not part of this financial assistance policy."
+      ],
+      "page": 8
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

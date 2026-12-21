@@ -1,0 +1,66 @@
+{
+  "docId": "p-a1fb2f645dfd7843",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:24Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The Standard uninsured discount is based on the gross charges and is separate from any prompt pay or other discounts.",
+      "Financial Assistance/Charity care: Health care services that have been or will be provided but are never expected to result in cash inflows."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 03/2026 Effective 03/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "The Standard uninsured discount is based on the gross charges and is separate from any prompt pay or other discounts."
+      ],
+      "page": 4
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients who are eligible for financial assistance - free or discounted (partial charity) care - under this program are any OZH patients with services on an inpatient or outpatient account, who are uninsured, under insured"
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose household income meets our current eligibility criteria (Shown in Exhibit A), may receive financial assistance. Our eligibility criteria is associated with the Federal Poverty Guidelines."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Insured patients with Medicare and/or commercial insurance may apply for financial assistance as a mechanism for secondary funding."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Ozarks Healthcare may provide financial assistance when:",
+        "Patient is eligible for food stamps or subsidized school lunch program"
+      ],
+      "page": 4
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The Standard uninsured discount is based on the gross charges and is separate from any prompt pay or other discounts."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients with Medicare and/or commercial insurance may apply for financial assistance as a mechanism for secondary funding."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

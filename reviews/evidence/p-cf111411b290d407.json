@@ -1,0 +1,74 @@
+{
+  "docId": "p-cf111411b290d407",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:03:20.034Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Partial charity care will be granted to patients earning between up to two hundred fifty percent (250%) of the most recent Federal Poverty Income Guidelines (FPG)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: 2/16, 3/17_"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": []
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income as a percentage of FPIG Discount off Gross Charges >171% - 250% 55% >100% - 170% 75% ≤100% 95%"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You may be able to get financial assistance if you do not have insurance, are underinsured"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Expense Qualification for catastrophic charity care discount not subject to Federal Poverty Income Guidelines::",
+        "The patient's Allowable Medical Expenses must exceed 30 percent of his or her Family Income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Deceased patients without an estate or third party coverage will be eligible for charity.",
+        "Emergency Department patients without a payment source may be classified as charity if they do not have a job, mailing address, residence, or insurance."
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may be able to get financial assistance if you do not have insurance, are underinsured"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

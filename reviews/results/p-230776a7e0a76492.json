@@ -1,0 +1,64 @@
+{
+  "file_name": "p-230776a7e0a76492.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2022-03-01",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–300% FPG: inpatient 71%–42%, outpatient 89%–77%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Mizell Memorial Hospital FAP, revised 3/1/2022. Free care under 200% FPG; inpatient/outpatient/geriatric psych/swing bed discounts at 200–250% and 250–300% FPG (Levels 2–3, reduced to AGB at the lowest level); nothing above 300% FPG except a one-time pay-in-full discount under a separate patient discount policy. Applies to insured, underinsured and uninsured patients. Exhibit B lists covered physicians and groups. 'Excessive medical debt' is mentioned but has no defined trigger. Insured patients with sufficient coverage 'may be deemed ineligible' (not an exclusion)."
+}

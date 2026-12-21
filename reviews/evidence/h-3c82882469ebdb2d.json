@@ -1,0 +1,56 @@
+{
+  "docId": "h-3c82882469ebdb2d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:02:55.625Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Yes. Uninsured patients receive:",
+      "75% off billed charges for hospital services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "75% off billed charges for hospital services",
+        "60% off billed charges for clinic services"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "150% or less | 100% (Free Care)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "151%–200% | 75% Off",
+        "251%–300% | 25% Off"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "You may qualify for assistance to get help paying for:",
+        "Deductibles"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "you may automatically qualify if you are unemployed or have not filed taxes. This is called “presumptive eligibility.”"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "You may qualify for assistance to get help paying for:",
+        "Deductibles"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

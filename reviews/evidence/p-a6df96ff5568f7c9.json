@@ -1,0 +1,71 @@
+{
+  "docId": "p-a6df96ff5568f7c9",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:02:16.129Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance and Discount Payment to Patients"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date 7/9/25"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured Patients whose Family Income is at or below 200% of the Federal Poverty Level (FPL) will be eligible for a 100% discount on the charges for services received."
+      ],
+      "page": 2
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients whose Family Income is above 200% of the FPL and does not exceed 400% of the FPL (or the higher % required by state law, if applicable) will be eligible for a discount on the charges for services received."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts."
+      ],
+      "page": 2
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A medically indigent patient is an insured patient who applies for Financial Assistance, and due to catastrophic circumstances medical expense exceeds 20% of Family Income."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Trinity Health will utilize a predictive model to qualify patients for Financial Assistance and discount payment eligibility."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services that are out of network with Trinity Health and/or Saint Agnes and not medically necessary, provided that federal Emergency Medical Treatment and Active Labor Act (EMTALA) obligations are satisfied."
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "The other types of assistance are not need-based and are not part of the Financial Assistance Policy and provided at the discretion of Saint Agnes."
+      ],
+      "page": 5
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "where monthly payments shall not exceed more than 10% of the family monthly income, excluding deductions for essential living expenses."
+      ],
+      "page": 8
+    }
+  }
+}

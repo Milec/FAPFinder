@@ -1,0 +1,40 @@
+{
+  "docId": "p-49747a973afc7915",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:09:01.246Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Title: Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approval Date: 03/20/2026",
+      "Last Revision Date: 02/05/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "An applicant whose income falls below 150% of the Federal Poverty Guidelines will qualify for 100% financial assistance."
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "An applicant whose income falls between 150% and 300% of the Federal Poverty Guidelines will qualify for assistance ranging between 76.16% to 90%."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

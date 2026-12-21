@@ -1,0 +1,26 @@
+{
+  "docId": "h-250329df4c326352",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.998Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "A discount of 60% off of charges is offered to uninsured patients on hospital account balances."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients where coverage has exhausted."
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

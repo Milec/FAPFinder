@@ -1,0 +1,59 @@
+{
+  "docId": "p-b80511e8829d0fd6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:51.761Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To ensure that a systematic process exists for the provision of medically necessary care to uninsured and under-insured Hunt County residents"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "REVISED: February, 1995 March, 1996 April, 1999 July, 2002 October, 2003 April, 2010 October, 2013 July, 2017 October, 2017 June 2018 October 2021 September 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Once eligibility for Financial Assistance is approved, the write-off amount on each account is 100% and will be credited on the patient account."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Indigent should be added as the secondary I-Plan if there is insurance besides Medicare or Medicaid."
+      ],
+      "page": 7
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Medicaid and Medicaid HMO charges that are \"not a benefit\" or \"non-covered\" will be adjusted off of the patient's claim and deemed charity without any asset or income verification."
+      ],
+      "page": 2
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid and Medicaid HMO charges that are \"not a benefit\" or \"non-covered\" will be adjusted off of the patient's claim and deemed charity without any asset or income verification."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Remaining patient portion amounts due to the physician, after primary insurance payments, are not reimbursable under the Financial Assistance Program. This includes deductibles, co-insurance, and co-pays."
+      ],
+      "page": 7
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Hunt County residents eligible for the Financial Assistance Program will be treated by HMHD physicians."
+      ],
+      "page": 7
+    }
+  }
+}

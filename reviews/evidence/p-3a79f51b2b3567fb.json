@@ -1,0 +1,78 @@
+{
+  "docId": "p-3a79f51b2b3567fb",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:02:01.809Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance Policy & Billing/Collection Policy",
+      "These patients will only be billed the lessor of 110% of Medicare or the Amount Generally Billed (AGB) as described in the FAP."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 01/01/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "These patients will only be billed the lessor of 110% of Medicare or the Amount Generally Billed (AGB) as described in the FAP."
+      ],
+      "page": 12
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with family gross income less than or equal to 200% of Federal Poverty Level (\"FPL\") are eligible for 100% charity care coverage."
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Patients with family gross income greater than 200% but less than or equal to 300% of FPL are eligible for discounted care."
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Have no health coverage or have coverage that pays only part of the hospital bill (uninsured or underinsured)"
+      ],
+      "page": 6
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "they are \"Presumed\" eligible for Financial Assistance at 100% and written off the system"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "The non-covered charges for days exceeding length-of-stay limit for patients covered by Medicaid or other indigent care programs"
+      ],
+      "page": 6
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Insured patients electing not to use their insurance coverage for services will be billed at their insurance plan's expected reimbursement"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All employed physicians of RWJBarnabas Health hospitals that provide emergency or other medically necessary healthcare services at the hospital follow the RWJBarnabas Health Financial Assistance Policy."
+      ],
+      "page": 16
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Payment arrangements will not exceed a twelve-month period unless approved."
+      ],
+      "page": 11
+    }
+  }
+}

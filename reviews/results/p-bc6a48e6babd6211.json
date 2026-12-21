@@ -1,0 +1,64 @@
+{
+  "file_name": "p-bc6a48e6babd6211.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-09-30",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "30%"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "charges >25% of annual income: 100%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Tallahassee Memorial HealthCare FAP, effective 09/30/2026. Free care at or below 200% FPG; 201-400% FPG pay patient responsibility times AGB (20%); all uninsured patients get a 30% discount regardless of application, so Combined. Charges over 25% of annual income get 100% assistance (Florida statute; no ceiling in the table). Wide presumptive list (WIC, food stamps, homeless, Medicaid non-covered charges at non-credentialed providers). TMH-employed physicians covered; Appendix 2 groups mostly excluded. Insured access inferred from the Medicaid non-covered-charges path."
+}

@@ -1,0 +1,25 @@
+{
+  "docId": "p-85be4a7f75752490",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T08:09:13.080Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NOTICE TO PATIENTS: This practice serves all patients regardless of ability to pay."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

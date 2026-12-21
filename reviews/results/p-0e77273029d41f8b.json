@@ -1,0 +1,64 @@
+{
+  "file_name": "p-0e77273029d41f8b.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2024-01-11",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–300% FPG: 75%–25% of balance; 201–300% reduced to 130% of cost-to-charge"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Columbia Basin Hospital (WA) Financial Assistance Policy 853000-006, reviewed/revised 01/11/2024 (effective 10/11/2021). Write-off below 100% FPG; 101-200% FPG reduced 75%/50%/25% of balance; uninsured 201-300% FPG reduced to 130% of cost-to-charge ratio. Insured patients eligible up to 200% FPG on balances after insurance. Physician services at the clinic are covered; non-employee providers are not. No international or payment-cap terms."
+}

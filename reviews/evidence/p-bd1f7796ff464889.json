@@ -1,0 +1,86 @@
+{
+  "docId": "p-bd1f7796ff464889",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:04:24.984Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Self-pay discounts will be granted to all uninsured patients that do not qualify for Charity Care or Discount Payment."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective 12/09/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Self-pay discounts will be granted to all uninsured patients that do not qualify for Charity Care or Discount Payment."
+      ],
+      "page": 6
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "If family income is less than 150 percent FPL: Free Care"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "If family income is 151 percent to 300 percent FPL: Co-payment of $100 per eligible account."
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "A patient who is insured, whose family's income is at or below 450 percent of the federal poverty level (FPL), and who has incurred medical expenses in the preceding 12 months that exceed 10% of their gross annual income is eligible to apply"
+      ],
+      "page": 2
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "who has incurred medical expenses in the preceding 12 months that exceed 10% of their gross annual income is eligible to apply for the hospital's financial assistance program."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients may be presumptively found eligible for Financial Assistance."
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Charges related to days exceeding the length of stay limit",
+        "Non-covered and denied services provided to Medicaid-eligible patients are considered a form or charity care."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Discounts under Enloe Health's Financial Assistance, Charity Care and Discount policy are not intended to routinely offset share of cost obligations, deductibles, or coinsurance under government programs."
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "not intended to routinely offset share of cost obligations, deductibles, or coinsurance under government programs"
+      ],
+      "page": 3
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians will provide discounts to uninsured patients or insured patients with high out-of- pocket costs who are at or below 400 percent of FPL."
+      ],
+      "page": 6
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments shall be calculated to not exceed ten percent of the patient's family income for a month"
+      ],
+      "page": 4
+    }
+  }
+}

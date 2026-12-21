@@ -1,0 +1,79 @@
+{
+  "docId": "p-c74ca1ace3319a00",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T23:02:30.455Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Patients/Guarantors who do not have health insurance and do not qualify for Masshealth or Financial Assistance, will have a 40% discount applied to the hospital and physician services"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Northeast Hospital Corporation Financial Assistance PolicyPage 1 Revised April 2024",
+      "April 2024 Revised Policy approved by BILH EVP/CFO and NHC Board Treasurer as Authorized Body of the Board"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "will have a 40% discount applied to the hospital and physician services as listed in Appendix 5 of the Financial Assistance Policy."
+      ],
+      "page": 21
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "NHC will provide care at 100% discount under this policy for patients/Guarantors whose Family Income is at or below 400% of the current FPL"
+      ],
+      "page": 18
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance will be extended to Uninsured Patients, Underinsured Patients and their respective Guarantors who meet specific criteria as defined below."
+      ],
+      "page": 16
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Medical Hardship: A 100% discount will be provided for eligible patients whose medical debt is greater than or equal to 25% of their Family Income"
+      ],
+      "page": 18
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "There may be instances in which a patient/Guarantor's qualification for Financial Assistance is established without completing the application form."
+      ],
+      "page": 21
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients/Guarantors who qualify for state Medicaid programs will be eligible for Financial Assistance for any cost sharing obligations associated with the program or non-covered services."
+      ],
+      "page": 21
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Out-ofNetwork co-payments, coinsurance and deductibles are not eligible for Financial Assistance.",
+        "insured patients who opt to not utilize available third party coverage (\"voluntary self-pay\") are not eligible for Financial Assistance"
+      ],
+      "page": 18
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "providers employed by or affiliated with NHC (see Appendix Five (5) for the complete list of providers covered under this policy)"
+      ],
+      "page": 2
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "NHC's Financial Assistance program is available to all patients meeting the eligibility requirements set forth in this policy, regardless of geographic location or residency status."
+      ],
+      "page": 17
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "docId": "p-5f88b7b9ff5aeb21",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:08:08.389Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Summary of Financial Assistance Policy The hospitals that are part of the Mount Sinai Hospitals Group, Inc."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The amount you have to pay for adults will be a percentage of what Medicaid would pay for the service, but also depends on your income."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial assistance is available for patients with limited incomes who don't have health insurance, or who have used up their health insurance benefits."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "All emergency and other medically necessary professional services provided in the hospital facilities1 by providers who are employed by the hospitals are covered."
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "docId": "h-6326c7ae017b970f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:02:17.194Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "The Financial Assistance program provides assistance to uninsured patients for medically necessary health care services."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "It applies only to facility charges and employed physician charges.",
+        "All physicians in the following specialties are required to participate in the Hospital’s Financial Assistance Program for professional services provided in the Hospital:"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

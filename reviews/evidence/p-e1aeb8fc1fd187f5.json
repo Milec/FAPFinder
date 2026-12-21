@@ -1,0 +1,59 @@
+{
+  "docId": "p-e1aeb8fc1fd187f5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:39.792Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Tidelands Health has established this Financial Assistance Policy (FAP)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Approved 08/2026 Effective 08/2026 Last Revised 08/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "A program at Tidelands Health which provides free healthcare to patients who are at or below 300% the Federal Poverty guidelines"
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "This policy aims to identify and assist uninsured or underinsured individuals by offering financial support and resources"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Tidelands Health may deem individuals presumptively eligible if they demonstrate the following conditions or eligibility in the following means-tested programs"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Patients qualifying for Medicaid will be eligible for assistance associated with emergency or medically necessary services not covered by the Medicaid program."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy aims to identify and assist uninsured or underinsured individuals by offering financial support and resources"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "across all inpatient, outpatient, and employed physician practice settings within Tidelands Health"
+      ],
+      "page": 1
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "docId": "p-d79fa9d9465818d0",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:08:29.416Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial assistance will be offered to patients based upon the criteria outlined in this policy."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Revision Date: October 6, 2022"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Percentage of FPG Sliding Scale Discount % 0%-150% 100% 150%-200% 80%"
+      ],
+      "page": 5
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "150%-200% 80% 200%-225% 60% 225%-250% 40% 250%-300% 20% >300% 0%"
+      ],
+      "page": 5
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial Assistance is offered to insured patients to the extent allowed under the patient's insurance carrier contract."
+      ],
+      "page": 2
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "TCHS may presumptively determine that a patient is eligible for financial assistance based on certain individual life circumstances"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Underinsured - An individual with private or public insurance coverage, for whom it would be a financial hardship to fully pay the expected out-of-pocket expenses"
+      ],
+      "page": 2
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

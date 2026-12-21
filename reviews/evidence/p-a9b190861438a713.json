@@ -1,0 +1,75 @@
+{
+  "docId": "p-a9b190861438a713",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:03:45.561Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Uninsured Patients who are not eligible for financial assistance will be provided a discount based on the discount provided to the highest-paying payor for that Organization."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients with income less than or equal to 250% of the Federal Poverty Level income (\"FPL\"), will be eligible for 100% discount on the portion of the charges in which the Patient is responsible following payment by an insurer"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "251% - 300% FPL 95% 251% - 300% FPL 95% 301% - 400% FPL 90% 301% - 400% FPL 90% 401% - 600% FPL 85%"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients with insurance and with incomes above 250% of the FPL but not exceeding 400% of the FPL, will receive a sliding scale discount"
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "that is equal to or greater than such Patient's household's gross income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Patients demonstrating one of more of the following criteria will be deemed presumptively eligible for a 100% charity care: homelessness, deceased with no estate"
+      ],
+      "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medicaid eligibility, but not on date of service or for non-covered service, Medicaid enrollment in a different state where Organization is not and does not intend to become a participating provider, and Medicaid participation but exhaustion of any length of stay limits."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "For a Patient that participates in certain insurance plans that deem the Organization to be \"out- of-network,\" the Organization may reduce or deny the financial assistance that would otherwise be available to Patient"
+      ],
+      "page": 4
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to all emergency and other medically necessary care provided by the Organization, including employed physician services and behavioral health."
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "these other types of assistance are listed here, although they are not need-based and are not intended to be subject to 501(r)"
+      ],
+      "page": 5
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "docId": "p-b1a1186ac6903ba2",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:05:21.531Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "It is the policy of Nor-Lea Hospital District to provide charity care to all persons who meet the requirements of the Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Version/Last Revision Date: 1/1/2020"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Financial Indigent-An uninsured or underinsured person who is accepted for care with no obligation or discounted obligation to pay for the services rendered"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Elective services applicable if primary coverage is active; high deductible or co-insurance exists."
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Financial Indigent-An uninsured or underinsured person who is accepted for care with no obligation or discounted obligation to pay for the services rendered"
+      ],
+      "page": 3
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "A Nor- Lea provider is a provider employed by Nor-Lea Hospital District or a contract provider providing services in a position normally held by an employed provider."
+      ],
+      "page": 1
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patients may apply for \"Temporary Payment Arrangements\" of up to 6 months if the household is experiencing a hardship situation due to a life changing event."
+      ],
+      "page": 2
+    }
+  }
+}

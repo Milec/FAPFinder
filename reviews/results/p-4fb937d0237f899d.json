@@ -1,0 +1,64 @@
+{
+  "file_name": "p-4fb937d0237f899d.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-03-25",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "201–250% FPG: 50%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "250% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "McKenzie Health (ND) financial assistance policy, reviewed/revised 03/25/25. 100% adjustment of the self-pay balance at or below 200% FPG and 50% up to 250% FPG; presumptive eligibility (100%) includes Medicaid-eligible non-covered charges. Red flag: no assistance if the hospital is out-of-network for the patient's insurance, and it may deny those who decline insurance. Employed providers covered. Non-U.S. citizens on student visas, humanitarian-crisis and out-of-country specialty cases may be eligible. Catastrophic relief is purely discretionary."
+}

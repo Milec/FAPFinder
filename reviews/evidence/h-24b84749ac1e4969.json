@@ -1,0 +1,35 @@
+{
+  "docId": "h-24b84749ac1e4969",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:08:10.998Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Financial Assistance is available to those who qualify, with gross household incomes up to 400% of the Federal Poverty Levels, as shown on this chart."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "### Free and Discounted Care Guidelines"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Financial Assistance is available to those who qualify, with gross household incomes up to 400% of the Federal Poverty Levels, as shown on this chart."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

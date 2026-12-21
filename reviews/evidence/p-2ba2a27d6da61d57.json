@@ -1,0 +1,71 @@
+{
+  "docId": "p-2ba2a27d6da61d57",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:06:27.145Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Private Pay patients are eligible for a prompt pay discount of up to 25%."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Original Date: 09/03/2020 Revised Date: 05/08/2024"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Private Pay patients are eligible for a prompt pay discount of up to 25%."
+      ],
+      "page": 3
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Discount 100% 100% 100% 75% 50% Family Size 100% 150% 200% 225% 250%"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household incomes that exceed 201% of the FPG, but are at or below 250% of the FPG qualify for a discounted payment based on a sliding scale as shown below."
+      ],
+      "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "serves to provide financial assistance to uninsured or underinsured patients based on the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient may be deemed presumptively eligible for financial assistance without a formal application"
+      ],
+      "page": 5
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "serves to provide financial assistance to uninsured or underinsured patients based on the Federal Poverty Guidelines"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "the affiliated providers that are covered by this Financial Assistance Policy include all Providers employed by Wills Memorial Hospital, Community Medical Associates, and independent contractors throughout our facilities"
+      ],
+      "page": 2
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Patient Responsibility cannot be more than 25% of total charges."
+      ],
+      "page": 6
+    }
+  }
+}

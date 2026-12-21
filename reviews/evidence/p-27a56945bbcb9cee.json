@@ -1,0 +1,86 @@
+{
+  "docId": "p-27a56945bbcb9cee",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T02:01:56.889Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "the Uninsured Discount is included in this Policy but is not need-based and is not intended to be subject to Internal Revenue Code Section 501(r)."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 07/01/20 26 Revised 1/27/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Any patient whose gross family income is at or below 300% of the FPL will be extended a full 100% charity care discount for any Uninsured Balance or Balance After Insurance"
+      ],
+      "page": 4
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Any patient whose gross family income is more than 300% and less than 401% of the FPL will be extended a partial charity care discount"
+      ],
+      "page": 4
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any patient whose gross family income is at or below 300% of the FPL will be extended a full 100% charity care discount for any Uninsured Balance or Balance After Insurance"
+      ],
+      "page": 4
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Any guarantor whose out of pocket amount due, which could include Balance After Insurance, exceeds 10% of the patient's gross family income will be eligible for a discount of up to a 100% charity care discount"
+      ],
+      "page": 4
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "An Uninsured Patient is ordinarily presumed to be eligible for full c harity care (100% discount) in the following circumstances"
+      ],
+      "page": 11
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Eligible for Medicaid or indigent programs but not on date of service or for non-covered services; Medicaid or indigent program benefits have been exhausted or exceeded the length of stay for Medicaid or indigent program"
+      ],
+      "page": 11
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "obtaining referrals and authorizations in accordance with their plan's requirements, and seeking care within their insurance plan's network to ensure reimbursement for services rendered"
+      ],
+      "page": 6
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "the Uninsured Discount is included in this Policy but is not need-based and is not intended to be subject to Internal Revenue Code Section 501(r)."
+      ],
+      "page": 15
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

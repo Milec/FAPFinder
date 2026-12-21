@@ -1,0 +1,58 @@
+{
+  "docId": "p-aef4db28a9700cd6",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:02:08.263Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "outline circumstances and criteria under which each hospital will provide free or discounted care for Eligible Services to eligible patients who are Uninsured, Underinsured"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Effective Date: 05/21/2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Uninsured or Underinsured patients eligible for Financial Assistance whose yearly Family Income is equal to or less than 300% of the Federal Poverty Guidelines and whose total Assets do not exceed amounts allowed will receive a discount of 100%"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Any Uninsured with Family Income above 300%, but less than 500% of the Federal Poverty Guidelines may qualify for a Financial Hardship discount."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Any Uninsured or Underinsured patient eligible for Financial Assistance will first receive the Financial Assistance discount"
+      ]
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "is financially obligated to a LifeBridge Health hospital for an amount in excess of twenty-five percent (25%) of such patient's gross annual income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "the patient may be eligible for discounts up to 100% of the amounts owed for Eligible Services"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "will provide Financial Assistance for Eligible Services to or for Uninsured patients, Underinsured patients"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly income-based payment plan amounts must not exceed 5% of an individual monthly adjusted gross income"
+      ]
+    }
+  }
+}

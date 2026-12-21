@@ -1,0 +1,64 @@
+{
+  "file_name": "p-a7bd955d80fbf071.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-02-12",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "249% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "250–400% FPG: 75%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": "any income, expenses ≥30% of income: up to 75%"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Munson Healthcare (MI) systemwide Financial Assistance Policy, effective 2/12/2026, with an Addendum A physician-practice list showing which groups follow the FAP. Uninsured and underinsured patients get 100% off gross charges up to 249% FPL and 75% at 250–400% FPL. Catastrophic events qualify for up to 75% off when 240-day plus anticipated 90-day expenses reach 30% of income, with no income ceiling stated. Presumptive eligibility is allowed. No uninsured discount outside the income tiers; no payment-plan terms."
+}

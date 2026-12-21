@@ -1,0 +1,71 @@
+{
+  "docId": "p-1297b00323edb6d8",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:27.010Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "NVH has adopted the following procedures to ensure the provision of Charity Care / Financial Assistance"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Approved 11/2023 Last Revised 11/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {},
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "The full amount of uncovered, unreimbursed hospital charges will be determined to be charity care for a patient whose gross family income is at or below 200% of the current Federal Poverty Level"
+      ],
+      "page": 6
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201-250% ~75% 251-300% ~50%"
+      ],
+      "page": 6
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "The CC/FA policy, though, does enable the patient to receive a discount for those services or portions of services not paid by the primary payor. Examples of remaining balances include deductibles, co-pays"
+      ],
+      "page": 6
+    },
+    "insured_high_medical_cost_hurdle": {},
+    "catastrophic_tier_above_fpg": {},
+    "presumptive_eligibility": {
+      "quotes": [
+        "Prima Facie Write-Offs. In the event the responsible party's identification as an indigent person is obvious to Hospital personnel"
+      ],
+      "page": 8
+    },
+    "explicit_medicaid_noncovered_los": {},
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "or, to the extent that the persons are unable to pay the deductible, coinsurance or denied (when an advanced beneficiary notice has been signed) amounts required by a third-party payer"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Medicare requires the Hospital to obtain information about the patient's (guarantor's) financial assets."
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "includes charges for hospital-based physicians and providers (i.e. Emergency Room providers)"
+      ],
+      "page": 1
+    },
+    "excludes_cash_pay_special_pricing": {},
+    "includes_international_patients": {},
+    "default_payment_plan_cap": {
+      "quotes": [
+        "shall be payable in no more than 12 equal monthly installments per Hospital policy, without interest or late fees"
+      ],
+      "page": 7
+    }
+  }
+}

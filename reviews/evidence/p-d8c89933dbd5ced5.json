@@ -1,0 +1,39 @@
+{
+  "docId": "p-d8c89933dbd5ced5",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T18:07:39.842Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "01/21"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Los pacientes que no tienen seguro medico son elegibles para un descuento del 40% en los servicios que lo soliciten."
+      ],
+      "page": 1
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "los deducibles, coseguros y copagos del seguro estan exentos de este descuento"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Pagos mensuales basados en el cronograma a continuacion."
+      ],
+      "page": 1
+    }
+  }
+}

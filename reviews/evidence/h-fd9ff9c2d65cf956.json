@@ -1,0 +1,35 @@
+{
+  "docId": "h-fd9ff9c2d65cf956",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:00:00Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "To Be Eligible You Must Meet All of the Following:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "Services not eligible for Charity Care include cash services that are not covered by Private Insurance, Medicare or Medicaid."
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Monthly payments will not exceed 10% of the patient’s monthly family income"
+      ]
+    }
+  }
+}

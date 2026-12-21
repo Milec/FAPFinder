@@ -1,0 +1,64 @@
+{
+  "file_name": "p-500ec86f738d6efc.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2019-12-17",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "100% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "101–200% FPG: 75%–25%"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Lucas County Health Center (IA) Financial Assistance and Sliding Scale policy; approved 12/17/2019 (later 5/2020 date is review only). Sliding scale by income and a resource test: 100% at or below 100% FPG, 75% to 140%, 50% to 170%, 25% to 200%; none above 200%. Insurance balances are implied covered (charges less medical resources) but not stated outright. Presumptive 100% for Medicaid enrollees and homelessness. Resource test excludes household items but lacks the Medicare 413.89 link, so No. All providers delivering care at LCHC are covered."
+}

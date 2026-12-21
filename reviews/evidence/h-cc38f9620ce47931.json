@@ -1,0 +1,34 @@
+{
+  "docId": "h-cc38f9620ce47931",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:03:48.671Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "will provide medically necessary services at no charge to qualified Ohio residents. To qualify, you and your family’s income must be at or below the Federal Poverty Guidelines."
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients may also be eligible for financial assistance if uninsured, underinsured, or unable to pay out-of-pocket expenses for medically necessary care"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Patients may also be eligible for financial assistance if uninsured, underinsured, or unable to pay out-of-pocket expenses for medically necessary care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

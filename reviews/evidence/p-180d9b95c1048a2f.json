@@ -1,0 +1,65 @@
+{
+  "docId": "p-180d9b95c1048a2f",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T22:11:52.232Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Gunnison Valley Hospital and Family Medicine Clinic Financial Assistance Policy"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Last Reviewed/Revised Date: 11/01/2023"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Poverty Level 100% 110% 120% 130% 140% 150% 160% 170% 180% 190% 200% >200% Family Size Discount 100% Discount 90% Discount 80%"
+      ],
+      "page": 9
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Discount 100% Discount 90% Discount 80% Discount 70% Discount 60% Discount 50% Discount 40% Discount 30% Discount 20% Discount 15% Discount 10% Discount 0%"
+      ],
+      "page": 9
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Financial assistance may include co-payments, deductibles, or both."
+      ],
+      "page": 3
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "The out-of-pocket, patient obligations resulting from medical services provided by GVH and FMC providers exceed 20% of annual family income."
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Certain circumstances provide sufficient information to qualify the patient for financial assistance without the fully completed application and are deemed presumptively eligible."
+      ],
+      "page": 4
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "committed to providing emergency and medically necessary care to patients who are uninsured or who have limited insurance (underinsured)"
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The following locations and providers are all covered under Gunnison Valley Health's Financial Assistance Program."
+      ],
+      "page": 2
+    }
+  }
+}

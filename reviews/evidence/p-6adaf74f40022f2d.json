@@ -1,0 +1,41 @@
+{
+  "docId": "p-6adaf74f40022f2d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T07:05:33.121Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Here is a summary of the policy, which defines:"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "became effective Jan 1, 2018"
+    ]
+  },
+  "criteria": {
+    "insured_charity_care": {
+      "quotes": [
+        "Who have no or limited medical insurance"
+      ],
+      "page": 2
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Who are not eligible for Medicare or Medicaid"
+      ],
+      "page": 2
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "This policy applies to AHN providers and controlled affiliates, including employed physicians."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

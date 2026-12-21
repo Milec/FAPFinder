@@ -1,0 +1,71 @@
+{
+  "docId": "p-90b95959f63bd7d3",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T13:07:42.323Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Helen Newberry Joy Hospital Department: Billing/Patient Accounts Original Effective Date: 7/1/2024 Subject: Financial Assistance Policy 501R"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "Revised:12-27-24, 7-1-25, 7-1-26, 12-10-2026"
+    ]
+  },
+  "criteria": {
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Annual aggregate household income is at or below 200% of the Federal Poverty Guidelines; or 100% Financial Assistance Discount on all medically necessary services"
+      ],
+      "page": 3
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Annual aggregate household income is between 201% and 300% of the Federal Poverty Guideline; or AGB + Partial Financial Assistance Discount"
+      ],
+      "page": 3
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Example #2: An insured patient who qualifies for 50% financial assistance."
+      ],
+      "page": 4
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "Catastrophic illness or event resulted in medical expenses (accumulated over 12- month period) in excess of 30% of gross annual household income One-time 100% Financial Assistance Discount"
+      ],
+      "page": 3
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "No financial assistance application is required to qualify for presumptive eligibility."
+      ],
+      "page": 3
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "This FAP could apply but is not limited to charges for non-covered services provided to patients eligible for Medicaid or other indigent care programs and/or underinsured patients."
+      ],
+      "page": 3
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "the financial assistance program is here to assist patients that are uninsured or underinsured."
+      ],
+      "page": 1
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "HNJH Provider includes all employed providers as well as private providers credentialed at HNJH and included in Appendix A"
+      ],
+      "page": 2
+    }
+  }
+}

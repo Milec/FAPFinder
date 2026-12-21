@@ -1,0 +1,28 @@
+{
+  "docId": "h-82f4ce09dc4bd68d",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T17:08:07.384Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": []
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "excludes_cash_pay_special_pricing": {
+      "quotes": [
+        "For those uninsured patients that are ineligible for financial assistance, CMH offers an uninsured discount and a prompt payment discount."
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "docId": "p-443821c664b4adab",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-19T03:04:03.300Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The purpose of this policy is to describe the process by which patients receiving charity or self-pay patients will be handled within Hospital's Ambulatory Clinics."
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": []
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "file_name": "p-61a364946ffb1401.md",
+  "policy_type": "Combined",
+  "effective_or_approval_date": "01/2022",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "Yes",
+      "percentage": "AGB"
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "presumptive_eligibility": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "Windber hospital (PA) Financial Assistance Policy (Charity Care), policy 4.01, revised 01/2022. Uninsured patients automatically get AGB pricing regardless of ability to pay, so Combined. Charity runs as a continuum from 100% forgiveness to payment arrangements, but the poverty thresholds are left to the hospital and are not stated, so 100% and sliding are Yes with no numbers. Insured patients get help only on deductibles, coinsurance, copays and non-covered services; patients who elect self-pay by request or decline to use insurance lose the AGB adjustment. Catastrophic relief is discretionary only."
+}

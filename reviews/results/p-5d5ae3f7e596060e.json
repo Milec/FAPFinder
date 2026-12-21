@@ -1,0 +1,64 @@
+{
+  "file_name": "p-5d5ae3f7e596060e.md",
+  "policy_type": "FAP",
+  "effective_or_approval_date": "01/2025",
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤250% FPG"
+    },
+    "uninsured_sliding_scale": {
+      "yes_no": "Yes",
+      "percentage": "251–400% FPG: reduced to AGB"
+    },
+    "insured_charity_care": {
+      "yes_no": "Yes",
+      "percentage": "≤400% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+      "yes_no": "Yes",
+      "percentage": ">400% FPG: liability capped at 10% (401–600%) / 15% (≥601%) of income"
+    },
+    "presumptive_eligibility": {
+      "yes_no": "Yes",
+      "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "covers_physician_services": {
+      "yes_no": "Yes",
+      "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "includes_international_patients": {
+      "yes_no": "No",
+      "percentage": null
+    },
+    "default_payment_plan_cap": {
+      "yes_no": "No",
+      "percentage": null
+    }
+  },
+  "summary": "University Hospitals (Ohio) FAP GOV-2, effective 01/2025 (addenda are marked Q3 2026; date kept as written). 100% discount at or below 250% FPG and AGB-limited discount at 251-400% FPG for insured, underinsured and uninsured Ohio residents. Medical indigence: above 400% FPG, liability capped at 10% (401-600%) or 15% (601%+) of income. Presumptive via homelessness, deceased, credit data. Providers in Addendum 4 (e.g. UH Medical Group) are covered; Addendum 5 lists non-covered providers. Interest-free plans mentioned without a cap."
+}

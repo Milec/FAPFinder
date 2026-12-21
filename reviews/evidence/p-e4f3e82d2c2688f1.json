@@ -1,0 +1,27 @@
+{
+  "docId": "p-e4f3e82d2c2688f1",
+  "reviewer": "claude/sonnet",
+  "reviewed_at": "2026-12-18T12:06:55.874Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "Tips for Ensuring a Quick and Timely Review of your Financial Assistance Application"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "02.12.26 Tips for Ensuring a Quick and Timely Review of your Financial Assistance Application"
+    ]
+  },
+  "criteria": {
+    "insured_opt_out_red_flag": {
+      "quotes": [],
+      "silent": true
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    }
+  }
+}
