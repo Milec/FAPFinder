@@ -107,6 +107,10 @@
             <option value="link_errors">Link Errors</option>
           </select>
         </div>
+        <details id="review-filters" hidden>
+          <summary>Policy review filters<span id="filter-count"></span></summary>
+          <div id="review-fields"></div>
+        </details>
         <div class="field field-actions">
           <button type="reset" class="btn btn-secondary" id="reset">Reset</button>
           <button type="button" class="btn btn-primary" id="export" disabled>Export CSV</button>
@@ -131,6 +135,11 @@
       <div class="table-tools">
         <span>Select a column to sort results</span>
         <a href="#pager" id="skip-rows" hidden>Jump to pagination ↓</a>
+      </div>
+      <div id="scroll-tools" hidden>
+        <label for="column-scroll">Scroll columns</label>
+        <input type="range" min="0" value="0" id="column-scroll" aria-controls="table-wrap">
+        <button type="button" class="btn btn-secondary btn-sm" id="jump-review" hidden>Review columns →</button>
       </div>
       <div class="table-wrap" id="table-wrap" tabindex="0" role="region" aria-label="Hospital results">
         <table class="directory" id="table" aria-describedby="status">

@@ -56,6 +56,25 @@ export function reviewValue(record, key) {
   return a.yes_no === 'Yes' ? { state: 'yes', text: 'Yes', detail: a.percentage || '' } : { state: 'no', text: 'No', detail: '' };
 }
 
+/** Match the year across ISO dates, month names and numeric U.S. dates. */
+export function reviewFilterValue(record, key) {
+  const value = reviewValue(record, key);
+  if (value.state !== 'text') return value.state;
+  if (key === 'effective_or_approval_date') return value.text.match(/\b(?:19|20)\d{2}\b/)?.[0] || 'undated';
+  return value.text;
+}
+
+function reviewFilters(filters) {
+  return REVIEW_COLUMNS.filter(({ key }) => {
+    const value = filters[REVIEW_SORT_PREFIX + key];
+    if (!value || value === 'all') return false;
+    if (value === 'none') return true;
+    if (key === 'policy_type') return /^[a-zA-Z -]{1,60}$/.test(value);
+    if (key === 'effective_or_approval_date') return /^(?:undated|(?:19|20)\d{2})$/.test(value);
+    return value === 'yes' || value === 'no';
+  });
+}
+
 /** Expand a compact row ({ t, d, c: ["Y:pct" | "Y" | "N"], docs }) into { policy_type, effective_or_approval_date, criteria, docs }. */
 export function expandReviewRow(row, keys) {
   if (!row) return null;
@@ -345,6 +364,7 @@ function matchesQuery(haystack, tokens) {
  */
 export function filterRecords(records, filters = {}, index = null, referenceDate = new Date()) {
   const f = { ...DEFAULT_FILTERS, ...filters };
+  const activeReviews = reviewFilters(f);
   const tokens = normalizeText(f.q).split(' ').filter(Boolean);
   const state = f.state && f.state !== 'all' ? String(f.state).toUpperCase() : null;
   const out = [];
@@ -357,6 +377,7 @@ export function filterRecords(records, filters = {}, index = null, referenceDate
     if (f.website === 'has' && !r.website) continue;
     if (f.website === 'missing' && r.website) continue;
     if (f.policy !== 'all' && !matchesPolicyFilter(r, f.policy, referenceDate)) continue;
+    if (activeReviews.some(({ key }) => reviewFilterValue(r, key) !== f[REVIEW_SORT_PREFIX + key])) continue;
     if (tokens.length) {
       const hay = index ? index[i] : buildSearchIndex([r])[0];
       if (!matchesQuery(hay, tokens)) continue;
@@ -513,6 +534,11 @@ export function parseQueryParams(search) {
   if (web && WEBSITE_VALUES.includes(web)) f.website = web;
   const policy = p.get('policy');
   if (policy && POLICY_VALUES.includes(policy)) f.policy = policy;
+  const params = Object.fromEntries(p);
+  for (const { key } of reviewFilters(params)) {
+    const name = REVIEW_SORT_PREFIX + key;
+    f[name] = params[name];
+  }
   return f;
 }
 
@@ -523,6 +549,10 @@ export function buildQueryString(filters = {}) {
   if (f.q && f.q.trim()) p.set('q', f.q.trim());
   for (const k of ['state', 'ownership', 'funding', 'system', 'website', 'policy']) {
     if (f[k] && f[k] !== 'all') p.set(k, f[k]);
+  }
+  for (const { key } of reviewFilters(f)) {
+    const name = REVIEW_SORT_PREFIX + key;
+    p.set(name, f[name]);
   }
   const s = p.toString();
   return s ? `?${s}` : '';
