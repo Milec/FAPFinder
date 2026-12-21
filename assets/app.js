@@ -67,7 +67,7 @@ function messageRow(text, cls = 'placeholder') {
 function renderRow(r) {
   const site = r.website
     ? el('a', { href: r.website, target: '_blank', rel: 'noopener noreferrer', title: r.website },
-        hostnameOf(r.website), el('span', { class: 'sr-only' }, ' (opens in new tab)'))
+        hostnameOf(r.website), el('span', { class: 'sr-only' }, ' for ' + r.name + ' (opens in new tab)'))
     : el('span', { class: 'muted' }, 'Not listed');
   return el('tr', {},
     el('th', { scope: 'row', class: 'col-name' },
@@ -150,6 +150,7 @@ function renderTable() {
     ? `Showing ${fmt.format(p.start)}–${fmt.format(p.end)} of ${fmt.format(p.total)} hospitals${suffix}`
     : `0 of ${fmt.format(all)} hospitals match`;
   els.pager.hidden = p.totalPages <= 1;
+  $('#skip-rows').hidden = els.pager.hidden;
   els.pageInfo.textContent = `Page ${fmt.format(p.page)} of ${fmt.format(p.totalPages)}`;
   const [first, prev, next, last] = els.pager.querySelectorAll('button');
   first.disabled = prev.disabled = p.page <= 1;
@@ -198,7 +199,8 @@ els.pager.addEventListener('click', (e) => {
   const target = { first: 1, prev: state.page - 1, next: state.page + 1, last: total }[btn.dataset.page];
   state.page = target;
   renderTable();
-  document.getElementById('directory').scrollIntoView({ block: 'start' });
+  els.status.focus({ preventScroll: true });
+  els.status.scrollIntoView({ block: 'start' });
 });
 
 for (const th of els.heads) {
