@@ -1,0 +1,49 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { validateDoc } from '../scripts/review/validate-reviews.mjs';
+
+function checked(id) {
+  const result = validateDoc(id);
+  assert.equal(result.status, 'valid', result.errors.join('\n'));
+  return result.review.criteria;
+}
+
+test('Cape Fear and Missouri Delta keep the last two schedule columns distinct', () => {
+  const cape = checked('p-dcd1ac5a6c7aa5c1');
+  assert.match(cape.uninsured_sliding_scale.percentage, /401.500%: 25%/);
+  assert.equal(cape.uninsured_discount_in_fap.percentage, '40%');
+  const delta = checked('p-357294f61afb9880');
+  assert.match(delta.uninsured_sliding_scale.percentage, /200% FPG: \$20.\$40, above 200% FPG: \$50/);
+  assert.equal(delta.uninsured_100pct_charity_care.yes_no, 'No');
+});
+
+test('coverage exceptions are independent of access to other assistance', () => {
+  for (const [id, restriction] of [
+    ['p-6def8a4309d942ea', 'excludes insured cost-sharing'],
+    ['p-dbb1b12aed76f799', 'out-of-network / plan rules only'],
+  ]) {
+    const c = checked(id);
+    assert.equal(c.insured_charity_care.yes_no, 'Yes');
+    assert.equal(c.insured_opt_out_red_flag.percentage, restriction);
+  }
+  const kaweah = checked('p-b79500b005d916f1');
+  assert.equal(kaweah.insured_high_medical_cost_hurdle.yes_no, 'No');
+  assert.match(kaweah.default_payment_plan_cap.percentage, /after essential living expenses/);
+});
+
+test('documentation and discretionary exceptions alone do not establish eligibility', () => {
+  const halifax = checked('p-f74cfa75e795760e');
+  assert.equal(halifax.explicit_medicaid_noncovered_los.yes_no, 'No');
+  assert.equal(halifax.uninsured_discount_in_fap.yes_no, 'No');
+  assert.equal(halifax.excludes_cash_pay_special_pricing.yes_no, 'Yes');
+  const emanuel = checked('p-c1825f4a29873e5d');
+  assert.equal(emanuel.includes_international_patients.yes_no, 'No');
+  assert.equal(emanuel.presumptive_eligibility.yes_no, 'No');
+  const cascade = checked('p-54db359998a67e43');
+  assert.equal(cascade.catastrophic_tier_above_fpg.yes_no, 'No');
+  assert.equal(cascade.presumptive_eligibility.yes_no, 'Yes');
+  const tmh = checked('p-bc6a48e6babd6211');
+  assert.equal(tmh.uninsured_discount_in_fap.percentage, '30%');
+  assert.equal(tmh.catastrophic_tier_above_fpg.yes_no, 'No');
+  assert.equal(checked('h-1971006d79405eb2').insured_charity_care.percentage, '<300% FPG');
+});

@@ -9,7 +9,7 @@
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
-      "percentage": "125% FPG"
+      "percentage": "<125% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
@@ -52,7 +52,7 @@
       "percentage": null
     },
     "includes_international_patients": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "default_payment_plan_cap": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Emanuel Medical Center (Georgia) Indigent and Charity policy, revised 10/2022. Income below 125% FPG: all debt forgiven; above 125% to 250% FPG: sliding scale (percentages not stated). For uninsured or underinsured patients. 'Medical Indigency' mentioned with no trigger. Requires Georgia residency unless emergency, and excludes non-citizens except for emergency services (counted as conditional international eligibility)."
+  "summary": "Emanuel Medical Center offers uninsured and underinsured patients full forgiveness below 125% FPG and a sliding reduction above 125% through 250% FPG. Exactly 125% is unclear. The emergency exceptions concern Georgia residency and US citizenship without expressly addressing residents of other countries. The application is mandatory and medical indigency has no defined cost trigger."
 }

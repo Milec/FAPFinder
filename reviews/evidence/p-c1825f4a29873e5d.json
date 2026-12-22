@@ -1,7 +1,7 @@
 {
   "docId": "p-c1825f4a29873e5d",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T18:07:46.656Z",
+  "reviewer": "OpenAI Codex (v2 re-review)",
+  "reviewed_at": "2026-12-22T15:28:42Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -17,7 +17,7 @@
   "criteria": {
     "uninsured_100pct_charity_care": {
       "quotes": [
-        "patients whose income is below 125% of the Federal Poverty Guidelines may qualify to have all debt incurred forgiven"
+        "Under this policy, patients whose income is below 125% of the Federal Poverty Guidelines may qualify to have all debt incurred forgiven."
       ],
       "page": 1
     },
@@ -41,6 +41,7 @@
     },
     "includes_international_patients": {
       "quotes": [
+        "Must be a legal resident of Georgia unless a true emergent situation.",
         "With the exception of emergency services, patients who are not considered to be a U.S. citizen"
       ],
       "page": 3
@@ -48,6 +49,12 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "All patients applying for financial assistance must complete a Financial Assistance Application Form."
+      ],
+      "page": 4
     }
   }
 }
