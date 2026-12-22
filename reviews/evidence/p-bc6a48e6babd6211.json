@@ -1,7 +1,7 @@
 {
   "docId": "p-bc6a48e6babd6211",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T18:03:44.109Z",
+  "reviewer": "OpenAI Codex (v2 re-review)",
+  "reviewed_at": "2026-12-22T15:28:42Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -29,9 +29,9 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Between 201%-400% of the Federal Poverty Guidelines The applicant is liable for the patient responsibility multiplied by the AGB percentage described in Appendix"
-      ],
-      "page": 4
+        "Between 201%-400% of the Federal Poverty Guidelines The applicant is liable for the patient responsibility multiplied by the AGB percentage described in Appendix 1.",
+        "the amounts generally billed (AGB) percentage for Fiscal Year 202 6 is 20% of charges."
+      ]
     },
     "insured_charity_care": {
       "quotes": [
@@ -41,9 +41,10 @@
     },
     "catastrophic_tier_above_fpg": {
       "quotes": [
-        "Total charges exceed 25% of the applicant's annual income The applicant is eligible for 100% assistance, and all charges are waived."
-      ],
-      "page": 4
+        "Total charges exceed 25% of the applicant's annual income The applicant is eligible for 100% assistance, and all charges are waived.",
+        "However, in no case shall the Provider's charges for a patient whose family income exceeds four times the federal poverty level for a family of four be considered charity.",
+        "the ability t o pay a portion of the services, TMH may collect a maximum of the AGB and apply charity for the remaining balance."
+      ]
     },
     "presumptive_eligibility": {
       "quotes": [

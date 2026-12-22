@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–400% FPG: 75%–25% discount"
+      "percentage": "201–300% FPG: 75%, 301–400%: 50%, 401–500%: 25%"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Cape Fear Valley Health System financial assistance policy, effective 1/1/2025. All self-pay patients get an automatic 40% discount off the fee schedule; FAP adds free care at or below 200% FPG and a 75%–25% sliding scale for 201–400% FPG (500% tier 0%). Underinsured patients may qualify for the remaining balance after insurance. Presumptive charity under 250% FPG, Medicaid-pending accounts and deceased with no estate. Covers hospital and professional services (appendix lists not readable). No Medicare, international or payment-plan terms."
+  "summary": "Cape Fear Valley gives all self-pay patients 40% off before additional aid, and underinsured patients may also qualify. Free care extends through 200% FPG. The narrative stops at 400% FPG, but Appendix B lists 75% at 201–300%, 50% at 301–400%, 25% at 401–500% and 0% above 500% FPG. Self-pay accounts below 250% FPG can receive presumptive charity. Professional services are covered and balances over 15,000 may prompt a general asset review."
 }

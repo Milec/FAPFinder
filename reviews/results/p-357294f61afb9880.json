@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "101–200% FPG: $20–$50 per visit; ≤100% FPG $5"
+      "percentage": "≤100% FPG: $5, 125–200% FPG: $20–$40, above 200% FPG: $50, testing extra"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Missouri Delta Physician Services Rural Health Clinics Sliding Fee Discount policy (filed as Uninsured Discount, but it is an income-based discount program on FPG for uninsured and underinsured; clinic visits and POCT charges only). Effective 12/14/2020, revised 01/2021 and 9/2025. At or below 100% FPG pay a $5 nominal fee (not a pure write-off); 101–200% FPG flat fees $20–$50 by tier. No presumptive or insured-exclusion language."
+  "summary": "Missouri Delta Physician Services offers sliding fees for rural clinic visits and point-of-care testing to uninsured and underinsured patients. A $5 nominal charge applies through 100% FPG unless separately waived. The schedule shows $20, $30, $35 and $40 at 125%, 150%, 175% and 200% FPG, respectively, plus testing charges. Although the narrative ends at 200% FPG, the $50 visit fee appears in the above-200% column."
 }

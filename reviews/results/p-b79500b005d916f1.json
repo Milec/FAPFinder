@@ -13,7 +13,7 @@
     },
     "uninsured_sliding_scale": {
       "yes_no": "Yes",
-      "percentage": "201–600% FPG: expected payment limited to Medicare/Medi-Cal amount"
+      "percentage": "201–600% FPG: higher of Medicare or Medi-Cal rate"
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -57,8 +57,8 @@
     },
     "default_payment_plan_cap": {
       "yes_no": "Yes",
-      "percentage": "10% of monthly family income, no interest"
+      "percentage": "10% of monthly family income after essential living expenses, no interest"
     }
   },
-  "summary": "Kaweah Health (California) Financial Assistance Program approved 01/06/2026. Full write-off up to 200% FPG for insured, underinsured and self-pay; discounted care at 201-600% FPG limits expected payment to the greater of Medicare or Medi-Cal. Medi-Cal denied days and non-covered services are charity. High-medical-cost path (<=400% FPG, costs >10% of income) is a supplement, not a hurdle on the regular tiers. Payment plans capped at 10% of monthly income. Non-employed physicians not covered."
+  "summary": "Kaweah Health grants full relief through 200% FPG and caps charges at the higher of the Medicare or Medi-Cal amounts for 201–600% FPG. Insured patients have multiple paths, including denied stays or exhausted benefits, so a 10% annual cost threshold is not universal. Medi-Cal denied days and non-covered services qualify. Interest-free payments cannot exceed 10% of monthly family income after essential living expenses. Separately billed physician discounts are handled by the physician billing company."
 }

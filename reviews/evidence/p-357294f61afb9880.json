@@ -1,7 +1,7 @@
 {
   "docId": "p-357294f61afb9880",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T12:00:00Z",
+  "reviewer": "OpenAI Codex (v2 re-review)",
+  "reviewed_at": "2026-12-22T15:28:42Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -17,7 +17,8 @@
   "criteria": {
     "uninsured_sliding_scale": {
       "quotes": [
-        "Those with incomes above 100% poverty, but at or below 200% poverty, will be charged according to the attached sliding fee schedule."
+        "Those with incomes at or below 100% poverty will be required to pay a nominal fee of $5.00. Those with incomes above 100% poverty, but at or below 200% poverty, will be charged according to the attached sliding fee schedule.",
+        "POVERTY LEVEL AT OR BELOW 100% 125% 150% 175% 200% Above 200% FAMILY SIZE NOMINAL FEE($5) $20.00 +$10.00 if *POCT needed $30.00 +$15.00 if POCT needed $35.00 +$20.00 if POCT needed $40.00 +$25.00 if POCT needed $50.00 +$30.00 if POCT needed"
       ]
     },
     "insured_charity_care": {
@@ -36,8 +37,16 @@
     },
     "covers_physician_services": {
       "quotes": [
-        "to provide essential services regardless of the patient's ability to pay. This policy makes available discounted services for those in need."
+        "It is the policy Missouri Delta Physician Services-Rural Health Clinics and the providers listed on each clinic page",
+        "The Sliding Fee Discount Program will only be made available for Clinics visit and point of care testing charges with Missouri Delta Physician Services Rural Health Clinics."
       ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients receiving a full discount will be assessed a $5 nominal charge per visit.",
+        "Waiving charges may only be used in special circumstances and must be approved by Business Office Manager or CFO."
+      ],
+      "page": 3
     }
   }
 }

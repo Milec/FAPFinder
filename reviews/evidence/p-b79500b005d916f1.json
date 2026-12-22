@@ -1,7 +1,7 @@
 {
   "docId": "p-b79500b005d916f1",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T18:05:26.357Z",
+  "reviewer": "OpenAI Codex (v2 re-review)",
+  "reviewed_at": "2026-12-22T15:28:42Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -23,7 +23,8 @@
     },
     "uninsured_sliding_scale": {
       "quotes": [
-        "Discounted Care will be granted to Financially Qualified Patients earning between 201% and 600% of the Federal Poverty Level"
+        "Discounted Care will be granted to Financially Qualified Patients earning between 201% and 600% of the Federal Poverty Level based on the most recent Federal Poverty Guidelines.",
+        "expected payment for services will be limited to the amount Kaweah Health would have received from Medicare or Medi-Cal, whichever is greater."
       ],
       "page": 6
     },
@@ -57,9 +58,16 @@
     },
     "default_payment_plan_cap": {
       "quotes": [
-        "monthly payments cannot exceed more than ten percent of a patient's family income for a month after deductions for essential living expenses"
+        "A reasonable payment plan means monthly payments cannot exceed more than ten percent of a patient's family income for a month after deductions for essential living expenses",
+        "Kaweah Health will make available reasonable, no- interest payment plans for patients qualifying for Discounted Care under this policy."
       ],
       "page": 10
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": [
+        "Patients with third-party insurance whose benefits under insurance have been exhausted prior to admission or whose insurance has denied stays, denied days of care, or refused payment for medically necessary services."
+      ],
+      "page": 3
     }
   }
 }

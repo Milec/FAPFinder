@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:10:35.568Z",
+ "generated_at": "2026-12-22T15:28:44.790Z",
  "criteria": [
   "uninsured_discount_in_fap",
   "uninsured_100pct_charity_care",
@@ -2595,8 +2595,8 @@
    "hospital_ids": [
     "cms-501325"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T12:08:10.997Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "h-1971006d79405eb2.md",
    "policy_type": "FAP",
    "effective_or_approval_date": null,
@@ -2615,7 +2615,7 @@
     },
     "insured_charity_care": {
      "yes_no": "Yes",
-     "percentage": "300% FPG"
+     "percentage": "<300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -41994,8 +41994,8 @@
    "hospital_ids": [
     "cms-260113"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T12:00:00Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-357294f61afb9880.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "9/2025",
@@ -42010,7 +42010,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "101–200% FPG: $20–$50 per visit; ≤100% FPG $5"
+     "percentage": "≤100% FPG: $5, 125–200% FPG: $20–$40, above 200% FPG: $50, testing extra"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -42057,7 +42057,7 @@
      "percentage": null
     }
    },
-   "summary": "Missouri Delta Physician Services Rural Health Clinics Sliding Fee Discount policy (filed as Uninsured Discount, but it is an income-based discount program on FPG for uninsured and underinsured; clinic visits and POCT charges only). Effective 12/14/2020, revised 01/2021 and 9/2025. At or below 100% FPG pay a $5 nominal fee (not a pure write-off); 101–200% FPG flat fees $20–$50 by tier. No presumptive or insured-exclusion language."
+   "summary": "Missouri Delta Physician Services offers sliding fees for rural clinic visits and point-of-care testing to uninsured and underinsured patients. A $5 nominal charge applies through 100% FPG unless separately waived. The schedule shows $20, $30, $35 and $40 at 125%, 150%, 175% and 200% FPG, respectively, plus testing charges. Although the narrative ends at 200% FPG, the $50 visit fee appears in the above-200% column."
   },
   {
    "docId": "p-3589cd79c3616c57",
@@ -84975,8 +84975,8 @@
    "hospital_ids": [
     "cms-050057"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T18:05:26.357Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-b79500b005d916f1.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2026-01-06",
@@ -84991,7 +84991,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–600% FPG: expected payment limited to Medicare/Medi-Cal amount"
+     "percentage": "201–600% FPG: higher of Medicare or Medi-Cal rate"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -85035,10 +85035,10 @@
     },
     "default_payment_plan_cap": {
      "yes_no": "Yes",
-     "percentage": "10% of monthly family income, no interest"
+     "percentage": "10% of monthly family income after essential living expenses, no interest"
     }
    },
-   "summary": "Kaweah Health (California) Financial Assistance Program approved 01/06/2026. Full write-off up to 200% FPG for insured, underinsured and self-pay; discounted care at 201-600% FPG limits expected payment to the greater of Medicare or Medi-Cal. Medi-Cal denied days and non-covered services are charity. High-medical-cost path (<=400% FPG, costs >10% of income) is a supplement, not a hurdle on the regular tiers. Payment plans capped at 10% of monthly income. Non-employed physicians not covered."
+   "summary": "Kaweah Health grants full relief through 200% FPG and caps charges at the higher of the Medicare or Medi-Cal amounts for 201–600% FPG. Insured patients have multiple paths, including denied stays or exhausted benefits, so a 10% annual cost threshold is not universal. Medi-Cal denied days and non-covered services qualify. Interest-free payments cannot exceed 10% of monthly family income after essential living expenses. Separately billed physician discounts are handled by the physician billing company."
   },
   {
    "docId": "p-b799c381c6a6df14",
@@ -86678,8 +86678,8 @@
    "hospital_ids": [
     "cms-100135"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T18:03:44.109Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-bc6a48e6babd6211.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2026-09-30",
@@ -86694,7 +86694,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: reduced to AGB"
+     "percentage": "201–400% FPG: patient responsibility × AGB 20%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -86705,8 +86705,8 @@
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "Yes",
-     "percentage": "charges >25% of annual income: 100%"
+     "yes_no": "No",
+     "percentage": null
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
@@ -86741,7 +86741,7 @@
      "percentage": null
     }
    },
-   "summary": "Tallahassee Memorial HealthCare FAP, effective 09/30/2026. Free care at or below 200% FPG; 201-400% FPG pay patient responsibility times AGB (20%); all uninsured patients get a 30% discount regardless of application, so Combined. Charges over 25% of annual income get 100% assistance (Florida statute; no ceiling in the table). Wide presumptive list (WIC, food stamps, homeless, Medicaid non-covered charges at non-credentialed providers). TMH-employed physicians covered; Appendix 2 groups mostly excluded. Insured access inferred from the Medicaid non-covered-charges path."
+   "summary": "Tallahassee Memorial grants all uninsured patients 30% off, full assistance through 200% FPG and patient responsibility multiplied by AGB (20%) at 201–400% FPG. The table grants full aid for charges over 25% of annual income, but the catastrophic section cites a ceiling of four times the poverty level for a family of four and allows collection up to AGB. Eligibility above the regular tiers is unclear. Some Medicaid non-covered charges qualify presumptively. Employed physicians at listed sites are covered."
   },
   {
    "docId": "p-bc7e97315812ee4a",
@@ -88226,8 +88226,8 @@
    "hospital_ids": [
     "cms-110109"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T18:07:46.656Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-c1825f4a29873e5d.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "10/2022",
@@ -88238,7 +88238,7 @@
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
-     "percentage": "125% FPG"
+     "percentage": "<125% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
@@ -88281,7 +88281,7 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "default_payment_plan_cap": {
@@ -88289,7 +88289,7 @@
      "percentage": null
     }
    },
-   "summary": "Emanuel Medical Center (Georgia) Indigent and Charity policy, revised 10/2022. Income below 125% FPG: all debt forgiven; above 125% to 250% FPG: sliding scale (percentages not stated). For uninsured or underinsured patients. 'Medical Indigency' mentioned with no trigger. Requires Georgia residency unless emergency, and excludes non-citizens except for emergency services (counted as conditional international eligibility)."
+   "summary": "Emanuel Medical Center offers uninsured and underinsured patients full forgiveness below 125% FPG and a sliding reduction above 125% through 250% FPG. Exactly 125% is unclear. The emergency exceptions concern Georgia residency and US citizenship without expressly addressing residents of other countries. The application is mandatory and medical indigency has no defined cost trigger."
   },
   {
    "docId": "p-c20a9fbad2e76337",
@@ -98692,8 +98692,8 @@
     "cms-340188",
     "cms-341315"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T07:06:21.959Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-dcd1ac5a6c7aa5c1.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2025-01-01",
@@ -98708,7 +98708,7 @@
     },
     "uninsured_sliding_scale": {
      "yes_no": "Yes",
-     "percentage": "201–400% FPG: 75%–25% discount"
+     "percentage": "201–300% FPG: 75%, 301–400%: 50%, 401–500%: 25%"
     },
     "insured_charity_care": {
      "yes_no": "Yes",
@@ -98755,7 +98755,7 @@
      "percentage": null
     }
    },
-   "summary": "Cape Fear Valley Health System financial assistance policy, effective 1/1/2025. All self-pay patients get an automatic 40% discount off the fee schedule; FAP adds free care at or below 200% FPG and a 75%–25% sliding scale for 201–400% FPG (500% tier 0%). Underinsured patients may qualify for the remaining balance after insurance. Presumptive charity under 250% FPG, Medicaid-pending accounts and deceased with no estate. Covers hospital and professional services (appendix lists not readable). No Medicare, international or payment-plan terms."
+   "summary": "Cape Fear Valley gives all self-pay patients 40% off before additional aid, and underinsured patients may also qualify. Free care extends through 200% FPG. The narrative stops at 400% FPG, but Appendix B lists 75% at 201–300%, 50% at 301–400%, 25% at 401–500% and 0% above 500% FPG. Self-pay accounts below 250% FPG can receive presumptive charity. Professional services are covered and balances over 15,000 may prompt a general asset review."
   },
   {
    "docId": "p-dcdc97046e8934a0",
@@ -101997,15 +101997,15 @@
     "cms-100017",
     "cms-100330"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T12:05:37.909Z",
+   "reviewer": "OpenAI Codex (v2 re-review)",
+   "reviewed_at": "2026-12-22T15:28:42Z",
    "file_name": "p-f74cfa75e795760e.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2025-08-01",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "Yes",
-     "percentage": "20% self-pay; +25% prompt pay"
+     "yes_no": "No",
+     "percentage": null
     },
     "uninsured_100pct_charity_care": {
      "yes_no": "Yes",
@@ -102025,14 +102025,14 @@
     },
     "catastrophic_tier_above_fpg": {
      "yes_no": "Yes",
-     "percentage": ">200–400% FPG, hospital expenses >25% of income"
+     "percentage": ">200–400% FPG, hospital expenses >25% of annual household income"
     },
     "presumptive_eligibility": {
      "yes_no": "Yes",
-     "percentage": "100%"
+     "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "Yes",
+     "yes_no": "No",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -102049,7 +102049,7 @@
     },
     "excludes_cash_pay_special_pricing": {
      "yes_no": "Yes",
-     "percentage": "25% prompt pay"
+     "percentage": "20% self-pay plus an additional 25% prompt pay"
     },
     "includes_international_patients": {
      "yes_no": "No",
@@ -102060,7 +102060,7 @@
      "percentage": null
     }
    },
-   "summary": "Halifax Health FAP (latest revision 8/1/2025). Full write-off at or below 200% FPG, and up to 400% FPG when hospital bills exceed 25% of income; separate Catastrophic Charity programs, including balance after insurance. Uninsured patients not eligible for FAP get a 20% self-pay discount plus 25% prompt pay, which the policy points to a separate self-pay policy. Whether those are part of the FAP, and whether the separate policy excludes cash-pay from FAP, is judgment. Independent physicians may not honor the programs."
+   "summary": "Halifax Health offers full relief to uninsured and underinsured patients through 200% FPG, or through 400% FPG when hospital expenses exceed 25% of annual household income. The catastrophic programs exclude households above 400% FPG. The 20% self-pay and additional 25% prompt-pay discounts apply outside FAP eligibility and point to a separate policy, so they are treated as separate pricing. A Medicaid exhaustion voucher is accepted as documentation without explicit coverage of non-covered services or excess days. Presumptive aid may be full or partial, and the asset review is general."
   },
   {
    "docId": "p-f79fbc37d32d3d12",

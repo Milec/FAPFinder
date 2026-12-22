@@ -17,7 +17,7 @@
     },
     "insured_charity_care": {
       "yes_no": "Yes",
-      "percentage": "300% FPG"
+      "percentage": "<300% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",

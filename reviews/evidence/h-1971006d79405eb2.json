@@ -1,7 +1,7 @@
 {
   "docId": "h-1971006d79405eb2",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T12:08:10.997Z",
+  "reviewer": "OpenAI Codex (v2 re-review)",
+  "reviewed_at": "2026-12-22T15:28:42Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -15,7 +15,7 @@
   "criteria": {
     "insured_charity_care": {
       "quotes": [
-        "committed to providing financial assistance to uninsured and under insured individuals who are in need of emergency care, emergency services or medically necessary treatment and have a household income below 300% of the Federal Poverty Level Guidelines (FPL)"
+        "providing financial assistance to uninsured and under insured individuals who are in need of emergency care, emergency services or medically necessary treatment and have a household income below 300% of the Federal Poverty Level Guidelines (FPL)."
       ]
     },
     "insured_opt_out_red_flag": {
