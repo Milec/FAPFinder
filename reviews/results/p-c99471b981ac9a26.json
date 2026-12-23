@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Blanchard Valley Regional Health Center FAP (ADM-110.77), last revised 1/24 (only month/year given). It is for uninsured patients only: a 50% AGB discount for all uninsured accounts, plus charity discounts of 100% (0–150% FPG), 75% (151–200%), 50% (201–225%) and 25% (226–250%) on application. Insured patients are not covered (red flag). Presumptive eligibility applies to uninsured patients. Attachment B lists providers billed and not billed by the system; the text never says outright that physician services are covered, so scored No (ambiguous)."
+  "summary": "Blanchard Valley Regional Health Center FAP (ADM-110.77), last revised 1/24 (only month/year given). It is designed for uninsured patients: a 50% AGB discount for all uninsured accounts, plus charity discounts of 100% (0–150% FPG), 75% (151–200%), 50% (201–225%) and 25% (226–250%) on application. Presumptive eligibility applies to uninsured patients. Attachment B lists providers billed and not billed by the system; the text never says outright that physician services are covered, so scored No (ambiguous). The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

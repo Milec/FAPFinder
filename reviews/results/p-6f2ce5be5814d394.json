@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Knapp Medical Center (Prime Healthcare, TX) FAP, last revised 01/2025. Charity care (100%) for uninsured patients at or below 300% FPL; Discount Payment Program (reduced to AGB / Medicare-Medicaid maximum) at 300–450% FPL or Medically Indigent, for uninsured and for insured patients. Insured patients are barred from Charity Care but can get the Discount Payment Program (including coinsurance/deductibles), so not coded as an opt-out red flag; borderline. Presumptive eligibility covers Medicaid non-covered services and days beyond LOS. Employed/contracted physicians not clearly covered."
+  "summary": "Knapp Medical Center (Prime Healthcare, TX) FAP, last revised 01/2025. Charity care (100%) for uninsured patients at or below 300% FPL; Discount Payment Program (reduced to AGB / Medicare-Medicaid maximum) at 300–450% FPL or Medically Indigent, for uninsured and for insured patients. Insured patients are barred from Charity Care but can get the Discount Payment Program (including coinsurance/deductibles), so the red flag is coded as excluded from charity care only. Presumptive eligibility covers Medicaid non-covered services and days beyond LOS. Employed/contracted physicians not clearly covered."
 }

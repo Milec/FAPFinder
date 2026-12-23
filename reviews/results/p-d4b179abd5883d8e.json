@@ -12,8 +12,8 @@
       "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "Yes",
-      "percentage": "200–500% FPG: lesser of balance or 10% of gross charges (not above AGB)"
+      "yes_no": "No",
+      "percentage": null
     },
     "insured_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Baylor Scott & White Health FAP for hospital facilities (BSWH.FIN.RC.BA.36.P), effective 01/01/2025 (attachment schedules updated 02/01/2026; policy date taken as the main effective date). Financially Indigent: 100% discount at or below 200% FPG. Medically Indigent: 200–500% FPG, bills at least 5% of income, patient owes lesser of balance or 10% of gross charges not above AGB. Applies after all third-party payments. Non-emergency care limited to service-area residents (not an international rule). Physicians covered only if on Attachment C list. The medically indigent tier is scored as catastrophic though it has a 500% ceiling (ambiguous)."
+  "summary": "Baylor Scott & White Health FAP for hospital facilities (BSWH.FIN.RC.BA.36.P), effective 01/01/2025 (attachment schedules updated 02/01/2026; policy date taken as the main effective date). Financially Indigent: 100% discount at or below 200% FPG. Medically Indigent: 200–500% FPG, bills at least 5% of income, patient owes lesser of balance or 10% of gross charges not above AGB. Applies after all third-party payments. Non-emergency care limited to service-area residents (not an international rule). Physicians covered only if on Attachment C list. The medically indigent tier is scored as catastrophic though it has a 500% ceiling (ambiguous). That tier requires high bills, so it is not also scored as a sliding scale."
 }

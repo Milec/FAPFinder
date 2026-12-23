@@ -4,8 +4,8 @@
   "effective_or_approval_date": "2025-07-11",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "27% of gross charges"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": "≤$1,000: 1-year interest-free, ≤$25/month minimum; >$1,000: up to 2 years"
     }
   },
-  "summary": "UMass Memorial Health (MA) combined Financial Assistance and Credit & Collection Policy, effective 2025-07-11. Two layers: state Health Safety Net (0-300% FPL; no deductible under 150%, deductible 150-300%) and Medical Hardship at any income, plus the hospital FAP at 0-600% FPL where eligible patients, insured or not, pay 27% of gross charges. Paid-in-full prompt-pay discount (20%) is offered separately; typed FAP, arguable Combined. The HSN excludes copays and out-of-network care. Hospitals employ no physicians; their services are not covered."
+  "summary": "UMass Memorial Health (MA) combined Financial Assistance and Credit & Collection Policy, effective 2025-07-11. Two layers: state Health Safety Net (0-300% FPL; no deductible under 150%, deductible 150-300%) and Medical Hardship at any income, plus the hospital FAP at 0-600% FPL where eligible patients, insured or not, pay 27% of gross charges. Paid-in-full prompt-pay discount (20%) is offered separately; typed FAP, arguable Combined. The HSN excludes copays and out-of-network care. Hospitals employ no physicians; their services are not covered. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

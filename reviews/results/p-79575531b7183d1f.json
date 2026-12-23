@@ -4,8 +4,8 @@
   "effective_or_approval_date": "2026-08-01",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "201–400% FPG: Medicare payment amount"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": "10% of monthly household income, no interest"
     }
   },
-  "summary": "El Centro Regional Medical Center (CA) FAP, effective 08/01/2026. Free care at or below 200% FPL; at 201-400% uninsured pay the Medicare amount, insured with High Medical Costs (10% of income) pay the gap to Medicare. Uninsured above 400% with a catastrophic event (guideline liability over $150,000) may qualify. Presumptive eligibility, Medi-Cal denied days covered. Medi-Cal share of cost excluded. Medicare cost-sharing may need asset documentation (Medicare bad debt). Physician services excluded. Payment plans capped at 10% of income."
+  "summary": "El Centro Regional Medical Center (CA) FAP, effective 08/01/2026. Free care at or below 200% FPL; at 201-400% uninsured pay the Medicare amount, insured with High Medical Costs (10% of income) pay the gap to Medicare. Uninsured above 400% with a catastrophic event (guideline liability over $150,000) may qualify. Presumptive eligibility, Medi-Cal denied days covered. Medi-Cal share of cost excluded. Medicare cost-sharing may need asset documentation (Medicare bad debt). Physician services excluded. Payment plans capped at 10% of income. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "UP Health System Portage FAP limited to uninsured patients; eligibility by gross family income against FPG, with discount percentages in an Attachment B that is not in the extracted text (table not readable). \"Financial Assistance does not apply to amounts that are covered by insurance.\" Portage Physician Practices are covered providers. Undocumented residents may apply, but non-U.S. residents are not mentioned. No policy date."
+  "summary": "UP Health System Portage FAP for uninsured patients; eligibility by gross family income against FPG, with discount percentages in an Attachment B that is not in the extracted text (table not readable). \"Financial Assistance does not apply to amounts that are covered by insurance.\" Portage Physician Practices are covered providers. Undocumented residents may apply, but non-U.S. residents are not mentioned. No policy date. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

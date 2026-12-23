@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "West Kendall Baptist Hospital web page. Assistance is for uninsured patients only (red flag). It applies to facility and employed physician charges; ED physicians, radiologists, anesthesiologists and some other specialties are required to participate. Eligibility is by household income and resources, but no thresholds or discounts are stated."
+  "summary": "West Kendall Baptist Hospital web page. Assistance is described as for uninsured patients. It applies to facility and employed physician charges; ED physicians, radiologists, anesthesiologists and some other specialties are required to participate. Eligibility is by household income and resources, but no thresholds or discounts are stated. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

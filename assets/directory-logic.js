@@ -8,25 +8,41 @@ export const POLICY_VALUES = ['all', 'checked', 'has_fap', 'missing_fap', 'has_d
 
 /**
  * Policy-review columns (data/hospital-reviews.json, built by scripts/review/validate-reviews.mjs --write).
- * Criterion meanings: reviews/CRITERIA.md. `redFlag` columns highlight a Yes as a problem.
+ * Criterion meanings: reviews/CRITERIA.md; `help` is the plain-language version shown with the evidence. `redFlag` columns highlight a Yes as a problem.
  */
 export const REVIEW_COLUMNS = Object.freeze([
-  { key: 'policy_type', label: 'Policy type', short: 'Type' },
+  { key: 'policy_type', label: 'Policy type', short: 'Type',
+    help: 'FAP: a financial assistance or charity care policy. Combined: also has a discount for uninsured patients whatever their income. Uninsured Discount: only a self-pay discount policy. Other: anything else, such as a summary, form or web page.' },
   { key: 'effective_or_approval_date', label: 'Policy effective / approval date', short: 'Policy date' },
-  { key: 'uninsured_discount_in_fap', label: 'Uninsured discount in FAP', short: 'Uninsured discount' },
-  { key: 'uninsured_100pct_charity_care', label: 'Free (100%) charity care for uninsured', short: '100% charity' },
-  { key: 'uninsured_sliding_scale', label: 'Income-tiered partial discount (sliding scale)', short: 'Sliding scale' },
-  { key: 'insured_charity_care', label: 'Charity care for insured patients', short: 'Insured charity' },
-  { key: 'insured_high_medical_cost_hurdle', label: 'Insured patients must exceed a medical-cost hurdle', short: 'Insured cost hurdle' },
-  { key: 'catastrophic_tier_above_fpg', label: 'Catastrophic / medical-indigence tier above the FPG ceiling', short: 'Catastrophic tier' },
-  { key: 'presumptive_eligibility', label: 'Presumptive eligibility', short: 'Presumptive' },
-  { key: 'explicit_medicaid_noncovered_los', label: 'Explicitly covers Medicaid non-covered services / length-of-stay days', short: 'Medicaid non-covered / LOS' },
-  { key: 'insured_opt_out_red_flag', label: 'Red flag: insured patients excluded / opt-out', short: 'Insured opt-out ⚑', redFlag: true },
-  { key: 'medicare_bad_debt_asset_carveout', label: 'Red flag: Medicare bad-debt asset-test carve-out (42 CFR 413.89)', short: 'Medicare asset carve-out ⚑', redFlag: true },
-  { key: 'covers_physician_services', label: 'Covers physician / professional services', short: 'Physicians' },
-  { key: 'excludes_cash_pay_special_pricing', label: 'Cash-pay / prompt-pay pricing kept separate from FAP', short: 'Cash-pay excluded' },
-  { key: 'includes_international_patients', label: 'International (non-U.S.) patients eligible', short: 'International' },
-  { key: 'default_payment_plan_cap', label: 'Payment-plan cap or standard terms', short: 'Payment-plan cap' },
+  { key: 'uninsured_discount_in_fap', label: 'Uninsured discount in FAP', short: 'Uninsured discount',
+    help: 'Yes means the policy itself gives uninsured patients a general discount. A discount only for patients who qualify for assistance does not count.' },
+  { key: 'uninsured_100pct_charity_care', label: 'Free (100%) charity care for uninsured', short: '100% charity',
+    help: 'Yes means uninsured patients below an income limit get free care.' },
+  { key: 'uninsured_sliding_scale', label: 'Income-tiered partial discount (sliding scale)', short: 'Sliding scale',
+    help: 'Yes means uninsured patients get at least one partial discount that depends on income.' },
+  { key: 'insured_charity_care', label: 'Charity care for insured patients', short: 'Insured charity',
+    help: 'Yes means insured patients can get help with what they still owe, such as deductibles and copays.' },
+  { key: 'insured_high_medical_cost_hurdle', label: 'Insured patients must exceed a medical-cost hurdle', short: 'Insured cost hurdle',
+    help: 'Yes means insured patients qualify only if their medical bills pass a set amount or share of income.' },
+  { key: 'catastrophic_tier_above_fpg', label: 'Catastrophic / medical-indigence tier above the FPG ceiling', short: 'Catastrophic tier',
+    help: 'Yes means patients above the usual income limit can get help when their bills pass a defined threshold.' },
+  { key: 'presumptive_eligibility', label: 'Presumptive eligibility', short: 'Presumptive',
+    help: 'Yes means the hospital can approve patients without a full application, for example because they are on Medicaid.' },
+  { key: 'explicit_medicaid_noncovered_los', label: 'Explicitly covers Medicaid non-covered services / length-of-stay days', short: 'Medicaid non-covered / LOS',
+    help: 'Yes means the policy says charity care covers services or extra days that Medicaid does not pay for.' },
+  { key: 'insured_opt_out_red_flag', label: 'Red flag: insured patients excluded / opt-out', short: 'Insured opt-out ⚑', redFlag: true,
+    help: 'Yes means the policy excludes some or all insured patients, their cost-sharing, or patients who choose not to use their insurance.' },
+  { key: 'medicare_bad_debt_asset_carveout', label: 'Red flag: Medicare bad-debt asset-test carve-out (42 CFR 413.89)', short: 'Medicare asset carve-out ⚑', redFlag: true,
+    help: 'Yes means the policy sets special asset or bad-debt rules for Medicare patients.' },
+  { key: 'covers_physician_services', label: 'Covers physician / professional services', short: 'Physicians',
+    help: 'Yes means the policy says it covers physicians or other professionals.' },
+  { key: 'excludes_cash_pay_special_pricing', label: 'Cash-pay / prompt-pay pricing kept separate from FAP', short: 'Cash-pay excluded',
+    help: 'Yes means cash-pay, prompt-pay or package prices are kept separate from financial assistance.' },
+  { key: 'includes_international_patients', label: 'International (non-U.S.) patients eligible', short: 'International',
+    help: 'Yes means people who live outside the U.S. can qualify, even if only in some cases.' },
+  { key: 'default_payment_plan_cap', label: 'Payment-plan cap or standard terms', short: 'Payment-plan cap',
+    help: 'Yes means payment plans have a set limit or standard terms.' },
+  { key: 'summary', label: "Reviewer's summary", short: 'Summary' },
 ]);
 const REVIEW_KEYS = new Set(REVIEW_COLUMNS.map((c) => c.key));
 export const REVIEW_SORT_PREFIX = 'review.';
@@ -37,7 +53,7 @@ export function attachReviews(records, data) {
   const keys = Array.isArray(data?.criteria) ? data.criteria : [];
   let n = 0;
   for (const r of records) {
-    r.review = expandReviewRow(rows[r.id], keys);
+    r.review = expandReviewRow(rows[r.id], keys, data?.summaries);
     if (r.review) n++;
   }
   return n;
@@ -47,7 +63,7 @@ export function attachReviews(records, data) {
 export function reviewValue(record, key) {
   const rv = record?.review;
   if (!rv) return { state: 'none', text: '', detail: '' };
-  if (key === 'policy_type' || key === 'effective_or_approval_date') {
+  if (key === 'policy_type' || key === 'effective_or_approval_date' || key === 'summary') {
     const v = rv[key];
     return v ? { state: 'text', text: String(v), detail: '' } : { state: 'none', text: '', detail: '' };
   }
@@ -66,6 +82,7 @@ export function reviewFilterValue(record, key) {
 
 function reviewFilters(filters) {
   return REVIEW_COLUMNS.filter(({ key }) => {
+    if (key === 'summary') return false;
     const value = filters[REVIEW_SORT_PREFIX + key];
     if (!value || value === 'all') return false;
     if (value === 'none') return true;
@@ -76,15 +93,42 @@ function reviewFilters(filters) {
 }
 
 /** Expand a compact row ({ t, d, c: ["Y:pct" | "Y" | "N"], docs }) into { policy_type, effective_or_approval_date, criteria, docs }. */
-export function expandReviewRow(row, keys) {
+export function expandReviewRow(row, keys, summaries = {}) {
   if (!row) return null;
   if (!Array.isArray(row.c)) return row; // already expanded
   const criteria = {};
-  keys.forEach((k, i) => {
-    const v = String(row.c[i] ?? 'N');
-    criteria[k] = v.startsWith('Y') ? { yes_no: 'Yes', percentage: v.length > 2 ? v.slice(2) : null } : { yes_no: 'No', percentage: null };
-  });
-  return { policy_type: row.t ?? null, effective_or_approval_date: row.d ?? null, criteria, docs: row.docs || [] };
+  keys.forEach((k, i) => { criteria[k] = expandAnswer(row.c[i]); });
+  const docs = row.docs || [];
+  const summary = docs.map((id) => summaries[id]).filter(Boolean).join('\n\n') || null;
+  return { policy_type: row.t ?? null, effective_or_approval_date: row.d ?? null, criteria, docs, summary };
+}
+
+function expandAnswer(value) {
+  const v = String(value ?? 'N');
+  return v.startsWith('Y') ? { yes_no: 'Yes', percentage: v.length > 2 ? v.slice(2) : null } : { yes_no: 'No', percentage: null };
+}
+
+/**
+ * The documents and passages behind one review answer, from data/review-evidence.json.
+ * A Yes lists the documents that say Yes, a No lists every reviewed document, and the type comes from the first (primary) document.
+ * Returns [{ docId, type, href, kind, answer, quotes: [{ text, page }], note }]; `note` is 'unreadable', 'silent', 'none' or null.
+ */
+export function answerEvidence(record, key, data) {
+  const isType = key === 'policy_type';
+  const wanted = record?.review?.criteria?.[key]?.yes_no;
+  const col = data?.criteria?.indexOf(key) ?? -1;
+  const out = [];
+  for (const docId of (record?.review?.docs || []).slice(0, isType ? 1 : undefined)) {
+    const doc = data?.documents?.[docId];
+    if (!doc) continue;
+    const answer = isType ? { yes_no: doc.t, percentage: null } : expandAnswer(doc.a[col]);
+    if (!isType && wanted === 'Yes' && answer.yes_no !== 'Yes') continue;
+    const found = isType ? doc.type : doc.e[key];
+    const quotes = Array.isArray(found) ? found.map(([text, page]) => ({ text, page })) : [];
+    const note = quotes.length ? null : doc.unreadable ? 'unreadable' : found === 'silent' ? 'silent' : 'none';
+    out.push({ docId, type: doc.t, href: doc.href, kind: doc.kind, answer, quotes, note });
+  }
+  return out;
 }
 
 export function hasReviewRedFlag(record) {

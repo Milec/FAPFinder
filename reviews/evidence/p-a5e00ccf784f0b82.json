@@ -1,7 +1,7 @@
 {
   "docId": "p-a5e00ccf784f0b82",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T12:05:32.845Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -73,6 +73,11 @@
         "Patients who qualify will have their accounts adjusted to twenty-five percent (25%) of their annual household income to be paid over three years."
       ],
       "page": 4
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "claim is denied by Medicaid for a clinical reason and remains unpaid after appeal, the balance is adjusted as Charity Care"
+      ]
     }
   }
 }

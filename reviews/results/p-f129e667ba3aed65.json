@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": "≤10% of monthly household income (CA)"
     }
   },
-  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (COMP-RCC 4.53), effective 6/17/22. 100% charity for uninsured below 200% FPL; patients not qualifying get partial discounts under the Compact or Cash Pay Rates, which the policy counts as Financial Assistance (so Combined). The California addendum adds patients at or below 400% FPL billed no more than Medicare-level payment, and High Medical Costs patients (insured or not) with out-of-pocket over 10% of income. Outside California only uninsured patients qualify, scored as an insured exclusion (ambiguous for an uninsured-focused policy). Presumptive charity includes Medicaid exhausted days."
+  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (COMP-RCC 4.53), effective 6/17/22. 100% charity for uninsured below 200% FPL; patients not qualifying get partial discounts under the Compact or Cash Pay Rates, which the policy counts as Financial Assistance (so Combined). The California addendum adds patients at or below 400% FPL billed no more than Medicare-level payment, and High Medical Costs patients (insured or not) with out-of-pocket over 10% of income. Outside California only uninsured patients qualify, so the red flag is coded as excluded from charity care only, given the California insured path. Presumptive charity includes Medicaid exhausted days."
 }

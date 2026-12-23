@@ -1,7 +1,7 @@
 {
   "docId": "p-8e2cb6d301024027",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T13:06:55.028Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -53,9 +53,8 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "may qualify for the Discount Payment Program based on the conditions discussed in the addendum \"Financial Assistance Discount Payment Program\"."
-      ],
-      "page": 3
+        "does not qualify for Charity Care"
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

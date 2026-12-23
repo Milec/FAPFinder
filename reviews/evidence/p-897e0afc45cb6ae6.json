@@ -1,7 +1,7 @@
 {
   "docId": "p-897e0afc45cb6ae6",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T13:04:20.560Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -15,12 +15,6 @@
     ]
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "Patients that complete the financial assistance application process may be approved for a discount based on the estimated Medicare reimbursement for services provided"
-      ],
-      "page": 2
-    },
     "uninsured_sliding_scale": {
       "quotes": [
         "Patient or responsible party's income must fall below 300% of poverty guidelines."

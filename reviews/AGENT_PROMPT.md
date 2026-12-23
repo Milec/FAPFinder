@@ -2,6 +2,8 @@
 
 You are reviewing hospital financial assistance documents. You are assigned a **batch file**, `reviews/batches/batch-NNN.txt`, which lists one `docId` per line. Review every document in it. Do not review any other document.
 
+Your quotes and `summary` are published. Visitors to the site see them when they click an answer, so write them for a reader who has not seen the policy.
+
 ## Before you start
 
 1. Read `reviews/CRITERIA.md` completely. It defines every field. Apply it literally.
@@ -38,7 +40,10 @@ If `reviews/results/<docId>.json` already exists, it was written under an older 
 - `codebook_version` must be the number at the top of `CRITERIA.md`.
 - Every `Yes` needs at least one quote copied **verbatim** from the Markdown body, 8–400 characters long. Copy the text and trim it to the clause that proves the answer.
 - `insured_opt_out_red_flag` and `medicare_bad_debt_asset_carveout` need a quote even when the answer is `No` (the text that shows insured patients are covered, or that no Medicare carve-out exists). If the document says nothing on the topic, set `"silent": true` instead.
-- `page` is optional. When you give it, use the `## Page N` number.
+- For any other `No`, add a quote when the document has text that led you to it, such as an exclusion. If it says nothing on the topic, set `"silent": true`. Without either, the site can only say that no passage was recorded.
+- Quote the text that shows the `policy_type`, such as the title or purpose statement. The validator does not check these quotes, and any that are not verbatim are left off the site.
+- `page` is optional. When you give it, use the `## Page N` number. The site works out page links from the quote itself.
+- Keep `summary` consistent with your answers. It appears in full beside them.
 
 5. Run `node scripts/review/validate-reviews.mjs --batch reviews/batches/batch-NNN.txt` and fix every error it reports. Do not stop until it prints `N valid, 0 stale, 0 invalid, 0 missing`.
 

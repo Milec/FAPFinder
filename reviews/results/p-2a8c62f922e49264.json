@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -48,7 +48,7 @@
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "includes_international_patients": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded."
+  "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
 }

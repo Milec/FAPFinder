@@ -4,7 +4,7 @@
   "effective_or_approval_date": "04/2025",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Highpoint Health (Ascension Saint Thomas) Sumner FAP, approved/effective 04/2025. Limited to uninsured patients and says assistance does not apply to amounts covered by insurance. Discounts are by FPG band multiplied by gross charges, but the Attachment B table is blank in the extraction, so tiers are Yes with percentage null (table not readable); free-care threshold cannot be determined. Covers owned physician practices; no payment-plan cap."
+  "summary": "Highpoint Health (Ascension Saint Thomas) Sumner FAP, approved/effective 04/2025. Written for uninsured patients and says assistance does not apply to amounts covered by insurance. Discounts are by FPG band multiplied by gross charges, but the Attachment B table is blank in the extraction, so tiers are Yes with percentage null (table not readable); free-care threshold cannot be determined. Covers owned physician practices; no payment-plan cap. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

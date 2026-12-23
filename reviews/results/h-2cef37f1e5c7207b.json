@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Short web page describing Sovah Health's Charity Care Program (no date). Limited to uninsured patients receiving emergency or inpatient non-elective care, with income or resources at or below the Federal Poverty level; care 'may' be discounted or free, so the 100% call is soft and no percent of FPG is stated. Insured patients are not covered (red flag). Payment plans offered but no cap stated."
+  "summary": "Short web page describing Sovah Health's Charity Care Program (no date). Created for uninsured patients receiving emergency or inpatient non-elective care, with income or resources at or below the Federal Poverty level; care 'may' be discounted or free, so the 100% call is soft and no percent of FPG is stated. Payment plans offered but no cap stated. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

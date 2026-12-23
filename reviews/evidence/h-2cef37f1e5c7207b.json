@@ -1,7 +1,7 @@
 {
   "docId": "h-2cef37f1e5c7207b",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T17:02:08.779Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -19,9 +19,7 @@
       ]
     },
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "for patients who come to our facility for emergency treatment who are uninsured, we have created a Charity Care Program"
-      ]
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

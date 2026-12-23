@@ -1,7 +1,7 @@
 {
   "docId": "p-ab65dc0af88561ae",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T12:06:38.431Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -35,9 +35,8 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "will provide free or discounted care to uninsured"
-      ],
-      "page": 1
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources."
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

@@ -1,7 +1,7 @@
 {
   "docId": "h-3810d607f1791b25",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T17:03:38.815Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -13,11 +13,6 @@
     "quotes": []
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "Patients that complete the financial assistance application process may be approved for a discount based on the estimated Medicare reimbursement for services provided"
-      ]
-    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "the only discount that can be granted is a 100% write off of the account balance"

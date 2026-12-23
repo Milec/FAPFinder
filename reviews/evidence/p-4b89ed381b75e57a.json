@@ -1,7 +1,7 @@
 {
   "docId": "p-4b89ed381b75e57a",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T08:04:02.319Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -60,9 +60,8 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "a patient must be uninsured or have exhausted their health insurance benefits"
-      ],
-      "page": 5
+        "Co-pays and deductibles are covered under this Policy."
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

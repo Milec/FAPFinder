@@ -1,7 +1,7 @@
 {
   "docId": "h-bc74728768010a50",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T22:02:39.008Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -17,9 +17,7 @@
       ]
     },
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "for uninsured patients who come to our facility for emergency treatment, we have created a Financial Assistance Program"
-      ]
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

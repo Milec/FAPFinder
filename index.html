@@ -133,7 +133,7 @@
       </div>
 
       <div class="table-tools">
-        <span>Select a column to sort results</span>
+        <span>Select a column to sort results<span class="evidence-hint">. Select a Yes, No or Type to see the evidence</span></span>
         <a href="#pager" id="skip-rows" hidden>Jump to pagination ↓</a>
       </div>
       <div id="scroll-tools" hidden>
@@ -245,5 +245,16 @@
       </div>
     </div>
   </div>
+
+  <dialog class="evidence-dialog" id="evidence-dialog" aria-labelledby="evidence-title">
+    <header class="modal-header">
+      <div class="modal-meta">
+        <h2 id="evidence-title" class="modal-title"></h2>
+        <p id="evidence-hospital" class="modal-subtitle"></p>
+      </div>
+      <button type="button" id="evidence-close" class="btn btn-secondary btn-sm" autofocus>Close</button>
+    </header>
+    <div class="evidence-body" id="evidence-body" tabindex="0" role="region" aria-labelledby="evidence-title"></div>
+  </dialog>
 </body>
 </html>

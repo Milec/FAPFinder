@@ -381,3 +381,35 @@ summary { color: var(--accent); cursor: pointer; font-weight: 600; padding-block
   .directory.show-review tbody td.col-review { grid-template-columns: 42% minmax(0, 1fr); gap: .5rem; }
   .rv { justify-self: start; }
 }
+
+/* Review answers open their evidence; the summary is the last column */
+.rv-btn { font-family: inherit; line-height: 1.5; min-width: 2.75rem; min-height: 1.75rem; padding-inline: .5rem; text-align: center; cursor: pointer; }
+.rv-btn:hover { text-decoration: underline; border-color: currentColor; }
+.rv-type { color: var(--accent); background: var(--accent-soft); }
+.evidence-hint { display: none; }
+body:has(.directory.show-review) .evidence-hint { display: inline; }
+.rv-summary { font-size: .85rem; line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
+.rv-summary.is-clamped { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; }
+.rv-more { font: inherit; font-size: .8rem; font-weight: 600; margin-top: .2rem; padding: .2rem 0; border: 0; background: none; color: var(--accent); text-decoration: underline; cursor: pointer; }
+.evidence-dialog {
+  width: min(720px, calc(100% - 2rem)); max-height: min(85vh, 860px); padding: 0; color: var(--ink); background: var(--bg);
+  border: 2px solid var(--rule-strong); border-radius: var(--radius); box-shadow: 0 24px 60px rgba(0, 0, 0, .35); overflow: hidden;
+}
+.evidence-dialog[open] { display: flex; flex-direction: column; }
+.evidence-dialog::backdrop { background: rgba(17, 20, 24, .72); }
+.evidence-dialog .modal-header { flex-wrap: nowrap; }
+.evidence-body { overflow-y: auto; padding: 1rem 1.15rem 1.25rem; }
+.evidence-body p { margin: 0 0 .75rem; }
+.evidence-answer { font-weight: 600; }
+.evidence-help, .evidence-note { color: var(--ink-2); font-size: .92rem; }
+.evidence-doc { border-top: 1px solid var(--rule); padding-top: .85rem; margin-top: 1rem; }
+.evidence-doc-head { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; flex-wrap: wrap; margin-bottom: .6rem; }
+.evidence-doc h3 { font-size: 1rem; margin: 0; }
+.evidence-doc h4 { font-size: .85rem; margin: 1rem 0 .25rem; color: var(--ink-2); }
+.evidence-quote { margin: 0 0 .75rem; padding: .6rem .85rem; background: var(--paper); border-left: 3px solid var(--accent); }
+.evidence-quote blockquote { margin: 0; overflow-wrap: anywhere; }
+.evidence-quote figcaption { margin-top: .3rem; font-size: .85rem; }
+.evidence-summary p { font-size: .92rem; margin: 0; }
+@media screen and (min-width: 901px) {
+  .directory thead th.col-summary, .directory td.col-summary { min-width: 26rem; }
+}

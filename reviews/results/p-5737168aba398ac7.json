@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Prime Healthcare (St. Joseph Medical Center, Kansas City MO) Patient Financial Assistance Policy, last revised 02/2025. Charity Care (100% write-off) for self-pay patients up to 350% FPL; a Discount Payment Program for uninsured, inadequately insured and insured patients up to 450% FPL, capped at AGB, with an interest-free plan. Insured patients are barred from Charity Care (coded excludes all insured) but can get the discount program. Broad presumptive eligibility incl. Medicaid non-covered services and length-of-stay days. Non-employed physicians not covered."
+  "summary": "Prime Healthcare (St. Joseph Medical Center, Kansas City MO) Patient Financial Assistance Policy, last revised 02/2025. Charity Care (100% write-off) for self-pay patients up to 350% FPL; a Discount Payment Program for uninsured, inadequately insured and insured patients up to 450% FPL, capped at AGB, with an interest-free plan. Insured patients are barred from Charity Care (coded as excluded from charity care only) but can get the discount program. Broad presumptive eligibility incl. Medicaid non-covered services and length-of-stay days. Non-employed physicians not covered."
 }

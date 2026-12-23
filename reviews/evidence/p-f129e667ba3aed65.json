@@ -1,7 +1,7 @@
 {
   "docId": "p-f129e667ba3aed65",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T02:04:07.242Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -63,8 +63,7 @@
     "insured_opt_out_red_flag": {
       "quotes": [
         "Financially Indigent: An Uninsured Patient with an annual Income below 200% of the Federal Poverty Level"
-      ],
-      "page": 2
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [

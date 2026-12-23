@@ -1,7 +1,7 @@
 {
   "docId": "p-f9eb5e57891cf4c0",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:11:24.186Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:20:09.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -47,9 +47,8 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Insured Patients whose Family Income is at or below 400% of the FPL will be eligible for Financial Assistance for co-pay, deductible, and co-insurance amounts"
-      ],
-      "page": 2
+        "may exclude services that are covered by an insurance program including services covered when provided at another provider location but are not covered at MercyOne Ministry hospitals"
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

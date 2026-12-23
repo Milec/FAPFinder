@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Baptist Health South Florida web page for Bethesda Hospital West describing the financial assistance application and required documents. It says the program assists uninsured patients for emergent care, treated as excluding insured patients. No thresholds or discounts. Listed specialty physicians and Baptist Health Medical Group physicians participate in the FAP. No policy date."
+  "summary": "Baptist Health South Florida web page for Bethesda Hospital West describing the financial assistance application and required documents. It says the program assists uninsured patients for emergent care. No thresholds or discounts. Listed specialty physicians and Baptist Health Medical Group physicians participate in the FAP. No policy date. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

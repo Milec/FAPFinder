@@ -8,12 +8,12 @@
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–25%"
     },
     "insured_charity_care": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "One-page 2026 charity care guideline table: FPL dollar amounts by household size with 100% write-off at 200% FPL and 75%/50%/25% write-offs at 300/350/400%. It does not mention insured or uninsured status, so payer-specific criteria are treated as No (ambiguous: tiers likely apply to anyone). Also states 'Maximum Yearly Out of Pocket: 20% of family gross income' without explanation. No policy date."
+  "summary": "One-page 2026 charity care guideline table: FPL dollar amounts by household size with 100% write-off at 200% FPL and 75%/50%/25% write-offs at 300/350/400%. It does not mention insured or uninsured status, so the write-off tiers are scored as applying to uninsured patients and insured criteria stay No. Also states 'Maximum Yearly Out of Pocket: 20% of family gross income' without explanation. No policy date."
 }

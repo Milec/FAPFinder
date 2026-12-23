@@ -1,7 +1,7 @@
 {
   "docId": "p-4e7607e64a9f0f35",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T08:04:02.380Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -16,12 +16,6 @@
     ]
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "Patients with no insurance coverage will have an adjustment applied to the gross charges as determined by the individual hospital, identified as \"Self-Pay Discount.\""
-      ],
-      "page": 3
-    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "For those whose income is at or below 200% of the Federal Poverty Level, they will receive a 100% discount based on income and family size"

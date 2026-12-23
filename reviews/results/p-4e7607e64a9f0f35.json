@@ -4,8 +4,8 @@
   "effective_or_approval_date": "2026-06-09",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "AGB 75%"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Alleghany/Mountains Health-system Financial Assistance Policy (PA); last revision 6/9/26. Uninsured patients get an automatic Self-Pay Discount to AGB (75%) classed as uncompensated care, not charity; FAP gives 100% to 200% FPL and 75/50/25% to 350% FPL. Insured patients get help with deductibles, coinsurance and copays, and Medicaid length-of-stay days. Red flag: patients who elect self-pay by request get no assistance, and out-of-network elective services are excluded. Medicare bad debt and charity are mutually exclusive; asset limit $10,000/person. Whether the AGB discount counts as part of the FAP is unclear; scored Yes."
+  "summary": "Alleghany/Mountains Health-system Financial Assistance Policy (PA); last revision 6/9/26. Uninsured patients get an automatic Self-Pay Discount to AGB (75%) classed as uncompensated care, not charity; FAP gives 100% to 200% FPL and 75/50/25% to 350% FPL. Insured patients get help with deductibles, coinsurance and copays, and Medicaid length-of-stay days. Red flag: patients who elect self-pay by request get no assistance, and out-of-network elective services are excluded. Medicare bad debt and charity are mutually exclusive; asset limit $10,000/person. The policy says the AGB discount is not charity, so uninsured_discount_in_fap is No."
 }
