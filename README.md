@@ -33,10 +33,11 @@ The data contract is in [`SCHEMA.md`](SCHEMA.md).
 | `scripts/backfill-combined.mjs` | Re-reads every stored FAP and marks charity care / uninsured discount `combined_in_fap` where the full document covers them |
 | `scripts/audit-blobs.mjs`, `scripts/pdf-text.mjs` | The PDF content gate (is this really a FAP?) and the dependency-free PDF text reader behind it |
 | `scripts/generate-waf-queue.mjs` | Writes [`docs/waf-manual-queue.md`](docs/waf-manual-queue.md), the remaining WAF-blocked hospitals grouped by resolution path |
-| `scripts/review/{build-docs,make-batches,validate-reviews}.mjs` | Policy-review pipeline: convert policies to Markdown and queue them, batch them for agents, validate reviews against schema + evidence and write `data/policy-reviews.json` / `data/hospital-reviews.json` (site columns) |
+| `scripts/review/{build-docs,make-batches,validate-reviews}.mjs` | Policy-review pipeline: convert policies to Markdown and queue them, batch them for agents, validate reviews against schema + evidence and write the review files the site loads |
+| `data/hospital-reviews.json`, `data/review-evidence.json`, `data/policy-reviews.json` | Generated review data: site columns and summaries, the quotes shown when a visitor clicks an answer, and the full per-document reviews |
 | `scripts/regulations/build-kb.mjs` | Downloads the regulation sources into `regulations/raw/` and converts them to Markdown (`--offline` re-converts only) |
 | **Docs** | |
-| [`reviews/`](reviews/README.md) | Agent policy-review workflow: Markdown copies of every stored policy, the 14-criterion codebook, agent prompt, review schema, and the reviews with their evidence quotes |
+| [`reviews/`](reviews/README.md) | Agent policy-review workflow: Markdown copies of every stored policy, the 14-criterion codebook, agent prompt, review schema, and the reviews with their evidence quotes. Also covers how the site shows them |
 | [`regulations/`](regulations/README.md) | Offline Worksheet S-10 / FAP regulatory knowledge base (PRM 15-2 §4012, CMS/MAC S-10 audit FAQs, 42 CFR 413.89, 26 CFR 1.501(r)-4), a one-page scoring rubric and `manifest.json` |
 | [`docs/access-resolution-guide.md`](docs/access-resolution-guide.md) | What the project will and won't do about WAF-blocked sites, and the sanctioned ways to resolve them |
 | `docs/research/` | Web-search research batches and the headed-browser run logs ([summary](docs/research/headed/README.md)) |
@@ -94,6 +95,8 @@ Hospitals that share a system PDF share one request. In December 2026 that was a
 - **Unchanged:** a `304` response or the same hash; nothing is downloaded or rewritten.
 - **New version:** a changed FAP has to pass the content gate before it replaces the stored copy, and the previous version moves to `archive` (the site shows it in the version history).
 - **Failed or blocked:** the request only increments `consecutiveFailures` and never discards a policy.
+
+A new version is a new document to the review workflow, so its hospitals need a fresh review. After a refresh, run the [policy review stages](reviews/README.md#stages) to requeue changed policies and regenerate the review columns and evidence.
 
 ## Local preview
 
