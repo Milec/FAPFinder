@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { collectDocuments, pdfDocId, htmlDocId, pdfPageToMarkdown } from '../scripts/review/build-docs.mjs';
+import { collectDocuments, pdfDocId, htmlDocId, pdfPageToMarkdown, pdfToMarkdown, documentTextLength, looksReadable } from '../scripts/review/build-docs.mjs';
 import { CRITERIA, checkReviewShape, checkEvidence, normForMatch, validateDoc, rollupByHospital, compactRow } from '../scripts/review/validate-reviews.mjs';
 import { planBatches } from '../scripts/review/make-batches.mjs';
 import { attachReviews, reviewValue, hasReviewRedFlag, matchesPolicyFilter, sortRecords, toCSV, CSV_COLUMNS, REVIEW_CSV_COLUMNS, REVIEW_COLUMNS } from '../assets/directory-logic.js';
@@ -152,4 +152,30 @@ test('codebook v2: opt-out Yes needs a type; older-version reviews are stale but
   assert.equal(validateDoc('p-aaaaaaaaaaaaaaaa', { root }).status, 'stale');
   writeFileSync(join(root, 'evidence', 'p-aaaaaaaaaaaaaaaa.json'), JSON.stringify({ codebook_version: 2, criteria: { insured_opt_out_red_flag: { silent: true }, medicare_bad_debt_asset_carveout: { silent: true } } }));
   assert.equal(validateDoc('p-aaaaaaaaaaaaaaaa', { root }).status, 'valid');
+});
+
+const EMPTY_PDF = Buffer.from('%PDF-1.4\n1 0 obj\n<< /Type /Catalog /Pages 2 0 R >>\nendobj\n2 0 obj\n<< /Type /Pages /Kids [3 0 R] /Count 1 >>\nendobj\n3 0 obj\n<< /Type /Page /Parent 2 0 R >>\nendobj\ntrailer\n<< /Root 1 0 R >>\n%%EOF\n', 'latin1');
+const FALLBACK_DOC = { docId: 'p-1', file_name: 'p-1.md', kind: 'pdf', source_url: 'https://x.org/a.pdf', local_path: 'a.pdf', sha256: '1', roles: ['FAP'], hospital_ids: ['h'] };
+const PROSE = 'The hospital is committed to care for all of the patients in the community and offers a discount to those with income below the limit. ';
+
+test('pdfToMarkdown falls back to pdftotext when the built-in reader finds no text', () => {
+  const r = pdfToMarkdown(FALLBACK_DOC, EMPTY_PDF, { fallback: () => [PROSE.repeat(4), 'Second page of the policy'] });
+  assert.equal(r.pages, 2);
+  assert.match(r.md, /## Page 1\n\nThe hospital is committed/);
+  assert.match(r.md, /## Page 2\n\nSecond page/);
+  assert.equal(r.fallbackMissing, false);
+});
+
+test('pdfToMarkdown rejects garbled fallback text and reports a missing pdftotext', () => {
+  const garbled = pdfToMarkdown(FALLBACK_DOC, EMPTY_PDF, { fallback: () => ['9GFG=T=HG> bZ_L[U qrst '.repeat(100)] });
+  assert.doesNotMatch(garbled.md, /9GFG/);
+  assert.equal(documentTextLength(garbled.md), 0);
+  assert.equal(pdfToMarkdown(FALLBACK_DOC, EMPTY_PDF, { fallback: () => null }).fallbackMissing, true);
+});
+
+test('documentTextLength ignores page markers and empty-page notes; looksReadable needs prose', () => {
+  const pages = Array.from({ length: 34 }, (_, i) => `## Page ${i + 1}\n\n*[no extractable text on this page]*`).join('\n\n');
+  assert.equal(documentTextLength(`# x\n<!-- note -->\n${pages}\n`), 0);
+  assert.equal(looksReadable(PROSE.repeat(4)), true);
+  assert.equal(looksReadable('one two'), false);
 });

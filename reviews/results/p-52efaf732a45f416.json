@@ -1,22 +1,22 @@
 {
   "file_name": "p-52efaf732a45f416.md",
-  "policy_type": "Other",
-  "effective_or_approval_date": null,
+  "policy_type": "Combined",
+  "effective_or_approval_date": "2026-06-15",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "insured_charity_care": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
@@ -28,7 +28,7 @@
       "percentage": null
     },
     "presumptive_eligibility": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -56,9 +56,9 @@
       "percentage": null
     },
     "default_payment_plan_cap": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "24 months up to $5,000; 48 months above $5,000"
     }
   },
-  "summary": "UNREADABLE: The extracted Markdown has no text at all (0 pages); the PDF appears to be image-only and the workflow has no OCR. Filed as a FAP by one hospital but nothing could be judged."
+  "summary": "Winona Health financial assistance and payment policy, revised 1/2026 and signed 2026-06-15. A sliding fee scale tied to FPG covers uninsured and underinsured patients, including deductibles and coinsurance, but the scale's table is not readable, so no thresholds are recorded. All uninsured patients also get a discount set at the lowest nongovernmental payer rate. Red flag: balances from missing referrals or authorizations, and services where insurance is elected not to be billed, are excluded. Help above 400% FPG is case-by-case with no defined trigger. Applications ask for assets, with no Medicare link."
 }

@@ -1,50 +1,50 @@
 {
   "file_name": "p-d73ffa8416db6a0f.md",
-  "policy_type": "Other",
-  "effective_or_approval_date": null,
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2025-06-01",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "201–400% FPG: 75%–35%"
     },
     "insured_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "400–500% FPG, medical debt >25% of family income: 25% discount"
     },
     "presumptive_eligibility": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -52,13 +52,13 @@
       "percentage": null
     },
     "includes_international_patients": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "default_payment_plan_cap": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "2 years maximum"
     }
   },
-  "summary": "UNREADABLE: every page of this 10-page Johns Hopkins Hospital financial assistance PDF has no extractable text (image-only); the workflow has no OCR, so no criteria could be assessed."
+  "summary": "Johns Hopkins Medicine FAP (PFS035 v17), filed for Sibley Memorial Hospital; its DC-specific Appendix A is linked but not included. Free care to 200% FPG, then 75%, 50% and 35% off up to 400% FPG, insured or uninsured, with a $100,000 liquid asset limit. Hardship tier: 25% off at 400–500% FPG when medical debt exceeds 25% of income. Red flag: Voluntary Self Pay patients who opt out of insurance do not qualify. Patients on travel visas may be asked for residence and resource details, read as conditional eligibility. The asset test has no Medicare link. A 6/13/25 history entry updates only the application form."
 }

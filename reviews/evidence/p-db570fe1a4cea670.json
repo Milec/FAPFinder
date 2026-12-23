@@ -1,14 +1,79 @@
 {
   "docId": "p-db570fe1a4cea670",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T18:07:39.842Z",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
   "codebook_version": 2,
-  "unreadable": true,
+  "unreadable": false,
   "policy_type": {
-    "quotes": []
+    "quotes": [
+      "This policy provides guidelines for identifying patients who may qualify for Financial Assistance"
+    ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "Last Approval: 07/2025"
+    ]
   },
-  "criteria": {}
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Family Income at or below 400% of from patient the Federal Poverty Level (FPL)",
+        "100% write off"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": []
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Not a Self-Pay Patient (i.e. patient has 100% write off of Charity Care third party coverage)"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "exceed 10% of Family Income. UCSF may evaluate unpaid expenses",
+        "Family Income at or below 400% of Responsibility the Federal Poverty Level (FPL); or"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "qualification for Financial Assistance may be established without completing the formal assistance application"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "This policy permits non-routine waiver (i.e. the High Medical Cost Charity Care Discount) of patients’ out-of-pocket medical costs"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "including hospital-based professional fees and outpatient prescription drugs, but excluding separately billed physician professional fees"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Standard payment plan length will be twelve (12) months or less",
+        "the default payment plan shall be a monthly payment of not more than ten percent (10%) of the patient’s Family Income"
+      ]
+    }
+  }
 }

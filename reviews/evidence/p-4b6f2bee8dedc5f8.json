@@ -1,14 +1,82 @@
 {
   "docId": "p-4b6f2bee8dedc5f8",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T03:08:19.331Z",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
   "codebook_version": 2,
-  "unreadable": true,
+  "unreadable": false,
   "policy_type": {
-    "quotes": []
+    "quotes": [
+      "The FAA is a unified patient application for both Charity Care and Discounted Care"
+    ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "01/01/2008 05/28/2026"
+    ]
   },
-  "criteria": {}
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Patients are eligible for Charity Care if their Family Income is at or less than 249% of the Federal Poverty Level (FPL)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Family Income between 250% - 299% of FPL: 75% discount on the Amount Generally Billed (AGB)",
+        "Family Income between 350% - 400% of FPL: 25% discount on the Amount Generally Billed (AGB)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "if they are insured with remaining out of pocket costs, and (2) with Family Income between 250% and 400% of the Federal Poverty Level (FPL)"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Barton Health may grant presumptive Financial Assistance for individuals who are unable to complete the Application",
+        "are presumptively eligible for Charity Care"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "where the program does not make payment for all services or days during a hospital stay, are eligible for Charity Care",
+        "Specifically included as Charity Care are charges related to denied stays or denied days of care"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Medi-Cal share of cost is not eligible for Charity Care or Discounted Care"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "including Medicare and commercial cost-sharing amounts"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Providers in the following groups have agreed to offer Financial Assistance consistent with this policy"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "monthly payments will not be more than 10 percent of a patient’s Family Income for a month"
+      ]
+    }
+  }
 }

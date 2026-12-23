@@ -1,34 +1,34 @@
 {
   "file_name": "p-db570fe1a4cea670.md",
-  "policy_type": "Other",
-  "effective_or_approval_date": null,
+  "policy_type": "FAP",
+  "effective_or_approval_date": "07/2025",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
     },
     "uninsured_sliding_scale": {
       "yes_no": "No",
       "percentage": null
     },
     "insured_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
       "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "any income, out-of-pocket >10% of Family Income"
     },
     "presumptive_eligibility": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
@@ -44,7 +44,7 @@
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -56,9 +56,9 @@
       "percentage": null
     },
     "default_payment_plan_cap": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "12 months standard; default 10% of monthly Family Income"
     }
   },
-  "summary": "UNREADABLE: every page of this 12-page UCSF patient financial assistance policy PDF has no extractable text (image-only); the workflow has no OCR, so no criteria could be assessed."
+  "summary": "UCSF Medical Center charity care policy 3.04.07. Uninsured patients get a 100% write-off at or below 400% FPG, with no partial tier. Insured patients get their cost-sharing written off at or below 400% FPG or when 12-month medical expenses exceed 10% of income. The definitions section lists those two insured tests without \"or\"; the eligibility table was followed, which gives a path at any income. Services not covered by an unnamed government program count as self-pay, too general for the Medicaid criterion. The self-pay discount sits in separate policy 3.04.06. Drugs covered by any benefit are excluded."
 }

@@ -1,23 +1,23 @@
 {
   "file_name": "p-4b6f2bee8dedc5f8.md",
-  "policy_type": "Other",
-  "effective_or_approval_date": null,
+  "policy_type": "FAP",
+  "effective_or_approval_date": "2026-05-28",
   "criteria": {
     "uninsured_discount_in_fap": {
       "yes_no": "No",
       "percentage": null
     },
     "uninsured_100pct_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "249% FPG"
     },
     "uninsured_sliding_scale": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "250–400% FPG: 75%–25% off AGB"
     },
     "insured_charity_care": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
       "yes_no": "No",
@@ -28,23 +28,23 @@
       "percentage": null
     },
     "presumptive_eligibility": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
       "percentage": null
     },
     "covers_physician_services": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -56,9 +56,9 @@
       "percentage": null
     },
     "default_payment_plan_cap": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "10% of monthly Family Income"
     }
   },
-  "summary": "UNREADABLE: all 11 pages have no extractable text (image-only PDF); the workflow has no OCR. Filed by the hospital as a FAP, but no criterion can be judged."
+  "summary": "Barton Health (South Lake Tahoe) financial assistance and discount policy. Free care at or below 249% FPG; 75%, 50% and 25% off AGB from 250% to 400% FPG, for uninsured patients and insured patients with remaining out-of-pocket costs. No assistance above 400% FPG and no discount outside the income tiers, so typed FAP. Red flag: Medi-Cal share of cost is excluded, although Medicare and commercial cost-sharing is covered. High Medical Costs is defined but is not a condition of eligibility. Undocumented residents may be found presumptively eligible; non-U.S. residents are not mentioned."
 }
