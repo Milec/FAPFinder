@@ -167,13 +167,57 @@ export function rollupByHospital(hospitals, reviewsByDocId, docIdFor) {
   return rows;
 }
 
+const compactAnswers = (criteria) =>
+  CRITERIA.map((k) => (criteria[k].yes_no === 'Yes' ? (criteria[k].percentage ? `Y:${criteria[k].percentage}` : 'Y') : 'N'));
+
 /** Compact per-hospital row for the site: { t, d, c: ["Y:<percentage>" | "Y" | "N" …in CRITERIA order], docs }. */
 export function compactRow(row) {
   return {
     t: row.policy_type,
     d: row.effective_or_approval_date,
-    c: CRITERIA.map((k) => (row.criteria[k].yes_no === 'Yes' ? (row.criteria[k].percentage ? `Y:${row.criteria[k].percentage}` : 'Y') : 'N')),
+    c: compactAnswers(row.criteria),
     docs: row.docs.map((d) => d.docId),
+  };
+}
+
+/** Return a function giving the page a quote starts on: a number, null when the text has no pages, undefined when the quote is absent. */
+export function quoteLocator(markdown) {
+  const body = markdown.split('-->').slice(1).join('-->') || markdown;
+  let text = '';
+  const starts = [];
+  for (const part of body.split(/^(?=## Page \d+\s*$)/m)) {
+    const page = part.match(/^## Page (\d+)/);
+    const norm = normForMatch(part);
+    if (!norm) continue;
+    if (text) text += ' ';
+    starts.push({ at: text.length, page: page ? Number(page[1]) : null });
+    text += norm;
+  }
+  return (quote) => {
+    const at = text.indexOf(normForMatch(quote));
+    return at < 0 ? undefined : starts.findLast((s) => s.at <= at).page;
+  };
+}
+
+/** Evidence for one document in the site's format: { t, href, kind, a, type, e, unreadable? }. Quotes not found in the text are dropped. */
+export function siteEvidence(review, evidence, markdown, doc = {}) {
+  const locate = quoteLocator(markdown);
+  const pairs = (quotes) => (Array.isArray(quotes) ? quotes : []).map((q) => [q, locate(q)]).filter(([, page]) => page !== undefined);
+  const e = {};
+  for (const k of CRITERIA) {
+    const src = evidence?.criteria?.[k];
+    const found = pairs(src?.quotes);
+    if (found.length) e[k] = found;
+    else if (src?.silent === true) e[k] = 'silent';
+  }
+  return {
+    t: review.policy_type,
+    href: (doc.kind === 'pdf' ? doc.local_path : doc.source_url) || doc.source_url || null,
+    kind: doc.kind ?? null,
+    a: compactAnswers(review.criteria),
+    type: pairs(evidence?.policy_type?.quotes),
+    e,
+    ...(evidence?.unreadable === true ? { unreadable: true } : {}),
   };
 }
 
@@ -220,8 +264,14 @@ function main() {
     const reviews = new Map(valid.map((r) => [r.docId, r.review]));
     const docIdFor = (e) => (!e ? null : e.status === 'found' && e.sha256 ? pdfDocId(e.sha256) : e.status === 'html_only' && e.sourceUrl ? htmlDocId(e.sourceUrl) : null);
     const rows = rollupByHospital(Array.isArray(hospitals) ? hospitals : hospitals.hospitals, reviews, docIdFor);
-    writeFileSync(join(ROOT, 'data', 'hospital-reviews.json'), JSON.stringify({ generated_at: out.generated_at, format: 'compact-v1', criteria: CRITERIA, hospitals: Object.fromEntries(Object.entries(rows).map(([id, r]) => [id, compactRow(r)])) }) + '\n');
-    console.log(`wrote data/policy-reviews.json (${valid.length} documents) and data/hospital-reviews.json (${Object.keys(rows).length} hospitals)`);
+    const used = new Set(Object.values(rows).flatMap((row) => row.docs.map((d) => d.docId)));
+    const shown = valid.filter((r) => used.has(r.docId));
+    const summaries = Object.fromEntries(shown.map((r) => [r.docId, r.review.summary]));
+    const documents = Object.fromEntries(shown.map((r) =>
+      [r.docId, siteEvidence(r.review, r.evidence, readFileSync(join(REV, 'markdown', `${r.docId}.md`), 'utf8'), byId.get(r.docId))]));
+    writeFileSync(join(ROOT, 'data', 'review-evidence.json'), JSON.stringify({ generated_at: out.generated_at, criteria: CRITERIA, documents }) + '\n');
+    writeFileSync(join(ROOT, 'data', 'hospital-reviews.json'), JSON.stringify({ generated_at: out.generated_at, format: 'compact-v1', criteria: CRITERIA, summaries, hospitals: Object.fromEntries(Object.entries(rows).map(([id, r]) => [id, compactRow(r)])) }) + '\n');
+    console.log(`wrote data/policy-reviews.json (${valid.length} documents), data/hospital-reviews.json (${Object.keys(rows).length} hospitals) and data/review-evidence.json (${shown.length} documents)`);
   }
   if (count('invalid') && !write) process.exitCode = 1;
 }

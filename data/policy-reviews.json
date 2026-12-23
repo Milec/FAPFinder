@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:03:35.069Z",
+ "generated_at": "2026-12-23T14:20:09.971Z",
  "criteria": [
   "uninsured_discount_in_fap",
   "uninsured_100pct_charity_care",
@@ -24124,8 +24124,8 @@
     "cms-140008",
     "cms-140276"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T12:01:41.119Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-02aeb8b17de96fd1.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2024-02-20",
@@ -24163,8 +24163,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -24187,7 +24187,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health system FAP (Loyola Medicine copy), effective Feb 20, 2024. Uninsured at or below 200% FPG get a 100% discount; 201-400% FPG are reduced to AGB; insured at or below 400% get help with copays, deductibles and coinsurance. Medically indigent insured patients with bills over 20% of income also qualify. Section IX 'other discounts' are not need-based and not part of the FAP, hence Combined. Service-area residency."
+   "summary": "Trinity Health system FAP (Loyola Medicine copy), effective Feb 20, 2024. Uninsured at or below 200% FPG get a 100% discount; 201-400% FPG are reduced to AGB; insured at or below 400% get help with copays, deductibles and coinsurance. Medically indigent insured patients with bills over 20% of income also qualify. Section IX 'other discounts' are not need-based and not part of the FAP, hence Combined. Service-area residency. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-02f13b24688ff042",
@@ -25304,8 +25304,8 @@
     "cms-390204",
     "cms-390258"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T07:01:48.112Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-066728510be00f27.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2024-02-20",
@@ -25367,7 +25367,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health mirror FAP (Mercy Fitzgerald), effective Feb 20, 2024. Uninsured: 100% at or below 200% FPL, discount to AGB at 201-400% FPL. Insured at or below 400% FPL get help with copays/deductibles only if insurer contracts allow (scored as red flag, plan rules). Medically indigent insured with expenses over 20% of income qualify regardless of income. Presumptive via predictive model. 'Other Discounts' are not need-based and outside the FAP, but none are described (typed FAP). Service-area residents; outside only for emergencies; independent physicians excluded."
+   "summary": "Trinity Health mirror FAP (Mercy Fitzgerald), effective Feb 20, 2024. Uninsured: 100% at or below 200% FPL, discount to AGB at 201-400% FPL. Insured at or below 400% FPL get help with copays/deductibles only if insurer contracts allow. Medically indigent insured with expenses over 20% of income qualify regardless of income. Presumptive via predictive model. 'Other Discounts' are not need-based and outside the FAP, but none are described (typed FAP). Service-area residents; outside only for emergencies; independent physicians excluded. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-068c01b231d1ed6a",
@@ -38513,7 +38513,7 @@
     "cms-231320"
    ],
    "reviewer": "Claude Code (audit correction)",
-   "reviewed_at": "2026-12-23T14:03:04.000Z",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-2a8c62f922e49264.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2024-02-20",
@@ -38551,8 +38551,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -38575,7 +38575,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded."
+   "summary": "Trinity Health system FAP (Finance Policy No. 1), effective February 20, 2024. Free care at or below 200% FPL; 201–400% FPL reduced to AGB; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance, and medically indigent insured patients get help once episode expenses exceed 20% of income. Presumptive eligibility via predictive model. Section VIII 'other discounts' are not need-based and not part of the FAP (hence Combined; uninsured_discount_in_fap No). Provider list is referenced only; independent physicians excluded. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-2a9ced676dfa6b09",
@@ -39778,8 +39778,8 @@
     "cms-360358",
     "cms-360375"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T02:07:41.415Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-2d1baf7fdad681af.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2024-02-20",
@@ -39817,8 +39817,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -39841,7 +39841,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health Mirror Policy 1 (Mount Carmel), effective 2024-02-20 (file name says Dec 2027, which is a review date). Uninsured: 100% discount at or below 200% FPL; 201–400% FPL reduced to AGB. Insured at or below 400% FPL get help with copays/deductibles/coinsurance; medically indigent insured patients above 20% of income. Presumptive predictive-model eligibility. 'Other discounts' are 'not need-based' and outside the FAP, so typed Combined but uninsured_discount_in_fap is No; the nature of those discounts is vague (ambiguous)."
+   "summary": "Trinity Health Mirror Policy 1 (Mount Carmel), effective 2024-02-20 (file name says Dec 2027, which is a review date). Uninsured: 100% discount at or below 200% FPL; 201–400% FPL reduced to AGB. Insured at or below 400% FPL get help with copays/deductibles/coinsurance; medically indigent insured patients above 20% of income. Presumptive predictive-model eligibility. 'Other discounts' are 'not need-based' and outside the FAP, so typed Combined but uninsured_discount_in_fap is No; the nature of those discounts is vague (ambiguous). Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-2d4842fc6f87aa5d",
@@ -89767,8 +89767,8 @@
     "cms-070016",
     "cms-220066"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T07:03:08.862Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-c5d28c34b47d50a0.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2022-04-06",
@@ -89830,7 +89830,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health system Finance Procedure RE.PFS.3 (Financial Assistance to Patients), effective April 6, 2022 (revised through April 6, 2022). Uninsured: 100% at or below 200% FPL, discount equal to Medicare contractual adjustment (AGB-like) at 201–400% FPL. Insured copays/deductibles covered up to 200% FPL, plus medical-indigence/catastrophic support when expenses exceed 20% of income. Also a standard self-pay discount for uninsured patients not qualifying and a 10% pre-pay discount recorded outside charity care. Explicitly covers Medicaid non-covered services and days beyond length of stay. Service-area residency applies, with foreign mission program exceptions. Assets are not considered."
+   "summary": "Trinity Health system Finance Procedure RE.PFS.3 (Financial Assistance to Patients), effective April 6, 2022 (revised through April 6, 2022). Uninsured: 100% at or below 200% FPL, discount equal to Medicare contractual adjustment (AGB-like) at 201–400% FPL. Insured copays/deductibles covered up to 200% FPL, plus medical-indigence/catastrophic support when expenses exceed 20% of income. Also a standard self-pay discount for uninsured patients not qualifying and a 10% pre-pay discount recorded outside charity care. Explicitly covers Medicaid non-covered services and days beyond length of stay. Service-area residency applies, with foreign mission program exceptions. Assets are not considered. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-c6623441d6342973",
@@ -100265,8 +100265,8 @@
     "cms-330180",
     "cms-330406"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T07:06:50.723Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-e91a6e76da39347c.md",
    "policy_type": "FAP",
    "effective_or_approval_date": "2024-02-20",
@@ -100328,7 +100328,7 @@
      "percentage": null
     }
    },
-   "summary": "Trinity Health system FAP (Finance Policy No. 1), effective Feb 20, 2024. Uninsured: free care at or below 200% FPL and a reduction to AGB at 201–400% FPL; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance if insurer contracts allow, and medically indigent insured patients get help beyond 20% of family income. Presumptive scoring is used. 'Other Discounts' (section VIII) are not need-based and not part of the FAP; they do not name uninsured patients, so type stays FAP and that line is scored as cash/special pricing outside the FAP (ambiguous). Service-area residency only."
+   "summary": "Trinity Health system FAP (Finance Policy No. 1), effective Feb 20, 2024. Uninsured: free care at or below 200% FPL and a reduction to AGB at 201–400% FPL; insured patients at or below 400% FPL get help with copays, deductibles and coinsurance if insurer contracts allow, and medically indigent insured patients get help beyond 20% of family income. Presumptive scoring is used. 'Other Discounts' (section VIII) are not need-based and not part of the FAP; they do not name uninsured patients, so type stays FAP and that line is scored as cash/special pricing outside the FAP (ambiguous). Service-area residency only. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-e9911d7a6fba05cd",
@@ -102319,8 +102319,8 @@
     "cms-161377",
     "cms-161378"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:11:24.186Z",
+   "reviewer": "Claude Code (audit correction)",
+   "reviewed_at": "2026-12-23T14:20:09.000Z",
    "file_name": "p-f9eb5e57891cf4c0.md",
    "policy_type": "Combined",
    "effective_or_approval_date": "2024-04-24",
@@ -102358,8 +102358,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -102382,7 +102382,7 @@
      "percentage": null
     }
    },
-   "summary": "MercyOne (Trinity Health mirror) FAP effective April 24, 2024. Uninsured: 100% at or below 200% FPL; above 200% up to 400% a discount limited to AGB. Insured: co-pay/deductible/coinsurance assistance at or below 400% FPL, plus medically-indigent insured patients whose episode expenses exceed 20% of family income. Presumptive via predictive model. Typed Combined only because Section VIII describes discretionary 'other discounts' that are 'not need-based' and 'not part of the FAP' (so uninsured_discount_in_fap = No); borderline. Independent physician services excluded; service-area residency only."
+   "summary": "MercyOne (Trinity Health mirror) FAP effective April 24, 2024. Uninsured: 100% at or below 200% FPL; above 200% up to 400% a discount limited to AGB. Insured: co-pay/deductible/coinsurance assistance at or below 400% FPL, plus medically-indigent insured patients whose episode expenses exceed 20% of family income. Presumptive via predictive model. Typed Combined only because Section VIII describes discretionary 'other discounts' that are 'not need-based' and 'not part of the FAP' (so uninsured_discount_in_fap = No); borderline. Independent physician services excluded; service-area residency only. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
   },
   {
    "docId": "p-fb05b957ac17d874",

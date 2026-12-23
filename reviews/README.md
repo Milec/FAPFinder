@@ -53,8 +53,10 @@ A hospital with several documents is rolled up as follows:
 
 On the site:
 
-- The directory shows the 16 columns behind a **Show policy review columns** switch.
+- The directory shows the 17 columns behind a **Show policy review columns** switch.
 - The columns sort, and the Policy Status filter gains **Policy reviewed** and **Review red flag**.
+- Clicking a Yes, No or Type opens the policy passages behind it, with page links. They come from `data/review-evidence.json`, which loads on the first click.
+- The last column is the reviewer's summary.
 - CSV export adds the `review.*` columns.
 
 ## Review rollout handoff
@@ -62,7 +64,5 @@ On the site:
 Batches 001–057 are complete under codebook v2. The validator accepted 1,381 of 1,485 queued documents, with zero stale or invalid reviews and 104 missing. This includes 74 documents recorded as unreadable. The regenerated site data has review rows for 3,032 hospitals.
 
 1. Resume with the existing batch files 058–062. Batches 058–061 contain 25 documents each and batch 062 contains five. The earlier attempts at 058–061 had no commits beyond the parent branch at handoff. Batch 059 reported a provider quota failure. Keep the fixed batch files for this rollout.
-2. The 50 policies in [the opt-out recheck list](opt-out-recheck.txt), and every other review coded “excludes all insured”, were re-read against the source in the December 2026 audit. Two questions stay open:
-   - Seven Trinity Health policies share a clause letting a ministry exclude services an insurer covers at another location. Three are coded as a plan-rules red flag and four as No.
-   - Southern New Hampshire (`h-041539bd6364b106`) and University Health Kansas City (`p-438c4acc4918fa5e`) keep “excludes all insured” alongside insured access, because their text conflicts or helps only Medicaid patients.
+2. The 50 policies in [the opt-out recheck list](opt-out-recheck.txt), and every other review coded “excludes all insured”, were re-read against the source in the December 2026 audit. One question stays open: Southern New Hampshire (`h-041539bd6364b106`) and University Health Kansas City (`p-438c4acc4918fa5e`) keep “excludes all insured” alongside insured access, because their text conflicts or helps only Medicaid patients.
 3. Run the validator on each batch, then run the full validator and confirm zero missing, stale or invalid reviews. Run `node scripts/review/validate-reviews.mjs --write` to regenerate both site datasets, followed by `npm test` and `npm run validate`.

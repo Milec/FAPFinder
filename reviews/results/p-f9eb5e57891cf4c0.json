@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "MercyOne (Trinity Health mirror) FAP effective April 24, 2024. Uninsured: 100% at or below 200% FPL; above 200% up to 400% a discount limited to AGB. Insured: co-pay/deductible/coinsurance assistance at or below 400% FPL, plus medically-indigent insured patients whose episode expenses exceed 20% of family income. Presumptive via predictive model. Typed Combined only because Section VIII describes discretionary 'other discounts' that are 'not need-based' and 'not part of the FAP' (so uninsured_discount_in_fap = No); borderline. Independent physician services excluded; service-area residency only."
+  "summary": "MercyOne (Trinity Health mirror) FAP effective April 24, 2024. Uninsured: 100% at or below 200% FPL; above 200% up to 400% a discount limited to AGB. Insured: co-pay/deductible/coinsurance assistance at or below 400% FPL, plus medically-indigent insured patients whose episode expenses exceed 20% of family income. Presumptive via predictive model. Typed Combined only because Section VIII describes discretionary 'other discounts' that are 'not need-based' and 'not part of the FAP' (so uninsured_discount_in_fap = No); borderline. Independent physician services excluded; service-area residency only. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
 }

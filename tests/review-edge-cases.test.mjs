@@ -82,3 +82,11 @@ test('eliminated programs and visitor eligibility follow the current policy text
   }
   assert.equal(checked('p-45a5839b48a1f29f').includes_international_patients.yes_no, 'Yes');
 });
+
+test('Trinity Health policies share one plan-rules exclusion and one answer', () => {
+  for (const id of ['p-02aeb8b17de96fd1', 'p-066728510be00f27', 'p-2a8c62f922e49264', 'p-2d1baf7fdad681af', 'p-c5d28c34b47d50a0', 'p-e91a6e76da39347c', 'p-f9eb5e57891cf4c0']) {
+    const c = checked(id);
+    assert.equal(c.insured_charity_care.yes_no, 'Yes');
+    assert.equal(c.insured_opt_out_red_flag.percentage, 'out-of-network / plan rules only');
+  }
+});

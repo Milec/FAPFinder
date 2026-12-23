@@ -4,9 +4,9 @@ import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { collectDocuments, pdfDocId, htmlDocId, pdfPageToMarkdown, pdfToMarkdown, documentTextLength, looksReadable } from '../scripts/review/build-docs.mjs';
-import { CRITERIA, checkReviewShape, checkEvidence, normForMatch, validateDoc, rollupByHospital, compactRow } from '../scripts/review/validate-reviews.mjs';
+import { CRITERIA, checkReviewShape, checkEvidence, normForMatch, validateDoc, rollupByHospital, compactRow, quoteLocator, siteEvidence } from '../scripts/review/validate-reviews.mjs';
 import { planBatches } from '../scripts/review/make-batches.mjs';
-import { attachReviews, reviewValue, hasReviewRedFlag, matchesPolicyFilter, sortRecords, toCSV, CSV_COLUMNS, REVIEW_CSV_COLUMNS, REVIEW_COLUMNS } from '../assets/directory-logic.js';
+import { answerEvidence, parseQueryParams, DEFAULT_FILTERS, attachReviews, reviewValue, hasReviewRedFlag, matchesPolicyFilter, sortRecords, toCSV, CSV_COLUMNS, REVIEW_CSV_COLUMNS, REVIEW_COLUMNS } from '../assets/directory-logic.js';
 
 const SHA_A = 'a'.repeat(64);
 const SHA_B = 'b'.repeat(64);
@@ -178,4 +178,37 @@ test('documentTextLength ignores page markers and empty-page notes; looksReadabl
   assert.equal(documentTextLength(`# x\n<!-- note -->\n${pages}\n`), 0);
   assert.equal(looksReadable(PROSE.repeat(4)), true);
   assert.equal(looksReadable('one two'), false);
+});
+
+const MD = 'header -->\n## Page 1\n\nUninsured patients get free care\n\n## Page 2\n\nat or below 200% FPG. **Copays** are covered.';
+
+test('quoteLocator finds the page a quote starts on', () => {
+  const at = quoteLocator(MD);
+  assert.equal(at('uninsured patients get'), 1);
+  assert.equal(at('Copays are covered.'), 2);
+  assert.equal(at('not in the policy'), undefined);
+  assert.equal(quoteLocator('header -->\nWeb page text')('page text'), null);
+});
+
+test('site: answers trace back to the documents and passages behind them', () => {
+  const fap = review({}, { uninsured_100pct_charity_care: '200% FPG' });
+  const disc = review({ policy_type: 'Uninsured Discount' }, { uninsured_discount_in_fap: '40%' });
+  const documents = {
+    'p-1': siteEvidence(fap, { policy_type: { quotes: ['get free care', 'invented quote'] }, criteria: { uninsured_100pct_charity_care: { quotes: ['Uninsured patients get free care'] }, insured_opt_out_red_flag: { silent: true } } }, MD, { kind: 'pdf', local_path: 'policies/a.pdf' }),
+    'p-2': siteEvidence(disc, { criteria: { uninsured_discount_in_fap: { quotes: ['Copays are covered'] } } }, MD, { kind: 'html', source_url: 'https://x/d' }),
+  };
+  const data = { criteria: CRITERIA, documents };
+  const c = CRITERIA.map((k) => (k === 'uninsured_100pct_charity_care' ? 'Y:200% FPG' : k === 'uninsured_discount_in_fap' ? 'Y:40%' : 'N'));
+  const rec = { id: 'h1', name: 'A' };
+  attachReviews([rec], { criteria: CRITERIA, summaries: { 'p-1': 'First.', 'p-2': 'Second.' }, hospitals: { h1: { t: 'FAP', d: null, c, docs: ['p-1', 'p-2'] } } });
+
+  assert.deepEqual(answerEvidence(rec, 'uninsured_100pct_charity_care', data).map((d) => [d.docId, d.quotes]), [['p-1', [{ text: 'Uninsured patients get free care', page: 1 }]]]);
+  assert.deepEqual(answerEvidence(rec, 'uninsured_discount_in_fap', data).map((d) => [d.docId, d.href, d.answer.percentage]), [['p-2', 'https://x/d', '40%']]);
+  assert.deepEqual(answerEvidence(rec, 'insured_opt_out_red_flag', data).map((d) => d.note), ['silent', 'none']);
+  // Quotes that are not in the policy text are never shown.
+  assert.deepEqual(answerEvidence(rec, 'policy_type', data).map((d) => d.quotes), [[{ text: 'get free care', page: 1 }]]);
+
+  assert.equal(REVIEW_COLUMNS.at(-1).key, 'summary');
+  assert.equal(reviewValue(rec, 'summary').text, 'First.\n\nSecond.');
+  assert.deepEqual(parseQueryParams('?review.summary=none'), DEFAULT_FILTERS);
 });

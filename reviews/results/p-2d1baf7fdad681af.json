@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Trinity Health Mirror Policy 1 (Mount Carmel), effective 2024-02-20 (file name says Dec 2027, which is a review date). Uninsured: 100% discount at or below 200% FPL; 201–400% FPL reduced to AGB. Insured at or below 400% FPL get help with copays/deductibles/coinsurance; medically indigent insured patients above 20% of income. Presumptive predictive-model eligibility. 'Other discounts' are 'not need-based' and outside the FAP, so typed Combined but uninsured_discount_in_fap is No; the nature of those discounts is vague (ambiguous)."
+  "summary": "Trinity Health Mirror Policy 1 (Mount Carmel), effective 2024-02-20 (file name says Dec 2027, which is a review date). Uninsured: 100% discount at or below 200% FPL; 201–400% FPL reduced to AGB. Insured at or below 400% FPL get help with copays/deductibles/coinsurance; medically indigent insured patients above 20% of income. Presumptive predictive-model eligibility. 'Other discounts' are 'not need-based' and outside the FAP, so typed Combined but uninsured_discount_in_fap is No; the nature of those discounts is vague (ambiguous). Red flag (plan rules): may exclude services insurance covers at another provider but not here."
 }

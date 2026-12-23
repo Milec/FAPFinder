@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Trinity Health mirror FAP (Mercy Fitzgerald), effective Feb 20, 2024. Uninsured: 100% at or below 200% FPL, discount to AGB at 201-400% FPL. Insured at or below 400% FPL get help with copays/deductibles only if insurer contracts allow (scored as red flag, plan rules). Medically indigent insured with expenses over 20% of income qualify regardless of income. Presumptive via predictive model. 'Other Discounts' are not need-based and outside the FAP, but none are described (typed FAP). Service-area residents; outside only for emergencies; independent physicians excluded."
+  "summary": "Trinity Health mirror FAP (Mercy Fitzgerald), effective Feb 20, 2024. Uninsured: 100% at or below 200% FPL, discount to AGB at 201-400% FPL. Insured at or below 400% FPL get help with copays/deductibles only if insurer contracts allow. Medically indigent insured with expenses over 20% of income qualify regardless of income. Presumptive via predictive model. 'Other Discounts' are not need-based and outside the FAP, but none are described (typed FAP). Service-area residents; outside only for emergencies; independent physicians excluded. Red flag (plan rules): may exclude services insurance covers at another provider but not here."
 }

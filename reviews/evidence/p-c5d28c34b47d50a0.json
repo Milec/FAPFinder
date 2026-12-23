@@ -1,7 +1,7 @@
 {
   "docId": "p-c5d28c34b47d50a0",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T07:03:08.862Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:20:09.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -53,7 +53,7 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Health Ministries may exclude services that are covered by an insurance program at another provider location but are not covered at Trinity Health Ministry hospitals"
+        "may exclude services that are covered by an insurance program at another provider location but are not covered at Trinity Health Ministry hospitals"
       ]
     },
     "medicare_bad_debt_asset_carveout": {

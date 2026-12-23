@@ -21,6 +21,7 @@ import {
   REVIEW_COLUMNS,
   REVIEW_CSV_COLUMNS,
   REVIEW_SORT_PREFIX,
+  answerEvidence,
   attachReviews,
   reviewValue,
   reviewFilterValue,
@@ -60,6 +61,10 @@ const els = {
   modalSource: $('#pdf-modal-source'),
   modalClose: $('#pdf-modal-close'),
   modalFrame: $('#pdf-modal-frame'),
+  evidence: $('#evidence-dialog'),
+  evidenceTitle: $('#evidence-title'),
+  evidenceHospital: $('#evidence-hospital'),
+  evidenceBody: $('#evidence-body'),
 };
 
 const state = {
@@ -71,6 +76,7 @@ const state = {
   page: 1,
   pageSize: 50,
   hasReviews: false,
+  summaries: {},
 };
 const REVIEW_PREF_KEY = 'fapfinder.showReview';
 
@@ -359,13 +365,94 @@ function renderReviewCell(r, col) {
   const v = reviewValue(r, col.key);
   let content;
   if (v.state === 'none') content = el('span', { class: 'muted', title: r.review ? '' : 'Not reviewed yet' }, '—');
-  else if (v.state === 'text') content = el('span', { class: 'rv-text' }, v.text);
-  else if (v.state === 'yes') {
+  else if (col.key === 'summary') content = renderSummary(r, v.text);
+  else if (v.state === 'text' && !col.help) content = el('span', { class: 'rv-text' }, v.text);
+  else {
+    const cls = v.state === 'yes' ? (col.redFlag ? 'rv-flag' : 'rv-yes') : v.state === 'no' ? 'rv-no' : 'rv-type';
     content = el('span', {},
-      el('span', { class: `rv ${col.redFlag ? 'rv-flag' : 'rv-yes'}` }, 'Yes'),
+      el('button', { type: 'button', class: `rv rv-btn ${cls}`, 'data-evidence': col.key, 'data-id': r.id, 'aria-haspopup': 'dialog', title: 'Show the evidence' },
+        v.text, el('span', { class: 'sr-only' }, ` – show evidence for ${col.label}, ${r.name}`)),
       v.detail ? el('span', { class: 'rv-detail' }, v.detail) : null);
-  } else content = el('span', { class: 'rv rv-no' }, 'No');
-  return el('td', { 'data-label': col.short, class: `col-review${col.redFlag ? ' col-review-flag' : ''}` }, content);
+  }
+  return el('td', { 'data-label': col.short, class: `col-review${col.redFlag ? ' col-review-flag' : ''}${col.key === 'summary' ? ' col-summary' : ''}` }, content);
+}
+
+function renderSummary(r, text) {
+  const body = el('div', { class: 'rv-summary' }, text);
+  if (text.length <= 180) return body;
+  body.classList.add('is-clamped');
+  const more = el('button', { type: 'button', class: 'rv-more', 'aria-expanded': 'false' }, 'Show more', el('span', { class: 'sr-only' }, ` of the summary for ${r.name}`));
+  more.addEventListener('click', () => {
+    const open = !body.classList.toggle('is-clamped');
+    more.setAttribute('aria-expanded', String(open));
+    more.firstChild.textContent = open ? 'Show less' : 'Show more';
+  });
+  return el('div', {}, body, more);
+}
+
+/* ---------- evidence dialog ---------- */
+
+const EVIDENCE_NOTES = {
+  unreadable: 'The text of this document could not be read, so every answer was set to No by default. Check the document itself.',
+  silent: 'The reviewer found nothing in this document on this topic, so the answer is No.',
+  none: 'The reviewer did not record a passage for this answer. A No usually means nothing in the document met the definition above.',
+  noType: 'The reviewer did not record a passage for the type. The summary below describes the document.',
+};
+const EVIDENCE_DOC_LABELS = {
+  FAP: 'Financial assistance policy',
+  Combined: 'Combined policy',
+  'Uninsured Discount': 'Uninsured discount policy',
+  Other: 'Other document',
+};
+let evidenceData = null; // promise for data/review-evidence.json, fetched on first use
+let evidenceRequest = 0;
+
+function loadEvidence() {
+  evidenceData ||= fetchJSON('./data/review-evidence.json').catch((err) => { evidenceData = null; throw err; });
+  return evidenceData;
+}
+
+function renderEvidenceDocument(doc, summary, isType) {
+  const isPdf = doc.kind === 'pdf';
+  const href = !doc.href ? null : isPdf ? toLocalPdfHref(doc.href) : /^https?:/i.test(doc.href) ? doc.href : null;
+  const link = (url, text) => el('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, text, el('span', { class: 'sr-only' }, ' (opens in new tab)'));
+  const note = doc.note === 'none' && isType ? 'noType' : doc.note;
+  return el('section', { class: 'evidence-doc' },
+    el('div', { class: 'evidence-doc-head' },
+      el('h3', {}, EVIDENCE_DOC_LABELS[doc.type] || 'Policy document'),
+      href ? link(href, isPdf ? 'Open PDF ↗' : 'Open web page ↗') : null),
+    ...doc.quotes.map(({ text, page }) => el('figure', { class: 'evidence-quote' },
+      el('blockquote', {}, text),
+      page && href ? el('figcaption', {}, link(`${href}#page=${page}`, `Page ${page} ↗`)) : null)),
+    note ? el('p', { class: 'evidence-note' }, EVIDENCE_NOTES[note]) : null,
+    summary ? el('div', { class: 'evidence-summary' }, el('h4', {}, "Reviewer's summary"), el('p', {}, summary)) : null);
+}
+
+async function openEvidence(record, col) {
+  const v = reviewValue(record, col.key);
+  const request = ++evidenceRequest;
+  els.evidenceTitle.textContent = col.label;
+  els.evidenceHospital.textContent = record.name;
+  const cls = v.state === 'yes' ? (col.redFlag ? 'rv-flag' : 'rv-yes') : v.state === 'no' ? 'rv-no' : 'rv-type';
+  const intro = [
+    el('p', { class: 'evidence-answer' }, el('span', { class: `rv ${cls}` }, v.text), v.detail ? ` ${v.detail}` : null),
+    el('p', { class: 'evidence-help' }, col.help),
+  ];
+  els.evidenceBody.replaceChildren(...intro, el('p', { role: 'status' }, 'Loading evidence…'));
+  if (!els.evidence.open) els.evidence.showModal();
+  els.evidenceBody.scrollTop = 0;
+  let content;
+  try {
+    const data = await loadEvidence();
+    const docs = answerEvidence(record, col.key, data);
+    content = docs.length
+      ? docs.map((d) => renderEvidenceDocument(d, state.summaries[d.docId], col.key === 'policy_type'))
+      : [el('p', { class: 'evidence-note' }, 'No evidence is available for this answer.')];
+  } catch (err) {
+    console.error(err);
+    content = [el('p', { class: 'evidence-note', role: 'alert' }, 'The evidence could not be loaded. Close this window and try again.')];
+  }
+  if (request === evidenceRequest) els.evidenceBody.replaceChildren(...intro, ...content);
 }
 
 function bindSortHeader(th) {
@@ -444,8 +531,8 @@ function setupReviewColumns(count) {
   state.hasReviews = true;
   $('#review-filters').hidden = false;
   for (const c of REVIEW_COLUMNS) {
-    addReviewFilter(c);
-    const th = el('th', { scope: 'col', class: `col-review${c.redFlag ? ' col-review-flag' : ''}`, 'data-sort': `${REVIEW_SORT_PREFIX}${c.key}`, title: c.label },
+    if (c.key !== 'summary') addReviewFilter(c);
+    const th = el('th', { scope: 'col', class: `col-review${c.redFlag ? ' col-review-flag' : ''}${c.key === 'summary' ? ' col-summary' : ''}`, 'data-sort': `${REVIEW_SORT_PREFIX}${c.key}`, title: c.label },
       el('button', { type: 'button' }, c.short));
     els.headRow.append(th);
     els.heads.push(th);
@@ -621,6 +708,17 @@ els.rows.addEventListener('click', (e) => {
   els.system.focus();
 });
 
+els.rows.addEventListener('click', (e) => {
+  const btn = e.target.closest('button[data-evidence]');
+  if (!btn) return;
+  const record = state.filtered.find((r) => r.id === btn.dataset.id);
+  const col = REVIEW_COLUMNS.find((c) => c.key === btn.dataset.evidence);
+  if (record && col) openEvidence(record, col);
+});
+$('#evidence-close').addEventListener('click', () => els.evidence.close());
+els.evidence.addEventListener('click', (e) => { if (e.target === els.evidence) els.evidence.close(); });
+els.evidence.addEventListener('close', () => { evidenceRequest++; });
+
 if (els.modal) {
   els.modalClose.addEventListener('click', closePdfModal);
   if (els.modalVersion) {
@@ -707,7 +805,10 @@ async function init() {
     if (!Array.isArray(records)) throw new Error('hospitals.json is not a list');
     state.records = records;
     const reviewed = reviews ? attachReviews(records, reviews) : 0;
-    if (reviewed) setupReviewColumns(reviewed);
+    if (reviewed) {
+      state.summaries = reviews.summaries || {};
+      setupReviewColumns(reviewed);
+    }
     state.index = buildSearchIndex(records);
     const stats = computeStats(records);
     populateStateSelect();
