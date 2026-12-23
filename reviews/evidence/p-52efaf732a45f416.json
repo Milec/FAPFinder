@@ -1,14 +1,80 @@
 {
   "docId": "p-52efaf732a45f416",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T03:08:30.859Z",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
   "codebook_version": 2,
-  "unreadable": true,
+  "unreadable": false,
   "policy_type": {
-    "quotes": []
+    "quotes": [
+      "Winona Health will provide a discount for all patients with no insurance coverage"
+    ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "(Jun 15, 2026 10:59:48 CDT)"
+    ]
   },
-  "criteria": {}
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": [
+        "Winona Health will provide a discount for all patients with no insurance coverage",
+        "An uninsured discount will be applied for patients who received uninsured service or treatments"
+      ]
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Charity care is defined as healthcare services provided at no charge or at a reduced charge",
+        "Eligibility for charity care will be considered for those individuals who are uninsured, underinsured"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "The Federal Income Poverty Guidelines will be used in determining a sliding fee scale for the financial assistance adjustment"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Winona Health shall determine whether or not patients are eligible to receive charity care for deductibles, co- insurance, or co-payment responsibilities"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": []
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "Presumptive eligibility may be determined on the basis of individual life circumstances"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": []
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Balances denied due to untimely or no referral/authorizations in place for Winona Health services",
+        "This does not include any situation where insurance is elected not to be billed"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [],
+      "silent": true
+    },
+    "covers_physician_services": {
+      "quotes": []
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": []
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "If balance is $5,000 or less payment plan of 24 (twenty-four) months or less will be offered",
+        "If a balance is greater than $5,000 a payment plan of 48 (forty-eight) months or less will be offered"
+      ]
+    }
+  }
 }

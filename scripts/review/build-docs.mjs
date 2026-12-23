@@ -13,6 +13,7 @@
 //   markdown/<docId>.md   converted text with a provenance header and page markers
 //   html/<docId>.html     raw HTML snapshot of an html_only policy (fetched once, then reused)
 //   queue.json            [{ docId, file_name, kind, source_url, local_path, roles, hospital_ids, pages, chars, status }]
+import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
@@ -87,10 +88,53 @@ export function docHeader(doc, extra = {}) {
   return lines.filter((l) => l !== null).join('\n');
 }
 
-export function pdfToMarkdown(doc, buf) {
+const NO_PAGE_TEXT = '*[no extractable text on this page]*';
+
+/** Characters of real document text in converted Markdown: the header, page markers and empty-page notes do not count. */
+export function documentTextLength(md) {
+  return (md.split('-->').slice(1).join('-->') || md)
+    .replace(/^## Page \d+$/gm, '')
+    .replaceAll(NO_PAGE_TEXT, '')
+    .replace(/\s+/g, ' ')
+    .trim().length;
+}
+
+/** Is this English prose? Fonts without a usable Unicode map extract as long but meaningless text. */
+export function looksReadable(text) {
+  const words = String(text).split(/\s+/).filter(Boolean);
+  const common = words.filter((w) => /^(?:the|of|and|to|or|for|a|in|is|be|are|that|by|with)$/i.test(w)).length;
+  return words.length >= 50 && common / words.length > 0.1;
+}
+
+/** Page texts from poppler's pdftotext. Returns null when the tool is not installed, [] when it cannot read the file. */
+export function pdftotextPages(buf) {
+  try {
+    const out = execFileSync('pdftotext', ['-layout', '-enc', 'UTF-8', '-', '-'], { input: buf, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, timeout: 60000, stdio: ['pipe', 'pipe', 'ignore'] });
+    return out.replace(/\f$/, '').split('\f');
+  } catch (e) {
+    return e.code === 'ENOENT' ? null : [];
+  }
+}
+
+/**
+ * Convert a PDF with the built-in reader; when that finds almost no text, retry with pdftotext.
+ * `fallbackMissing` is true when the retry was needed but pdftotext is not installed.
+ */
+export function pdfToMarkdown(doc, buf, { fallback = pdftotextPages } = {}) {
   const { pages, pageCount } = extractPdfPages(buf, { maxPages: 400 });
-  const body = pages.map((t, i) => `## Page ${i + 1}\n\n${pdfPageToMarkdown(t) || '*[no extractable text on this page]*'}`).join('\n\n');
-  return { md: `${docHeader(doc, { pages: pageCount })}${body}\n`, pages: pageCount };
+  let texts = pages;
+  let count = pageCount;
+  let fallbackMissing = false;
+  if (pages.join(' ').replace(/\s+/g, ' ').trim().length < MIN_TEXT_CHARS) {
+    const alt = fallback(buf);
+    if (alt === null) fallbackMissing = true;
+    else if (looksReadable(alt.join(' '))) {
+      texts = alt;
+      count = alt.length;
+    }
+  }
+  const body = texts.map((t, i) => `## Page ${i + 1}\n\n${pdfPageToMarkdown(t) || NO_PAGE_TEXT}`).join('\n\n');
+  return { md: `${docHeader(doc, { pages: count })}${body}\n`, pages: count, fallbackMissing };
 }
 
 /** Main readable region of a policy web page: <main>, else <article>, else <body>. */
@@ -147,6 +191,14 @@ async function main() {
     try {
       if (doc.kind === 'pdf') {
         result = pdfToMarkdown(doc, readFileSync(join(ROOT, doc.local_path)));
+        const mdPath = join(OUT, 'markdown', doc.file_name);
+        if (result.fallbackMissing && existsSync(mdPath)) {
+          const old = readFileSync(mdPath, 'utf8');
+          if (documentTextLength(old) >= MIN_TEXT_CHARS) { // converted earlier with pdftotext: do not lose that text
+            console.warn(`! ${doc.docId}: needs pdftotext (poppler-utils), which is not installed; keeping the existing Markdown`);
+            result = { md: old, pages: prev.get(doc.docId)?.pages ?? result.pages };
+          }
+        }
       } else {
         const snap = join(ROOT, doc.local_path);
         const metaPath = snap.replace(/\.html$/, '.json');
@@ -175,7 +227,7 @@ async function main() {
     }
     if (result) {
       const bodyChars = result.md.split('-->').slice(1).join('-->').replace(/\s+/g, ' ').trim().length;
-      if (bodyChars < MIN_TEXT_CHARS) status = 'no_text';
+      if (documentTextLength(result.md) < MIN_TEXT_CHARS) status = 'no_text';
       writeFileSync(join(OUT, 'markdown', doc.file_name), result.md);
       Object.assign(doc, { pages: result.pages, chars: bodyChars });
     } else Object.assign(doc, { pages: null, chars: 0 });

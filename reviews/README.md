@@ -25,7 +25,7 @@ Each document is reviewed once, and the result is rolled up to every hospital th
 
 | # | Command | What it does |
 |---|---|---|
-| 1 | `node scripts/review/build-docs.mjs [--fetch-html]` | Converts every stored PDF to Markdown, offline in about 20 s, with `## Page N` markers and a provenance header. `--fetch-html` downloads HTML-only policies once into `reviews/html/` using a plain GET, ≥3 s per host, and no WAF bypass. Writes `queue.json` with each document's status: `ready`, `no_text` (scanned image), `blocked`, `fetch_failed` or `not_fetched`. |
+| 1 | `node scripts/review/build-docs.mjs [--fetch-html]` | Converts every stored PDF to Markdown, offline in about 20 s, with `## Page N` markers and a provenance header. When the built-in reader finds almost no text, it retries with `pdftotext` (install `poppler-utils`; without it those documents keep their existing Markdown or stay `no_text`). `--fetch-html` downloads HTML-only policies once into `reviews/html/` using a plain GET, ≥3 s per host, and no WAF bypass. Writes `queue.json` with each document's status: `ready`, `no_text` (scanned image), `blocked`, `fetch_failed` or `not_fetched`. |
 | 2 | `node scripts/review/make-batches.mjs [--max-docs 25 --max-chars 600000]` | Splits the documents that lack a valid review into disjoint batches. The most-shared documents come first. |
 | 3 | one agent task per batch | The agent follows [`AGENT_PROMPT.md`](AGENT_PROMPT.md) and [`CRITERIA.md`](CRITERIA.md). It writes only its own `results/` and `evidence/` files, then runs the validator on its batch. |
 | 4 | `node scripts/review/validate-reviews.mjs [--batch f] [--write]` | Rejects any review that breaks [`review.schema.json`](review.schema.json) or whose evidence quotes are not found verbatim in the Markdown. `--write` aggregates the valid reviews for the site. |
@@ -59,7 +59,7 @@ On the site:
 
 ## Review rollout handoff
 
-Batches 001–057 are complete under codebook v2. The validator accepted 1,380 of 1,485 queued documents, with zero stale or invalid reviews and 105 missing. This includes 82 documents recorded as unreadable. The regenerated site data has review rows for 3,031 hospitals.
+Batches 001–057 are complete under codebook v2. The validator accepted 1,381 of 1,485 queued documents, with zero stale or invalid reviews and 104 missing. This includes 74 documents recorded as unreadable. The regenerated site data has review rows for 3,032 hospitals.
 
 1. Resume with the existing batch files 058–062. Batches 058–061 contain 25 documents each and batch 062 contains five. The earlier attempts at 058–061 had no commits beyond the parent branch at handoff. Batch 059 reported a provider quota failure. Keep the fixed batch files for this rollout.
 2. Re-read the 50 policies in [the opt-out recheck list](opt-out-recheck.txt). This combines the earlier flags based on descriptive wording with a fresh scan for reviews that code “excludes all insured” while recording an insured assistance path. Update the result and evidence together wherever the source warrants a change. The queue is a starting point for source review. In particular, earlier “No” answers may still warrant the charity-care-only label when a separate discount path remains open.

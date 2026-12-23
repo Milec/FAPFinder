@@ -1,14 +1,18 @@
 {
   "docId": "p-d20ade66a92b988c",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T23:03:20.015Z",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
   "codebook_version": 2,
-  "unreadable": true,
+  "unreadable": false,
   "policy_type": {
-    "quotes": []
+    "quotes": [
+      "Uninsured self-pay discounts are applied automatically and are separate from the Financial Assistance Program"
+    ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "Last Approval: 07/2025"
+    ]
   },
   "criteria": {
     "uninsured_discount_in_fap": {
@@ -36,8 +40,10 @@
       "quotes": []
     },
     "insured_opt_out_red_flag": {
-      "quotes": [],
-      "silent": true
+      "quotes": [
+        "No discount shall be afforded to Insured Patients (Type II)",
+        "but the patient elects not to seek coverage for such services"
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
@@ -47,13 +53,18 @@
       "quotes": []
     },
     "excludes_cash_pay_special_pricing": {
-      "quotes": []
+      "quotes": [
+        "Uninsured self-pay discounts are applied automatically and are separate from the Financial Assistance Program"
+      ]
     },
     "includes_international_patients": {
       "quotes": []
     },
     "default_payment_plan_cap": {
-      "quotes": []
+      "quotes": [
+        "Standard payment plan length will be twelve (12) months or less",
+        "the default payment plan shall be a monthly payment of not more than ten percent (10%) of the patient’s Family Income"
+      ]
     }
   }
 }

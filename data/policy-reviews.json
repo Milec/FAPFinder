@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:28:44.790Z",
+ "generated_at": "2026-12-23T13:18:00.494Z",
  "criteria": [
   "uninsured_discount_in_fap",
   "uninsured_100pct_charity_care",
@@ -23374,42 +23374,42 @@
     "cms-380091",
     "cms-380103"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T12:01:41.117Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-0030b7c2c8e78173.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2026-04-15",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "201–400% FPG: 75%–25%"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "any income, bills ≥10% of annual household income"
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -23421,7 +23421,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -23429,7 +23429,7 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "default_payment_plan_cap": {
@@ -23437,7 +23437,7 @@
      "percentage": null
     }
    },
-   "summary": "UNREADABLE: all 35 pages of this Kaiser Permanente Northwest financial assistance policy PDF have no extractable text (image-only). Source URL suggests a Medical Financial Assistance policy and addendum, but nothing can be judged."
+   "summary": "Kaiser Permanente national Medical Financial Assistance policy with the Northwest (Oregon) addendum. Free care to 200% FPG, then 75%, 50% and 25% off up to 400% FPG. Date is the addendum's; the national policy is effective 2025-01-01. Insured and uninsured patients use the same tiers; bills of 10% or more of annual income give full assistance at any income. Close calls: remaining Part D drug costs of Low Income Subsidy enrollees are excluded, treated here as a narrow drug exclusion, not an insured opt-out; international access rests on a hardship scenario for non-citizens without valid addresses."
   },
   {
    "docId": "p-00be7845c963b421",
@@ -23901,42 +23901,42 @@
     "cms-050765",
     "cms-050855"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-17T21:11:55.063Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-01b22180f249f06f.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2025-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "201–400% FPG: 50%"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "any income, bills ≥10% of annual household income"
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -23948,7 +23948,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -23956,15 +23956,15 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "10% of monthly family income"
     }
    },
-   "summary": "UNREADABLE: all 35 pages are image-only with no extractable text (source URL suggests a Kaiser Permanente Southern California Medical Financial Assistance policy and addendum, but nothing can be judged from the Markdown). Every criterion is No/null."
+   "summary": "Kaiser Permanente national Medical Financial Assistance policy with the Southern California addendum. Free care to 200% FPG, 50% off at 201–400% FPG. Insured and uninsured patients use the same tiers; bills of 10% or more of annual income give full assistance at any income. Close calls: remaining Part D drug costs of Low Income Subsidy enrollees are excluded, treated here as a narrow drug exclusion, not an insured opt-out; international access rests on a hardship scenario for non-citizens without valid addresses."
   },
   {
    "docId": "p-02082d332ce35102",
@@ -28418,42 +28418,42 @@
     "cms-050772",
     "cms-050777"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-18T02:03:36.316Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-0eba05cc71a1e480.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2025-01-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "201–400% FPG: 50%"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "any income, bills ≥10% of annual household income"
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -28465,7 +28465,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -28473,15 +28473,15 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "10% of monthly family income"
     }
    },
-   "summary": "UNREADABLE: all 35 pages of this Kaiser Permanente Northern California financial assistance policy PDF have no extractable text (image-only); the workflow has no OCR, so no criterion can be scored."
+   "summary": "Kaiser Permanente national Medical Financial Assistance policy with the Northern California addendum. Free care to 200% FPG, 50% off at 201–400% FPG. Insured and uninsured patients use the same tiers; bills of 10% or more of annual income give full assistance at any income. Close calls: remaining Part D drug costs of Low Income Subsidy enrollees are excluded, treated here as a narrow drug exclusion, not an insured opt-out; international access rests on a hardship scenario for non-citizens without valid addresses."
   },
   {
    "docId": "p-0f2e86a55c9b7246",
@@ -48649,27 +48649,27 @@
    "hospital_ids": [
     "cms-050352"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T03:08:19.331Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-4b6f2bee8dedc5f8.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2026-05-28",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "249% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "250–400% FPG: 75%–25% off AGB"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
@@ -48680,23 +48680,23 @@
      "percentage": null
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "excludes insured cost-sharing"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -48708,11 +48708,11 @@
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "10% of monthly Family Income"
     }
    },
-   "summary": "UNREADABLE: all 11 pages have no extractable text (image-only PDF); the workflow has no OCR. Filed by the hospital as a FAP, but no criterion can be judged."
+   "summary": "Barton Health (South Lake Tahoe) financial assistance and discount policy. Free care at or below 249% FPG; 75%, 50% and 25% off AGB from 250% to 400% FPG, for uninsured patients and insured patients with remaining out-of-pocket costs. No assistance above 400% FPG and no discount outside the income tiers, so typed FAP. Red flag: Medi-Cal share of cost is excluded, although Medicare and commercial cost-sharing is covered. High Medical Costs is defined but is not a condition of eligibility. Undocumented residents may be found presumptively eligible; non-U.S. residents are not mentioned."
   },
   {
    "docId": "p-4b89ed381b75e57a",
@@ -51537,26 +51537,26 @@
    "hospital_ids": [
     "cms-240044"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T03:08:30.859Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-52efaf732a45f416.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "Combined",
+   "effective_or_approval_date": "2026-06-15",
    "criteria": {
     "uninsured_discount_in_fap": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_charity_care": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_high_medical_cost_hurdle": {
@@ -51568,7 +51568,7 @@
      "percentage": null
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
@@ -51576,8 +51576,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -51596,11 +51596,11 @@
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "24 months up to $5,000; 48 months above $5,000"
     }
    },
-   "summary": "UNREADABLE: The extracted Markdown has no text at all (0 pages); the PDF appears to be image-only and the workflow has no OCR. Filed as a FAP by one hospital but nothing could be judged."
+   "summary": "Winona Health financial assistance and payment policy, revised 1/2026 and signed 2026-06-15. A sliding fee scale tied to FPG covers uninsured and underinsured patients, including deductibles and coinsurance, but the scale's table is not readable, so no thresholds are recorded. All uninsured patients also get a discount set at the lowest nongovernmental payer rate. Red flag: balances from missing referrals or authorizations, and services where insurance is elected not to be billed, are excluded. Help above 400% FPG is case-by-case with no defined trigger. Applications ask for assets, with no Medicare link."
   },
   {
    "docId": "p-52fb5ae1a2d0f43d",
@@ -94431,11 +94431,11 @@
    "hospital_ids": [
     "cms-050454"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T23:03:20.015Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-d20ade66a92b988c.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "Uninsured Discount",
+   "effective_or_approval_date": "07/2025",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
@@ -94470,8 +94470,8 @@
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
@@ -94482,19 +94482,19 @@
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "70% facility, 50% professional"
     },
     "includes_international_patients": {
      "yes_no": "No",
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "12 months standard; default 10% of monthly Family Income"
     }
    },
-   "summary": "UNREADABLE: all 5 pages of this PDF have no extractable text (image-only; the workflow has no OCR). Filed as a UCSF self-pay discount policy, but no content could be read. Every criterion is No."
+   "summary": "UCSF self-pay discount policy 3.04.06, a companion to charity care policy 3.04.07. Self-pay patients who do not qualify for financial assistance automatically get 70% off facility and 50% off professional charges; insured patients whose care is non-covered or out of network get the same. The policy says these discounts are separate from financial assistance, so the discount-in-FAP answer is No. Charity care is defined here but granted under 3.04.07, so the charity criteria are No. Red flag: insured patients who elect not to use their coverage get no discount. Limited to U.S. residents."
   },
   {
    "docId": "p-d2140f521aaee8ea",
@@ -96156,54 +96156,54 @@
    "hospital_ids": [
     "cms-090005"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T18:07:39.841Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-d73ffa8416db6a0f.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2025-06-01",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
     },
     "uninsured_sliding_scale": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "201–400% FPG: 75%–35%"
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400–500% FPG, medical debt >25% of family income: 25% discount"
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "insured_opt_out_red_flag": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "out-of-network / plan rules only"
     },
     "medicare_bad_debt_asset_carveout": {
      "yes_no": "No",
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -96211,15 +96211,15 @@
      "percentage": null
     },
     "includes_international_patients": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "2 years maximum"
     }
    },
-   "summary": "UNREADABLE: every page of this 10-page Johns Hopkins Hospital financial assistance PDF has no extractable text (image-only); the workflow has no OCR, so no criteria could be assessed."
+   "summary": "Johns Hopkins Medicine FAP (PFS035 v17), filed for Sibley Memorial Hospital; its DC-specific Appendix A is linked but not included. Free care to 200% FPG, then 75%, 50% and 35% off up to 400% FPG, insured or uninsured, with a $100,000 liquid asset limit. Hardship tier: 25% off at 400–500% FPG when medical debt exceeds 25% of income. Red flag: Voluntary Self Pay patients who opt out of insurance do not qualify. Patients on travel visas may be asked for residence and resource details, read as conditional eligibility. The asset test has no Medicare link. A 6/13/25 history entry updates only the application form."
   },
   {
    "docId": "p-d767cd9ea64313a6",
@@ -98016,38 +98016,38 @@
    "hospital_ids": [
     "cms-050454"
    ],
-   "reviewer": "claude/sonnet",
-   "reviewed_at": "2026-12-19T18:07:39.842Z",
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
    "file_name": "p-db570fe1a4cea670.md",
-   "policy_type": "Other",
-   "effective_or_approval_date": null,
+   "policy_type": "FAP",
+   "effective_or_approval_date": "07/2025",
    "criteria": {
     "uninsured_discount_in_fap": {
      "yes_no": "No",
      "percentage": null
     },
     "uninsured_100pct_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "uninsured_sliding_scale": {
      "yes_no": "No",
      "percentage": null
     },
     "insured_charity_care": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "400% FPG"
     },
     "insured_high_medical_cost_hurdle": {
      "yes_no": "No",
      "percentage": null
     },
     "catastrophic_tier_above_fpg": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "any income, out-of-pocket >10% of Family Income"
     },
     "presumptive_eligibility": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "explicit_medicaid_noncovered_los": {
@@ -98063,7 +98063,7 @@
      "percentage": null
     },
     "covers_physician_services": {
-     "yes_no": "No",
+     "yes_no": "Yes",
      "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
@@ -98075,11 +98075,11 @@
      "percentage": null
     },
     "default_payment_plan_cap": {
-     "yes_no": "No",
-     "percentage": null
+     "yes_no": "Yes",
+     "percentage": "12 months standard; default 10% of monthly Family Income"
     }
    },
-   "summary": "UNREADABLE: every page of this 12-page UCSF patient financial assistance policy PDF has no extractable text (image-only); the workflow has no OCR, so no criteria could be assessed."
+   "summary": "UCSF Medical Center charity care policy 3.04.07. Uninsured patients get a 100% write-off at or below 400% FPG, with no partial tier. Insured patients get their cost-sharing written off at or below 400% FPG or when 12-month medical expenses exceed 10% of income. The definitions section lists those two insured tests without \"or\"; the eligibility table was followed, which gives a path at any income. Services not covered by an unnamed government program count as self-pay, too general for the Medicaid criterion. The self-pay discount sits in separate policy 3.04.06. Drugs covered by any benefit are excluded."
   },
   {
    "docId": "p-db61ff74cd6247dd",
@@ -100481,6 +100481,79 @@
     }
    },
    "summary": "Holzer Health System FAP (501r), effective 02/03/2026 and 04/24/2026. Ohio HCAP gives free care at or below 100% FPG (Attachment A); the HHS program pays 75% at 101–200% FPG and 69% at 201–300% FPG. Insured patients are eligible for deductibles, copays and coinsurance. Self-pay patients who do not qualify get an automatic 50% discount (Combined). Catastrophic or exceptional cases are referred for consideration with no defined trigger. Covered practice groups are listed in Attachment B. The sliding tiers rest on the Attachment A table text, which is somewhat garbled."
+  },
+  {
+   "docId": "p-ea3b663f76cdaf93",
+   "kind": "pdf",
+   "source_url": "https://healthy.kaiserpermanente.org/content/dam/kporg/final/documents/mfa/hawai/english/mfa-policy-and-addendum-hi-english-ada.pdf",
+   "local_path": "policies/sha256/ea3b663f76cdaf933bd6c004dd8f8c3e48aff60535b493681f8d45140745c584.pdf",
+   "hospital_ids": [
+    "cms-120011"
+   ],
+   "reviewer": "claude-code/opus",
+   "reviewed_at": "2026-12-23T13:17:53Z",
+   "file_name": "p-ea3b663f76cdaf93.md",
+   "policy_type": "FAP",
+   "effective_or_approval_date": "2025-01-01",
+   "criteria": {
+    "uninsured_discount_in_fap": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "uninsured_100pct_charity_care": {
+     "yes_no": "Yes",
+     "percentage": "200% FPG"
+    },
+    "uninsured_sliding_scale": {
+     "yes_no": "Yes",
+     "percentage": "201–300% FPG: 50%"
+    },
+    "insured_charity_care": {
+     "yes_no": "Yes",
+     "percentage": "300% FPG"
+    },
+    "insured_high_medical_cost_hurdle": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "catastrophic_tier_above_fpg": {
+     "yes_no": "Yes",
+     "percentage": "any income, bills ≥10% of annual household income"
+    },
+    "presumptive_eligibility": {
+     "yes_no": "Yes",
+     "percentage": "100%"
+    },
+    "explicit_medicaid_noncovered_los": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "insured_opt_out_red_flag": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "medicare_bad_debt_asset_carveout": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "covers_physician_services": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "excludes_cash_pay_special_pricing": {
+     "yes_no": "No",
+     "percentage": null
+    },
+    "includes_international_patients": {
+     "yes_no": "Yes",
+     "percentage": null
+    },
+    "default_payment_plan_cap": {
+     "yes_no": "No",
+     "percentage": null
+    }
+   },
+   "summary": "Kaiser Permanente national Medical Financial Assistance policy with the Hawaii addendum. Free care to 200% FPG, 50% off at 201–300% FPG. Payment plans are interest-free with no stated term. Insured and uninsured patients use the same tiers; bills of 10% or more of annual income give full assistance at any income. Close calls: remaining Part D drug costs of Low Income Subsidy enrollees are excluded, treated here as a narrow drug exclusion, not an insured opt-out; international access rests on a hardship scenario for non-citizens without valid addresses."
   },
   {
    "docId": "p-ebf261b8c5cf6cc3",

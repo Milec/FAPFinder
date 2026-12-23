@@ -1,0 +1,82 @@
+{
+  "docId": "p-ea3b663f76cdaf93",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
+  "codebook_version": 2,
+  "unreadable": false,
+  "policy_type": {
+    "quotes": [
+      "The MFA program includes charity care (full) and discounted care (partial)"
+    ]
+  },
+  "effective_or_approval_date": {
+    "quotes": [
+      "January 1st, 2025"
+    ]
+  },
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "0% - 200% 100% Discount (Full)",
+        "Eligible uninsured patient receives MFA on the patient cost of all eligible services"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "201% - 300% 50% Discount (Partial)"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Eligible insured patient receives MFA on patient cost for all eligible services"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "A patient of any gross household income level with paid and unpaid bills for eligible services over the 12-month period prior to application greater than or equal to 10% of annual household income is eligible for full financial assistance"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "MFA may be approved without a completed application"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "that are not covered by the state Medicaid program but determined to be medically necessary"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Eligible insured patient receives MFA on patient cost for all eligible services"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "Assets are not considered income"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "The MFA policy applies only to services provided at KP facilities, or by KP providers"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "The patient is a non-U.S. citizen without sponsorship, social security number, tax records, or valid billing addresses"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": []
+    }
+  }
+}

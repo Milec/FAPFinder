@@ -1,14 +1,86 @@
 {
   "docId": "p-d73ffa8416db6a0f",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T18:07:39.841Z",
+  "reviewer": "claude-code/opus",
+  "reviewed_at": "2026-12-23T13:17:53Z",
   "codebook_version": 2,
-  "unreadable": true,
+  "unreadable": false,
   "policy_type": {
-    "quotes": []
+    "quotes": [
+      "This policy contains the criteria to be used in determining a patient’s eligibility for Financial Assistance"
+    ]
   },
   "effective_or_approval_date": {
-    "quotes": []
+    "quotes": [
+      "Effective Date 06/01/2025"
+    ]
   },
-  "criteria": {}
+  "criteria": {
+    "uninsured_discount_in_fap": {
+      "quotes": []
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "Household income up to 200% of FPL, 100% Adjustment"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "Household income between 201% & 250%, FPL, 75% Adjustment",
+        "Household income between 301% & 400% of FPL, 35% Adjustment"
+      ]
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "Patients who receive coverage on a Qualified Health Plan and ask for help with out-of-pocket expenses",
+        "patients who are uninsured, underinsured, ineligible for a government program"
+      ]
+    },
+    "insured_high_medical_cost_hurdle": {
+      "quotes": []
+    },
+    "catastrophic_tier_above_fpg": {
+      "quotes": [
+        "patients with family income above 400% of FPL but below 500% of the Federal Poverty Level",
+        "that exceeds 25% of family income"
+      ]
+    },
+    "presumptive_eligibility": {
+      "quotes": [
+        "without the completion of a financial assistance application but with proof or verification of the situation described"
+      ]
+    },
+    "explicit_medicaid_noncovered_los": {
+      "quotes": [
+        "Medical Assistance and Medicaid Managed Care patients for services provided in the ER beyond the coverage of these programs"
+      ]
+    },
+    "insured_opt_out_red_flag": {
+      "quotes": [
+        "Services provided to patients registered as Voluntary Self Pay (opting out of insurance coverage, or insurance billing) do not qualify for Financial Assistance"
+      ]
+    },
+    "medicare_bad_debt_asset_carveout": {
+      "quotes": [
+        "they do not own liquid assets in excess of$100,000.00 which would be available to satisfy their JHM bills"
+      ]
+    },
+    "covers_physician_services": {
+      "quotes": [
+        "Physicians that are employed by The Johns Hopkins School of Medicine and Johns Hopkins Community Physicians follow the processes as outlined in this policy"
+      ]
+    },
+    "excludes_cash_pay_special_pricing": {
+      "quotes": []
+    },
+    "includes_international_patients": {
+      "quotes": [
+        "Patients with an active travel visa may be asked for additional information regarding residence and available financial resources to determine eligibility"
+      ]
+    },
+    "default_payment_plan_cap": {
+      "quotes": [
+        "Any payment schedule developed through this policy will ordinarily not last longer than two years"
+      ]
+    }
+  }
 }
