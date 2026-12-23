@@ -1,7 +1,7 @@
 {
   "docId": "p-0f7b088f70566a7a",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T22:09:48.222Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -28,9 +28,8 @@
     "explicit_medicaid_noncovered_los": {},
     "insured_opt_out_red_flag": {
       "quotes": [
-        "is committed to providing Financial Assistance for Covered Services to uninsured patients who are unable to pay"
-      ],
-      "page": 1
+        "Financial Assistance does not apply to amounts that are covered by insurance or other funding sources."
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

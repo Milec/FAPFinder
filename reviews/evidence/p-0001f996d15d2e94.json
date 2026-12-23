@@ -1,7 +1,7 @@
 {
   "docId": "p-0001f996d15d2e94",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T12:00:00Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -18,6 +18,17 @@
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "uninsured_100pct_charity_care": {
+      "quotes": [
+        "200 % Poverty (100% writeoff)"
+      ]
+    },
+    "uninsured_sliding_scale": {
+      "quotes": [
+        "300% Poverty (75% writeoff)",
+        "400% Poverty (25% writeoff)"
+      ]
     }
   }
 }

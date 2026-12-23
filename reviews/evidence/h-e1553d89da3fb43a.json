@@ -1,7 +1,7 @@
 {
   "docId": "h-e1553d89da3fb43a",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T22:06:02.245Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -12,9 +12,7 @@
   },
   "criteria": {
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "we offer medically necessary health care to uninsured patients, regardless of ability to pay"
-      ]
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

@@ -1,7 +1,7 @@
 {
   "docId": "p-ae262c5748099a90",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T07:02:08.262Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -32,7 +32,7 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "DOES NOT apply to the portion of charges an insured patient is personally responsible for paying, i.e., co-pays, co-insurance, and deductibles, unless the insured person is Medically Indigent"
+        "claims denials for choosing out of network providers will be the full responsibility of the patient"
       ]
     },
     "medicare_bad_debt_asset_carveout": {

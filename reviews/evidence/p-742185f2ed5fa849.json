@@ -1,7 +1,7 @@
 {
   "docId": "p-742185f2ed5fa849",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T08:09:55.182Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -53,9 +53,8 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Charity Care and discounts from the Discount Payment Program may apply to patient liability amounts, including coinsurance amounts, copayments, and deductibles."
-      ],
-      "page": 3
+        "does not qualify for Charity Care"
+      ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [

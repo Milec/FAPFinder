@@ -52,7 +52,7 @@
       "percentage": null
     },
     "includes_international_patients": {
-      "yes_no": "Yes",
+      "yes_no": "No",
       "percentage": null
     },
     "default_payment_plan_cap": {
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Ohio Valley Surgical Hospital Charity Care FAP (no policy date in text). 100% discount up to 115% FPG; 95%–5% discounts from 116–405% FPG; for uninsured and underinsured, applied after insurance for insured patients. Other payment sources, including Medicaid denial, must be exhausted first (not scored as opt-out). Separate HCAP section (Ohio residents, income at or below 100% FPG). 'Regardless of ... citizenship' scored as international eligibility (ambiguous). Provider list in Attachment A not in text."
+  "summary": "Ohio Valley Surgical Hospital Charity Care FAP (no policy date in text). 100% discount up to 115% FPG; 95%–5% discounts from 116–405% FPG; for uninsured and underinsured, applied after insurance for insured patients. Other payment sources, including Medicaid denial, must be exhausted first (not scored as opt-out). Separate HCAP section (Ohio residents, income at or below 100% FPG). 'Regardless of ... citizenship' does not address non-U.S. residents, so international is No. Provider list in Attachment A not in text."
 }

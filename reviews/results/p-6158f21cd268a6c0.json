@@ -4,8 +4,8 @@
   "effective_or_approval_date": "9/2016",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "55% (AGB discount)"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Lawrence General Hospital (Massachusetts) Financial Assistance Policy, revised 9/2016. Built on the Massachusetts Health Safety Net: free or partially free care for uninsured and insured (secondary) residents at 0-300% FPL with deductibles above 150% FPL, plus Medical Hardship for any income. Hospital additional assistance is limited to uninsured patients at or below 300% FPG and reduces charges by 55% (AGB). Free-care wording is 'free or partially free', so the 100% call is soft. Independent physicians are excluded; employed departments listed are covered."
+  "summary": "Lawrence General Hospital (Massachusetts) Financial Assistance Policy, revised 9/2016. Built on the Massachusetts Health Safety Net: free or partially free care for uninsured and insured (secondary) residents at 0-300% FPL with deductibles above 150% FPL, plus Medical Hardship for any income. Hospital additional assistance is limited to uninsured patients at or below 300% FPG and reduces charges by 55% (AGB). Free-care wording is 'free or partially free', so the 100% call is soft. Independent physicians are excluded; employed departments listed are covered. Red flag coded as excluded from charity care only: the hospital's own assistance requires uninsured status, while insured patients can use the Health Safety Net. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

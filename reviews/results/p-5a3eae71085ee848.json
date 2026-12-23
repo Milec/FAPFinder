@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes insured cost-sharing"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Saint Francis Hospital (Evanston, IL) FAP, last revised 09/04/2025. Charity Care (100%) only for patients without third-party coverage at or below 350% FPL; Discount Payment Program up to 600% FPL for self-pay patients and, for insured patients, only if out-of-pocket costs exceed 10% of income. Charges capped at the greater of AGB or Medicare/Medicaid expected payment. Insured excluded from free tier (scored as cost-sharing red flag). Ambiguous: physician coverage is only implied (non-employed physicians not bound), so scored No."
+  "summary": "Saint Francis Hospital (Evanston, IL) FAP, last revised 09/04/2025. Charity Care (100%) only for patients without third-party coverage at or below 350% FPL; Discount Payment Program up to 600% FPL for self-pay patients and, for insured patients, only if out-of-pocket costs exceed 10% of income. Charges capped at the greater of AGB or Medicare/Medicaid expected payment. Insured excluded from free tier (red flag: excluded from charity care only). Ambiguous: physician coverage is only implied (non-employed physicians not bound), so scored No."
 }

@@ -1,7 +1,7 @@
 {
   "docId": "p-38fee098989a823b",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T12:00:00Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -40,11 +40,6 @@
     "covers_physician_services": {
       "quotes": [
         "as well as certain other providers delivering Emergency Medical Care or other Medically Necessary Care in the Hospital's facilities (\"Covered Services\")"
-      ]
-    },
-    "includes_international_patients": {
-      "quotes": [
-        "regardless of race, age, gender, color, ethnic background, national origin, citizenship, primary language"
       ]
     }
   }

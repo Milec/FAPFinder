@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Shasta Regional Medical Center (Prime Healthcare, CA) FAP, revised 2/16/25. Charity Care (free) for uninsured patients with family income up to 400% FPL; Discount Payment Program up to 450% FPL limits payment to the greater of AGB or the Medicare/Medicaid amount. Insured patients cannot get Charity Care but may use the Discount Payment Program (including coinsurance/deductibles) if income is at or below 450% FPL and out-of-pocket costs exceed 10% of income. Presumptive eligibility covers Medicaid non-covered services and days beyond LOS. Employed physicians not clearly covered."
+  "summary": "Shasta Regional Medical Center (Prime Healthcare, CA) FAP, revised 2/16/25. Charity Care (free) for uninsured patients with family income up to 400% FPL; Discount Payment Program up to 450% FPL limits payment to the greater of AGB or the Medicare/Medicaid amount. Insured patients cannot get Charity Care but may use the Discount Payment Program (including coinsurance/deductibles) if income is at or below 450% FPL and out-of-pocket costs exceed 10% of income. Presumptive eligibility covers Medicaid non-covered services and days beyond LOS. Employed physicians not clearly covered. Red flag: insured patients are excluded from charity care only."
 }

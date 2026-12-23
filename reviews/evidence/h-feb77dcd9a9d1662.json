@@ -1,7 +1,7 @@
 {
   "docId": "h-feb77dcd9a9d1662",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T02:08:00.665Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -17,10 +17,7 @@
       ]
     },
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "We provide free care to people who have no health insurance and who qualify for our financial assistance program.",
-        "Uninsured patients may qualify for discounts depending upon family income."
-      ]
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],

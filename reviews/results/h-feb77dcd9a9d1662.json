@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Baptist Health South Florida web page on its Financial Assistance Program (Other: landing page with brief terms). Free care for uninsured patients who qualify, and 'discounts depending upon family income' with no thresholds or percentages (sliding scale scored No as too vague). Only uninsured patients are mentioned, so insured access is scored as excluded. Geographic residence rules may apply. No policy date."
+  "summary": "Baptist Health South Florida web page on its Financial Assistance Program (Other: landing page with brief terms). Free care for uninsured patients who qualify, and 'discounts depending upon family income' with no thresholds or percentages (sliding scale scored No as too vague). Only uninsured patients are mentioned. Geographic residence rules may apply. No policy date. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

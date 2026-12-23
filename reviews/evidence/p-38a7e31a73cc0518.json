@@ -1,7 +1,7 @@
 {
   "docId": "p-38a7e31a73cc0518",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T12:00:00Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -47,12 +47,17 @@
     },
     "insured_opt_out_red_flag": {
       "quotes": [
-        "Uninsured patients who show proof of denial from the State of Connecticut Department of Social Services (DSS) office may qualify for financial assistance if they meet all the following criteria:"
+        "assist both uninsured and underinsured patients"
       ]
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [],
       "silent": true
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "assist both uninsured and underinsured patients"
+      ]
     }
   }
 }

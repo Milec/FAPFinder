@@ -48,7 +48,7 @@
       "percentage": null
     },
     "excludes_cash_pay_special_pricing": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "includes_international_patients": {

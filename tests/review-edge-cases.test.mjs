@@ -47,3 +47,38 @@ test('documentation and discretionary exceptions alone do not establish eligibil
   assert.equal(tmh.catastrophic_tier_above_fpg.yes_no, 'No');
   assert.equal(checked('h-1971006d79405eb2').insured_charity_care.percentage, '<300% FPG');
 });
+
+test('an insured path elsewhere in the policy rules out "excludes all insured"', () => {
+  // Prime Healthcare and Tenet share these clauses across many policies.
+  for (const id of [
+    'p-1303ef6513443a23',
+    'p-6f2ce5be5814d394',
+    'p-5a3eae71085ee848',
+    'p-f129e667ba3aed65',
+    'p-053eb9595d243578',
+  ]) {
+    const c = checked(id);
+    assert.equal(c.insured_charity_care.yes_no, 'Yes');
+    assert.equal(c.insured_opt_out_red_flag.percentage, 'excludes insured from charity care only');
+  }
+});
+
+test('describing a program as for uninsured patients is not an exclusion', () => {
+  for (const id of ['h-6326c7ae017b970f', 'h-2cef37f1e5c7207b', 'p-ab65dc0af88561ae']) {
+    assert.equal(checked(id).insured_opt_out_red_flag.yes_no, 'No');
+  }
+});
+
+test('a discount limited to FAP-eligible patients is not a general uninsured discount', () => {
+  for (const id of ['p-34b63647da99d949', 'p-439004d634ecf973', 'p-4e7607e64a9f0f35']) {
+    assert.equal(checked(id).uninsured_discount_in_fap.yes_no, 'No');
+  }
+});
+
+test('eliminated programs and visitor eligibility follow the current policy text', () => {
+  // San Francisco lists its catastrophic program only to say it was eliminated.
+  for (const id of ['p-aa554193e8550657', 'p-4df0149dc8e69d0e']) {
+    assert.equal(checked(id).catastrophic_tier_above_fpg.yes_no, 'No');
+  }
+  assert.equal(checked('p-45a5839b48a1f29f').includes_international_patients.yes_no, 'Yes');
+});

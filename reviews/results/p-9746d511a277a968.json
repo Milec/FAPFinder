@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Lee Health (Florida) FAP M05-190, revised 10/22, approved 12/7/2022. Free care at or below 200% FPG; 80% reduction at 201–400% FPG; 100% if hospital charges exceed 25% of income (income up to 4x FPL for a family of four); 80% discount for uninsured not otherwise eligible. Eligibility requires being uninsured; copays, deductibles and people who opt out of insurance are excluded, except active cancer patients (balances after insurance). Lee Physician Group fees covered; non-employed physicians vary."
+  "summary": "Lee Health (Florida) FAP M05-190, revised 10/22, approved 12/7/2022. Free care at or below 200% FPG; 80% reduction at 201–400% FPG; 100% if hospital charges exceed 25% of income (income up to 4x FPL for a family of four); 80% discount for uninsured not otherwise eligible. Eligibility requires being uninsured; copays, deductibles and people who opt out of insurance are excluded, except active cancer patients (balances after insurance). Lee Physician Group fees covered; non-employed physicians vary. Red flag coded as excluded from charity care only, because the cancer provision still helps insured patients."
 }

@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "No",
-      "percentage": null
+      "yes_no": "Yes",
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": "10% of monthly household income (California)"
     }
   },
-  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (eff. 6/17/22). Uninsured patients below 200% FPG get 100% charity; those not qualifying are considered for partial Compact or Cash Pay Rate discounts, which the policy counts as Financial Assistance (Combined). California addendum adds insured and uninsured patients up to 400% FPG with billing capped at Medicare-expected payment, high-medical-cost insured path (OOP over 10% of income), and 10% monthly payment cap. Main body is uninsured-only by design (opt-out No). Presumptive list includes Medicaid exhausted days/benefits."
+  "summary": "Tenet 'Financial Assistance for Uninsured Patients' (eff. 6/17/22). Uninsured patients below 200% FPG get 100% charity; those not qualifying are considered for partial Compact or Cash Pay Rate discounts, which the policy counts as Financial Assistance (Combined). California addendum adds insured and uninsured patients up to 400% FPG with billing capped at Medicare-expected payment, high-medical-cost insured path (OOP over 10% of income), and 10% monthly payment cap. The main body requires uninsured status, so the red flag is coded as excluded from charity care only, given the California insured path. Presumptive list includes Medicaid exhausted days/benefits."
 }

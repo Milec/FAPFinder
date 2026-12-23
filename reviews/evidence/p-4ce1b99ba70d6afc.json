@@ -1,7 +1,7 @@
 {
   "docId": "p-4ce1b99ba70d6afc",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-17T21:10:25.657Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -42,6 +42,11 @@
         "This policy covers all Piedmont Healthcare hospitals and employed physicians."
       ],
       "page": 2
+    },
+    "insured_charity_care": {
+      "quotes": [
+        "third-party screening tool, regardless of insurance status"
+      ]
     }
   }
 }

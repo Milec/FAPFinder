@@ -36,8 +36,8 @@
       "percentage": null
     },
     "insured_opt_out_red_flag": {
-      "yes_no": "Yes",
-      "percentage": "excludes all insured"
+      "yes_no": "No",
+      "percentage": null
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Boca Raton Regional Hospital (Baptist Health South Florida) web page with a short FAP description; no thresholds or discounts. It says the program assists uninsured patients for medically necessary care and applies to facility and employed-physician charges but not private-practice physicians. Limiting to uninsured scored as an insured exclusion."
+  "summary": "Boca Raton Regional Hospital (Baptist Health South Florida) web page with a short FAP description; no thresholds or discounts. It says the program assists uninsured patients for medically necessary care and applies to facility and employed-physician charges but not private-practice physicians. The text describes the program as helping uninsured patients but states no exclusion of insured patients, so no red flag."
 }

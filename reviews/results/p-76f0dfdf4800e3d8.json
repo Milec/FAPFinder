@@ -4,8 +4,8 @@
   "effective_or_approval_date": "December 2024",
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "Medicare rate"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "MarinHealth Medical Center (California) charity care / low-income uninsured policy, latest revision 12/2024. Full charity care at or below 400% FPL; uninsured qualified patients limited to the Medicare rate. Insured patients with high medical costs (out-of-pocket above 10% of income) at or below 400% FPL qualify, though limited-coverage and exhausted-benefit insured patients are also mentioned without that hurdle, so hurdle is ambiguous. Presumptive 100% for Medicaid; Medicaid non-covered services and days over LOS limits are charity care. No asset test. Prompt-pay discount is a separate policy."
+  "summary": "MarinHealth Medical Center (California) charity care / low-income uninsured policy, latest revision 12/2024. Full charity care at or below 400% FPL; uninsured qualified patients limited to the Medicare rate. Insured patients with high medical costs (out-of-pocket above 10% of income) at or below 400% FPL qualify, though limited-coverage and exhausted-benefit insured patients are also mentioned without that hurdle, so hurdle is ambiguous. Presumptive 100% for Medicaid; Medicaid non-covered services and days over LOS limits are charity care. No asset test. Prompt-pay discount is a separate policy. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

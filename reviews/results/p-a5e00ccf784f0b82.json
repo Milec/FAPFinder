@@ -32,7 +32,7 @@
       "percentage": "100%"
     },
     "explicit_medicaid_noncovered_los": {
-      "yes_no": "No",
+      "yes_no": "Yes",
       "percentage": null
     },
     "insured_opt_out_red_flag": {
@@ -60,5 +60,5 @@
       "percentage": "25% of annual household income over 3 years"
     }
   },
-  "summary": "Mary Washington Healthcare Patient Financial Assistance Program (Mary Washington and Stafford Hospitals), approved by the Board 04/21/2026. Free care to 200% FPG and 70% assistance from 201-500% FPG for uninsured and underinsured alike, a 25%-of-income medical subsidy with no income ceiling, and a 50% discount for uninsured patients who do not qualify, so typed Combined. Balances payable from HSA/MSA/FSA accounts are excluded from discounts, scored as an insured cost-sharing exclusion (borderline). Medicaid clinical/technical denials are written off, but this is not explicit non-covered-services language, so No."
+  "summary": "Mary Washington Healthcare Patient Financial Assistance Program (Mary Washington and Stafford Hospitals), approved by the Board 04/21/2026. Free care to 200% FPG and 70% assistance from 201-500% FPG for uninsured and underinsured alike, a 25%-of-income medical subsidy with no income ceiling, and a 50% discount for uninsured patients who do not qualify, so typed Combined. Balances payable from HSA/MSA/FSA accounts are excluded from discounts, scored as an insured cost-sharing exclusion (borderline). Medicaid clinical denials left unpaid after appeal are adjusted as charity care, scored as Medicaid non-covered services; technical denials are not charity."
 }

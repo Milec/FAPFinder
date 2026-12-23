@@ -4,8 +4,8 @@
   "effective_or_approval_date": null,
   "criteria": {
     "uninsured_discount_in_fap": {
-      "yes_no": "Yes",
-      "percentage": "reduced to estimated Medicare reimbursement (<300% FPG)"
+      "yes_no": "No",
+      "percentage": null
     },
     "uninsured_100pct_charity_care": {
       "yes_no": "Yes",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Jackson County Memorial Hospital (Oklahoma) charity care policy, undated (links a 2014 PDF). Covers uninsured and underinsured patients, with eligibility set by FPG but no tier table. The Oklahoma self-pay discount (income under 300% FPG, no insurance) reduces the bill to estimated Medicare reimbursement. Presumptive eligibility (Medicaid, WIC, SNAP, homelessness, deceased with no probate) gives a 100% write-off. 'Medically indigent' is defined (bills over 100% of income) but no benefit is attached, so catastrophic is No. Free-care threshold not stated."
+  "summary": "Jackson County Memorial Hospital (Oklahoma) charity care policy, undated (links a 2014 PDF). Covers uninsured and underinsured patients, with eligibility set by FPG but no tier table. The Oklahoma self-pay discount (income under 300% FPG, no insurance) reduces the bill to estimated Medicare reimbursement. Presumptive eligibility (Medicaid, WIC, SNAP, homelessness, deceased with no probate) gives a 100% write-off. 'Medically indigent' is defined (bills over 100% of income) but no benefit is attached, so catastrophic is No. Free-care threshold not stated. The discount applies only to patients who qualify for assistance, so it is not scored as a general uninsured discount."
 }

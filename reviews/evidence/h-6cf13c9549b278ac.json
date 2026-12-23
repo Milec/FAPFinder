@@ -1,7 +1,7 @@
 {
   "docId": "h-6cf13c9549b278ac",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T17:08:20.180Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -34,9 +34,7 @@
       ]
     },
     "insured_opt_out_red_flag": {
-      "quotes": [
-        "patients who cannot afford to pay and who are not covered by health insurance"
-      ]
+      "silent": true
     },
     "medicare_bad_debt_asset_carveout": {
       "quotes": [

@@ -1,7 +1,7 @@
 {
   "docId": "p-34b63647da99d949",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-18T02:07:42.088Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -16,12 +16,6 @@
     ]
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "the amount being charged to patients who are deemed eligible to benefit under the UMass Memorial Health Care Financial Assistance Program is 27% of gross charges"
-      ],
-      "page": 14
-    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "If any member of the PBFG has an income that is below 150% of the FPL there is no deductible for any member of the PBFG."

@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes insured cost-sharing"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Saint Joseph Hospital (Elgin, IL) Patient Financial Assistance Policy, last revised 10/29/2025. Charity care (100%) only for patients with no third-party coverage and income up to 350% FPL; Discount Payment Program up to 600% FPL limits charges to AGB or Medicare/Medicaid amount, for self-pay and for insured patients with out-of-pocket costs over 10% of income. Insured patients are excluded from the free tier (scored as cost-sharing exclusion, ambiguous). Presumptive eligibility and Medicaid non-covered/LOS days are charity care. Payment plan is interest-free but with no stated cap."
+  "summary": "Saint Joseph Hospital (Elgin, IL) Patient Financial Assistance Policy, last revised 10/29/2025. Charity care (100%) only for patients with no third-party coverage and income up to 350% FPL; Discount Payment Program up to 600% FPL limits charges to AGB or Medicare/Medicaid amount, for self-pay and for insured patients with out-of-pocket costs over 10% of income. Insured patients are excluded from the free tier (red flag: excluded from charity care only). Presumptive eligibility and Medicaid non-covered/LOS days are charity care. Payment plan is interest-free but with no stated cap."
 }

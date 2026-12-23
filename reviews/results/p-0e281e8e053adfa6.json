@@ -37,7 +37,7 @@
     },
     "insured_opt_out_red_flag": {
       "yes_no": "Yes",
-      "percentage": "excludes insured cost-sharing"
+      "percentage": "excludes insured from charity care only"
     },
     "medicare_bad_debt_asset_carveout": {
       "yes_no": "No",
@@ -60,5 +60,5 @@
       "percentage": null
     }
   },
-  "summary": "Riverview Regional (AL) Prime Healthcare Patient Financial Assistance Policy, formulated 02/2024 (no revision date). Charity care (100%) only for patients with no third-party coverage and income up to 350% FPL; Discount Payment Program for self-pay up to 450% FPL limits charges to the Medicare/Medicaid rate (Combined), also for insured patients with out-of-pocket costs over 10% of income. Insured patients cannot get the free tier (scored as cost-sharing exclusion, ambiguous). Presumptive eligibility and Medicaid non-covered/LOS days are charity care. Extended payment plan has no cap."
+  "summary": "Riverview Regional (AL) Prime Healthcare Patient Financial Assistance Policy, formulated 02/2024 (no revision date). Charity care (100%) only for patients with no third-party coverage and income up to 350% FPL; Discount Payment Program for self-pay up to 450% FPL limits charges to the Medicare/Medicaid rate (Combined), also for insured patients with out-of-pocket costs over 10% of income. Insured patients cannot get the free tier (red flag: excluded from charity care only). Presumptive eligibility and Medicaid non-covered/LOS days are charity care. Extended payment plan has no cap."
 }

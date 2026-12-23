@@ -1,7 +1,7 @@
 {
   "docId": "p-79575531b7183d1f",
-  "reviewer": "claude/sonnet",
-  "reviewed_at": "2026-12-19T08:09:12.644Z",
+  "reviewer": "Claude Code (audit correction)",
+  "reviewed_at": "2026-12-23T14:03:04.000Z",
   "codebook_version": 2,
   "unreadable": false,
   "policy_type": {
@@ -15,12 +15,6 @@
     ]
   },
   "criteria": {
-    "uninsured_discount_in_fap": {
-      "quotes": [
-        "Uninsured/self-pay Eligible Patient: The patient's payment obligation will be the Medicare payment amount for the services."
-      ],
-      "page": 6
-    },
     "uninsured_100pct_charity_care": {
       "quotes": [
         "An Eligible Patient with Family income at 200% or less of the established poverty income level, based upon current FPL Guidelines, is eligible for Full Charity Care."
